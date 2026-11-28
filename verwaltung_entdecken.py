@@ -57,18 +57,31 @@ def sparql(query: str) -> list[dict]:
     return []
 
 
-def landkreise() -> list[dict]:
-    q = """
-    SELECT ?item ?name ?web ?ags WHERE {
-      ?item wdt:P439 ?ags . FILTER(STRLEN(?ags) = 5)
-      ?item wdt:P856 ?web .
-      ?item rdfs:label ?name . FILTER(LANG(?name) = "de")
-    }"""
+def eltern() -> list[dict]:
+    """Übergeordnete Stellen aller Gemeinden (P131): Landkreise, Ämter, Verbandsgemeinden, Verwaltungsgemeinschaften ...
+    Unabhängig von Klassenbezeichnungen: alles, was Gemeinde(n) enthält, selbst aber keinen 8-stelligen Gemeindeschlüssel hat.
+    Eine Abfrage je Land (nach den ersten zwei Ziffern des Gemeindeschlüssels), damit sie nicht in die Zeitgrenze läuft."""
     out = []
-    for r in sparql(q):
-        land = LAND_NACH_AGS.get(r["ags"]["value"][:2])
-        if land:
-            out.append({"name": r["name"]["value"], "url": r["web"]["value"], "land": land, "art": "Landkreis"})
+    for land, pre in BUNDESLAENDER.items():
+        q = f"""
+        SELECT DISTINCT ?item ?name ?web WHERE {{
+          ?kind wdt:P439 ?ags . FILTER(STRSTARTS(?ags, "{pre}") && STRLEN(?ags) = 8)
+          ?kind wdt:P131 ?item .
+          FILTER NOT EXISTS {{ ?item wdt:P439 ?a2 . FILTER(STRLEN(?a2) = 8) }}
+          ?item wdt:P856 ?web .
+          ?item rdfs:label ?name . FILTER(LANG(?name) = "de")
+        }}"""
+        zeilen = sparql(q)
+        print(f"   {land}: {len(zeilen)} übergeordnete Stellen mit Homepage")
+        for r in zeilen:
+            n = r["name"]["value"]
+            if re.search(r"(?i)^(landkreis|kreis|region|städteregion)\b|kreis$|^regierungsbezirk|^bezirk", n):
+                art = "Landkreis"
+            elif re.search(r"(?i)amt|verbandsgemeinde|samtgemeinde|verwaltungsgemeinschaft|verwaltungsverband|gemeindeverband", n):
+                art = "Amt/Verbandsgemeinde"
+            else:
+                art = "Verband/Kreis"
+            out.append({"name": n, "url": r["web"]["value"], "land": land, "art": art})
     return out
 
 
@@ -108,8 +121,8 @@ def main() -> None:
             with open(f, encoding="utf-8", newline="") as fh:
                 bekannt |= {host(r["url"]) for r in csv.DictReader(fh) if r.get("url")}
 
-    gefunden = landkreise()
-    print(f"Landkreise/kreisfreie Städte mit Homepage: {len(gefunden)}")
+    gefunden = eltern()
+    print(f"Übergeordnete Stellen (Landkreise, Ämter, Verbände) mit Homepage: {len(gefunden)}  ({dict(Counter(x['art'] for x in gefunden))})")
     v = verbaende()
     print(f"Gemeindeverbände/Planungsverbände mit Homepage: {len(v)}  ({dict(Counter(x['art'] for x in v))})")
     gefunden += v
@@ -120,7 +133,7 @@ def main() -> None:
         if not h or h in gesehen or h in bekannt:
             continue
         gesehen.add(h)
-        hinweis = ("Landkreis: Bauleitplanung/Beteiligung der Träger öffentlicher Belange" if g["art"] == "Landkreis"
+        hinweis = ("Landkreis: Bauleitplanung/Beteiligung der Träger öffentlicher Belange" if g["art"] in ("Landkreis", "Verband/Kreis")
                    else "Planungsverband: Verfahren und Stellungnahmen" if g["art"] == "Planungsverband"
                    else "Amt/Verbandsgemeinde: Bekanntmachungen der Mitgliedsgemeinden")
         zeilen.append({"name": g["name"], "landkreis": "",   # leer: die Gemeinde wird im Text gesucht, nicht über den Landkreis eingegrenzt
