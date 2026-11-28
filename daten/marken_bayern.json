@@ -2700,6 +2700,10 @@
  "Langquaid": {
   "zuletzt": "2026-11-27"
  },
+ "Langweid am Lech": {
+  "si_max": 2401,
+  "zuletzt": "2026-11-28"
+ },
  "Lappersdorf": {
   "zuletzt": "2026-11-27"
  },
@@ -2729,6 +2733,10 @@
  },
  "Lauterhofen": {
   "zuletzt": "2026-11-27"
+ },
+ "Lautertal": {
+  "si_max": 3187,
+  "zuletzt": "2026-11-28"
  },
  "Lautrach": {
   "zuletzt": "2026-11-27"
@@ -3277,11 +3285,19 @@
  "Neudrossenfeld": {
   "zuletzt": "2026-11-27"
  },
+ "Neuendettelsau": {
+  "si_max": 1377,
+  "zuletzt": "2026-11-28"
+ },
  "Neuendorf": {
   "zuletzt": "2026-11-27"
  },
  "Neuenmarkt": {
   "zuletzt": "2026-11-27"
+ },
+ "Neufahrn bei Freising": {
+  "si_max": 16172,
+  "zuletzt": "2026-11-28"
  },
  "Neufahrn in Niederbayern": {
   "zuletzt": "2026-11-27"
@@ -3358,6 +3374,10 @@
  "Neustadt an der Waldnaab": {
   "zuletzt": "2026-11-27"
  },
+ "Neustadt bei Coburg": {
+  "si_max": 1382,
+  "zuletzt": "2026-11-28"
+ },
  "Neusäß": {
   "zuletzt": "2026-11-27"
  },
@@ -3424,11 +3444,23 @@
  "Nußdorf am Inn": {
   "zuletzt": "2026-11-27"
  },
+ "Nördlingen": {
+  "si_max": 1426,
+  "zuletzt": "2026-11-28"
+ },
  "Nüdlingen": {
   "zuletzt": "2026-11-27"
  },
+ "Nürnberg": {
+  "si_max": 16143,
+  "zuletzt": "2026-11-28"
+ },
  "Oberammergau": {
   "zuletzt": "2026-11-27"
+ },
+ "Oberasbach": {
+  "si_max": 2284,
+  "zuletzt": "2026-11-28"
  },
  "Oberau": {
   "zuletzt": "2026-11-27"
@@ -3495,6 +3527,10 @@
  },
  "Oberneukirchen": {
   "zuletzt": "2026-11-27"
+ },
+ "Obernzell": {
+  "si_max": 542,
+  "zuletzt": "2026-11-28"
  },
  "Obernzenn": {
   "zuletzt": "2026-11-27"
@@ -3574,6 +3610,10 @@
  "Obing": {
   "zuletzt": "2026-11-27"
  },
+ "Ochsenfurt": {
+  "si_max": 1524,
+  "zuletzt": "2026-11-28"
+ },
  "Odelzhausen": {
   "zuletzt": "2026-11-27"
  },
@@ -3609,6 +3649,10 @@
  },
  "Osterberg": {
   "zuletzt": "2026-11-27"
+ },
+ "Osterhofen": {
+  "si_max": 1978,
+  "zuletzt": "2026-11-28"
  },
  "Osterzell": {
   "zuletzt": "2026-11-27"
@@ -3670,14 +3714,26 @@
  "Pechbrunn": {
   "zuletzt": "2026-11-27"
  },
+ "Pegnitz": {
+  "si_max": 281,
+  "zuletzt": "2026-11-28"
+ },
  "Peiting": {
   "zuletzt": "2026-11-27"
+ },
+ "Peißenberg": {
+  "si_max": 2859,
+  "zuletzt": "2026-11-28"
  },
  "Pemfling": {
   "zuletzt": "2026-11-27"
  },
  "Pentling": {
   "zuletzt": "2026-11-27"
+ },
+ "Penzberg": {
+  "si_max": 2159,
+  "zuletzt": "2026-11-28"
  },
  "Penzing": {
   "zuletzt": "2026-11-27"
@@ -3778,6 +3834,10 @@
  "Pleinfeld": {
   "zuletzt": "2026-11-27"
  },
+ "Pleiskirchen": {
+  "si_max": 223,
+  "zuletzt": "2026-11-28"
+ },
  "Pleystein": {
   "zuletzt": "2026-11-27"
  },
@@ -3795,6 +3855,10 @@
  },
  "Pommersfelden": {
   "zuletzt": "2026-11-27"
+ },
+ "Poppenhausen": {
+  "si_max": 112,
+  "zuletzt": "2026-11-28"
  },
  "Portal DiPlanung Bayern": {
   "zuletzt": "2026-11-23"
@@ -3843,6 +3907,14 @@
  },
  "Prosselsheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Puchheim": {
+  "si_max": 1943,
+  "zuletzt": "2026-11-28"
+ },
+ "Pullach im Isartal": {
+  "si_max": 3137,
+  "zuletzt": "2026-11-28"
  },
  "Pullenreuth": {
   "zuletzt": "2026-11-27"
@@ -3901,6 +3973,10 @@
  "Randersacker": {
   "zuletzt": "2026-11-27"
  },
+ "Rannungen": {
+  "si_max": 44,
+  "zuletzt": "2026-11-28"
+ },
  "Rattelsdorf": {
   "zuletzt": "2026-11-27"
  },
@@ -3957,6 +4033,9 @@
  },
  "Reichenschwand": {
   "zuletzt": "2026-11-27"
+ },
+ "Reichersbeuern": {
+  "zuletzt": "2026-11-28"
  },
  "Reichertshausen": {
   "zuletzt": "2026-11-27"
@@ -4093,6 +4172,10 @@
  "Roßhaupten": {
   "zuletzt": "2026-11-27"
  },
+ "Roßtal": {
+  "si_max": 2161,
+  "zuletzt": "2026-11-28"
+ },
  "Rudelzhausen": {
   "zuletzt": "2026-11-27"
  },
@@ -4126,6 +4209,9 @@
  "Rögling": {
   "zuletzt": "2026-11-27"
  },
+ "Röhrmoos": {
+  "zuletzt": "2026-11-28"
+ },
  "Röhrnbach": {
   "zuletzt": "2026-11-27"
  },
@@ -4156,6 +4242,10 @@
  "Rückholz": {
   "zuletzt": "2026-11-27"
  },
+ "Rüdenau": {
+  "si_max": 1689,
+  "zuletzt": "2026-11-28"
+ },
  "Rüdenhausen": {
   "zuletzt": "2026-11-27"
  },
@@ -4176,6 +4266,10 @@
  },
  "Sachsenkam": {
   "zuletzt": "2026-11-27"
+ },
+ "Sailauf": {
+  "si_max": 1003,
+  "zuletzt": "2026-11-28"
  },
  "Saldenburg": {
   "zuletzt": "2026-11-27"
@@ -4234,6 +4328,14 @@
  "Scheuring": {
   "zuletzt": "2026-11-27"
  },
+ "Scheyern": {
+  "si_max": 748,
+  "zuletzt": "2026-11-28"
+ },
+ "Scheßlitz": {
+  "si_max": 249,
+  "zuletzt": "2026-11-28"
+ },
  "Schierling": {
   "zuletzt": "2026-11-27"
  },
@@ -4291,6 +4393,10 @@
  "Schneizlreuth": {
   "zuletzt": "2026-11-27"
  },
+ "Schnelldorf": {
+  "si_max": 434,
+  "zuletzt": "2026-11-28"
+ },
  "Schondorf am Ammersee": {
   "zuletzt": "2026-11-27"
  },
@@ -4315,6 +4421,14 @@
  "Schwabbruck": {
   "zuletzt": "2026-11-27"
  },
+ "Schwabhausen": {
+  "si_max": 434,
+  "zuletzt": "2026-11-28"
+ },
+ "Schwabmünchen": {
+  "si_max": 1483,
+  "zuletzt": "2026-11-28"
+ },
  "Schwabsoien": {
   "zuletzt": "2026-11-27"
  },
@@ -4332,6 +4446,10 @@
  },
  "Schwangau": {
   "zuletzt": "2026-11-27"
+ },
+ "Schwanstetten": {
+  "si_max": 5956,
+  "zuletzt": "2026-11-28"
  },
  "Schwarzach": {
   "zuletzt": "2026-11-27"
@@ -4432,6 +4550,10 @@
  "Seinsheim": {
   "zuletzt": "2026-11-27"
  },
+ "Selb": {
+  "si_max": 619,
+  "zuletzt": "2026-11-28"
+ },
  "Selbitz": {
   "zuletzt": "2026-11-27"
  },
@@ -4519,6 +4641,10 @@
  "Spatzenhausen": {
   "zuletzt": "2026-11-27"
  },
+ "Speichersdorf": {
+  "si_max": 772,
+  "zuletzt": "2026-11-28"
+ },
  "Spiegelau": {
   "zuletzt": "2026-11-27"
  },
@@ -4552,6 +4678,14 @@
  "Stegaurach": {
   "zuletzt": "2026-11-27"
  },
+ "Stein": {
+  "si_max": 709,
+  "zuletzt": "2026-11-28"
+ },
+ "Steinach": {
+  "si_max": 94,
+  "zuletzt": "2026-11-28"
+ },
  "Steinbach am Wald": {
   "zuletzt": "2026-11-27"
  },
@@ -4575,6 +4709,10 @@
  },
  "Steinsfeld": {
   "zuletzt": "2026-11-27"
+ },
+ "Steinwiesen": {
+  "si_max": 381,
+  "zuletzt": "2026-11-28"
  },
  "Stephansposching": {
   "zuletzt": "2026-11-27"
@@ -4935,6 +5073,408 @@
  },
  "Velden": {
   "zuletzt": "2026-11-27"
+ },
+ "Verwaltungsgemeinschaft Aindling": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Aiterhofen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Alteglofsheim": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Altfraunhofen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Altmühltal": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Argental": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Aßling": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Babenhausen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Bad Königshofen im Grabfeld": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Bad Neustadt an der Saale": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Baunach": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Bergtheim": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Boos": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Burgebrach": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Dasing": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Donaustauf": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Dormitz": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Ebern": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Ebrach": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Effeltrich": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Eggenthal": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Eibelstadt": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Elfershausen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Ellingen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Ering": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Erkheim": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Eschenbach in der Oberpfalz": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Euerdorf": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Fladungen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Fuchstal": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Furth": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Gemünden am Main": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Gerolzhofen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Glonn": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Gosberg": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Grafrath": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Gunzenhausen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Habach": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Hahnenkamm": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Happurg": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Heigenbrücken": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Heldenstein": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Hesselberg": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Heustreu": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Hinterschmiding": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Hochstadt-Marktzeuln": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Holzheim": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Huglfing": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Hunderdorf": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Hörlkofen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Hörnergruppe": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Igling": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Kallmünz": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Kitzingen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Kraiburg am Inn": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Kreuzwertheim": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Kühbach": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Laaber": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Lichtenberg": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Lisberg": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Lohr am Main": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Mammendorf": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Margetshöchheim": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Mauern": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Maßbach": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Mellrichstadt": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Mering": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Mistelbach": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Mitterteich": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Monheim": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Moos": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Nassenfels": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Nennslingen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Neuburg an der Donau": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Neuhof an der Zenn": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Neumarkt in der Oberpfalz": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Neunburg vorm Wald": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Neusorg": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Neustadt an der Waldnaab": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Oberding": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Obing": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Odelzhausen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Offingen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Ostheim vor der Rhön": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Pastetten": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Perlesreut": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Pfaffenhausen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Pfaffing": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Pforzen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Pielenhofen-Wolfsegg": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Prittriching": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Pöttmes": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Pürgen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Rain": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Reichersbeuern": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Rohrbach": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Rothenburg ob der Tauber": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Rott am Inn": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Rottenbuch": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Rotthalmünster": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Ruhmannsfelden": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Saal an der Saale": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Scheinfeld": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Schillingsfürst": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Schrobenhausen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Schwarzach": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Schöllkrippen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Schöllnach": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Schönberg": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Seehausen am Staffelsee": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Seeshaupt": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Sigmarszell": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Stallwang": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Stauden": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Steinkirchen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Stiefenhofen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Straßkirchen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Syrgenstein": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Thannhausen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Theres": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Thiersheim": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Trebgast": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Tröstau": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Untersteinach": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Velden": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Wackersdorf": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Wallerstein": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Weihenzell": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Weiherhammer": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Wertingen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Wiesentheid": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Wilburgstetten": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Zellingen": {
+  "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Zolling": {
+  "zuletzt": "2026-11-28"
  },
  "Vestenbergsgreuth": {
   "zuletzt": "2026-11-27"
@@ -5465,6 +6005,10 @@
   "http://buergerinfo.ahorntal.de/to0050.php?__ktonr=12443",
   "http://buergerinfo.ahorntal.de/to0050.php?__ktonr=12499",
   "http://buergerinfo.ahorntal.de/to0050.php?__ktonr=12563",
+  "http://ratsinfo.schwabach.de/to0050.asp?__ktonr=87315",
+  "http://ratsinfo.schwabach.de/to0050.asp?__ktonr=92633",
+  "http://ratsinfo.schwabach.de/vo0050.asp?__kvonr=49651",
+  "http://ratsinfo.schwabach.de/vo0050.asp?__kvonr=50390",
   "http://www.landsberg.de/fileadmin/user_upload/download/Rathaus-Amtliche_Bekanntmachungen/01_Bekanntmachung_Ergebnis_OB.pdf",
   "http://www.landsberg.de/fileadmin/user_upload/download/Rathaus-Amtliche_Bekanntmachungen/02_Bekanntmachung_Ergebnis_Stadtrat.pdf",
   "http://www.landsberg.de/fileadmin/user_upload/download/Rathaus-Finanzen/Haushalt_2026_zusammengefuegte_Datei_mit_Anlagen.pdf",
@@ -5737,7 +6281,77 @@
   "https://buergerinfo-neuburg-am-inn.digitalfabrix.de/to0050.asp?__ktonr=9695",
   "https://buergerinfo-neuburg-am-inn.digitalfabrix.de/to0050.asp?__ktonr=9789",
   "https://buergerinfo-neuburg-am-inn.digitalfabrix.de/to0050.asp?__ktonr=9983",
+  "https://buergerinfo-neufahrn.digitalfabrix.de/to0050.asp?__ktonr=129446",
+  "https://buergerinfo-neufahrn.digitalfabrix.de/to0050.asp?__ktonr=130901",
+  "https://buergerinfo-neufahrn.digitalfabrix.de/vo0050.asp?__kvonr=24482",
+  "https://buergerinfo-neustadt-bei-coburg.digitalfabrix.de/to0050.asp?__ktonr=27333",
+  "https://buergerinfo-neustadt-bei-coburg.digitalfabrix.de/to0050.asp?__ktonr=29432",
+  "https://buergerinfo-neustadt-bei-coburg.digitalfabrix.de/to0050.asp?__ktonr=30763",
+  "https://buergerinfo-neustadt-bei-coburg.digitalfabrix.de/to0050.asp?__ktonr=33601",
   "https://buergerinfo-neustadt-bei-coburg.digitalfabrix.de/to0050.asp?__ktonr=37507",
+  "https://buergerinfo-oberasbach.digitalfabrix.de/to0050.asp?__ktonr=21418",
+  "https://buergerinfo-oberasbach.digitalfabrix.de/to0050.asp?__ktonr=22584",
+  "https://buergerinfo-oberasbach.digitalfabrix.de/to0050.asp?__ktonr=24529",
+  "https://buergerinfo-oberasbach.digitalfabrix.de/to0050.asp?__ktonr=25130",
+  "https://buergerinfo-oberasbach.digitalfabrix.de/vo0050.asp?__kvonr=14738",
+  "https://buergerinfo-oberasbach.digitalfabrix.de/vo0050.asp?__kvonr=15104",
+  "https://buergerinfo-oberasbach.digitalfabrix.de/vo0050.asp?__kvonr=15135",
+  "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=10800",
+  "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=10839",
+  "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=11194",
+  "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9036",
+  "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9123",
+  "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9209",
+  "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9440",
+  "https://buergerinfo-penzberg.digitalfabrix.de/to0050.asp?__ktonr=12259",
+  "https://buergerinfo-penzberg.digitalfabrix.de/to0050.asp?__ktonr=12842",
+  "https://buergerinfo-penzberg.digitalfabrix.de/to0050.asp?__ktonr=18110",
+  "https://buergerinfo-penzberg.digitalfabrix.de/to0050.asp?__ktonr=24181",
+  "https://buergerinfo-penzberg.digitalfabrix.de/vo0050.asp?__kvonr=10209",
+  "https://buergerinfo-penzberg.digitalfabrix.de/vo0050.asp?__kvonr=4868",
+  "https://buergerinfo-penzberg.digitalfabrix.de/vo0050.asp?__kvonr=5210",
+  "https://buergerinfo-poppenhausen.digitalfabrix.de/to0050.asp?__ktonr=398",
+  "https://buergerinfo-poppenhausen.digitalfabrix.de/to0050.asp?__ktonr=692",
+  "https://buergerinfo-puchheim.digitalfabrix.de/vo0050.asp?__kvonr=2082",
+  "https://buergerinfo-puchheim.digitalfabrix.de/vo0050.asp?__kvonr=2467",
+  "https://buergerinfo-pullach.digitalfabrix.de/vo0050.asp?__kvonr=4850",
+  "https://buergerinfo-pullach.digitalfabrix.de/vo0050.asp?__kvonr=4888",
+  "https://buergerinfo-pullach.digitalfabrix.de/vo0050.asp?__kvonr=5019",
+  "https://buergerinfo-pullach.digitalfabrix.de/vo0050.asp?__kvonr=5119",
+  "https://buergerinfo-pullach.digitalfabrix.de/vo0050.asp?__kvonr=5144",
+  "https://buergerinfo-pullach.digitalfabrix.de/vo0050.asp?__kvonr=5184",
+  "https://buergerinfo-pullach.digitalfabrix.de/vo0050.asp?__kvonr=6321",
+  "https://buergerinfo-pullach.digitalfabrix.de/vo0050.asp?__kvonr=6626",
+  "https://buergerinfo-rosstal.digitalfabrix.de/to0050.asp?__ktonr=22083",
+  "https://buergerinfo-rosstal.digitalfabrix.de/to0050.asp?__ktonr=22554",
+  "https://buergerinfo-schesslitz.digitalfabrix.de/to0050.asp?__ktonr=3355",
+  "https://buergerinfo-schesslitz.digitalfabrix.de/to0050.asp?__ktonr=3356",
+  "https://buergerinfo-schesslitz.digitalfabrix.de/to0050.asp?__ktonr=5178",
+  "https://buergerinfo-scheyern.digitalfabrix.de/to0050.asp?__ktonr=14136",
+  "https://buergerinfo-scheyern.digitalfabrix.de/to0050.asp?__ktonr=14221",
+  "https://buergerinfo-scheyern.digitalfabrix.de/to0050.asp?__ktonr=14664",
+  "https://buergerinfo-scheyern.digitalfabrix.de/to0050.asp?__ktonr=14759",
+  "https://buergerinfo-scheyern.digitalfabrix.de/to0050.asp?__ktonr=14835",
+  "https://buergerinfo-scheyern.digitalfabrix.de/to0050.asp?__ktonr=15284",
+  "https://buergerinfo-scheyern.digitalfabrix.de/to0050.asp?__ktonr=15972",
+  "https://buergerinfo-scheyern.digitalfabrix.de/to0050.asp?__ktonr=16366",
+  "https://buergerinfo-sonthofen.digitalfabrix.de/to0050.asp?__ktonr=3220",
+  "https://buergerinfo-sonthofen.digitalfabrix.de/to0050.asp?__ktonr=3792",
+  "https://buergerinfo-sonthofen.digitalfabrix.de/to0050.asp?__ktonr=4028",
+  "https://buergerinfo-sonthofen.digitalfabrix.de/to0050.asp?__ktonr=4163",
+  "https://buergerinfo-sonthofen.digitalfabrix.de/to0050.asp?__ktonr=4516",
+  "https://buergerinfo-stadt-stein.digitalfabrix.de/to0050.asp?__ktonr=10582",
+  "https://buergerinfo-stadt-stein.digitalfabrix.de/to0050.asp?__ktonr=10827",
+  "https://buergerinfo-stadt-stein.digitalfabrix.de/to0050.asp?__ktonr=11880",
+  "https://buergerinfo-stadt-stein.digitalfabrix.de/to0050.asp?__ktonr=11910",
+  "https://buergerinfo-stadt-stein.digitalfabrix.de/to0050.asp?__ktonr=11923",
+  "https://buergerinfo-stadt-stein.digitalfabrix.de/to0050.asp?__ktonr=13151",
+  "https://buergerinfo-stadt-stein.digitalfabrix.de/vo0050.asp?__kvonr=3817",
+  "https://buergerinfo-stadt-stein.digitalfabrix.de/vo0050.asp?__kvonr=4084",
+  "https://buergerinfo-stadt-stein.digitalfabrix.de/vo0050.asp?__kvonr=4108",
+  "https://buergerinfo-steinach.digitalfabrix.de/to0050.asp?__ktonr=1714",
+  "https://buergerinfo-steinach.digitalfabrix.de/to0050.asp?__ktonr=2216",
+  "https://buergerinfo-steinach.digitalfabrix.de/to0050.asp?__ktonr=891",
   "https://buergerinfo-vg-effeltrich.digitalfabrix.de/to0050.asp?__ktonr=24676",
   "https://buergerinfo-vg-effeltrich.digitalfabrix.de/to0050.asp?__ktonr=27476",
   "https://buergerinfo-vg-fuchstal.digitalfabrix.de/to0050.asp?__ktonr=24714",
@@ -5757,6 +6371,18 @@
   "https://buergerinfo-vg-fuchstal.digitalfabrix.de/to0050.asp?__ktonr=33748",
   "https://buergerinfo-vg-fuchstal.digitalfabrix.de/to0050.asp?__ktonr=34520",
   "https://buergerinfo-vg-fuchstal.digitalfabrix.de/to0050.asp?__ktonr=34575",
+  "https://buergerinfo-vg-kleinheubach.digitalfabrix.de/to0050.asp?__ktonr=19681",
+  "https://buergerinfo-vg-kleinheubach.digitalfabrix.de/to0050.asp?__ktonr=20339",
+  "https://buergerinfo-vg-kleinheubach.digitalfabrix.de/to0050.asp?__ktonr=20402",
+  "https://buergerinfo-vg-kleinheubach.digitalfabrix.de/to0050.asp?__ktonr=21776",
+  "https://buergerinfo-vg-kleinheubach.digitalfabrix.de/to0050.asp?__ktonr=21968",
+  "https://buergerinfo-vg-kleinheubach.digitalfabrix.de/to0050.asp?__ktonr=22041",
+  "https://buergerinfo-vg-kleinheubach.digitalfabrix.de/to0050.asp?__ktonr=22351",
+  "https://buergerinfo-vg-kleinheubach.digitalfabrix.de/to0050.asp?__ktonr=22869",
+  "https://buergerinfo-vg-kleinheubach.digitalfabrix.de/to0050.asp?__ktonr=23280",
+  "https://buergerinfo-vg-kleinheubach.digitalfabrix.de/to0050.asp?__ktonr=24162",
+  "https://buergerinfo-vg-kleinheubach.digitalfabrix.de/to0050.asp?__ktonr=24434",
+  "https://buergerinfo-vg-kleinheubach.digitalfabrix.de/to0050.asp?__ktonr=24853",
   "https://buergerinfo-vg-ottobeuren.digitalfabrix.de/to0050.asp?__ktonr=71419",
   "https://buergerinfo-vg-wartenberg.digitalfabrix.de/to0050.asp?__ktonr=11977",
   "https://buergerinfo-vg-wartenberg.digitalfabrix.de/to0050.asp?__ktonr=11978",
@@ -5789,6 +6415,7 @@
   "https://buergerinfo.hoesbach.de/to0050.asp?__ktonr=33671",
   "https://buergerinfo.hoesbach.de/to0050.asp?__ktonr=33729",
   "https://buergerinfo.kaufbeuren.de/vo0050.asp?__kvonr=4999",
+  "https://buergerinfo.teisendorf.de/to0050.php?__ktonr=20592",
   "https://hksbr.gremien.info/oparl/paper/20240711100333",
   "https://hksbr.gremien.info/oparl/paper/20241403100106",
   "https://hksbr.gremien.info/oparl/paper/20251206100188",
