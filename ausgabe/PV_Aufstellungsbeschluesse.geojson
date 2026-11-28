@@ -12183,16 +12183,16 @@
    "properties": {
     "Name": "Solarpark Mittelwasungen II",
     "Project_ID": "PV-BY-0261",
-    "Operator": "N/A",
+    "Operator": "Vorhabenträgers\n  1A-Solar-Projekt GmbH",
     "Element": "Solar Park",
     "Type": "Freifläche",
     "Status": "In Planung",
     "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": "2026-06-03",
+    "Aufstellungsbeschluss_Date": "2025-07-03",
     "Phase": "Auslegung/Abwägung",
     "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
     "Last_Decision_Date": "2026-07-05",
-    "First_Decision_Date": "2026-04-05",
+    "First_Decision_Date": "2025-07-03",
     "Municipality": "Neustadt bei Coburg",
     "District": "Coburg",
     "State": "Bayern",
@@ -12200,6 +12200,8 @@
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Ortsteil/Gemarkung",
     "Source_Links": [
+     "https://buergerinfo-neustadt-bei-coburg.digitalfabrix.de/to0050.asp?__ktonr=35034",
+     "https://buergerinfo-neustadt-bei-coburg.digitalfabrix.de/to0050.asp?__ktonr=35035",
      "https://buergerinfo-neustadt-bei-coburg.digitalfabrix.de/to0050.asp?__ktonr=36637",
      "https://buergerinfo.ebersdorf.de/vo0050.php?__kvonr=17573&voselect=2722",
      "https://buergerinfo.ebersdorf.de/getfile.php?id=49179&type=do",
@@ -15866,7 +15868,7 @@
     "Type": "Freifläche",
     "Status": "Abgelehnt",
     "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": null,
+    "Aufstellungsbeschluss_Date": "2024-10-01",
     "Phase": "Frühphase",
     "Last_Decision": "Satzungsbeschluss",
     "Last_Decision_Date": "2026-04-07",
@@ -15880,11 +15882,21 @@
     "Source_Links": [
      "https://buergerinfo-hallbergmoos.digitalfabrix.de/vo0050.asp?__kvonr=8003&voselect=1454",
      "https://buergerinfo-hallbergmoos.digitalfabrix.de/getfile.asp?id=38409&type=do",
-     "https://buergerinfo-neufahrn.digitalfabrix.de/vo0050.asp?__kvonr=29457&voselect=16119",
+     "https://buergerinfo-neufahrn.digitalfabrix.de/vo0050.asp?__kvonr=24851&voselect=14005",
+     "https://buergerinfo-neufahrn.digitalfabrix.de/getfile.asp?id=184413&type=do",
+     "https://buergerinfo-neufahrn.digitalfabrix.de/vo0050.asp?__kvonr=25035&voselect=14052",
+     "https://buergerinfo-neufahrn.digitalfabrix.de/getfile.asp?id=185630&type=do",
+     "https://buergerinfo-neufahrn.digitalfabrix.de/vo0050.asp?__kvonr=25146&voselect=14060",
+     "https://buergerinfo-neufahrn.digitalfabrix.de/getfile.asp?id=192934&type=do",
+     "https://buergerinfo-neufahrn.digitalfabrix.de/vo0050.asp?__kvonr=25161&voselect=14060",
+     "https://buergerinfo-neufahrn.digitalfabrix.de/getfile.asp?id=192852&type=do",
+     "https://buergerinfo-neufahrn.digitalfabrix.de/vo0050.asp?__kvonr=29389&voselect=14061",
+     "https://buergerinfo-neufahrn.digitalfabrix.de/getfile.asp?id=193291&type=do",
+     "https://buergerinfo-neufahrn.digitalfabrix.de/vo0050.asp?__kvonr=29457",
      "https://buergerinfo-neufahrn.digitalfabrix.de/getfile.asp?id=194407&type=do",
-     "https://buergerinfo-neufahrn.digitalfabrix.de/vo0050.asp?__kvonr=29512&voselect=16119",
+     "https://buergerinfo-neufahrn.digitalfabrix.de/vo0050.asp?__kvonr=29512",
      "https://buergerinfo-neufahrn.digitalfabrix.de/getfile.asp?id=194399&type=do",
-     "https://buergerinfo-neufahrn.digitalfabrix.de/vo0050.asp?__kvonr=29519&voselect=16119",
+     "https://buergerinfo-neufahrn.digitalfabrix.de/vo0050.asp?__kvonr=29519",
      "https://buergerinfo-neufahrn.digitalfabrix.de/getfile.asp?id=194406&type=do"
     ]
    },
@@ -16766,6 +16778,1653 @@
     "coordinates": [
      12.11814,
      49.98045
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Naturraum Ammer-Loisach-Hügelland",
+    "Project_ID": "PV-BY-0623",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2022-02-08",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2022-02-08",
+    "First_Decision_Date": "2022-02-08",
+    "Municipality": "Penzberg",
+    "District": "Weilheim-Schongau",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo-penzberg.digitalfabrix.de/vo0050.asp?__kvonr=4897&voselect=1186",
+     "https://buergerinfo-penzberg.digitalfabrix.de/getfile.asp?id=40751&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.377,
+     47.75293
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Birkig II",
+    "Project_ID": "PV-BY-0628",
+    "Operator": "Juni 2022, TÜV-Rheinland Solar GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Genehmigt",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2022-04-06",
+    "Phase": "Satzung/rechtskräftig",
+    "Last_Decision": "Satzungsbeschluss",
+    "Last_Decision_Date": "2023-05-03",
+    "First_Decision_Date": null,
+    "Municipality": "Neustadt bei Coburg",
+    "District": "Coburg",
+    "State": "Bayern",
+    "Area_ha": 19.14,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo-neustadt-bei-coburg.digitalfabrix.de/to0050.asp?__ktonr=12965",
+     "https://buergerinfo-neustadt-bei-coburg.digitalfabrix.de/to0050.asp?__ktonr=12966",
+     "https://buergerinfo-neustadt-bei-coburg.digitalfabrix.de/to0050.asp?__ktonr=26804",
+     "https://buergerinfo-neustadt-bei-coburg.digitalfabrix.de/to0050.asp?__ktonr=27248",
+     "https://buergerinfo-neustadt-bei-coburg.digitalfabrix.de/to0050.asp?__ktonr=29904",
+     "https://buergerinfo-neustadt-bei-coburg.digitalfabrix.de/to0050.asp?__ktonr=29903",
+     "https://buergerinfo-neustadt-bei-coburg.digitalfabrix.de/to0050.asp?__ktonr=29781"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.12151,
+     50.2878
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Trockenstandort",
+    "Project_ID": "PV-BY-0629",
+    "Operator": "Stadtdiensten Schwabach \nGmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2022-05-02",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2022-05-02",
+    "First_Decision_Date": "2022-05-02",
+    "Municipality": "Schwabach",
+    "District": "Mittelfranken",
+    "State": "Bayern",
+    "Area_ha": 3.0,
+    "Added Capacity": "1.5 MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://ratsinfo.schwabach.de/vo0050.asp?__kvonr=49656&voselect=43885",
+     "http://ratsinfo.schwabach.de/getfile.asp?id=315997&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.020833333,
+     49.329166666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Photovoltaikanlage Hohestadt Fa. Herrhammer",
+    "Project_ID": "PV-BY-0631",
+    "Operator": "Vom Planungsbüro Klärle GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Genehmigt",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2022-06-01",
+    "Phase": "Satzung/rechtskräftig",
+    "Last_Decision": "Satzungsbeschluss",
+    "Last_Decision_Date": "2024-07-05",
+    "First_Decision_Date": "2022-06-01",
+    "Municipality": "Ochsenfurt",
+    "District": "Würzburg",
+    "State": "Bayern",
+    "Area_ha": 1.82,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=8513",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=54625&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=8584",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=55182&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=8754",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=56845&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=8914",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=58134&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=8909",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=58104&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=8984",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=58665&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9167",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=60137&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9283",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=61418&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9362",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=62146&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9361",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=62139&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9360",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=62128&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9423",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=62893&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9422",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=62882&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.04985,
+     49.67115
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Photovoltaikanlage Ochsenfurt",
+    "Project_ID": "PV-BY-0632",
+    "Operator": "Bürgerenergie Ochsenfurt eG",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2022-06-01",
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-07-07",
+    "First_Decision_Date": "2022-06-01",
+    "Municipality": "Ochsenfurt",
+    "District": "Würzburg",
+    "State": "Bayern",
+    "Area_ha": 10.0,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=8521",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=54716&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9188",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=60506&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9344",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=61876&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9293",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=61572&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9298",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=61590&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=10787",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=68503&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=10786",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=68490&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=10780",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=68495&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=10783",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=68458&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.06262,
+     49.67046
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Photovoltaikanlage Erlach 2 Nord",
+    "Project_ID": "PV-BY-0633",
+    "Operator": "Energiedienstleistungen Bals GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2022-06-01",
+    "Phase": "Frühphase",
+    "Last_Decision": "Frühzeitige Beteiligung",
+    "Last_Decision_Date": "2024-02-09",
+    "First_Decision_Date": "2022-06-01",
+    "Municipality": "Ochsenfurt",
+    "District": "Würzburg",
+    "State": "Bayern",
+    "Area_ha": 11.93,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=8514",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=54626&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9229",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=60952&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.08013,
+     49.70617
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Sonnenwiese",
+    "Project_ID": "PV-BY-0636",
+    "Operator": "Abfallentsorgungsgesellschaft mbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Genehmigt",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2022-06-01",
+    "Phase": "Satzung/rechtskräftig",
+    "Last_Decision": "Satzungsbeschluss",
+    "Last_Decision_Date": "2023-01-01",
+    "First_Decision_Date": "2022-06-01",
+    "Municipality": "Penzberg",
+    "District": "Weilheim-Schongau",
+    "State": "Bayern",
+    "Area_ha": 3.83,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo-penzberg.digitalfabrix.de/vo0050.asp?__kvonr=5162&voselect=1190",
+     "https://buergerinfo-penzberg.digitalfabrix.de/getfile.asp?id=43140&type=do",
+     "https://buergerinfo-penzberg.digitalfabrix.de/vo0050.asp?__kvonr=5185&voselect=1258",
+     "https://buergerinfo-penzberg.digitalfabrix.de/getfile.asp?id=43247&type=do",
+     "https://buergerinfo-penzberg.digitalfabrix.de/vo0050.asp?__kvonr=5321&voselect=1304",
+     "https://buergerinfo-penzberg.digitalfabrix.de/getfile.asp?id=44574&type=do",
+     "https://buergerinfo-penzberg.digitalfabrix.de/vo0050.asp?__kvonr=5342&voselect=1358",
+     "https://buergerinfo-penzberg.digitalfabrix.de/getfile.asp?id=48396&type=do",
+     "https://buergerinfo-penzberg.digitalfabrix.de/vo0050.asp?__kvonr=7554&voselect=1398",
+     "https://buergerinfo-penzberg.digitalfabrix.de/getfile.asp?id=49258&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.366666666,
+     47.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Erweiterung des bestehenden Solarparks Friesendorf",
+    "Project_ID": "PV-BY-0637",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2022-12-09",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2022-12-09",
+    "First_Decision_Date": "2022-06-02",
+    "Municipality": "Ebersdorf bei Coburg",
+    "District": "Coburg",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo-neustadt-bei-coburg.digitalfabrix.de/to0050.asp?__ktonr=27246",
+     "https://buergerinfo-neustadt-bei-coburg.digitalfabrix.de/to0050.asp?__ktonr=28611"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.070555555,
+     50.22
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-Anlage Nord",
+    "Project_ID": "PV-BY-0638",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "N/A",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2022-06-08",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2022-06-08",
+    "First_Decision_Date": "2022-06-08",
+    "Municipality": "Scheyern",
+    "District": "Pfaffenhofen an der Ilm",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo-scheyern.digitalfabrix.de/to0050.asp?__ktonr=13698"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.466666666,
+     48.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Freiflächenphotovoltaikanlage Prünst II",
+    "Project_ID": "PV-BY-0639",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2022-07-01",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2022-07-01",
+    "First_Decision_Date": "2022-07-01",
+    "Municipality": "Stein",
+    "District": "Fürth",
+    "State": "Bayern",
+    "Area_ha": 3.61,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo-stadt-stein.digitalfabrix.de/vo0050.asp?__kvonr=3998&voselect=453",
+     "https://buergerinfo-stadt-stein.digitalfabrix.de/getfile.asp?id=41558&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.016666666,
+     49.416666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Photovoltaikanlage Kleinochsenfurt",
+    "Project_ID": "PV-BY-0640",
+    "Operator": "BauGB \n \n \nDie Firma Ranft Projekte 20 GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2022-07-06",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2022-07-06",
+    "First_Decision_Date": "2022-07-06",
+    "Municipality": "Sitzung des Stadtrates - 26.07.2022 - 19:00-22:00 Uhr",
+    "District": "Würzburg",
+    "State": "Bayern",
+    "Area_ha": 18.5,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=8580",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=55146&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.06262,
+     49.67046
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Agri-Photovoltaikanlage Hopferstadt",
+    "Project_ID": "PV-BY-0650",
+    "Operator": "Secale GmbH & Co. KG",
+    "Element": "Solar Park",
+    "Type": "Agri-PV",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2023-06-09",
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-03-03",
+    "First_Decision_Date": null,
+    "Municipality": "Ochsenfurt",
+    "District": "Würzburg",
+    "State": "Bayern",
+    "Area_ha": 149.23,
+    "Added Capacity": "20 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9451",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=63313&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=8756",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=56838&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=8960",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=58459&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9251",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=61068&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9280",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=61771&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9294",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=61773&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9441",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=63140&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9518",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=63978&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9524",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=64030&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9199",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=63759&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.0609,
+     49.60849
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarfeld am Steinacker",
+    "Project_ID": "PV-BY-0651",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2023-03-03",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2023-03-03",
+    "First_Decision_Date": null,
+    "Municipality": "Zirndorf",
+    "District": "Fürth",
+    "State": "Bayern",
+    "Area_ha": 1.06,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo-oberasbach.digitalfabrix.de/vo0050.asp?__kvonr=15157&voselect=2015",
+     "https://buergerinfo-oberasbach.digitalfabrix.de/getfile.asp?id=66161&type=do",
+     "https://buergerinfo-stadt-stein.digitalfabrix.de/vo0050.asp?__kvonr=4141&voselect=514",
+     "https://buergerinfo-stadt-stein.digitalfabrix.de/getfile.asp?id=43544&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.95,
+     49.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Sondergebiets\nPhotovoltaik",
+    "Project_ID": "PV-BY-0653",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2023-04-05",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2023-04-05",
+    "First_Decision_Date": "2023-04-05",
+    "Municipality": "Kleinheubach",
+    "District": "Miltenberg",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo-vg-kleinheubach.digitalfabrix.de/to0050.asp?__ktonr=20802"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.21346,
+     49.72109
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Freiflächenphotovoltaik",
+    "Project_ID": "PV-BY-0654",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2023-04-05",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2023-04-05",
+    "First_Decision_Date": "2023-04-05",
+    "Municipality": "Kleinheubach",
+    "District": "Miltenberg",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo-vg-kleinheubach.digitalfabrix.de/to0050.asp?__ktonr=20803"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.21346,
+     49.72109
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Roggensteiner Straße",
+    "Project_ID": "PV-BY-0657",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2023-05-03",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2023-05-03",
+    "First_Decision_Date": "2023-05-03",
+    "Municipality": "Puchheim",
+    "District": "Fürstenfeldbruck",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo-puchheim.digitalfabrix.de/vo0050.asp?__kvonr=2050",
+     "https://buergerinfo-puchheim.digitalfabrix.de/getfile.asp?id=28716&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.35,
+     48.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Beuerberg-Quarzbichl, PV-Anlage",
+    "Project_ID": "PV-BY-0658",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2023-05-09",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2023-05-09",
+    "First_Decision_Date": "2023-05-09",
+    "Municipality": "Penzberg",
+    "District": "Weilheim-Schongau",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo-penzberg.digitalfabrix.de/vo0050.asp?__kvonr=7759&voselect=1390",
+     "https://buergerinfo-penzberg.digitalfabrix.de/getfile.asp?id=51036&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.40853,
+     47.82935
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Bürgersolarpark Ochsenfurt",
+    "Project_ID": "PV-BY-0664",
+    "Operator": "Abs. 1 BauGB \n \n \nDie Firma MaxSolar GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2023-07-07",
+    "Phase": "Frühphase",
+    "Last_Decision": "Frühzeitige Beteiligung",
+    "Last_Decision_Date": "2024-05-06",
+    "First_Decision_Date": "2023-07-07",
+    "Municipality": "Ochsenfurt",
+    "District": "Würzburg",
+    "State": "Bayern",
+    "Area_ha": 21.25,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=8994",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=58786&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9345",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=61886&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.06227,
+     49.66429
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Wiesengiech",
+    "Project_ID": "PV-BY-0673",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2023-11-04",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2023-11-04",
+    "First_Decision_Date": "2023-11-04",
+    "Municipality": "Scheßlitz",
+    "District": "Bamberg",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo-schesslitz.digitalfabrix.de/to0050.asp?__ktonr=5720",
+     "https://buergerinfo-schesslitz.digitalfabrix.de/to0050.asp?__ktonr=5721"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.99646,
+     49.9626
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Freiflächenphotovoltaik Holzhausen I",
+    "Project_ID": "PV-BY-0675",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2023-12-01",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2023-12-01",
+    "First_Decision_Date": "2023-12-01",
+    "Municipality": "Dittelbrunn",
+    "District": "Schweinfurt",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo-poppenhausen.digitalfabrix.de/to0050.asp?__ktonr=613",
+     "https://buergerinfo-poppenhausen.digitalfabrix.de/to0050.asp?__ktonr=614"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.220833333,
+     50.075555555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-BY-0676",
+    "Project_ID": "PV-BY-0676",
+    "Operator": "Konzept Bürger-Photovoltaikanlage \nDie Sonnensegler Bürgerenergiegenossenschaft eG",
+    "Element": "Solar Park",
+    "Type": "Agri-PV",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2023-12-07",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2023-12-07",
+    "First_Decision_Date": "2023-12-07",
+    "Municipality": "Fürstenfeldbruck",
+    "District": "Fürstenfeldbruck",
+    "State": "Bayern",
+    "Area_ha": 18.5,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo-puchheim.digitalfabrix.de/vo0050.asp?__kvonr=2194",
+     "https://buergerinfo-puchheim.digitalfabrix.de/getfile.asp?id=31073&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.255555555,
+     48.177777777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-BY-0677",
+    "Project_ID": "PV-BY-0677",
+    "Operator": "Bürger Energie \nGenossenschaft Freisinger Land eG",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2024-02-06",
+    "First_Decision_Date": null,
+    "Municipality": "Neufahrn bei Freising",
+    "District": "Freising",
+    "State": "Bayern",
+    "Area_ha": 5.3,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo-neufahrn.digitalfabrix.de/vo0050.asp?__kvonr=24544&voselect=13969",
+     "https://buergerinfo-neufahrn.digitalfabrix.de/getfile.asp?id=180472&type=do",
+     "https://buergerinfo-neufahrn.digitalfabrix.de/vo0050.asp?__kvonr=24618&voselect=13982",
+     "https://buergerinfo-neufahrn.digitalfabrix.de/getfile.asp?id=181145&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.66316,
+     48.31588
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Hohenwart I",
+    "Project_ID": "PV-BY-0684",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2024-06-05",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-11-05",
+    "First_Decision_Date": "2024-06-05",
+    "Municipality": "Hohenwart",
+    "District": "Pfaffenhofen an der Ilm",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo-scheyern.digitalfabrix.de/to0050.asp?__ktonr=15875",
+     "https://buergerinfo-scheyern.digitalfabrix.de/to0050.asp?__ktonr=15876",
+     "https://buergerinfo-scheyern.digitalfabrix.de/to0050.asp?__ktonr=15877",
+     "https://buergerinfo-scheyern.digitalfabrix.de/to0050.asp?__ktonr=15878",
+     "https://buergerinfo-scheyern.digitalfabrix.de/to0050.asp?__ktonr=16897"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.383333333,
+     48.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Grünstromkraftwerk Schwanstetten",
+    "Project_ID": "PV-BY-0685",
+    "Operator": "N-Ergie Netz GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2024-06-05",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2024-09-06",
+    "First_Decision_Date": "2024-06-05",
+    "Municipality": "Schwanstetten",
+    "District": "Roth",
+    "State": "Bayern",
+    "Area_ha": 4.5,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "http://buergerinfo-schwanstetten.de/vo0050.php?__kvonr=3060&voselect=3605",
+     "http://buergerinfo-schwanstetten.de/getfile.php?id=28369&type=do",
+     "http://buergerinfo-schwanstetten.de/vo0050.php?__kvonr=3060&voselect=3618",
+     "http://buergerinfo-schwanstetten.de/vo0050.php?__kvonr=3073&voselect=3608",
+     "http://buergerinfo-schwanstetten.de/getfile.php?id=28625&type=do",
+     "http://buergerinfo-schwanstetten.de/vo0050.php?__kvonr=3073&voselect=3621"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.12307,
+     49.30224
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "SO Solarpark Weinbergweg",
+    "Project_ID": "PV-BY-0691",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-10-08",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-10-08",
+    "First_Decision_Date": "2024-09-04",
+    "Municipality": "Hettenshausen",
+    "District": "Pfaffenhofen an der Ilm",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo-scheyern.digitalfabrix.de/to0050.asp?__ktonr=16028",
+     "https://buergerinfo-scheyern.digitalfabrix.de/to0050.asp?__ktonr=16809"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.5,
+     48.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-BY-0692",
+    "Project_ID": "PV-BY-0692",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Agri-PV",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2024-10-04",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2024-10-04",
+    "First_Decision_Date": "2024-10-04",
+    "Municipality": "Ochsenfurt",
+    "District": "Würzburg",
+    "State": "Bayern",
+    "Area_ha": 357.43,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9470",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=63552&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.04985,
+     49.67115
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Wasserwerk Leichendorf",
+    "Project_ID": "PV-BY-0695",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2024-12-02",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2024-12-02",
+    "First_Decision_Date": "2024-12-02",
+    "Municipality": "Zirndorf",
+    "District": "Fürth",
+    "State": "Bayern",
+    "Area_ha": 4.1,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo-oberasbach.digitalfabrix.de/to0050.asp?__ktonr=24865",
+     "https://buergerinfo-stadt-stein.digitalfabrix.de/vo0050.asp?__kvonr=4544&voselect=572",
+     "https://buergerinfo-stadt-stein.digitalfabrix.de/getfile.asp?id=48434&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.95,
+     49.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Teisendorf",
+    "Project_ID": "PV-BY-0696",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Agri-PV",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-01-03",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-01-03",
+    "First_Decision_Date": "2025-01-03",
+    "Municipality": "Teisendorf",
+    "District": "Berchtesgadener Land",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo.teisendorf.de/to0050.php?__ktonr=19502"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.80539,
+     47.86791
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Freiflächen-PV-Anlage am Brunnen 7 Brackerslohe",
+    "Project_ID": "PV-BY-0699",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-07-03",
+    "Phase": "Frühphase",
+    "Last_Decision": "Frühzeitige Beteiligung",
+    "Last_Decision_Date": "2026-09-09",
+    "First_Decision_Date": "2025-07-03",
+    "Municipality": "Stein",
+    "District": "Fürth",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo-stadt-stein.digitalfabrix.de/vo0050.asp?__kvonr=4680&voselect=624",
+     "https://buergerinfo-stadt-stein.digitalfabrix.de/getfile.asp?id=49921&type=do",
+     "https://buergerinfo-stadt-stein.digitalfabrix.de/vo0050.asp?__kvonr=4680&voselect=635",
+     "https://buergerinfo-stadt-stein.digitalfabrix.de/vo0050.asp?__kvonr=4815&voselect=663",
+     "https://buergerinfo-stadt-stein.digitalfabrix.de/getfile.asp?id=52009&type=do",
+     "https://buergerinfo-stadt-stein.digitalfabrix.de/vo0050.asp?__kvonr=4815&voselect=667",
+     "https://buergerinfo-stadt-stein.digitalfabrix.de/vo0050.asp?__kvonr=5012&voselect=689",
+     "https://buergerinfo-stadt-stein.digitalfabrix.de/getfile.asp?id=53527&type=do",
+     "https://buergerinfo-stadt-stein.digitalfabrix.de/vo0050.asp?__kvonr=5012&voselect=695"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.016666666,
+     49.416666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Freiflächenphotovoltaikanlage Marxöd",
+    "Project_ID": "PV-BY-0700",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-09-01",
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-09-01",
+    "First_Decision_Date": "2025-07-07",
+    "Municipality": "Teisendorf",
+    "District": "Berchtesgadener Land",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo.teisendorf.de/to0050.php?__ktonr=19843",
+     "https://buergerinfo.teisendorf.de/to0050.php?__ktonr=19968"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.816666666,
+     47.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-BY-0707",
+    "Project_ID": "PV-BY-0707",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-12-08",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-12-08",
+    "First_Decision_Date": "2025-12-08",
+    "Municipality": "Bogen",
+    "District": "Straubing-Bogen",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo-steinach.digitalfabrix.de/to0050.asp?__ktonr=2691"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.683333333,
+     48.916666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Sondergebiet Solarkraftwerk Gnodstadt",
+    "Project_ID": "PV-BY-0716",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-06-01",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-06-01",
+    "First_Decision_Date": "2026-06-01",
+    "Municipality": "Marktbreit",
+    "District": "Würzburg",
+    "State": "Bayern",
+    "Area_ha": 48.0,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=11080",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=71420&type=do",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=11079",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=71393&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.11978,
+     49.63762
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Photovoltaik-Anlage (FF-PVA) Zeubelried",
+    "Project_ID": "PV-BY-0728",
+    "Operator": "Fa. Ranft Projekte 20 GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Ochsenfurt",
+    "District": "Würzburg",
+    "State": "Bayern",
+    "Area_ha": 26.9,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=11149",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=72051&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.08579,
+     49.68762
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-BY-0729",
+    "Project_ID": "PV-BY-0729",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Ochsenfurt",
+    "District": "Würzburg",
+    "State": "Bayern",
+    "Area_ha": 357.43,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/vo0050.asp?__kvonr=9551",
+     "https://buergerinfo-ochsenfurt.digitalfabrix.de/getfile.asp?id=64375&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.04985,
+     49.67115
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "SOLARPARK ISSIGAU REITZENSTEIN",
+    "Project_ID": "PV-BY-0739",
+    "Operator": "PROJEKTNUMMER\nPLANUNGSSTAND\nMAßSTAB\nPLANVERFASSER\nIngenieurbüro Weber GmbH & Co. KG",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2022-02-16",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2022-02-16",
+    "First_Decision_Date": "2022-02-16",
+    "Municipality": "Issigau",
+    "District": null,
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.vg-lichtenberg.de/media/1920/2022_06_24_solarpark-bplan.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.7207,
+     50.37525
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "artenschutzrechtlichen Prüfung",
+    "Project_ID": "PV-BY-0741",
+    "Operator": "Fa. Energy Heroes GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2023-07-28",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2023-07-28",
+    "First_Decision_Date": "2023-07-28",
+    "Municipality": "Mitterteich",
+    "District": null,
+    "State": "Bayern",
+    "Area_ha": 8.4,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.mitterteich.de/fileadmin/user_upload/Leben/Bauen_und_Wohnen/Bauleitplanung/Rechtsverbindliche/Sondergebiet_Solarpark_Oberteich__bei_der_Bahn_II/04_BEP_Projekt_Solarpark_Oberteich_bei_der_Bahn_II__Anhang_saP__spezielle_artenschutzrechtliche_Pruefung_.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.244180555,
+     49.949838888
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PHOTOVOLTAIKANLAGE \nSTRASSÄCKER REUPELSDORF",
+    "Project_ID": "PV-BY-0742",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2024-03-11",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2024-03-11",
+    "First_Decision_Date": "2024-03-11",
+    "Municipality": "Wiesentheid",
+    "District": null,
+    "State": "Bayern",
+    "Area_ha": 2.18,
+    "Added Capacity": "1 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://vgem-wiesentheid.de/wp-content/uploads/2019/11/Begruendung-BP-vom-11.03.2024.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.29148,
+     49.81367
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Ödmühle Fl.-Nr. 1219",
+    "Project_ID": "PV-BY-0743",
+    "Operator": "Landschaftsarchitekten Stadtplaner GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2024-04-17",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2024-06-26",
+    "First_Decision_Date": null,
+    "Municipality": "Erharting",
+    "District": null,
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "http://www.vg-rohrbach.de/media/entwurf_bplan_solarpark_oedmuehle_fl.-nr._1219.pdf",
+     "http://www.vg-rohrbach.de/media/entwurf_aenderung_fnp_durch_deckblatt_nr._14_-_solarpark_oedmuehle.pdf",
+     "http://www.vg-rohrbach.de/media/begruendung_deckblatt_nr._14_fnp_aenderung_solarpark_oedmuehle.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.58333,
+     48.28333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Erweiterung Solarpark Abtswind II",
+    "Project_ID": "PV-BY-0744",
+    "Operator": "Vorhabensbeschreibung  \nDie SÜDWERK Projektgesellschaft mbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2024-07-22",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2024-07-22",
+    "First_Decision_Date": "2024-07-22",
+    "Municipality": "Abtswind",
+    "District": null,
+    "State": "Bayern",
+    "Area_ha": 8.28,
+    "Added Capacity": "7 MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://vgem-wiesentheid.de/wp-content/uploads/2024/08/Abtswind_-Solarpark_Abtswind_Erweiterung_E_Begruendung_Umweltbericht_BP.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.366666666,
+     49.766666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Freiflächen - Pho-\ntovoltaikanlage Großbardorf/ \nRügshof",
+    "Project_ID": "PV-BY-0745",
+    "Operator": "Bayernwerk Netz GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Genehmigt",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-06-02",
+    "Phase": "Satzung/rechtskräftig",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-07-06",
+    "First_Decision_Date": "2025-06-02",
+    "Municipality": "Großbardorf",
+    "District": null,
+    "State": "Bayern",
+    "Area_ha": 17.03,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.bad-koenigshofen-vgem.de/fileadmin/user_upload/VG_Bad_K%C3%B6nigshofen/Gro%C3%9Fbardorf/01.3_Zusammenfassende_Erkl%C3%A4rung_FB.pdf",
+     "http://www.bad-koenigshofen-vgem.de/fileadmin/user_upload/VG_Bad_K%C3%B6nigshofen/Gro%C3%9Fbardorf/02.01_Planurkunde_SB.pdf",
+     "http://www.bad-koenigshofen-vgem.de/fileadmin/user_upload/VG_Bad_K%C3%B6nigshofen/Gro%C3%9Fbardorf/01.2_Planbegr%C3%BCndung_FB.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.366666666,
+     50.266666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Grenzabstand von Pflanzen",
+    "Project_ID": "PV-BY-0746",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-07-29",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-07-29",
+    "First_Decision_Date": "2025-07-29",
+    "Municipality": "Rotthalmünster",
+    "District": null,
+    "State": "Bayern",
+    "Area_ha": 22.3,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.rotthalmuenster.de/fileadmin/user_upload/aktuelles/BPlan_SO_FPV_Stapfenberg__Entwurf_29.07.2025.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.202777777,
+     48.359722222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "AGRI-Solarpark Wopping",
+    "Project_ID": "PV-BY-0747",
+    "Operator": "Straußberger\nMarktplatz 10\n94094 Rotthalmünster\nOffgridtec GmbH",
+    "Element": "Solar Park",
+    "Type": "Agri-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-10-30",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-10-30",
+    "First_Decision_Date": "2025-10-30",
+    "Municipality": "Rotthalmünster",
+    "District": null,
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.rotthalmuenster.de/fileadmin/user_upload/aktuelles/BPlan_SO_FPV_Wopping__Entwurf_30.10.2025.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.21361,
+     48.39625
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Projekt Solarpark Oberteich, bei der Bahn II",
+    "Project_ID": "PV-BY-0748",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Dach-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-11-10",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-11-10",
+    "First_Decision_Date": "2025-11-10",
+    "Municipality": "Mitterteich",
+    "District": null,
+    "State": "Bayern",
+    "Area_ha": 8.45,
+    "Added Capacity": "20 MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.mitterteich.de/fileadmin/user_upload/Leben/Bauen_und_Wohnen/Bauleitplanung/Rechtsverbindliche/Sondergebiet_Solarpark_Oberteich__bei_der_Bahn_II/03_BEP_Projekt_Solarpark_Oberteich_bei_der_Bahn_II__Begruendung_mit_UB__Fassung_10.11.2025.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.244180555,
+     49.949838888
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-Anlage an der B85",
+    "Project_ID": "PV-BY-0750",
+    "Operator": "Veranlassung.\nLeonet GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-06-10",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-06-10",
+    "First_Decision_Date": "2026-06-10",
+    "Municipality": "Regen",
+    "District": null,
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.vg-ruhmannsfelden.com/app/download/36534282/FNP+SO+Freifl%C3%A4chenphotovoltaik+-+Abw%C3%A4gungstabelle+T%C3%B6B+2026-08-12.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.126388888,
+     48.97
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Nahwärmeversorgung Wie-\nsentheid",
+    "Project_ID": "PV-BY-0751",
+    "Operator": "Stadtplaner GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-06-29",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-06-29",
+    "First_Decision_Date": "2026-06-29",
+    "Municipality": "Wiesentheid",
+    "District": null,
+    "State": "Bayern",
+    "Area_ha": 69.6,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://vgem-wiesentheid.de/wp-content/uploads/2026/10/Wiesentheid„Solarpark-Nahwaermeversorgung_BP_GOP_VE.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.35,
+     49.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Ländlicher Teilraum, dessen \nEntwicklung im besonderen Maße gestärkt werden soll",
+    "Project_ID": "PV-BY-0754",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Wiesentheid",
+    "District": null,
+    "State": "Bayern",
+    "Area_ha": 2.18,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://vgem-wiesentheid.de/wp-content/uploads/2019/11/Erlaeuterungsbericht-FNP-vom-11.03.2024.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.29148,
+     49.81367
     ]
    }
   },
@@ -20119,6 +21778,40 @@
   {
    "type": "Feature",
    "properties": {
+    "Name": "freien",
+    "Project_ID": "PV-NI-0002",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2022-09-26",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2022-09-26",
+    "First_Decision_Date": "2022-09-26",
+    "Municipality": "Schiffdorf",
+    "District": "Cuxhaven",
+    "State": "Niedersachsen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://schiffdorf.ratsinfomanagement.net/vorgang/?__=UGhVM0hpd2NXNFdFcExjZVpdM2oM-QokjPYeLaCHE6E",
+     "https://schiffdorf.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZZ5TWtnt-u6EgtlzVGxVaN2wtgvG9vMv0AQ_mi2KKzZP/Beschlussvorlage_193-2022.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.662197222,
+     53.535533333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Name": "PV-Park an der Autobahn",
     "Project_ID": "PV-NI-0004",
     "Operator": "Autobahn GmbH",
@@ -22450,7 +24143,7 @@
     "Operator": "Nefino GmbH",
     "Element": "Solar Park",
     "Type": "Freifläche",
-    "Status": "In Planung",
+    "Status": "Ruhend",
     "Aufstellungsbeschluss": true,
     "Aufstellungsbeschluss_Date": "2025-06-05",
     "Phase": "Frühphase",
@@ -23617,6 +25310,40 @@
   {
    "type": "Feature",
    "properties": {
+    "Name": "Gesetzes zur Förderung des Klimaschutzes und zur Anpassung an die Folgen des\nKlimawandels (NKlimaG)",
+    "Project_ID": "PV-NI-0239",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2023-02-05",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2023-02-05",
+    "First_Decision_Date": "2023-02-05",
+    "Municipality": "Vechta",
+    "District": "Vechta",
+    "State": "Niedersachsen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://ratsinfo.vechta.de/bi/vo0050.asp?__kvonr=99998751&voselect=1000006",
+     "https://ratsinfo.vechta.de/bi/getfile.asp?id=184776&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.288611111,
+     52.730555555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Name": "PV-NI-0240",
     "Project_ID": "PV-NI-0240",
     "Operator": "Plangebiet\nDie BEnE GmbH &\nCo. KG",
@@ -24028,6 +25755,40 @@
   {
    "type": "Feature",
    "properties": {
+    "Name": "Gesetz zur sofortigen Verbesserung der Rahmenbedingungen für die \nerneuerbaren Energien im Städtebaurecht",
+    "Project_ID": "PV-NI-0263",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2023-10-02",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2023-10-02",
+    "First_Decision_Date": "2023-10-02",
+    "Municipality": "Rotenburg",
+    "District": "Rotenburg (Wümme)",
+    "State": "Niedersachsen",
+    "Area_ha": 65.0,
+    "Added Capacity": "1 MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.rotenburg-wuemme.eu/sessionnet/bi/vo0050.php?__kvonr=3955",
+     "http://www.rotenburg-wuemme.eu/sessionnet/bi/getfile.php?id=59391&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.410833333,
+     53.111388888
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Name": "PV-NI-0264",
     "Project_ID": "PV-NI-0264",
     "Operator": "N/A",
@@ -24097,6 +25858,40 @@
   {
    "type": "Feature",
    "properties": {
+    "Name": "Ausbau der Freiflächen- und Agri-Photovoltaik in\nNiedersachsen",
+    "Project_ID": "PV-NI-0268",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Agri-PV",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2024-01-07",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2024-01-07",
+    "First_Decision_Date": "2024-01-07",
+    "Municipality": "Vechta",
+    "District": "Vechta",
+    "State": "Niedersachsen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://ratsinfo.vechta.de/bi/vo0050.asp?__kvonr=99999048&voselect=1000053",
+     "https://ratsinfo.vechta.de/bi/getfile.asp?id=191931&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.288611111,
+     52.730555555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Name": "PV-NI-0272",
     "Project_ID": "PV-NI-0272",
     "Operator": "N/A",
@@ -24125,6 +25920,40 @@
     "coordinates": [
      11.09247,
      52.97806
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-NI-0273",
+    "Project_ID": "PV-NI-0273",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2024-04-02",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2024-04-02",
+    "First_Decision_Date": "2024-04-02",
+    "Municipality": "Frankenfeld",
+    "District": "Heidekreis",
+    "State": "Niedersachsen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://ratsinfo.rethem.de/bi/vo0050.asp?__kvonr=17108",
+     "https://ratsinfo.rethem.de/bi/getfile.asp?id=904648&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.416666666,
+     52.766666666
     ]
    }
   },
@@ -25724,6 +27553,74 @@
     "coordinates": [
      10.778333333,
      52.133055555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Am Stellwerk",
+    "Project_ID": "PV-NI-0358",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-10-28",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-10-28",
+    "First_Decision_Date": "2026-10-28",
+    "Municipality": "Salzgitter",
+    "District": null,
+    "State": "Niedersachsen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.salzgitter.de/rathaus/downloads/amtsblatt-2026/Amtsblatt-Nr.33-28.10.2026-ohne-oeffentl.Zustellungen.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.359305555,
+     52.150277777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Tiste",
+    "Project_ID": "PV-NI-0360",
+    "Operator": "Instara GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2022-02-28",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2023-03-24",
+    "First_Decision_Date": "2022-02-28",
+    "Municipality": "Tiste",
+    "District": null,
+    "State": "Niedersachsen",
+    "Area_ha": 38.39,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://sittensen.de/wp-content/uploads/2022/07/Planzeichnung-zum-B-Plan-Nr.-10-Solarpark-Tiste.pdf",
+     "https://sittensen.de/wp-content/uploads/2022/07/Begruendung-Vorentwurf-zum-B-Plan-Nr.-10-Solarpark-Tiste.pdf",
+     "https://sittensen.de/wp-content/uploads/2023/03/Begruendung_B-Plan-10_Solarpark-1.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.533333333,
+     53.283333333
     ]
    }
   },
@@ -32482,6 +34379,41 @@
   {
    "type": "Feature",
    "properties": {
+    "Name": "Freiflächen-Photovoltaikanlage In den drei Gemeinden",
+    "Project_ID": "PV-RP-0398",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2024-12-16",
+    "Phase": "Frühphase",
+    "Last_Decision": "Frühzeitige Beteiligung",
+    "Last_Decision_Date": "2026-03-04",
+    "First_Decision_Date": "2024-12-16",
+    "Municipality": "Bell",
+    "District": null,
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.mendig.de/aktuelles/allgemeine-bekanntmachungen/bell/bellfreiflaechenpv.pdf?cid=s17",
+     "https://buergerinfo.mendig.de/vo0050.asp?__kvonr=9404&voselect=1445",
+     "https://buergerinfo.mendig.de/getfile.asp?id=64618&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.234722222,
+     50.390277777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Name": "Im Fuchsloch",
     "Project_ID": "PV-RP-0400",
     "Operator": "N/A",
@@ -33124,6 +35056,175 @@
     "coordinates": [
      7.554722222,
      49.446111111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Albessen II",
+    "Project_ID": "PV-RP-0477",
+    "Operator": "Glan, 25.06.2026  \n \nEnviro-Plan GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-03-17",
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-06-25",
+    "First_Decision_Date": "2024-09-06",
+    "Municipality": "Albessen",
+    "District": null,
+    "State": "Rheinland-Pfalz",
+    "Area_ha": 15.5,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.vgka.de/de/aktuelles/planauslagen/sp-bekanntmachung-solarpark-ii-albessen.pdf?cid=1ohp",
+     "https://www.vgka.de/de/aktuelles/planauslagen/sp-bebauungsplan-solarpark-albessen.pdf?cid=1ohj",
+     "https://www.vgka.de/de/aktuelles/planauslagen/260618-solarparkalbessenii-umweltbericht-satzung-mit-anlagen.pdf?cid=1ouy",
+     "https://www.vgka.de/de/aktuelles/planauslagen/260612-solarparkalbessenii-textfestsetzungen-satzung.pdf?cid=1oty",
+     "https://www.vgka.de/de/aktuelles/planauslagen/260626-solarparkalbessenii-zusammenfassendeerklaerung.pdf?cid=1ou7"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.33,
+     49.518611111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-RP-0478",
+    "Project_ID": "PV-RP-0478",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Agri-PV",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-01-31",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-01-31",
+    "First_Decision_Date": "2025-01-31",
+    "Municipality": "Trier",
+    "District": null,
+    "State": "Rheinland-Pfalz",
+    "Area_ha": 32.0,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.trier-land.de/bauen-wirtschaft/bauen-und-wohnen/steuerungsrahmen-fuer-photovoltaik-freiflaechenanlagen/standortkonzept-text.pdf?cid=crg"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.63935,
+     49.75565
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Freiflächen-Photovoltaikanlage In den drei \nGemeinden",
+    "Project_ID": "PV-RP-0479",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-03-24",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-03-24",
+    "First_Decision_Date": "2026-03-24",
+    "Municipality": "Mendig",
+    "District": null,
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.mendig.de/aktuelles/allgemeine-bekanntmachungen/bell/freiflaechen-pv-3-gemeinden-bekanntmachung-fruehzeitige-unterrichtung-fuer-veroeffentlichung.pdf?cid=xh4"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.280833333,
+     50.374444444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Freiflächen-Photovoltaikanlage",
+    "Project_ID": "PV-RP-0480",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-03-25",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-03-25",
+    "First_Decision_Date": "2026-03-25",
+    "Municipality": "Mendig",
+    "District": null,
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.mendig.de/aktuelles/allgemeine-bekanntmachungen/verbandsgemeinde-mendig/bekanntmachung-der-verbandsgemeinde-mendig.pdf?cid=xds"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.280833333,
+     50.374444444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Photovoltaik",
+    "Project_ID": "PV-RP-0481",
+    "Operator": "Fahrbahnkante\nN\n Verfahrensvermerke\nEnviro-Plan GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-06-30",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-06-30",
+    "First_Decision_Date": "2026-06-30",
+    "Municipality": "Albessen",
+    "District": null,
+    "State": "Rheinland-Pfalz",
+    "Area_ha": 0.6,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.vgka.de/de/aktuelles/planauslagen/260625-solarparkalbessenii-planurkunde.pdf?cid=1ou4"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.33,
+     49.518611111
     ]
    }
   },
@@ -34739,6 +36840,39 @@
     "coordinates": [
      13.7281,
      51.21516
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Am Krankenhaus",
+    "Project_ID": "PV-SN-0048",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-11-27",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-11-27",
+    "First_Decision_Date": "2026-11-27",
+    "Municipality": "Gornau/Erzgeb.",
+    "District": null,
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.bauleitplanung.sachsen.de/portal/bplan/startseite"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.036944444,
+     50.758611111
     ]
    }
   },
