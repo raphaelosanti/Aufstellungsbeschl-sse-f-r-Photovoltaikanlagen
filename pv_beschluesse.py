@@ -1015,7 +1015,7 @@ def reihenfolge(quellen: list[Quelle], z: Zustand) -> list[Quelle]:
 
 def sammle_quelle(http, q: Quelle, a, z: Zustand, geo, protokoll: list) -> None:
     """Eine Quelle abrufen. Neue Beschlüsse landen im Zustand z (und werden nie zweimal verarbeitet)."""
-    erneut_nach = {"homepage": 21, "amtsblatt": 6, "ihk": 2}.get(q.typ.lower())   # Tage bis zur nächsten Abfrage
+    erneut_nach = {"homepage": 21, "amtsblatt": 1, "ihk": 2}.get(q.typ.lower())   # Tage bis zur nächsten Abfrage
     if erneut_nach:   # Massenquellen: nur alle paar Tage neu durchsuchen -> mehrere Läufe decken alle ab
         zz = z.marke(marke_name(q), "zuletzt")
         if zz and (dt.date.today() - dt.date.fromisoformat(zz)).days < erneut_nach:
