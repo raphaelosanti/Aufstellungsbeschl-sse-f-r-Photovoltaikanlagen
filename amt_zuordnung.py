@@ -72,15 +72,32 @@ def eltern_zuordnung(pfad: str) -> dict[str, dict]:
     return zuordnung
 
 
-def finde(http: pv.Http, start: str) -> str | None:
-    """Amtsblatt-/Bekanntmachungsseite auf einer Startseite oder eine Ebene darunter (Menüpunkte)."""
+FINGERABDRUCK = [
+    ("TYPO3", r"typo3"), ("WordPress", r"wp-content|wordpress"), ("Joomla", r"joomla"), ("Drupal", r"drupal"),
+    ("Government Site Builder", r"government site builder|govsite|sitepark|infosite"),
+    ("Amtsverzeichnis (objekt.php)", r"verzeichnis/objekt\.php"), ("komm.one/KDZ", r"komm\.one|kdz\."),
+    ("Wittich", r"wittich"), ("Nussbaum", r"nussbaum"), ("kommunalweb/Gemeindeportal", r"kommunalweb|gemeindeportal"),
+    ("regio-cms/IVENTIO/Contao", r"contao|iventio"), ("Kommune.de-Baukasten", r"kommune\.de|gemeinde-?cms"),
+    ("Baukasten (jimdo/wix/wordpress.com)", r"jimdo|wixsite|wix\.com|squarespace"),
+]
+
+
+def fingerabdruck(html: str) -> str:
+    kopf = html[:60000].lower()
+    gefunden = [n for n, rx in FINGERABDRUCK if re.search(rx, kopf)]
+    return "; ".join(gefunden) or "unbekannt"
+
+
+def finde(http: pv.Http, start: str) -> tuple[str | None, str]:
+    """Amtsblatt-/Bekanntmachungsseite auf einer Startseite oder eine Ebene darunter (Menüpunkte).
+    Liefert (URL oder None, Ausgang): 'nicht_erreichbar' | 'direkt' | 'untermenue' | 'nichts_gefunden' | 'nichts_gefunden|<Fingerabdruck>'"""
     try:
         html = http.get(start, cache=False)
     except Exception:  # noqa: BLE001
-        return None
+        return None, "nicht_erreichbar"
     treffer = beste_verlinkung(html, start)
     if treffer:
-        return treffer
+        return treffer, "direkt"
     soup = BeautifulSoup(html, "html.parser")
     host = urlparse(start).netloc
     unter = []
@@ -95,8 +112,8 @@ def finde(http: pv.Http, start: str) -> str | None:
         except Exception:  # noqa: BLE001
             continue
         if t:
-            return t
-    return None
+            return t, "untermenue"
+    return None, "nichts_gefunden|" + fingerabdruck(html) + f"|menuepunkte={len(unter)}"
 
 
 def main() -> int:
@@ -106,6 +123,7 @@ def main() -> int:
     ap.add_argument("--zuordnung", default=os.path.join("daten", "gemeinde_amt.csv"))
     ap.add_argument("--out", default="quellen_amtsblatt.csv")
     ap.add_argument("--parallel", type=int, default=8)
+    ap.add_argument("--diagnose", default=os.path.join("entdeckung", "luecken_diagnose"))
     ap.add_argument("--max-minuten", type=float, default=80)
     ap.add_argument("--frist", type=float, default=150.0)
     a = ap.parse_args()
@@ -125,37 +143,58 @@ def main() -> int:
 
     def suche(r: dict):
         http.frist_setzen(a.frist)
+        diag = {"land": r["land"], "landkreis": r["landkreis"], "gemeinde": r["gemeinde"], "ags": r["ags"],
+                "mw": r["mw"], "amt": "", "web": "", "versuche": "", "ergebnis": "", "gefunden_bei": "", "baukasten": "", "details": ""}
         try:
             amt = z.get(r["ags"].zfill(8), {})
+            diag["amt"] = amt.get("amt", "")
             starts = []
             web = r["web"] or gem.get(r["ags"].zfill(8), {}).get("web", "")
+            diag["web"] = web
             if web:
-                starts.append(web)
+                starts.append(("gemeinde", web))
                 p = urlparse(web)
                 wurzel = f"{p.scheme}://{p.netloc}/"
                 if wurzel != web:
-                    starts.append(wurzel)
-            if amt.get("amt_web") and urlparse(amt["amt_web"]).netloc not in {urlparse(s).netloc for s in starts}:
-                starts.append(amt["amt_web"])
-            for s in starts:
-                t = finde(http, s)
+                    starts.append(("wurzel", wurzel))
+            if amt.get("amt_web") and urlparse(amt["amt_web"]).netloc not in {urlparse(s).netloc for _, s in starts}:
+                starts.append(("amt", amt["amt_web"]))
+            if not starts:
+                diag["ergebnis"] = "keine_homepage"
+                return r, None, diag
+            versuche, details = [], []
+            for art, s_url in starts:
+                t, ausgang = finde(http, s_url)
+                versuche.append(f"{art}:{ausgang.split('|')[0]}")
                 if t:
-                    return r, t, amt.get("amt", "")
-            return r, None, amt.get("amt", "")
+                    diag.update(ergebnis="gefunden", gefunden_bei=f"{art}/{ausgang}", versuche=" > ".join(versuche))
+                    return r, t, diag
+                details.append(ausgang)
+                if ausgang.startswith("nichts_gefunden") and not diag["baukasten"]:
+                    diag["baukasten"] = ausgang.split("|")[1]
+            alle_unerreichbar = all(d == "nicht_erreichbar" for d in details)
+            diag.update(ergebnis="nicht_erreichbar" if alle_unerreichbar else "nichts_gefunden",
+                        versuche=" > ".join(versuche),
+                        details=" | ".join(d.replace("|", "/") for d in details if d != "nicht_erreichbar")[:300])
+            return r, None, diag
         except TimeoutError:
-            return r, None, ""
+            diag["ergebnis"] = "zeitlimit"
+            return r, None, diag
         finally:
             http.frist_setzen(None)
 
     ende = time.time() + a.max_minuten * 60
     neu = erg = 0
+    diagnosen: list[dict] = []
     with ThreadPoolExecutor(max_workers=a.parallel) as pool:
         for von in range(0, len(luecken), a.parallel * 4):
             if time.time() > ende:
                 print("Zeitbudget erreicht – Rest beim nächsten Lauf.")
                 break
-            for r, url, amt in pool.map(suche, luecken[von:von + a.parallel * 4]):
+            for r, url, diag in pool.map(suche, luecken[von:von + a.parallel * 4]):
                 erg += 1
+                diagnosen.append(diag)
+                amt = diag["amt"]
                 if not url:
                     continue
                 zeile = rows.get(url)
@@ -170,7 +209,43 @@ def main() -> int:
                 print(f"{r['land']} / {r['gemeinde']} → {url}", flush=True)
     qe.schreibe_csv(a.out, qe.QUELLEN_FELDER, sorted(rows.values(), key=lambda x: (x["bundesland"], x["name"])))
     print(f"\n{erg} Gemeinden geprüft, {neu} neue Amtsblatt-Quellen → {a.out}")
+    diagnose_schreiben(diagnosen, a.diagnose)
     return 0
+
+
+def diagnose_schreiben(d: list[dict], stamm: str) -> None:
+    """CSV je Gemeinde plus Zusammenfassung: Woran scheitert die Suche, und was haben die Fehlschläge gemeinsam?"""
+    from collections import Counter
+    if not d:
+        return
+    os.makedirs(os.path.dirname(stamm) or ".", exist_ok=True)
+    felder = list(d[0])
+    with open(stamm + ".csv", "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=felder)
+        w.writeheader()
+        w.writerows(d)
+    n = len(d)
+    erg = Counter(x["ergebnis"] for x in d)
+    zeilen = [f"# Lücken-Diagnose ({n} Gemeinden)", "",
+              "Ergebnis der Amtsblatt-Suche je Gemeinde. Zeigt, woran es liegt, damit die Lösung für die restlichen Gemeinden"
+              " gezielt gebaut werden kann.", "", "## Ergebnis", "", "| Ergebnis | Gemeinden | Anteil |", "|---|---:|---:|"]
+    zeilen += [f"| {k} | {v} | {100 * v // n} % |" for k, v in erg.most_common()]
+    bei = Counter(x["gefunden_bei"] for x in d if x["ergebnis"] == "gefunden")
+    if bei:
+        zeilen += ["", "## Wo gefunden wurde (Startseite/Hauptseite/Amt × direkt/Untermenü)", "", "| Fund | Gemeinden |", "|---|---:|"]
+        zeilen += [f"| {k} | {v} |" for k, v in bei.most_common()]
+    fp = Counter(x["baukasten"] or "unbekannt" for x in d if x["ergebnis"] == "nichts_gefunden")
+    if fp:
+        zeilen += ["", "## Homepage-Baukasten der Gemeinden ohne Fund (Hauptansatz für gemeinsame Lösungen)", "",
+                   "| Baukasten | Gemeinden |", "|---|---:|"]
+        zeilen += [f"| {k} | {v} |" for k, v in fp.most_common(15)]
+    nach_land = Counter((x["land"], x["ergebnis"]) for x in d)
+    zeilen += ["", "## Je Land", "", "| Land | gefunden | nichts gefunden | nicht erreichbar | ohne Amt-Eintrag |", "|---|---:|---:|---:|---:|"]
+    for land in sorted({x["land"] for x in d}):
+        zeilen.append(f"| {land} | {nach_land[(land, 'gefunden')]} | {nach_land[(land, 'nichts_gefunden')]} | "
+                      f"{nach_land[(land, 'nicht_erreichbar')]} | {sum(1 for x in d if x['land'] == land and not x['amt'])} |")
+    with open(stamm + ".md", "w", encoding="utf-8") as f:
+        f.write("\n".join(zeilen) + "\n")
 
 
 def pv_norm(s: str) -> str:

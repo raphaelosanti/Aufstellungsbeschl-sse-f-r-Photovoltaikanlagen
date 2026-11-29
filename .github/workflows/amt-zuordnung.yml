@@ -35,6 +35,6 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add quellen_amtsblatt.csv daten/gemeinde_amt.csv
+          git add quellen_amtsblatt.csv daten/gemeinde_amt.csv entdeckung/luecken_diagnose.csv entdeckung/luecken_diagnose.md
           git commit -m "Amt-Zuordnung und Amtsblatt-Quellen für MaStR-Lücken" || echo "nichts zu committen"
           for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break || sleep 5; done
