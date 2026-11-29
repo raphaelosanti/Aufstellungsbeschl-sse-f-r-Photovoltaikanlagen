@@ -19,6 +19,8 @@ from __future__ import annotations
 
 import argparse
 import csv
+import datetime as dt
+import json
 import os
 import re
 import sys
@@ -136,6 +138,9 @@ def main() -> int:
     ap.add_argument("--zuordnung", default=os.path.join("daten", "gemeinde_amt.csv"))
     ap.add_argument("--out", default="quellen_amtsblatt.csv")
     ap.add_argument("--alle", default="quellen_alle.csv")
+    ap.add_argument("--bereich", choices=["luecken", "alle"], default="alle",
+                    help="luecken: nur MaStR-Lücken; alle: zusätzlich alle übrigen Gemeinden ohne RIS und Amtsblatt-Quelle")
+    ap.add_argument("--geprueft", default=os.path.join("daten", "luecken_geprueft.json"))
     ap.add_argument("--parallel", type=int, default=8)
     ap.add_argument("--diagnose", default=os.path.join("entdeckung", "luecken_diagnose"))
     ap.add_argument("--max-minuten", type=float, default=80)
@@ -153,7 +158,25 @@ def main() -> int:
     mit_amtsblatt = {(pv_norm(r["name"]), r["bundesland"]) for r in rows.values()}
     luecken = [r for r in qe.lade_csv(a.luecken) if r["ris_status"] in ("kein_ris", "gesperrt")
                and (pv_norm(r["gemeinde"]), r["land"]) not in mit_amtsblatt]
-    print(f"{len(luecken)} Lücken-Gemeinden ohne Amtsblatt-Quelle; {sum(1 for r in luecken if r['ags'].zfill(8) in z)} mit Amt/Verband")
+    if a.bereich == "alle":
+        # Danach alle übrigen Gemeinden ohne RIS und ohne Amtsblatt-Quelle (die MaStR-Lücken bleiben vorn, nach MW sortiert)
+        schon = {r["ags"].zfill(8) for r in luecken}
+        for g in sorted(gem.values(), key=lambda x: (x["land"], x["name"])):
+            if g["ris_status"] == "kein_ris" and g["ags"].zfill(8) not in schon and g["web"] \
+                    and (pv_norm(g["name"]), g["land"]) not in mit_amtsblatt:
+                luecken.append({"land": g["land"], "gemeinde": g["name"], "landkreis": g["landkreis"], "ags": g["ags"],
+                                "web": g["web"], "ris_status": "kein_ris", "mw": ""})
+    # Gemeinden, die in den letzten 30 Tagen schon ohne Erfolg geprüft wurden, überspringen (Fortsetzung beim nächsten Lauf)
+    geprueft = {}
+    try:
+        with open(a.geprueft, encoding="utf-8") as f:
+            geprueft = json.load(f)
+    except (OSError, ValueError):
+        pass
+    grenze = (dt.date.today() - dt.timedelta(days=30)).isoformat()
+    luecken = [r for r in luecken if geprueft.get(r["ags"].zfill(8), "") < grenze]
+    print(f"{len(luecken)} Gemeinden ohne Amtsblatt-Quelle zu prüfen ({a.bereich}); "
+          f"{sum(1 for r in luecken if r['ags'].zfill(8) in z)} mit Amt/Verband")
 
     def suche(r: dict):
         http.frist_setzen(a.frist)
@@ -210,6 +233,8 @@ def main() -> int:
             for r, url, diag in pool.map(suche, luecken[von:von + a.parallel * 4]):
                 erg += 1
                 diagnosen.append(diag)
+                if diag["ergebnis"] != "zeitlimit":
+                    geprueft[diag["ags"].zfill(8)] = dt.date.today().isoformat()
                 amt = diag["amt"]
                 if not url:
                     continue
@@ -284,6 +309,8 @@ def main() -> int:
     qe.schreibe_csv(a.out, qe.QUELLEN_FELDER, sorted(rows.values(), key=lambda x: (x["bundesland"], x["name"])))
     print(f"\n{erg} Gemeinden geprüft, {neu} neue Amtsblatt-Quellen → {a.out}")
     diagnose_schreiben(diagnosen, a.diagnose)
+    with open(a.geprueft, "w", encoding="utf-8") as f:
+        json.dump(geprueft, f, ensure_ascii=False, sort_keys=True)
     return 0
 
 
