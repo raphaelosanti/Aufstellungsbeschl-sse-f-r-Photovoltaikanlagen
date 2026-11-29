@@ -2,6 +2,9 @@
  "Aach": {
   "zuletzt": "2026-11-27"
  },
+ "Aach|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Abentheuer": {
   "zuletzt": "2026-11-27"
  },
@@ -15,10 +18,10 @@
   "zuletzt": "2026-11-27"
  },
  "Adenbach": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Affler": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Ahrbrück": {
   "zuletzt": "2026-11-27"
@@ -27,7 +30,7 @@
   "zuletzt": "2026-11-27"
  },
  "Ailertchen": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Albersweiler": {
   "zuletzt": "2026-11-27"
@@ -56,8 +59,14 @@
  "Allendorf": {
   "zuletzt": "2026-11-27"
  },
+ "Allendorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Allenfeld": {
   "zuletzt": "2026-11-27"
+ },
+ "Allenfeld|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Almersbach": {
   "zuletzt": "2026-11-27"
@@ -68,14 +77,23 @@
  "Alsbach": {
   "zuletzt": "2026-11-27"
  },
+ "Alsbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Alsdorf": {
   "zuletzt": "2026-11-27"
  },
  "Alsenz": {
   "zuletzt": "2026-11-27"
  },
+ "Alsenz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Alsheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Alsheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Altdorf": {
   "zuletzt": "2026-11-27"
@@ -92,11 +110,20 @@
  "Altenkirchen": {
   "zuletzt": "2026-11-27"
  },
+ "Altenkirchen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Alterkülz": {
   "zuletzt": "2026-11-27"
  },
+ "Alterkülz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Althornbach": {
   "zuletzt": "2026-11-27"
+ },
+ "Althornbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Altlay": {
   "zuletzt": "2026-11-27"
@@ -110,8 +137,14 @@
  "Altrip": {
   "zuletzt": "2026-11-27"
  },
+ "Altrip|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Altstrimmig": {
   "zuletzt": "2026-11-27"
+ },
+ "Altstrimmig|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Altweidelbach": {
   "zuletzt": "2026-11-27"
@@ -119,11 +152,20 @@
  "Alzey": {
   "zuletzt": "2026-11-27"
  },
+ "Alzey|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Ammeldingen bei Neuerburg": {
   "zuletzt": "2026-11-27"
  },
+ "Ammeldingen bei Neuerburg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Andernach": {
   "zuletzt": "2026-11-27"
+ },
+ "Andernach|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Anhausen": {
   "zuletzt": "2026-11-27"
@@ -140,11 +182,17 @@
  "Arbach": {
   "zuletzt": "2026-11-27"
  },
+ "Arbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Aremberg": {
   "zuletzt": "2026-11-27"
  },
  "Arenrath": {
   "zuletzt": "2026-11-27"
+ },
+ "Arenrath|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Argenschwang": {
   "zuletzt": "2026-11-27"
@@ -155,8 +203,14 @@
  "Armsheim": {
   "zuletzt": "2026-11-27"
  },
+ "Armsheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Arnshöfen": {
   "zuletzt": "2026-11-27"
+ },
+ "Arnshöfen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Arzbach": {
   "zuletzt": "2026-11-27"
@@ -164,8 +218,14 @@
  "Arzfeld": {
   "zuletzt": "2026-11-27"
  },
+ "Arzfeld|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Asbach": {
   "zuletzt": "2026-11-27"
+ },
+ "Asbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Aschbach": {
   "zuletzt": "2026-11-27"
@@ -173,8 +233,11 @@
  "Aspisheim": {
   "zuletzt": "2026-11-27"
  },
+ "Aspisheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Astert": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Attenhausen": {
   "zuletzt": "2026-11-27"
@@ -187,6 +250,9 @@
  },
  "Aull": {
   "zuletzt": "2026-11-27"
+ },
+ "Aull|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Auw an der Kyll": {
   "zuletzt": "2026-11-27"
@@ -203,6 +269,9 @@
  "Bachenberg": {
   "zuletzt": "2026-11-27"
  },
+ "Bachenberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Bad Bergzabern": {
   "zuletzt": "2026-11-27"
  },
@@ -212,8 +281,14 @@
  "Bad Breisig": {
   "zuletzt": "2026-11-27"
  },
+ "Bad Breisig|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Bad Dürkheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Bad Dürkheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Bad Ems": {
   "zuletzt": "2026-11-27"
@@ -222,10 +297,13 @@
   "zuletzt": "2026-11-27"
  },
  "Bad Kreuznach": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Bad Marienberg": {
   "zuletzt": "2026-11-27"
+ },
+ "Bad Marienberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Bad Münster am Stein-Ebernburg": {
   "zuletzt": "2026-11-27"
@@ -233,11 +311,17 @@
  "Bad Neuenahr-Ahrweiler": {
   "zuletzt": "2026-11-27"
  },
+ "Bad Neuenahr-Ahrweiler|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Bad Sobernheim": {
   "zuletzt": "2026-11-27"
  },
  "Badem": {
   "zuletzt": "2026-11-27"
+ },
+ "Badem|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Badenheim": {
   "zuletzt": "2026-11-27"
@@ -253,6 +337,9 @@
  },
  "Bannberscheid": {
   "zuletzt": "2026-11-27"
+ },
+ "Bannberscheid|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Barbelroth": {
   "zuletzt": "2026-11-27"
@@ -274,6 +361,9 @@
  },
  "Bauler": {
   "zuletzt": "2026-11-27"
+ },
+ "Bauler|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Baumholder": {
   "zuletzt": "2026-11-27"
@@ -299,11 +389,17 @@
  "Becherbach bei Kirn": {
   "zuletzt": "2026-11-27"
  },
+ "Becherbach bei Kirn|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Bechhofen": {
   "zuletzt": "2026-11-27"
  },
  "Bechtheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Bechtheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Bechtolsheim": {
   "zuletzt": "2026-11-27"
@@ -312,7 +408,7 @@
   "zuletzt": "2026-11-27"
  },
  "Beilstein": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Beindersheim": {
   "zuletzt": "2026-11-27"
@@ -323,18 +419,24 @@
  "Bekond": {
   "zuletzt": "2026-11-27"
  },
+ "Bekond|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Belg": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Belgweiler": {
   "zuletzt": "2026-11-27"
  },
  "Bell": {
   "si_max": 1441,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Bellheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Bellheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Bellingen": {
   "zuletzt": "2026-11-27"
@@ -372,14 +474,26 @@
  "Berghausen": {
   "zuletzt": "2026-11-27"
  },
+ "Berghausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Berglangenbach": {
   "zuletzt": "2026-11-27"
+ },
+ "Berglangenbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Berglicht": {
   "zuletzt": "2026-11-27"
  },
+ "Berglicht|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Bergweiler": {
   "zuletzt": "2026-11-27"
+ },
+ "Berg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Berkoth": {
   "zuletzt": "2026-11-27"
@@ -405,6 +519,9 @@
  "Berod bei Hachenburg": {
   "zuletzt": "2026-11-27"
  },
+ "Berod bei Hachenburg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Berod bei Wallmerod": {
   "zuletzt": "2026-11-27"
  },
@@ -429,6 +546,9 @@
  "Bettendorf": {
   "zuletzt": "2026-11-27"
  },
+ "Bettendorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Bettenfeld": {
   "zuletzt": "2026-11-27"
  },
@@ -440,6 +560,9 @@
  },
  "Beulich": {
   "zuletzt": "2026-11-27"
+ },
+ "Beulich|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Beuren (Hochwald)": {
   "zuletzt": "2026-11-27"
@@ -453,8 +576,14 @@
  "Biebelnheim": {
   "zuletzt": "2026-11-27"
  },
+ "Biebelnheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Biebelsheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Biebelsheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Biebern": {
   "zuletzt": "2026-11-27"
@@ -465,8 +594,14 @@
  "Biedershausen": {
   "zuletzt": "2026-11-27"
  },
+ "Biedershausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Biedesheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Biedesheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Biersdorf am See": {
   "zuletzt": "2026-11-27"
@@ -486,17 +621,26 @@
  "Binsfeld": {
   "zuletzt": "2026-11-27"
  },
+ "Binsfeld|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Birgel": {
   "zuletzt": "2026-11-27"
  },
  "Birken-Honigsessen": {
   "zuletzt": "2026-11-27"
  },
+ "Birken-Honigsessen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Birkenfeld": {
   "zuletzt": "2026-11-27"
  },
  "Birkenheide": {
   "zuletzt": "2026-11-27"
+ },
+ "Birkenheide|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Birkenhördt": {
   "zuletzt": "2026-11-27"
@@ -525,6 +669,9 @@
  "Bisterschied": {
   "zuletzt": "2026-11-27"
  },
+ "Bisterschied|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Bitburg": {
   "zuletzt": "2026-11-27"
  },
@@ -540,6 +687,9 @@
  "Bleckhausen": {
   "zuletzt": "2026-11-27"
  },
+ "Bleckhausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Bleialf": {
   "zuletzt": "2026-11-27"
  },
@@ -548,6 +698,9 @@
  },
  "Bobenheim-Roxheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Bobenheim-Roxheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Bobenthal": {
   "zuletzt": "2026-11-27"
@@ -588,6 +741,9 @@
  "Boos": {
   "zuletzt": "2026-11-27"
  },
+ "Boos|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Borler": {
   "zuletzt": "2026-11-27"
  },
@@ -600,6 +756,9 @@
  "Bottenbach": {
   "zuletzt": "2026-11-27"
  },
+ "Bottenbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Boxberg": {
   "zuletzt": "2026-11-27"
  },
@@ -608,6 +767,9 @@
  },
  "Brachtendorf": {
   "zuletzt": "2026-11-27"
+ },
+ "Brachtendorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Braubach": {
   "zuletzt": "2026-11-27"
@@ -633,8 +795,14 @@
  "Breitenau": {
   "zuletzt": "2026-11-27"
  },
+ "Breitenau|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Breitenbach": {
   "zuletzt": "2026-11-27"
+ },
+ "Breitenbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Breitenheim": {
   "zuletzt": "2026-11-27"
@@ -643,7 +811,10 @@
   "zuletzt": "2026-11-27"
  },
  "Breitscheid": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
+ },
+ "Breit|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Bremberg": {
   "zuletzt": "2026-11-27"
@@ -657,6 +828,9 @@
  "Bretthausen": {
   "zuletzt": "2026-11-27"
  },
+ "Bretthausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Bretzenheim": {
   "zuletzt": "2026-11-27"
  },
@@ -666,8 +840,14 @@
  "Brey": {
   "zuletzt": "2026-11-27"
  },
+ "Brey|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Briedel": {
   "zuletzt": "2026-11-27"
+ },
+ "Briedel|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Brieden": {
   "zuletzt": "2026-11-27"
@@ -702,6 +882,9 @@
  "Bruchmühlbach-Miesau": {
   "zuletzt": "2026-11-27"
  },
+ "Bruchmühlbach-Miesau|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Bruchweiler": {
   "zuletzt": "2026-11-27"
  },
@@ -713,6 +896,9 @@
  },
  "Bruttig-Fankel": {
   "zuletzt": "2026-11-27"
+ },
+ "Bruttig-Fankel|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Brücken": {
   "zuletzt": "2026-11-27"
@@ -735,6 +921,9 @@
  "Buchholz": {
   "zuletzt": "2026-11-27"
  },
+ "Buchholz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Budenbach": {
   "zuletzt": "2026-11-27"
  },
@@ -752,6 +941,9 @@
  },
  "Bundenthal": {
   "zuletzt": "2026-11-27"
+ },
+ "Bundenthal|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Burbach": {
   "zuletzt": "2026-11-27"
@@ -774,8 +966,17 @@
  "Burgschwalbach": {
   "zuletzt": "2026-11-27"
  },
+ "Burgschwalbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Burgsponheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Burgsponheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
+ "Burg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Burrweiler": {
   "zuletzt": "2026-11-27"
@@ -798,11 +999,14 @@
  "Böbingen": {
   "zuletzt": "2026-11-27"
  },
+ "Böbingen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Böchingen": {
   "zuletzt": "2026-11-27"
  },
  "Böhl-Iggelheim": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Böllenborn": {
   "zuletzt": "2026-11-27"
@@ -846,6 +1050,9 @@
  "Clausen": {
   "zuletzt": "2026-11-27"
  },
+ "Clausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Cochem": {
   "zuletzt": "2026-11-27"
  },
@@ -858,14 +1065,26 @@
  "Daaden": {
   "zuletzt": "2026-11-27"
  },
+ "Daaden|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Dachsenhausen": {
   "zuletzt": "2026-11-27"
+ },
+ "Dachsenhausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Dackenheim": {
   "zuletzt": "2026-11-27"
  },
+ "Dackenheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Dackscheid": {
   "zuletzt": "2026-11-27"
+ },
+ "Dackscheid|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Dahlem": {
   "zuletzt": "2026-11-27"
@@ -878,6 +1097,9 @@
  },
  "Dahnen": {
   "zuletzt": "2026-11-27"
+ },
+ "Dahn|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Dalberg": {
   "zuletzt": "2026-11-27"
@@ -906,6 +1128,9 @@
  "Dannstadt-Schauernheim": {
   "zuletzt": "2026-11-27"
  },
+ "Dannstadt-Schauernheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Darscheid": {
   "zuletzt": "2026-11-27"
  },
@@ -922,10 +1147,10 @@
   "zuletzt": "2026-11-27"
  },
  "Daubach": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Daun": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Dausenau": {
   "zuletzt": "2026-11-27"
@@ -951,6 +1176,9 @@
  "Demerath": {
   "zuletzt": "2026-11-27"
  },
+ "Demerath|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Dennweiler-Frohnbach": {
   "zuletzt": "2026-11-27"
  },
@@ -964,7 +1192,7 @@
   "zuletzt": "2026-11-27"
  },
  "Derschen": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Desloch": {
   "zuletzt": "2026-11-27"
@@ -978,6 +1206,9 @@
  "Deudesfeld": {
   "zuletzt": "2026-11-27"
  },
+ "Deudesfeld|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Deuselbach": {
   "zuletzt": "2026-11-27"
  },
@@ -990,8 +1221,14 @@
  "Dichtelbach": {
   "zuletzt": "2026-11-27"
  },
+ "Dichtelbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Dickendorf": {
   "zuletzt": "2026-11-27"
+ },
+ "Dickendorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Dickenschied": {
   "zuletzt": "2026-11-27"
@@ -1004,6 +1241,9 @@
  },
  "Diefenbach": {
   "zuletzt": "2026-11-27"
+ },
+ "Diefenbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Dielkirchen": {
   "zuletzt": "2026-11-27"
@@ -1023,6 +1263,9 @@
  "Dierdorf": {
   "zuletzt": "2026-11-27"
  },
+ "Dierdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Dierfeld": {
   "zuletzt": "2026-11-27"
  },
@@ -1038,11 +1281,17 @@
  "Diez": {
   "zuletzt": "2026-11-27"
  },
+ "Diez|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Dill": {
   "zuletzt": "2026-11-27"
  },
  "Dillendorf": {
   "zuletzt": "2026-11-27"
+ },
+ "Dill|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Dimbach": {
   "zuletzt": "2026-11-27"
@@ -1062,11 +1311,17 @@
  "Dittweiler": {
   "zuletzt": "2026-11-27"
  },
+ "Dittweiler|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Dockendorf": {
   "zuletzt": "2026-11-27"
  },
  "Dockweiler": {
   "zuletzt": "2026-11-27"
+ },
+ "Dockweiler|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Dodenburg": {
   "zuletzt": "2026-11-27"
@@ -1078,16 +1333,22 @@
   "zuletzt": "2026-11-27"
  },
  "Dolgesheim": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Dommershausen": {
   "zuletzt": "2026-11-27"
+ },
+ "Donnersbergkreis|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Donsieders": {
   "zuletzt": "2026-11-27"
  },
  "Dornholzhausen": {
   "zuletzt": "2026-11-27"
+ },
+ "Dornholzhausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Dorsel": {
   "zuletzt": "2026-11-27"
@@ -1107,11 +1368,17 @@
  "Dreis-Brück": {
   "zuletzt": "2026-11-27"
  },
+ "Dreis-Brück|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Dreisbach": {
   "zuletzt": "2026-11-27"
  },
  "Dreisen": {
   "zuletzt": "2026-11-27"
+ },
+ "Dreis|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Duchroth": {
   "zuletzt": "2026-11-27"
@@ -1122,11 +1389,20 @@
  "Dudenhofen": {
   "zuletzt": "2026-11-27"
  },
+ "Dudenhofen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Dunzweiler": {
   "zuletzt": "2026-11-27"
  },
  "Duppach": {
   "zuletzt": "2026-11-27"
+ },
+ "Duppach|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
+ "Département Moselle|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Dörnberg": {
   "zuletzt": "2026-11-27"
@@ -1185,8 +1461,14 @@
  "Eckenroth": {
   "zuletzt": "2026-11-27"
  },
+ "Eckenroth|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Eckersweiler": {
   "zuletzt": "2026-11-27"
+ },
+ "Eckersweiler|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Eckfeld": {
   "zuletzt": "2026-11-27"
@@ -1196,6 +1478,9 @@
  },
  "Edesheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Edesheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Ediger-Eller": {
   "zuletzt": "2026-11-27"
@@ -1224,6 +1509,9 @@
  "Eichenbach": {
   "zuletzt": "2026-11-27"
  },
+ "Eifelkreis Bitburg-Prüm|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Eilscheid": {
   "zuletzt": "2026-11-27"
  },
@@ -1238,6 +1526,9 @@
  },
  "Eisenberg": {
   "zuletzt": "2026-11-27"
+ },
+ "Eisenberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Eisenschmitt": {
   "zuletzt": "2026-11-27"
@@ -1272,8 +1563,14 @@
  "Ellern": {
   "zuletzt": "2026-11-27"
  },
+ "Ellern|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Ellerstadt": {
   "zuletzt": "2026-11-27"
+ },
+ "Ellerstadt|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Ellscheid": {
   "zuletzt": "2026-11-27"
@@ -1283,7 +1580,7 @@
  },
  "Elmstein": {
   "si_max": 8660,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Elsoff": {
   "zuletzt": "2026-11-27"
@@ -1300,8 +1597,14 @@
  "Engelstadt": {
   "zuletzt": "2026-11-27"
  },
+ "Engelstadt|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Enkenbach-Alsenborn": {
   "zuletzt": "2026-11-27"
+ },
+ "Enkenbach-Alsenborn|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Enkirch": {
   "zuletzt": "2026-11-27"
@@ -1372,6 +1675,9 @@
  "Erzenhausen": {
   "zuletzt": "2026-11-27"
  },
+ "Erzenhausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Esch": {
   "zuletzt": "2026-11-27"
  },
@@ -1387,11 +1693,17 @@
  "Essenheim": {
   "zuletzt": "2026-11-27"
  },
+ "Essenheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Essingen": {
   "zuletzt": "2026-11-27"
  },
+ "Essingen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Esthal": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Etgert": {
   "zuletzt": "2026-11-27"
@@ -1414,6 +1726,9 @@
  "Eulenbis": {
   "zuletzt": "2026-11-27"
  },
+ "Eulenbis|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Eulgem": {
   "zuletzt": "2026-11-27"
  },
@@ -1422,7 +1737,7 @@
  },
  "Eußerthal": {
   "si_max": 4710,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Ewighausen": {
   "zuletzt": "2026-11-27"
@@ -1469,6 +1784,9 @@
  "Feusdorf": {
   "zuletzt": "2026-11-27"
  },
+ "Feusdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Fiersbach": {
   "zuletzt": "2026-11-27"
  },
@@ -1487,8 +1805,14 @@
  "Fischbach bei Dahn": {
   "zuletzt": "2026-11-27"
  },
+ "Fischbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Flacht": {
   "zuletzt": "2026-11-27"
+ },
+ "Flacht|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Flammersfeld": {
   "zuletzt": "2026-11-27"
@@ -1514,6 +1838,9 @@
  "Flußbach": {
   "zuletzt": "2026-11-27"
  },
+ "Flußbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Flörsheim-Dalsheim": {
   "zuletzt": "2026-11-27"
  },
@@ -1535,18 +1862,24 @@
  "Frankelbach": {
   "zuletzt": "2026-11-27"
  },
+ "Frankelbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Frankenstein": {
   "zuletzt": "2026-11-27"
  },
  "Frankenthal": {
   "si_max": 2756,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Frankweiler": {
   "zuletzt": "2026-11-27"
  },
  "Franzenheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Franzenheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Frauenberg": {
   "zuletzt": "2026-11-27"
@@ -1556,6 +1889,9 @@
  },
  "Frei-Laubersheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Frei-Laubersheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Freilingen": {
   "zuletzt": "2026-11-27"
@@ -1575,6 +1911,9 @@
  "Frettenheim": {
   "zuletzt": "2026-11-27"
  },
+ "Frettenheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Freudenburg": {
   "zuletzt": "2026-11-27"
  },
@@ -1583,6 +1922,9 @@
  },
  "Friesenhagen": {
   "zuletzt": "2026-11-27"
+ },
+ "Friesenhagen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Friesenheim": {
   "zuletzt": "2026-11-27"
@@ -1605,8 +1947,14 @@
  "Föhren": {
   "zuletzt": "2026-11-27"
  },
+ "Föhren|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Fürfeld": {
   "zuletzt": "2026-11-27"
+ },
+ "Fürfeld|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Fürthen": {
   "zuletzt": "2026-11-27"
@@ -1637,6 +1985,9 @@
  },
  "Gau-Weinheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Gau-Weinheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Gauersheim": {
   "zuletzt": "2026-11-27"
@@ -1671,9 +2022,12 @@
  "Geisfeld": {
   "zuletzt": "2026-11-27"
  },
+ "Geisfeld|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Geisig": {
   "si_max": 2604,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Gelenberg": {
   "zuletzt": "2026-11-27"
@@ -1687,6 +2041,9 @@
  "Gensingen": {
   "zuletzt": "2026-11-27"
  },
+ "Gensingen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Gerach": {
   "zuletzt": "2026-11-27"
  },
@@ -1695,6 +2052,9 @@
  },
  "Gerhardsbrunn": {
   "zuletzt": "2026-11-27"
+ },
+ "Gerhardsbrunn|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Gering": {
   "zuletzt": "2026-11-27"
@@ -1723,11 +2083,17 @@
  "Giershausen": {
   "zuletzt": "2026-11-27"
  },
+ "Giershausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Giesdorf": {
   "zuletzt": "2026-11-27"
  },
  "Gillenbeuren": {
   "zuletzt": "2026-11-27"
+ },
+ "Gillenbeuren|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Gillenfeld": {
   "zuletzt": "2026-11-27"
@@ -1792,6 +2158,9 @@
  "Grafschaft": {
   "zuletzt": "2026-11-27"
  },
+ "Grafschaft|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Gransdorf": {
   "zuletzt": "2026-11-27"
  },
@@ -1818,6 +2187,9 @@
  },
  "Großbundenbach": {
   "zuletzt": "2026-11-27"
+ },
+ "Großbundenbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Großfischlingen": {
   "zuletzt": "2026-11-27"
@@ -1876,11 +2248,17 @@
  "Guntersblum": {
   "zuletzt": "2026-11-27"
  },
+ "Guntersblum|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Gusenburg": {
   "zuletzt": "2026-11-27"
  },
  "Gusterath": {
   "zuletzt": "2026-11-27"
+ },
+ "Gusterath|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Gutenacker": {
   "zuletzt": "2026-11-27"
@@ -1894,8 +2272,14 @@
  "Göcklingen": {
   "zuletzt": "2026-11-27"
  },
+ "Göcklingen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Gödenroth": {
   "zuletzt": "2026-11-27"
+ },
+ "Gödenroth|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Göllheim": {
   "zuletzt": "2026-11-27"
@@ -1912,20 +2296,26 @@
  "Güllesheim": {
   "zuletzt": "2026-11-27"
  },
+ "Güllesheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Habscheid": {
   "zuletzt": "2026-11-27"
  },
  "Hachenburg": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Hackenheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Hackenheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Hahn": {
   "zuletzt": "2026-11-27"
  },
  "Hahn am See": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Hahn bei Marienberg": {
   "zuletzt": "2026-11-27"
@@ -1936,11 +2326,20 @@
  "Hahnheim": {
   "zuletzt": "2026-11-27"
  },
+ "Hahnheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Hahnstätten": {
   "zuletzt": "2026-11-27"
  },
  "Hahnweiler": {
   "zuletzt": "2026-11-27"
+ },
+ "Hahnweiler|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
+ "Hahn|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Hainau": {
   "zuletzt": "2026-11-27"
@@ -1950,6 +2349,9 @@
  },
  "Hallgarten": {
   "zuletzt": "2026-11-27"
+ },
+ "Hallgarten|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Hallschlag": {
   "zuletzt": "2026-11-27"
@@ -1982,7 +2384,7 @@
   "zuletzt": "2026-11-27"
  },
  "Hanroth": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Harbach": {
   "zuletzt": "2026-11-27"
@@ -1999,6 +2401,9 @@
  "Hargesheim": {
   "zuletzt": "2026-11-27"
  },
+ "Hargesheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Harscheid": {
   "zuletzt": "2026-11-27"
  },
@@ -2009,16 +2414,19 @@
   "zuletzt": "2026-11-27"
  },
  "Hasborn": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Haschbach am Remigiusberg": {
   "zuletzt": "2026-11-27"
+ },
+ "Haschbach am Remigiusberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Haserich": {
   "zuletzt": "2026-11-27"
  },
  "Hasselbach": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Hattgenstein": {
   "zuletzt": "2026-11-27"
@@ -2029,8 +2437,14 @@
  "Hatzenport": {
   "zuletzt": "2026-11-27"
  },
+ "Hatzenport|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Hauenstein": {
   "zuletzt": "2026-11-27"
+ },
+ "Hauenstein|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Hauroth": {
   "zuletzt": "2026-11-27"
@@ -2056,8 +2470,11 @@
  "Heidenburg": {
   "zuletzt": "2026-11-27"
  },
+ "Heidenburg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Heidesheim am Rhein": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Heilenbach": {
   "zuletzt": "2026-11-27"
@@ -2070,6 +2487,9 @@
  },
  "Heimbach": {
   "zuletzt": "2026-11-27"
+ },
+ "Heimbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Heimweiler": {
   "zuletzt": "2026-11-27"
@@ -2100,6 +2520,9 @@
  },
  "Heltersberg": {
   "zuletzt": "2026-11-27"
+ },
+ "Heltersberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Hennweiler": {
   "zuletzt": "2026-11-27"
@@ -2152,6 +2575,9 @@
  "Herschweiler-Pettersheim": {
   "zuletzt": "2026-11-27"
  },
+ "Herschweiler-Pettersheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Hersdorf": {
   "zuletzt": "2026-11-27"
  },
@@ -2161,8 +2587,11 @@
  "Herxheim bei Landau/Pfalz": {
   "zuletzt": "2026-11-27"
  },
+ "Herxheim bei Landau/Pfalz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Herxheimweyher": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Herzfeld": {
   "zuletzt": "2026-11-27"
@@ -2175,6 +2604,9 @@
  },
  "Hettenleidelheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Hettenleidelheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Hettenrodt": {
   "zuletzt": "2026-11-27"
@@ -2190,6 +2622,9 @@
  },
  "Heßheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Heßheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Hilgert": {
   "zuletzt": "2026-11-27"
@@ -2214,6 +2649,9 @@
  },
  "Hinterweidenthal": {
   "zuletzt": "2026-11-27"
+ },
+ "Hinterweidenthal|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Hinterweiler": {
   "zuletzt": "2026-11-27"
@@ -2257,6 +2695,9 @@
  "Hockweiler": {
   "zuletzt": "2026-11-27"
  },
+ "Hockweiler|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Hof": {
   "zuletzt": "2026-11-27"
  },
@@ -2296,6 +2737,9 @@
  "Holzheim": {
   "zuletzt": "2026-11-28"
  },
+ "Holzheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Homberg": {
   "zuletzt": "2026-11-27"
  },
@@ -2314,11 +2758,17 @@
  "Horbach": {
   "zuletzt": "2026-11-27"
  },
+ "Horbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Horbruch": {
   "zuletzt": "2026-11-27"
  },
  "Horhausen": {
   "zuletzt": "2026-11-27"
+ },
+ "Horhausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Horn": {
   "zuletzt": "2026-11-27"
@@ -2336,13 +2786,16 @@
   "zuletzt": "2026-11-27"
  },
  "Hosten": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Hottenbach": {
   "zuletzt": "2026-11-27"
  },
  "Hundsangen": {
   "zuletzt": "2026-11-27"
+ },
+ "Hundsangen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Hundsbach": {
   "zuletzt": "2026-11-27"
@@ -2383,6 +2836,9 @@
  "Hördt": {
   "zuletzt": "2026-11-27"
  },
+ "Hördt|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Höringen": {
   "zuletzt": "2026-11-27"
  },
@@ -2411,7 +2867,7 @@
   "zuletzt": "2026-11-27"
  },
  "Hütschenhausen": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Hütterscheid": {
   "zuletzt": "2026-11-27"
@@ -2422,11 +2878,17 @@
  "IHK Pfalz": {
   "zuletzt": "2026-11-27"
  },
+ "IHK Pfalz|ihk": {
+  "zuletzt": "2026-11-29"
+ },
  "IHK Rheinhessen": {
   "zuletzt": "2026-11-27"
  },
+ "IHK Rheinhessen|ihk": {
+  "zuletzt": "2026-11-29"
+ },
  "Idar-Oberstein": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Idenheim": {
   "zuletzt": "2026-11-27"
@@ -2436,6 +2898,9 @@
  },
  "Igel": {
   "zuletzt": "2026-11-27"
+ },
+ "Igel|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Ilbesheim": {
   "zuletzt": "2026-11-27"
@@ -2466,6 +2931,9 @@
  },
  "Insheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Insheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Insul": {
   "zuletzt": "2026-11-27"
@@ -2506,11 +2974,17 @@
  "Jockgrim": {
   "zuletzt": "2026-11-27"
  },
+ "Jockgrim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Jucken": {
   "zuletzt": "2026-11-27"
  },
  "Jugenheim in Rheinhessen": {
   "zuletzt": "2026-11-27"
+ },
+ "Jugenheim in Rheinhessen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Jünkerath": {
   "zuletzt": "2026-11-27"
@@ -2529,6 +3003,9 @@
  },
  "Kaiserslautern": {
   "zuletzt": "2026-11-27"
+ },
+ "Kaiserslautern|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Kalenborn": {
   "zuletzt": "2026-11-27"
@@ -2563,6 +3040,9 @@
  "Kandel": {
   "zuletzt": "2026-11-27"
  },
+ "Kandel|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Kanzem": {
   "zuletzt": "2026-11-27"
  },
@@ -2581,6 +3061,9 @@
  "Kapsweyer": {
   "zuletzt": "2026-11-27"
  },
+ "Kapsweyer|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Karbach": {
   "zuletzt": "2026-11-27"
  },
@@ -2597,13 +3080,16 @@
   "zuletzt": "2026-11-27"
  },
  "Kastellaun": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Katzenbach": {
   "zuletzt": "2026-11-27"
  },
  "Katzenelnbogen": {
   "zuletzt": "2026-11-27"
+ },
+ "Katzenelnbogen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Katzweiler": {
   "zuletzt": "2026-11-27"
@@ -2647,6 +3133,9 @@
  "Kerpen": {
   "zuletzt": "2026-11-27"
  },
+ "Kerpen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Kerschenbach": {
   "zuletzt": "2026-11-27"
  },
@@ -2682,6 +3171,9 @@
  },
  "Kindsbach": {
   "zuletzt": "2026-11-27"
+ },
+ "Kindsbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Kinheim": {
   "zuletzt": "2026-11-27"
@@ -2719,6 +3211,9 @@
  "Kirn": {
   "zuletzt": "2026-11-27"
  },
+ "Kirn|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Kirrweiler": {
   "zuletzt": "2026-11-27"
  },
@@ -2739,6 +3234,9 @@
  },
  "Klein-Winternheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Klein-Winternheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Kleinbundenbach": {
   "zuletzt": "2026-11-27"
@@ -2773,6 +3271,9 @@
  "Klingenmünster": {
   "zuletzt": "2026-11-27"
  },
+ "Klingenmünster|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Klosterkumbd": {
   "zuletzt": "2026-11-27"
  },
@@ -2791,12 +3292,18 @@
  "Knöringen": {
   "zuletzt": "2026-11-27"
  },
+ "Knöringen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Kobern-Gondorf": {
   "zuletzt": "2026-11-27"
  },
+ "Kobern-Gondorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Koblenz": {
   "si_max": 10326,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Kollig": {
   "zuletzt": "2026-11-27"
@@ -2817,16 +3324,25 @@
   "zuletzt": "2026-11-27"
  },
  "Kopp": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Kordel": {
   "zuletzt": "2026-11-27"
  },
+ "Kordel|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Korlingen": {
   "zuletzt": "2026-11-27"
  },
+ "Korlingen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Korweiler": {
   "zuletzt": "2026-11-27"
+ },
+ "Korweiler|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Kottenborn": {
   "zuletzt": "2026-11-27"
@@ -2837,17 +3353,26 @@
  "Kottweiler-Schwanden": {
   "zuletzt": "2026-11-27"
  },
+ "Kottweiler-Schwanden|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Kradenbach": {
   "zuletzt": "2026-11-27"
  },
  "Krautscheid": {
   "zuletzt": "2026-11-27"
  },
+ "Krautscheid|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Kreimbach-Kaulbach": {
   "zuletzt": "2026-11-27"
  },
  "Kretz": {
   "zuletzt": "2026-11-27"
+ },
+ "Kretz|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Krickenbach": {
   "zuletzt": "2026-11-27"
@@ -2860,6 +3385,9 @@
  },
  "Krottelbach": {
   "zuletzt": "2026-11-27"
+ },
+ "Krottelbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Kruft": {
   "zuletzt": "2026-11-27"
@@ -2901,13 +3429,13 @@
   "zuletzt": "2026-11-27"
  },
  "Köngernheim": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Königsau": {
   "zuletzt": "2026-11-27"
  },
  "Königsfeld": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Körborn": {
   "zuletzt": "2026-11-27"
@@ -2932,7 +3460,7 @@
  },
  "Lahnstein": {
   "si_max": 2402,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Lahr": {
   "zuletzt": "2026-11-27"
@@ -2942,6 +3470,9 @@
  },
  "Lambrecht": {
   "zuletzt": "2026-11-27"
+ },
+ "Lambrecht|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Lambsborn": {
   "zuletzt": "2026-11-27"
@@ -2955,8 +3486,59 @@
  "Landkern": {
   "zuletzt": "2026-11-27"
  },
+ "Landkreis Ahrweiler|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Altenkirchen|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Alzey-Worms|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Bad Dürkheim|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Bad Kreuznach|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Bernkastel-Wittlich|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Birkenfeld|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Cochem-Zell|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Germersheim|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Kaiserslautern|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Kusel|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Mainz-Bingen|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Mayen-Koblenz|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Neuwied|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Südwestpfalz|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Trier-Saarburg|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Vulkaneifel|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Landscheid": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Langenbach": {
   "zuletzt": "2026-11-27"
@@ -2972,6 +3554,9 @@
  },
  "Langsur": {
   "zuletzt": "2026-11-27"
+ },
+ "Langsur|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Langweiler": {
   "zuletzt": "2026-11-27"
@@ -3006,8 +3591,14 @@
  "Laurenburg": {
   "zuletzt": "2026-11-28"
  },
+ "Laurenburg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Lauschied": {
   "zuletzt": "2026-11-27"
+ },
+ "Lauschied|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Lautersheim": {
   "zuletzt": "2026-11-27"
@@ -3020,6 +3611,9 @@
  },
  "Lautzenhausen": {
   "zuletzt": "2026-11-27"
+ },
+ "Lautzenhausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Lehmen": {
   "zuletzt": "2026-11-27"
@@ -3054,14 +3648,23 @@
  "Leiwen": {
   "zuletzt": "2026-11-27"
  },
+ "Leiwen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Lemberg (Pfalz)": {
   "zuletzt": "2026-11-27"
  },
  "Lettweiler": {
   "zuletzt": "2026-11-27"
  },
+ "Lettweiler|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Leubsdorf": {
   "zuletzt": "2026-11-27"
+ },
+ "Leubsdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Leuterod": {
   "zuletzt": "2026-11-27"
@@ -3087,6 +3690,9 @@
  "Liesenich": {
   "zuletzt": "2026-11-27"
  },
+ "Liesenich|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Lieser": {
   "zuletzt": "2026-11-27"
  },
@@ -3099,6 +3705,9 @@
  "Limburgerhof": {
   "zuletzt": "2026-11-27"
  },
+ "Limburgerhof|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Lind": {
   "zuletzt": "2026-11-27"
  },
@@ -3107,6 +3716,9 @@
  },
  "Lindenberg": {
   "zuletzt": "2026-11-27"
+ },
+ "Lind|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Lingenfeld": {
   "zuletzt": "2026-11-27"
@@ -3135,6 +3747,9 @@
  "Lohrheim": {
   "zuletzt": "2026-11-27"
  },
+ "Lohrheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Longen": {
   "zuletzt": "2026-11-27"
  },
@@ -3150,6 +3765,9 @@
  "Lonsheim": {
   "zuletzt": "2026-11-27"
  },
+ "Lonsheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Lorscheid": {
   "zuletzt": "2026-11-27"
  },
@@ -3161,6 +3779,9 @@
  },
  "Ludwigshöhe": {
   "zuletzt": "2026-11-27"
+ },
+ "Ludwigshöhe|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Ludwigswinkel": {
   "zuletzt": "2026-11-27"
@@ -3179,6 +3800,9 @@
  },
  "Löf": {
   "zuletzt": "2026-11-27"
+ },
+ "Löf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Löllbach": {
   "zuletzt": "2026-11-27"
@@ -3218,7 +3842,7 @@
  },
  "Mainz": {
   "si_max": 5523,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Maisborn": {
   "zuletzt": "2026-11-27"
@@ -3256,6 +3880,9 @@
  "Marienhausen": {
   "zuletzt": "2026-11-27"
  },
+ "Marienhausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Marienrachdorf": {
   "zuletzt": "2026-11-27"
  },
@@ -3269,13 +3896,16 @@
   "zuletzt": "2026-11-27"
  },
  "Martinshöhe": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Masburg": {
   "zuletzt": "2026-11-27"
  },
  "Mastershausen": {
   "zuletzt": "2026-11-27"
+ },
+ "Mastershausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Masthorn": {
   "zuletzt": "2026-11-27"
@@ -3308,7 +3938,7 @@
   "zuletzt": "2026-11-27"
  },
  "Maßweiler": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Meckel": {
   "zuletzt": "2026-11-27"
@@ -3319,6 +3949,9 @@
  "Meckenheim": {
   "zuletzt": "2026-11-27"
  },
+ "Meckenheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Meerfeld": {
   "zuletzt": "2026-11-27"
  },
@@ -3327,6 +3960,9 @@
  },
  "Mehlingen": {
   "zuletzt": "2026-11-27"
+ },
+ "Mehlingen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Mehren": {
   "zuletzt": "2026-11-27"
@@ -3340,11 +3976,14 @@
  "Meisburg": {
   "zuletzt": "2026-11-27"
  },
+ "Meisburg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Meisenheim": {
   "zuletzt": "2026-11-27"
  },
  "Melsbach": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Mengerschied": {
   "zuletzt": "2026-11-27"
@@ -3400,6 +4039,9 @@
  "Michelbach": {
   "zuletzt": "2026-11-27"
  },
+ "Michelbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Miehlen": {
   "zuletzt": "2026-11-27"
  },
@@ -3411,6 +4053,9 @@
  },
  "Minfeld": {
   "zuletzt": "2026-11-27"
+ },
+ "Minfeld|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Minheim": {
   "zuletzt": "2026-11-27"
@@ -3443,10 +4088,13 @@
   "zuletzt": "2026-11-27"
  },
  "Monsheim": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Montabaur": {
   "zuletzt": "2026-11-27"
+ },
+ "Montabaur|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Monzelfeld": {
   "zuletzt": "2026-11-27"
@@ -3484,6 +4132,9 @@
  "Mudersbach": {
   "zuletzt": "2026-11-28"
  },
+ "Mudersbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Mudershausen": {
   "zuletzt": "2026-11-27"
  },
@@ -3492,6 +4143,9 @@
  },
  "Mutterstadt": {
   "zuletzt": "2026-11-27"
+ },
+ "Mutterstadt|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Mölsheim": {
   "zuletzt": "2026-11-27"
@@ -3517,6 +4171,9 @@
  "Mörstadt": {
   "zuletzt": "2026-11-27"
  },
+ "Mörstadt|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Mückeln": {
   "zuletzt": "2026-11-27"
  },
@@ -3524,7 +4181,7 @@
   "zuletzt": "2026-11-27"
  },
  "Mühlpfad": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Mülbach": {
   "zuletzt": "2026-11-27"
@@ -3534,6 +4191,9 @@
  },
  "Mülheim-Kärlich": {
   "zuletzt": "2026-11-27"
+ },
+ "Mülheim-Kärlich|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Müllenbach": {
   "zuletzt": "2026-11-27"
@@ -3581,10 +4241,13 @@
   "zuletzt": "2026-11-27"
  },
  "Nannhausen": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Nanzdietschweiler": {
   "zuletzt": "2026-11-27"
+ },
+ "Nanzdietschweiler|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Nassau": {
   "zuletzt": "2026-11-27"
@@ -3628,6 +4291,9 @@
  "Neu-Bamberg": {
   "zuletzt": "2026-11-27"
  },
+ "Neu-Bamberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Neuburg am Rhein": {
   "zuletzt": "2026-11-27"
  },
@@ -3670,8 +4336,11 @@
  "Neupotz": {
   "zuletzt": "2026-11-27"
  },
+ "Neupotz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Neustadt (Wied)": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Neustadt/Westerwald": {
   "zuletzt": "2026-11-27"
@@ -3681,6 +4350,9 @@
  },
  "Newel": {
   "zuletzt": "2026-11-27"
+ },
+ "Newel|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Nickenich": {
   "zuletzt": "2026-11-27"
@@ -3742,6 +4414,9 @@
  "Niedermoschel": {
   "zuletzt": "2026-11-27"
  },
+ "Niedermoschel|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Niederneisen": {
   "zuletzt": "2026-11-27"
  },
@@ -3790,11 +4465,20 @@
  "Niersbach": {
   "zuletzt": "2026-11-27"
  },
+ "Niersbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Nierstein": {
   "zuletzt": "2026-11-27"
  },
  "Nierstein-Oppenheim": {
   "zuletzt": "2026-11-28"
+ },
+ "Nierstein-Oppenheim|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Nierstein|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Nievern": {
   "zuletzt": "2026-11-27"
@@ -3820,6 +4504,9 @@
  "Nochern": {
   "zuletzt": "2026-11-27"
  },
+ "Nochern|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Nohen": {
   "zuletzt": "2026-11-27"
  },
@@ -3828,6 +4515,9 @@
  },
  "Norath": {
   "zuletzt": "2026-11-27"
+ },
+ "Norath|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Nordhofen": {
   "zuletzt": "2026-11-27"
@@ -3850,6 +4540,9 @@
  "Nörtershausen": {
   "zuletzt": "2026-11-27"
  },
+ "Nörtershausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Nünschweiler": {
   "zuletzt": "2026-11-27"
  },
@@ -3861,6 +4554,9 @@
  },
  "Ober-Hilbersheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Ober-Hilbersheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Ober-Olm": {
   "zuletzt": "2026-11-27"
@@ -3915,6 +4611,9 @@
  },
  "Oberhonnefeld-Gierend": {
   "zuletzt": "2026-11-27"
+ },
+ "Oberhonnefeld-Gierend|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Oberhosenbach": {
   "zuletzt": "2026-11-27"
@@ -3997,6 +4696,9 @@
  "Oberweiler im Tal": {
   "zuletzt": "2026-11-27"
  },
+ "Oberweiler im Tal|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Oberweiler-Tiefenbach": {
   "zuletzt": "2026-11-27"
  },
@@ -4021,8 +4723,14 @@
  "Obrigheim": {
   "zuletzt": "2026-11-27"
  },
+ "Obrigheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Ochtendung": {
   "zuletzt": "2026-11-27"
+ },
+ "Ochtendung|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Ockenfels": {
   "zuletzt": "2026-11-27"
@@ -4049,7 +4757,7 @@
   "zuletzt": "2026-11-27"
  },
  "Offstein": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Ohlenhard": {
   "zuletzt": "2026-11-27"
@@ -4079,7 +4787,7 @@
   "zuletzt": "2026-11-27"
  },
  "Oppenheim": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Oppertshausen": {
   "zuletzt": "2026-11-27"
@@ -4092,6 +4800,9 @@
  },
  "Ormont": {
   "zuletzt": "2026-11-27"
+ },
+ "Ormont|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Orsfeld": {
   "zuletzt": "2026-11-27"
@@ -4159,6 +4870,9 @@
  "Pfaffen-Schwabenheim": {
   "zuletzt": "2026-11-27"
  },
+ "Pfaffen-Schwabenheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Pfalzfeld": {
   "zuletzt": "2026-11-27"
  },
@@ -4183,6 +4897,9 @@
  "Pleckhausen": {
   "zuletzt": "2026-11-27"
  },
+ "Pleckhausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Plein": {
   "zuletzt": "2026-11-27"
  },
@@ -4191,6 +4908,9 @@
  },
  "Pleitersheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Pleitersheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Pleizenhausen": {
   "zuletzt": "2026-11-27"
@@ -4204,6 +4924,9 @@
  "Pohl": {
   "zuletzt": "2026-11-27"
  },
+ "Pohl|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Pommern": {
   "zuletzt": "2026-11-27"
  },
@@ -4214,7 +4937,7 @@
   "zuletzt": "2026-11-27"
  },
  "Prath": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Preischeid": {
   "zuletzt": "2026-11-27"
@@ -4228,8 +4951,14 @@
  "Prümzurlay": {
   "zuletzt": "2026-11-27"
  },
+ "Prüm|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Puderbach": {
   "zuletzt": "2026-11-27"
+ },
+ "Puderbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Pölich": {
   "zuletzt": "2026-11-27"
@@ -4252,6 +4981,9 @@
  "Ralingen": {
   "zuletzt": "2026-11-27"
  },
+ "Ralingen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Ramberg": {
   "zuletzt": "2026-11-27"
  },
@@ -4263,6 +4995,9 @@
  },
  "Ramstein-Miesenbach": {
   "zuletzt": "2026-11-27"
+ },
+ "Ramstein-Miesenbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Ranschbach": {
   "zuletzt": "2026-11-27"
@@ -4318,6 +5053,9 @@
  "Reidenhausen": {
   "zuletzt": "2026-11-27"
  },
+ "Reidenhausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Reifenberg": {
   "zuletzt": "2026-11-27"
  },
@@ -4334,7 +5072,7 @@
   "zuletzt": "2026-11-27"
  },
  "Reil": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Reimerath": {
   "zuletzt": "2026-11-27"
@@ -4351,11 +5089,20 @@
  "Remagen": {
   "zuletzt": "2026-11-27"
  },
+ "Remagen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Rengsdorf": {
   "zuletzt": "2026-11-27"
  },
+ "Rengsdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Rennerod": {
   "zuletzt": "2026-11-27"
+ },
+ "Rennerod|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Retterath": {
   "zuletzt": "2026-11-27"
@@ -4375,6 +5122,15 @@
  "Rhaunen": {
   "zuletzt": "2026-11-27"
  },
+ "Rhein-Hunsrück-Kreis|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Rhein-Lahn-Kreis|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Rhein-Pfalz-Kreis|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Rheinbreitbach": {
   "zuletzt": "2026-11-27"
  },
@@ -4384,11 +5140,14 @@
  "Rheinböllen": {
   "zuletzt": "2026-11-27"
  },
+ "Rheinland-Pfalz|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Rheinzabern": {
   "zuletzt": "2026-11-27"
  },
  "Rhodt unter Rietburg": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Riedelberg": {
   "zuletzt": "2026-11-27"
@@ -4411,8 +5170,14 @@
  "Rinnthal": {
   "zuletzt": "2026-11-27"
  },
+ "Rinnthal|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Riol": {
   "zuletzt": "2026-11-27"
+ },
+ "Riol|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Rittersdorf": {
   "zuletzt": "2026-11-27"
@@ -4432,6 +5197,9 @@
  "Rockeskyll": {
   "zuletzt": "2026-11-27"
  },
+ "Rockeskyll|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Rodalben": {
   "zuletzt": "2026-11-27"
  },
@@ -4445,7 +5213,7 @@
   "zuletzt": "2026-11-27"
  },
  "Rohrbach": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Rommersheim": {
   "zuletzt": "2026-11-27"
@@ -4479,6 +5247,9 @@
  },
  "Roxheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Roxheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Roßbach": {
   "zuletzt": "2026-11-27"
@@ -4519,14 +5290,26 @@
  "Rückweiler": {
   "zuletzt": "2026-11-27"
  },
+ "Rückweiler|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Rüdesheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Rüdesheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Rülzheim": {
   "zuletzt": "2026-11-27"
  },
+ "Rülzheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Rümmelsheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Rümmelsheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Rüssingen": {
   "zuletzt": "2026-11-27"
@@ -4535,7 +5318,10 @@
   "zuletzt": "2026-11-27"
  },
  "Saarburg": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
+ },
+ "Saarland|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Saffig": {
   "zuletzt": "2026-11-27"
@@ -4559,7 +5345,7 @@
   "zuletzt": "2026-11-27"
  },
  "Sankt Johann": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Sankt Katharinen": {
   "zuletzt": "2026-11-27"
@@ -4572,6 +5358,9 @@
  },
  "Sargenroth": {
   "zuletzt": "2026-11-27"
+ },
+ "Sargenroth|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Sarmersbach": {
   "zuletzt": "2026-11-27"
@@ -4589,7 +5378,7 @@
   "zuletzt": "2026-11-27"
  },
  "Schalkenbach": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Schalkenmehren": {
   "zuletzt": "2026-11-27"
@@ -4612,6 +5401,9 @@
  "Scheibenhardt": {
   "zuletzt": "2026-11-27"
  },
+ "Scheibenhardt|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Scheid": {
   "zuletzt": "2026-11-27"
  },
@@ -4627,11 +5419,17 @@
  "Schifferstadt": {
   "zuletzt": "2026-11-27"
  },
+ "Schifferstadt|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Schillingen": {
   "zuletzt": "2026-11-27"
  },
  "Schindhard": {
   "zuletzt": "2026-11-27"
+ },
+ "Schindhard|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Schleich": {
   "zuletzt": "2026-11-27"
@@ -4669,6 +5467,9 @@
  "Schneppenbach": {
   "zuletzt": "2026-11-27"
  },
+ "Schneppenbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Schnorbach": {
   "zuletzt": "2026-11-27"
  },
@@ -4691,7 +5492,7 @@
   "zuletzt": "2026-11-27"
  },
  "Schwabenheim an der Selz": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Schwanheim": {
   "zuletzt": "2026-11-27"
@@ -4768,6 +5569,9 @@
  "Seck": {
   "zuletzt": "2026-11-27"
  },
+ "Seck|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Seelbach": {
   "zuletzt": "2026-11-27"
  },
@@ -4805,13 +5609,16 @@
   "zuletzt": "2026-11-27"
  },
  "Selters": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Sembach": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Sengerich": {
   "zuletzt": "2026-11-27"
+ },
+ "Sengerich|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Senheim": {
   "zuletzt": "2026-11-27"
@@ -4834,6 +5641,9 @@
  "Siefersheim": {
   "zuletzt": "2026-11-27"
  },
+ "Siefersheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Sien": {
   "zuletzt": "2026-11-27"
  },
@@ -4853,7 +5663,7 @@
   "zuletzt": "2026-11-27"
  },
  "Simmern": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Simmern/Hunsrück": {
   "zuletzt": "2026-11-27"
@@ -4982,7 +5792,7 @@
   "zuletzt": "2026-11-27"
  },
  "Steinweiler": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Steinwenden": {
   "zuletzt": "2026-11-27"
@@ -5038,6 +5848,9 @@
  "Sörgenloch": {
   "zuletzt": "2026-11-27"
  },
+ "Sörgenloch|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Sülm": {
   "zuletzt": "2026-11-27"
  },
@@ -5049,6 +5862,9 @@
  },
  "Tawern": {
   "zuletzt": "2026-11-27"
+ },
+ "Tawern|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Tellig": {
   "zuletzt": "2026-11-27"
@@ -5089,6 +5905,9 @@
  "Tiefenthal": {
   "zuletzt": "2026-11-27"
  },
+ "Tiefenthal|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Traben-Trarbach": {
   "zuletzt": "2026-11-27"
  },
@@ -5113,6 +5932,12 @@
  "Trierweiler": {
   "zuletzt": "2026-11-27"
  },
+ "Trierweiler|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
+ "Trier|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Trimbs": {
   "zuletzt": "2026-11-27"
  },
@@ -5126,7 +5951,7 @@
   "zuletzt": "2026-11-27"
  },
  "Udenheim": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Udler": {
   "zuletzt": "2026-11-27"
@@ -5194,47 +6019,92 @@
  "Verbandsgemeinde Alsenz-Obermoschel": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Alsenz-Obermoschel|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Altenglan": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Altenglan|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Annweiler am Trifels": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Annweiler am Trifels|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Bad Ems": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Bad Ems|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Bad Hönningen": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Bad Hönningen|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Bernkastel-Kues": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Bernkastel-Kues|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Bitburg-Land": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Bitburg-Land|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Braubach": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Braubach|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Brohltal": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Brohltal|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Cochem": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Cochem|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Daaden": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Daaden-Herdorf|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Daun": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Daun|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Deidesheim": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Deidesheim|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Dudenhofen": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Dudenhofen|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Edenkoben": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Edenkoben|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Emmelshausen": {
   "zuletzt": "2026-11-28"
@@ -5242,50 +6112,101 @@
  "Verbandsgemeinde Gau-Algesheim": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Gau-Algesheim|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Glan-Münchweiler": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Glan-Münchweiler|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Guntersblum": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Guntersblum|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Hachenburg": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Hachenburg|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Hagenbach": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Hagenbach|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Herxheim": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Herxheim|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Hettenleidelheim": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Hettenleidelheim|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Hochspeyer": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Hochspeyer|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Verbandsgemeinde Hunsrück-Mittelrhein|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Jockgrim": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Jockgrim|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Kaiserslautern-Süd": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Kaiserslautern-Süd|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Katzenelnbogen": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Katzenelnbogen|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Kell am See": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Kell am See|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Kirchberg": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Kirchberg|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Kirner Land": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Kirner Land|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Kröv-Bausendorf": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Kröv-Bausendorf|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Kusel-Altenglan": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Kusel-Altenglan|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Lambrecht (Pfalz)": {
   "zuletzt": "2026-11-28"
@@ -5296,17 +6217,29 @@
  "Verbandsgemeinde Lauterecken": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Lauterecken|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Lingenfeld": {
   "zuletzt": "2026-11-28"
  },
  "Verbandsgemeinde Loreley": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Loreley|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Mendig": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Mendig|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Monsheim": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Monsheim|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Montabaur": {
   "zuletzt": "2026-11-28"
@@ -5314,11 +6247,20 @@
  "Verbandsgemeinde Nassau": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Nassau|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Neuerburg": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Neuerburg|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Neumagen-Dhron": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Neumagen-Dhron|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Oberes Glantal": {
   "zuletzt": "2026-11-28"
@@ -5326,8 +6268,14 @@
  "Verbandsgemeinde Otterbach": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Otterbach|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Puderbach": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Puderbach|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Rengsdorf": {
   "zuletzt": "2026-11-28"
@@ -5335,41 +6283,80 @@
  "Verbandsgemeinde Rengsdorf-Waldbreitbach": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Rengsdorf|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Rhein-Mosel": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Rhein-Mosel|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Rhein-Nahe": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Rhein-Nahe|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Rheinböllen": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Rheinböllen|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Rhens": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Rhens|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Rodalben": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Rodalben|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Saarburg": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Saarburg|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Sankt Goar-Oberwesel": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Sankt Goar-Oberwesel|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Schönenberg-Kübelberg": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Schönenberg-Kübelberg|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Sprendlingen-Gensingen": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Sprendlingen-Gensingen|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Südeifel": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Südeifel|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Thaleischweiler-Fröschen": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Thaleischweiler-Fröschen|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Thalfang am Erbeskopf": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Thalfang am Erbeskopf|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Trier-Land": {
   "zuletzt": "2026-11-28"
@@ -5377,32 +6364,62 @@
  "Verbandsgemeinde Unkel": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Unkel|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Vallendar": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Vallendar|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Wachenheim an der Weinstraße": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Wachenheim an der Weinstraße|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Waldbreitbach": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Waldbreitbach|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Waldmohr": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Waldmohr|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Weißenthurm": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Weißenthurm|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Westerburg": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Westerburg|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Westhofen": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Westhofen|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Wolfstein": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Wolfstein|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Wörrstadt": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Wörrstadt|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Vettelschoß": {
   "zuletzt": "2026-11-27"
@@ -5428,6 +6445,9 @@
  "Vollmersweiler": {
   "zuletzt": "2026-11-27"
  },
+ "Vollmersweiler|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Volxheim": {
   "zuletzt": "2026-11-27"
  },
@@ -5445,6 +6465,9 @@
  },
  "Wahlbach": {
   "zuletzt": "2026-11-27"
+ },
+ "Wahlbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Wahlheim": {
   "zuletzt": "2026-11-27"
@@ -5480,7 +6503,7 @@
   "zuletzt": "2026-11-27"
  },
  "Waldlaubersheim": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Waldleiningen": {
   "zuletzt": "2026-11-27"
@@ -5492,10 +6515,13 @@
   "zuletzt": "2026-11-27"
  },
  "Waldorf": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Waldrach": {
   "zuletzt": "2026-11-27"
+ },
+ "Waldrach|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Waldrohrbach": {
   "zuletzt": "2026-11-27"
@@ -5527,6 +6553,9 @@
  "Wallhausen": {
   "zuletzt": "2026-11-27"
  },
+ "Wallhausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Walsdorf": {
   "zuletzt": "2026-11-27"
  },
@@ -5547,6 +6576,9 @@
  },
  "Wattenheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Wattenheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Watzerath": {
   "zuletzt": "2026-11-27"
@@ -5575,6 +6607,9 @@
  "Weidingen": {
   "zuletzt": "2026-11-27"
  },
+ "Weidingen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Weiler": {
   "zuletzt": "2026-11-27"
  },
@@ -5586,6 +6621,9 @@
  },
  "Weingarten": {
   "zuletzt": "2026-11-27"
+ },
+ "Weingarten|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Weinolsheim": {
   "zuletzt": "2026-11-27"
@@ -5616,13 +6654,16 @@
  },
  "Weitersburg": {
   "si_max": 9628,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Weitersweiler": {
   "zuletzt": "2026-11-27"
  },
  "Weißenthurm": {
   "zuletzt": "2026-11-27"
+ },
+ "Weißenthurm|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Welcherath": {
   "zuletzt": "2026-11-27"
@@ -5648,11 +6689,17 @@
  "Welterod": {
   "zuletzt": "2026-11-27"
  },
+ "Welterod|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Weltersburg": {
   "zuletzt": "2026-11-27"
  },
  "Wendelsheim": {
   "zuletzt": "2026-11-27"
+ },
+ "Wendelsheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Weroth": {
   "zuletzt": "2026-11-27"
@@ -5668,6 +6715,9 @@
  },
  "Westernohe": {
   "zuletzt": "2026-11-27"
+ },
+ "Westerwaldkreis|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Westheim": {
   "zuletzt": "2026-11-27"
@@ -5714,6 +6764,9 @@
  "Willingen": {
   "zuletzt": "2026-11-27"
  },
+ "Willingen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Willmenrod": {
   "zuletzt": "2026-11-27"
  },
@@ -5739,7 +6792,7 @@
   "zuletzt": "2026-11-27"
  },
  "Windesheim": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Winkel": {
   "zuletzt": "2026-11-27"
@@ -5753,8 +6806,14 @@
  "Winningen": {
   "zuletzt": "2026-11-27"
  },
+ "Winningen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Winnweiler": {
   "zuletzt": "2026-11-28"
+ },
+ "Winnweiler|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Winringen": {
   "zuletzt": "2026-11-27"
@@ -5796,13 +6855,16 @@
   "zuletzt": "2026-11-27"
  },
  "Wittlich": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Wißmannsdorf": {
   "zuletzt": "2026-11-27"
  },
  "Woldert": {
   "zuletzt": "2026-11-27"
+ },
+ "Woldert|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Wolfsheim": {
   "zuletzt": "2026-11-27"
@@ -5860,6 +6922,9 @@
  },
  "Zemmer": {
   "zuletzt": "2026-11-27"
+ },
+ "Zemmer|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Zendscheid": {
   "zuletzt": "2026-11-27"
@@ -6121,584 +7186,665 @@
   "https://www.rat-vgben.de/bi/to0050.php?__ktonr=50510": "2026-11-27",
   "https://www.ruelzheim.de/vg_ruelzheim/de/Bauen%20-%20Wirtschaft%20-%20Umwelt/Klima-%20und%20Hochwasserschutz/Solarpapier%20und%20Freifl%C3%A4chen-PV/2022-09_Solarnutzung%20in%20der%20Verbandsgemeinde%20R%C3%BClzheim.pdf": "2026-11-27",
   "https://www.stadt-bad-hoenningen.de/stadt-mensch/erneuerbare-energien/windkraft-praesentation-31-01-2025/25-01-30-buergerversammlung-hoenningen-final.pdf?cid=l47": "2026-11-27",
+  "https://www.vgka.de/de/aktuelles/planauslagen/lp-beurteilung-freiflaechen-pv-gesamtfortschreibung.pdf?cid=1oep": "2026-11-29",
   "https://www.vgv-kelberg.de/aktuelles/anhang-1-asp-bereborn.pdf?cid=ecm": "2026-11-27",
   "https://www.vgv-kelberg.de/aktuelles/anhang-2-avifaunistische-untersuchung-bereborn.pdf?cid=ecv": "2026-11-27"
  },
+ "_regex": {
+  "version": 2
+ },
  "_verworfen": [
-  "http://www.buergerinfo-kreis-duew.de/vo0050.asp?__kvonr=10275",
-  "https://bad-kreuznach-stadt.gremien.info/oparl/paper/232808100462",
-  "https://bad-kreuznach-stadt.gremien.info/oparl/paper/242409100375",
-  "https://bad-kreuznach-stadt.gremien.info/oparl/paper/250311100736",
-  "https://bad-kreuznach-stadt.gremien.info/oparl/paper/260904100479",
-  "https://bi.mainz.de/to0050.php?__ktonr=100014",
-  "https://bi.mainz.de/to0050.php?__ktonr=100293",
-  "https://bi.mainz.de/to0050.php?__ktonr=101060",
-  "https://bi.mainz.de/to0050.php?__ktonr=101419",
-  "https://bi.mainz.de/to0050.php?__ktonr=102155",
-  "https://bi.mainz.de/to0050.php?__ktonr=103194",
-  "https://bi.mainz.de/to0050.php?__ktonr=103591",
-  "https://bi.mainz.de/to0050.php?__ktonr=104100",
-  "https://bi.mainz.de/to0050.php?__ktonr=104391",
-  "https://bi.mainz.de/to0050.php?__ktonr=105486",
-  "https://bi.mainz.de/to0050.php?__ktonr=105619",
-  "https://bi.mainz.de/to0050.php?__ktonr=107559",
-  "https://bi.mainz.de/to0050.php?__ktonr=107680",
-  "https://bi.mainz.de/to0050.php?__ktonr=108307",
-  "https://bi.mainz.de/to0050.php?__ktonr=109984",
-  "https://bi.mainz.de/to0050.php?__ktonr=110329",
-  "https://bi.mainz.de/to0050.php?__ktonr=110381",
-  "https://bi.mainz.de/to0050.php?__ktonr=111941",
-  "https://bi.mainz.de/to0050.php?__ktonr=113666",
-  "https://bi.mainz.de/to0050.php?__ktonr=118718",
-  "https://bi.mainz.de/to0050.php?__ktonr=118734",
-  "https://bi.mainz.de/to0050.php?__ktonr=118914",
-  "https://bi.mainz.de/to0050.php?__ktonr=121651",
-  "https://bi.mainz.de/to0050.php?__ktonr=121921",
-  "https://bi.mainz.de/to0050.php?__ktonr=122751",
-  "https://bi.mainz.de/to0050.php?__ktonr=122934",
-  "https://bi.mainz.de/to0050.php?__ktonr=123152",
-  "https://bi.mainz.de/to0050.php?__ktonr=124000",
-  "https://bi.mainz.de/to0050.php?__ktonr=124757",
-  "https://bi.mainz.de/to0050.php?__ktonr=125007",
-  "https://bi.mainz.de/to0050.php?__ktonr=125043",
-  "https://bi.mainz.de/to0050.php?__ktonr=125189",
-  "https://bi.mainz.de/to0050.php?__ktonr=125273",
-  "https://bi.mainz.de/to0050.php?__ktonr=125867",
-  "https://bi.mainz.de/to0050.php?__ktonr=125877",
-  "https://bi.mainz.de/to0050.php?__ktonr=126224",
-  "https://bi.mainz.de/to0050.php?__ktonr=126270",
-  "https://bi.mainz.de/to0050.php?__ktonr=126399",
-  "https://bi.mainz.de/to0050.php?__ktonr=126801",
-  "https://bi.mainz.de/to0050.php?__ktonr=127162",
-  "https://bi.mainz.de/to0050.php?__ktonr=127352",
-  "https://bi.mainz.de/to0050.php?__ktonr=127597",
-  "https://bi.mainz.de/to0050.php?__ktonr=127603",
-  "https://bi.mainz.de/to0050.php?__ktonr=127624",
-  "https://bi.mainz.de/to0050.php?__ktonr=127717",
-  "https://bi.mainz.de/to0050.php?__ktonr=77769",
-  "https://bi.mainz.de/to0050.php?__ktonr=92186",
-  "https://bi.mainz.de/to0050.php?__ktonr=92201",
-  "https://bi.mainz.de/to0050.php?__ktonr=95745",
-  "https://bi.mainz.de/to0050.php?__ktonr=98135",
-  "https://bi.mainz.de/to0050.php?__ktonr=99235",
-  "https://bi.mainz.de/vo0050.php?__kvonr=23471",
-  "https://bi.mainz.de/vo0050.php?__kvonr=28148",
-  "https://bi.mainz.de/vo0050.php?__kvonr=28151",
-  "https://bi.mainz.de/vo0050.php?__kvonr=29229",
-  "https://bi.mainz.de/vo0050.php?__kvonr=30234",
-  "https://bi.mainz.de/vo0050.php?__kvonr=30373",
-  "https://bi.mainz.de/vo0050.php?__kvonr=30543",
-  "https://bi.mainz.de/vo0050.php?__kvonr=30776",
-  "https://bi.mainz.de/vo0050.php?__kvonr=30901",
-  "https://bi.mainz.de/vo0050.php?__kvonr=31280",
-  "https://bi.mainz.de/vo0050.php?__kvonr=31399",
-  "https://bi.mainz.de/vo0050.php?__kvonr=31789",
-  "https://bi.mainz.de/vo0050.php?__kvonr=33175",
-  "https://bi.mainz.de/vo0050.php?__kvonr=33719",
-  "https://bi.mainz.de/vo0050.php?__kvonr=33898",
-  "https://bi.mainz.de/vo0050.php?__kvonr=34218",
-  "https://bi.mainz.de/vo0050.php?__kvonr=34453",
-  "https://bi.mainz.de/vo0050.php?__kvonr=34481",
-  "https://bi.mainz.de/vo0050.php?__kvonr=35350",
-  "https://bi.mainz.de/vo0050.php?__kvonr=35779",
-  "https://bi.mainz.de/vo0050.php?__kvonr=36272",
-  "https://bi.mainz.de/vo0050.php?__kvonr=36414",
-  "https://bi.mainz.de/vo0050.php?__kvonr=37227",
-  "https://bi.mainz.de/vo0050.php?__kvonr=37348",
-  "https://bi.mainz.de/vo0050.php?__kvonr=37505",
-  "https://bi.mainz.de/vo0050.php?__kvonr=37819",
-  "https://bi.mainz.de/vo0050.php?__kvonr=37837",
-  "https://bi.mainz.de/vo0050.php?__kvonr=38161",
-  "https://bi.mainz.de/vo0050.php?__kvonr=38244",
-  "https://bi.mainz.de/vo0050.php?__kvonr=38353",
-  "https://bi.mainz.de/vo0050.php?__kvonr=38834",
-  "https://bi.mainz.de/vo0050.php?__kvonr=38915",
-  "https://bi.mainz.de/vo0050.php?__kvonr=38925",
-  "https://bi.mainz.de/vo0050.php?__kvonr=38950",
-  "https://bis.frankenthal.de/bi/vo0050.asp?__kvonr=10419",
-  "https://bis.frankenthal.de/bi/vo0050.asp?__kvonr=10832",
-  "https://bis.frankenthal.de/bi/vo0050.asp?__kvonr=10833",
-  "https://bis.frankenthal.de/bi/vo0050.asp?__kvonr=10841",
-  "https://bis.frankenthal.de/bi/vo0050.asp?__kvonr=10951",
-  "https://bis.frankenthal.de/bi/vo0050.asp?__kvonr=12312",
+  "http://www.alzey-land.de/vg-wAssets/docs/infrastruktur-umwelt/Hitzeknigge-VG-Alzey-Land.pdf",
+  "http://www.alzey-land.de/vg-wAssets/docs/rathaus-buergerservice/Oeffentliche-Bekanntmachungen/2026-11-16_Bekanntmachung_Nachrichtenblatt.pdf",
+  "http://www.alzey-land.de/vg-wAssets/docs/rathaus-buergerservice/Rathaus_Aktuelles_Oeffentliche-Bekanntmachungen/2025-12-15-Kostenerstattung-Feuerwehr-Lesefassung.pdf",
+  "http://www.alzey-land.de/vg-wAssets/docs/rathaus-buergerservice/Rathaus_Aktuelles_Oeffentliche-Bekanntmachungen/2025-12-15-Verpflegungskosten-Schulen-Lesefassung.pdf",
+  "http://www.alzey-land.de/vg-wAssets/docs/rathaus-buergerservice/Rathaus_Aktuelles_Oeffentliche-Bekanntmachungen/Foerderrichtlinie-BKW_Batteriespeicher.pdf",
+  "http://www.alzey-land.de/vg-wAssets/docs/rathaus-buergerservice/Rathaus_Aktuelles_Oeffentliche-Bekanntmachungen/Merkblatt-Weinbergsrundfahrten.pdf",
+  "http://www.alzey-land.de/vg-wAssets/docs/rathaus-buergerservice/Rathaus_Aktuelles_Oeffentliche-Bekanntmachungen/Satzung-ueber-die-betreuenden-Grundschulen-2026-06-30-Zweite-Aenderung.pdf",
+  "http://www.alzey-land.de/vg-wAssets/docs/startseite/VG-Parkplaetze-fuer-Buerger_2025-07-17.pdf",
+  "http://www.download.schweich.de/Amtsblatt_PDF/",
+  "http://www.hahnweiler.de/media/files/2025-02.pdf",
+  "http://www.hahnweiler.de/media/files/bekanntmachung-2023.pdf",
+  "http://www.hahnweiler.de/media/files/bekanntmachung-mitteilung-2018.pdf",
+  "http://www.hahnweiler.de/media/files/bekanntmachung-mitteilung-2019.pdf",
+  "http://www.hahnweiler.de/media/files/bekanntmachung-mitteilung-2020.pdf",
+  "http://www.hahnweiler.de/media/files/bekanntmachung-mitteilung-2022.pdf",
+  "http://www.hahnweiler.de/media/files/pdf-2024.pdf",
+  "http://www.kirchen-sieg.de/fileadmin/user_upload/FAQs_Mitteilungsblatt_Aktuell_VG_Kirchen.pdf",
+  "http://www.kirchen-sieg.de/fileadmin/user_upload/Redaktionelle_Richtlinien_Mitteilungsblatt_Aktuell_VG_Kirchen.pdf",
+  "http://www.vg-altenkirchen.de/fileadmin/user_upload/Aktuell/Mitteilungsblatt/Anzeigen_aufgeben_bei_Linus_Wittich.pdf",
+  "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Gemeinden/Feilbingert/Veranstaltungen/Calendula%20Weihnachtsbasar%2022.11.2026-mit%20Hinweis%20KI.pdf",
+  "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Gemeinden/Feilbingert/Veranstaltungen/Weihnachtsmarkt%20Feilbingert%202026.pdf",
+  "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Gemeinden/Frei-Laubersheim/Veranstaltungen/St.%20Martinsumzug%20Frei-Laubersheim%202026.pdf",
+  "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Gemeinden/Frei-Laubersheim/Veranstaltungen/Weihnachtsmarkt%20FL%202026.pdf",
+  "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Gemeinden/Hackenheim/Termine%20+%20Veranstaltungen/Hackenheim_St.Martin_112026.pdf",
+  "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Gemeinden/Hallgarten/Veranstaltungen/St%20Martin%20Hallgarten%202026.pdf",
+  "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Gemeinden/Neu-Bamberg/Veranstaltungen-Termine/Blurtspende%2012.2026%20Neu-Bamberg.pdf",
+  "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Gemeinden/Pfaffen-Schwabenheim/Veranstaltungen%20und%20Termine/Pfaffen-Schwabenheim_WoZurHoelle11_2026.pdf",
+  "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Gemeinden/Pfaffen-Schwabenheim/Veranstaltungen%20und%20Termine/St.%20Martin%20Pfaffen-Schwabenheim%202026%20Final.pdf",
+  "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Gemeinden/Pfaffen-Schwabenheim/Veranstaltungen%20und%20Termine/Weihnachtsmarkt%20Pfaffen-Schwabenheim.pdf",
+  "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Gemeinden/Tiefenthal/Veranstaltungen/St.%20Martinsumzug%20Tiefenthal%202026.pdf",
+  "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Nachrichten/Veranstaltungsarchiv/2026/St.%20Martin%20in%20der%20VG%202026/Martinimarkt_2026.pdf",
+  "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Nachrichten/Veranstaltungsarchiv/2026/St.%20Martin%20in%20der%20VG%202026/St.%20Martinsumzug%20Biebelsheim.pdf",
+  "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Nachrichten/Veranstaltungskalender%202026/Adventskranz-Ausstellung%20FL%202026.pdf",
+  "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Nachrichten/Veranstaltungskalender%202026/Biebelsheim_Buergertreff_Senioren_112026.pdf",
+  "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Nachrichten/Veranstaltungskalender%202026/Dorfcafe%20NB%20Nov.%202026.pdf",
+  "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Nachrichten/Veranstaltungskalender%202026/Flyer_Theater_2026.pdf",
+  "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Nachrichten/Veranstaltungskalender%202026/St.%20Martin%20F%C3%BCrfeld%202026.pdf",
+  "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Nachrichten/Veranstaltungskalender%202026/St.%20Martin%20Volxheim%202026.pdf",
+  "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Nachrichten/Veranstaltungskalender%202026/Weihnachtsmarkt_Fuerfeld%202026.pdf",
+  "http://www.vg-kandel.de/vg_kandel/News/Amtsblatt/2019%20Amtsblattrichtlinie.pdf",
+  "http://www.vg-kandel.de/vg_kandel/News/Amtsblatt/CMSweb-Registrierungsanleitung.pdf",
+  "http://www.vg-kandel.de/vg_kandel/Social-Media-Konzept-2022.pdf",
+  "http://www.vgflammersfeld.de/fileadmin/user_upload/Aktuell/Mitteilungsblatt/Anzeigen_aufgeben_bei_Linus_Wittich.pdf",
+  "https://behindertenbeauftragte.rlp.de/fileadmin/lb/Dokumente/Broschuere_Land-Tags-Wahl_2026_bf_screen.pdf",
   "https://bis.frankenthal.de/bi/vo0050.asp?__kvonr=15033",
-  "https://boehl-iggelheim.gremien.info/oparl/paper/20232606100068",
-  "https://buergerinfo.koblenz.de/to0050.php?__ktonr=67245&smclayout=d",
-  "https://buergerinfo.koblenz.de/to0050.php?__ktonr=67561&smclayout=d",
-  "https://buergerinfo.koblenz.de/to0050.php?__ktonr=68273&smclayout=d",
-  "https://buergerinfo.koblenz.de/to0050.php?__ktonr=68794&smclayout=d",
-  "https://buergerinfo.koblenz.de/to0050.php?__ktonr=70262&smclayout=d",
-  "https://buergerinfo.koblenz.de/to0050.php?__ktonr=70820&smclayout=d",
-  "https://buergerinfo.koblenz.de/to0050.php?__ktonr=70885&smclayout=d",
-  "https://buergerinfo.koblenz.de/to0050.php?__ktonr=71386&smclayout=d",
-  "https://buergerinfo.koblenz.de/to0050.php?__ktonr=71944&smclayout=d",
-  "https://buergerinfo.koblenz.de/to0050.php?__ktonr=72216&smclayout=d",
-  "https://buergerinfo.koblenz.de/to0050.php?__ktonr=72217&smclayout=d",
-  "https://buergerinfo.koblenz.de/to0050.php?__ktonr=72636&smclayout=d",
-  "https://buergerinfo.koblenz.de/to0050.php?__ktonr=72693&smclayout=d",
-  "https://buergerinfo.koblenz.de/to0050.php?__ktonr=75301&smclayout=d",
-  "https://buergerinfo.koblenz.de/to0050.php?__ktonr=79211&smclayout=d",
-  "https://buergerinfo.koblenz.de/to0050.php?__ktonr=79344&smclayout=d",
-  "https://buergerinfo.koblenz.de/to0050.php?__ktonr=79524&smclayout=d",
-  "https://buergerinfo.koblenz.de/to0050.php?__ktonr=80066&smclayout=d",
-  "https://buergerinfo.koblenz.de/to0050.php?__ktonr=80318&smclayout=d",
-  "https://buergerinfo.koblenz.de/to0050.php?__ktonr=80383&smclayout=d",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=37563",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=37599",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=37715",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=37840",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=37844",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=38047",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=38262",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=39024",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=39152",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=39337",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=39715",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=39812",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=40046",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=40184",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=40703",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=42598",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=42852",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=42885",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=42922",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=42971",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=43184",
-  "https://buergerinfo.koblenz.de/vo0050.php?__kvonr=43359",
-  "https://buergerinfo.mendig.de/to0050.asp?__ktonr=19747",
-  "https://buergerinfo.mendig.de/to0050.asp?__ktonr=19871",
-  "https://buergerinfo.mendig.de/to0050.asp?__ktonr=25245",
+  "https://brey.welterbe-mittelrheintal.de/data/_brey-welterbe-mittelrhein/mediadb/cms_mime/%7B93711802-9af1-2941-4a34-257a76ad215e%7D.pdf",
   "https://buergerinfo.mendig.de/to0050.asp?__ktonr=25669",
   "https://buergerinfo.mendig.de/to0050.asp?__ktonr=26058",
   "https://buergerinfo.mendig.de/to0050.asp?__ktonr=26532",
   "https://buergerinfo.mendig.de/to0050.asp?__ktonr=27557",
-  "https://buergerinfo.mendig.de/vo0050.asp?__kvonr=5250",
-  "https://buergerinfo.mendig.de/vo0050.asp?__kvonr=5253",
-  "https://buergerinfo.mendig.de/vo0050.asp?__kvonr=7870",
-  "https://buergerinfo.mendig.de/vo0050.asp?__kvonr=8477",
   "https://buergerinfo.mendig.de/vo0050.asp?__kvonr=8631",
   "https://buergerinfo.mendig.de/vo0050.asp?__kvonr=8763",
   "https://buergerinfo.mendig.de/vo0050.asp?__kvonr=8957",
   "https://buergerinfo.mendig.de/vo0050.asp?__kvonr=9316",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=33408",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=33561",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=33666",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=34096",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=34263",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=34281",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=34416",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=34482",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=34639",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=34653",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=35040",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=35094",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=35155",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=35433",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=35477",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=35791",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=35844",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=35896",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=37417",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=37673",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=37780",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=38193",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=38201",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=38692",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=38998",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=39253",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=39292",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=39341",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=39385",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=39416",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=39594",
   "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=40241",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=40562",
-  "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=40618",
-  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=16726",
-  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=16921",
-  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=17063",
-  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=17113",
-  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=17114",
-  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=17160",
-  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=17178",
-  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=17208",
-  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=17239",
-  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=18352",
-  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=18357",
-  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=18391",
-  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=18536",
-  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=18537",
-  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=19783",
-  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=19952",
-  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=19975",
-  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=20169",
-  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=20219",
-  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=20241",
-  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=20254",
   "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=20460",
-  "https://daun.gremien.info/oparl/paper/20221309100246",
-  "https://daun.gremien.info/oparl/paper/20221309100248",
-  "https://daun.gremien.info/oparl/paper/20232202100060",
-  "https://daun.gremien.info/oparl/paper/20232604100121",
-  "https://daun.gremien.info/oparl/paper/20240205100132",
-  "https://daun.gremien.info/oparl/paper/20240802100038",
-  "https://daun.gremien.info/oparl/paper/20242002100056",
-  "https://daun.gremien.info/oparl/paper/20242307100170",
-  "https://daun.gremien.info/oparl/paper/20242711100320",
-  "https://daun.gremien.info/oparl/paper/20250411100263",
-  "https://daun.gremien.info/oparl/paper/20252309100215",
-  "https://daun.gremien.info/oparl/paper/20252603100083",
-  "https://daun.gremien.info/oparl/paper/20252603100084",
-  "https://daun.gremien.info/oparl/paper/20261111100271",
-  "https://emmelshausen.gremien.info/oparl/paper/22000507100056",
-  "https://emmelshausen.gremien.info/oparl/paper/23000210100070",
-  "https://emmelshausen.gremien.info/oparl/paper/23002011100074",
-  "https://emmelshausen.gremien.info/oparl/paper/24001010100072",
-  "https://emmelshausen.gremien.info/oparl/paper/24002609100065",
-  "https://emmelshausen.gremien.info/oparl/paper/24002711100086",
-  "https://emmelshausen.gremien.info/oparl/paper/26000602100007",
-  "https://emmelshausen.gremien.info/oparl/paper/26000806100037",
-  "https://emmelshausen.gremien.info/oparl/paper/26001305100030",
-  "https://emmelshausen.gremien.info/oparl/paper/26002002100016",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20222808100680",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20222811100958",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20222911100971",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20230406100502",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20230501100016",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20230709100734",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20230712100992",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20230712100997",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20230911100889",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20231409100757",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20231906100542",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20240304100242",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20240410100715",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20240910100729",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20241804100314",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20243007100532",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20250805100430",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20251003100216",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20251501100052",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20251504100370",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20251507100641",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20251806100572",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20251911101016",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20252309100811",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20252602100161",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20252606100596",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20252606100600",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20252606100601",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20252706100604",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20252808100726",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20260601100069",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20260601100070",
-  "https://enkenbach-alsenborn.gremien.info/oparl/paper/20261301100082",
-  "https://hachenburg.gremien.info/oparl/paper/2022342308100084",
-  "https://hachenburg.gremien.info/oparl/paper/2023080206100042",
-  "https://hachenburg.gremien.info/oparl/paper/2023082706100057",
-  "https://hachenburg.gremien.info/oparl/paper/2023340302100026",
-  "https://herxheim.gremien.info/oparl/paper/20221207100688",
-  "https://herxheim.gremien.info/oparl/paper/20221208100776",
-  "https://herxheim.gremien.info/oparl/paper/20230307100610",
-  "https://herxheim.gremien.info/oparl/paper/20231003100229",
-  "https://herxheim.gremien.info/oparl/paper/20231205100445",
-  "https://herxheim.gremien.info/oparl/paper/20232006100559",
-  "https://herxheim.gremien.info/oparl/paper/20232703100293",
-  "https://herxheim.gremien.info/oparl/paper/20240909100646",
-  "https://herxheim.gremien.info/oparl/paper/20242302100199",
-  "https://herxheim.gremien.info/oparl/paper/20252411100868",
-  "https://idar-oberstein.gremien.info/oparl/paper/20240503100347",
-  "https://idar-oberstein.gremien.info/oparl/paper/20242104100106",
-  "https://idar-oberstein.gremien.info/oparl/paper/20242602100346",
-  "https://idar-oberstein.gremien.info/oparl/paper/20243004100134",
-  "https://idar-oberstein.gremien.info/oparl/paper/20250703100065",
-  "https://idar-oberstein.gremien.info/oparl/paper/20252202100056",
-  "https://ingelheim.gremien.info/oparl/paper/00703100068",
-  "https://ingelheim.gremien.info/oparl/paper/01005100054",
-  "https://ingelheim.gremien.info/oparl/paper/01901100048",
-  "https://ingelheim.gremien.info/oparl/paper/10605100007",
-  "https://ingelheim.gremien.info/oparl/paper/19240303101348",
-  "https://ingelheim.gremien.info/oparl/paper/19240411101200",
-  "https://ingelheim.gremien.info/oparl/paper/19240504101858",
-  "https://ingelheim.gremien.info/oparl/paper/19240512101734",
-  "https://ingelheim.gremien.info/oparl/paper/19241502101784",
-  "https://ingelheim.gremien.info/oparl/paper/19241504102328",
-  "https://ingelheim.gremien.info/oparl/paper/19242505101463",
-  "https://ingelheim.gremien.info/oparl/paper/19242601101305",
-  "https://ingelheim.gremien.info/oparl/paper/19242809102061",
-  "https://ingelheim.gremien.info/oparl/paper/24290108100439",
-  "https://ingelheim.gremien.info/oparl/paper/24290811100187",
-  "https://ingelheim.gremien.info/oparl/paper/24291704100350",
-  "https://ingelheim.gremien.info/oparl/paper/24291808100454",
-  "https://lambrecht.gremien.info/oparl/paper/20222009100193",
-  "https://lambrecht.gremien.info/oparl/paper/20241408100145",
-  "https://lambrecht.gremien.info/oparl/paper/20250206100110",
-  "https://lambrecht.gremien.info/oparl/paper/20250705100091",
-  "https://lambrecht.gremien.info/oparl/paper/20251508100153",
-  "https://lambrecht.gremien.info/oparl/paper/20251902100022",
-  "https://lambrecht.gremien.info/oparl/paper/20252108100160",
-  "https://lambrecht.gremien.info/oparl/paper/20260709100255",
-  "https://lambrecht.gremien.info/oparl/paper/20260809100258",
-  "https://lauterecken.gremien.info/oparl/paper/119192111100035",
-  "https://lauterecken.gremien.info/oparl/paper/119193008100030",
-  "https://lauterecken.gremien.info/oparl/paper/53191403100135",
+  "https://cdn.website-editor.net/s/a60facc5b3a94bcbb1c2d33233d549df/files/uploaded/2022-09-09-geltungsbereich-gestaltungssatzung-goecklingen.pdf?Expires=1798385077&Signature=Ft7bHWzYcXPd8F33d0LkWZ6jLQ-5rdbaJ-cjqSl3ux~SARK7XhwPI4uZ1o0xhtLnuoqx5tWLteczJfeKoad7L0DUpgHAoi7krF5U04ylbXvVnyxlUdfL6McPVFLuOq7Ja4LaYXtmWr1J-hcIZtm9LcKg61WpUcdqbBc3SVmdVcZVEuXH5mwAcg4xZNzpo3ZHd-D1Pd0C2ogVi4CrVfdMmorroWEsgvTAnnMPPVksOKtlVN4rINCGzwiMdxWqJ~~isubuEjZqg1v~DZ1GPsnJuzDFQrD0Tcn5zRULQsXPqch-Qa6lcoiOoWmk9XGnsgqhBQd-pTRL3g~wQbpbrHNuPQ__&Key-Pair-Id=K2NXBXLF010TJW",
+  "https://cdn.website-editor.net/s/a60facc5b3a94bcbb1c2d33233d549df/files/uploaded/Antrag_elektrGaragentor_bis_2023-12-31.pdf?Expires=1798385077&Signature=kb-uhLmJaTnnw4igL4Nh4k~drqaUoCo5EE5Qgsw7tWDMousPlgGIANVtVcFldEhTmk0uZ5bnjc~sG9fDEGvdxyjzd9p81wv1vKMaET8js1xQL7StnaqJYjsqFdgqzSL4gbtSaXJJ4pj2LIOvHIwrp0DaSrK8Tsj5h6lOICTIU6H9CY0NbYsZ4pLIBMjrMFJF2ZgX3IBfEzisvf9JtRF~uCOvs5j41Sqi2qUMepd~6CkMm-bVAR-VNwGbAaQhLN3zDyzwm-1Q9ALg4uTixkJBJHKX70E3eskVgFbxQOu1KDHG2dMyF7Ey00rKghnFno-H1L39FSv~x-tEEWT3m4i1EQ__&Key-Pair-Id=K2NXBXLF010TJW",
+  "https://cdn.website-editor.net/s/a60facc5b3a94bcbb1c2d33233d549df/files/uploaded/Friedhofsgebuehrensatzung_2023-03-01.pdf?Expires=1798385077&Signature=EmF6yfp7oYb6CH52DCmMsZyQ8J-n4dI4Q3~J1z4s1~6lgvaxfZxcrqYbWrPWC3X1iKpzOcly~Kn5tdX~FR6E3HdKDCzdCcgRqXcHxgcp0Nbiva56~5FvhZP5JXCAihEccGFHKJso~iHt4ug1yKaSNAjfSghwwHg60zE47QAZxanBJRLSRhAbJL6XRchm8gAdm2~LQG0ItSnitqEMgI1IjDWz6WI6PrBzWsYKmdPlbLzQfLAGxTAPvlqOgGnzd7MMlAYaGYDT54IhP7jnpmvkjOibn9A-shm2rpHXIYpAXXG36AD62KESVgqrLPhd16W8NiAFIos2JEvs7F12aDGNDA__&Key-Pair-Id=K2NXBXLF010TJW",
+  "https://cdn.website-editor.net/s/a60facc5b3a94bcbb1c2d33233d549df/files/uploaded/Friedhofssatzung_2023-03-01.pdf?Expires=1798385077&Signature=VmvtA8HJPyBvEsqpRKNYfG2xgGUWm6AVOR3Tb8AbUKZMenXhchHlRql1jqAmgQZYeLfOlhlrJPJDPeVzFY-c0z7k52GkxnDF~VTyTmOdOagew~z36noRq6FX1N69QxlHmJ3g1GQs0PEwahyETvkyF2TZXXaxdSZtrOPeVMBp5gyGK6v-FOx9xHCwb-Y5n78JKEKLyms0KOXRV4MWcDdGMSF-VPdxaY7TzHi5XlOAuWPeprSNfxTGnn~SULu920I8E5fhL5lb3aIB3x0S4eXVnSiFXZKo3QjRrKCQksZJK9uy813yW~-dD9OzqbI7~9SXUEsmx-OLem0KcpjCq9i5aQ__&Key-Pair-Id=K2NXBXLF010TJW",
+  "https://cdn.website-editor.net/s/a60facc5b3a94bcbb1c2d33233d549df/files/uploaded/benutzungsordnung_kaiserberghalle_2025-08-28.pdf?Expires=1798385077&Signature=ABL3roYhto-thZGSfAwx4EeyKz2DutVvoXNuhguDYofEhe1dKESfzJ5Xgcz8F~dJa4TXy-Kf0D5JoYA94uO2e6neslGWrg8e5faaqUUuGd86J3keVvJN34IVRo3vTKaWiCIMhOCG9RxCf8Tvh4REyUx6DNBnqhyGxiGQ0meAJq3xVltokMZoU2cDe~gqPRcmqXM6T~nWSdlC7eDFgyaE9zuWjcksk1XbPwR0KySlY1qraUmnMDhz323L9~zAx3Seze8L~NZ7KUG65LqfdxAfwfRJNqwU7FOXluvpSfHtNeOfkRANaP7bVb-5GY~jpwo40ZISYp6pav65Rcuxiu6-xg__&Key-Pair-Id=K2NXBXLF010TJW",
+  "https://cdn.website-editor.net/s/a60facc5b3a94bcbb1c2d33233d549df/files/uploaded/gestaltungssatzung-stand-2022-09-09-goecklingen.pdf?Expires=1798385077&Signature=ifkIV7bGNF06Ub9FDhTJyDTP0VYcYrlOmViKOcSbxrnBoMdL9a7fLjhb3LXyKrM0fEbqQLHw0ycxwQy7fFZkU6DGs107gbdvt1qnoDvvkeqL~N74Ge9BTqsTPg5HO1It~kZcdhrVaX~IxBBwMIwlEXWT33EeUMR97CA~4iP4d2giOOhXEen7qqwiuuWN84CnP1SLsVC-QHhVDYKO-XS5BXGq7JinDbnZjpKS6Y-QpTHUfIYX~ymACu0Tx9Z7NeQof~qBN287ez3yggYpho76BvfdBW-JYV5Rrrti6uwtUGXFZZ1HQtxm08Im9Qmj8INP79FgRQTBoWKiEQ78tR7YUQ__&Key-Pair-Id=K2NXBXLF010TJW",
+  "https://dachsenhausen.de/wp-content/uploads/2026/01/2026-Kalender-Dachsenhausen-Liste.pdf",
+  "https://dockweiler.info/wp-content/uploads/2023/02/23-01-17-1.pdf",
+  "https://dockweiler.info/wp-content/uploads/2023/06/2023-05-10.pdf",
+  "https://dockweiler.info/wp-content/uploads/2023/12/2023-09-20.pdf",
+  "https://dockweiler.info/wp-content/uploads/2024/01/2023-11-29.pdf",
+  "https://dockweiler.info/wp-content/uploads/2024/03/2024-1-23.pdf",
+  "https://dockweiler.info/wp-content/uploads/2024/06/2024-5-7.pdf",
+  "https://dockweiler.info/wp-content/uploads/2024/10/2024-09-25.pdf",
+  "https://dockweiler.info/wp-content/uploads/2024/12/24-10-16.pdf",
+  "https://dockweiler.info/wp-content/uploads/2025/01/24-11-20.pdf",
+  "https://dockweiler.info/wp-content/uploads/2025/03/2025-01-22.pdf",
+  "https://dockweiler.info/wp-content/uploads/2025/06/2025-03-19.pdf",
+  "https://dockweiler.info/wp-content/uploads/2025/09/2025-06-04.pdf",
+  "https://dockweiler.info/wp-content/uploads/2025/10/2025-09-03.pdf",
+  "https://dockweiler.info/wp-content/uploads/2025/11/2025-10-29.pdf",
+  "https://dockweiler.info/wp-content/uploads/2026/01/2025-12-03.pdf",
+  "https://dockweiler.info/wp-content/uploads/2026/03/2026-02-25-1.pdf",
+  "https://dockweiler.info/wp-content/uploads/2026/06/26-03-28-.pdf",
+  "https://dockweiler.info/wp-content/uploads/2026/09/26-08-26.pdf",
+  "https://dockweiler.info/wp-content/uploads/2026/11/pfarrbrief.pdf",
+  "https://gemeinde-seck.de/wp-content/uploads/2017/05/MItteilungsblatt_Ausgabe_April_2017.pdf",
+  "https://gemeinde-seck.de/wp-content/uploads/2017/05/Mitteilungsblatt_Bei_uus_dehaam_Ausgabe_April_2015.pdf",
+  "https://gemeinde-seck.de/wp-content/uploads/2017/05/Mitteilungsblatt_Bei_uus_dehaam_Ausgabe_April_2016.pdf",
+  "https://gemeinde-seck.de/wp-content/uploads/2017/05/Mitteilungsblatt_Bei_uus_dehaam_Ausgabe_November_2015.pdf",
+  "https://gemeinde-seck.de/wp-content/uploads/2017/05/Mitteilungsblatt_Bei_uus_dehaam_Ausgabe_November_2016.pdf",
+  "https://gemeinde-seck.de/wp-content/uploads/2017/12/Mitteilungsblatt_Ausgabe_NOVEMBER_2017.pdf",
+  "https://gemeinde-seck.de/wp-content/uploads/2018/05/MItteilungsblatt_Ausgabe_April_2018.pdf",
+  "https://gemeinde-seck.de/wp-content/uploads/2019/01/Mitteilungsblatt_Ausgabe_NOVEMBER_2018_final_Ju.pdf",
+  "https://gemeinde-seck.de/wp-content/uploads/2019/04/MItteilungsblatt_Ausgabe_April_2019.pdf",
+  "https://gemeinde-seck.de/wp-content/uploads/2019/12/Mitteilungsblatt_Ausgabe_NOVEMBER_2019_final_Ju.pdf",
+  "https://gemeinde-seck.de/wp-content/uploads/2020/12/Mitteilungsblatt_Ausgabe_NOVEMBER_2020_final_Ju.pdf",
+  "https://gemeinde-seck.de/wp-content/uploads/2022/05/MItteilungsblatt_Ausgabe_April_Mai_2022_final.pdf",
+  "https://gemeinde-seck.de/wp-content/uploads/2022/11/Mitteilungsblatt_Ausgabe_NOV_DEZ_2022_final_Ju.pdf",
+  "https://gemeinde-seck.de/wp-content/uploads/2023/05/MItteilungsblatt_Ausgabe_April_Mai_2023_final.pdf",
+  "https://gemeinde-seck.de/wp-content/uploads/2023/12/Mitteilungsblatt_Ausgabe_NOV_DEZ_2023_final_Ju.pdf",
+  "https://gemeinde-seck.de/wp-content/uploads/2024/12/Mitteilungsblatt_Ausgabe_NOV_DEZ_2024_FINAL_Ju.pdf",
+  "https://gemeinde-seck.de/wp-content/uploads/2025/05/Gemeinde_Seck_Mitteilungsblatt_Ausgabe_MAI_2025_FINAL_Ju.pdf",
+  "https://gemeinde-seck.de/wp-content/uploads/2025/12/Mitteilungsblatt_Ausgabe_NOV_DEZ_2025_final.pdf",
+  "https://gemeinde-seck.de/wp-content/uploads/2026/05/Gemeinde_Seck_Mitteilungsblatt_Ausgabe_MAI_2026_Buecherei.pdf",
+  "https://hatzenport.de/wp-content/uploads/2018/12/Hatzenport_Ortsplan_Web.pdf",
+  "https://hatzenport.de/wp-content/uploads/2026/11/2026-Plakat-Foerderung-Wegebau-Hatzenport.pdf",
   "https://lauterecken.gremien.info/oparl/paper/69241811100061",
-  "https://lauterecken.gremien.info/oparl/paper/87190808100069",
-  "https://lauterecken.gremien.info/oparl/paper/90191309100105",
-  "https://lauterecken.gremien.info/oparl/paper/90192004100091",
-  "https://lauterecken.gremien.info/oparl/paper/9200506100289",
-  "https://lauterecken.gremien.info/oparl/paper/9202009100224",
-  "https://lauterecken.gremien.info/oparl/paper/9202702100261",
-  "https://montabaur.gremien.info/oparl/paper/120252502100025",
-  "https://montabaur.gremien.info/oparl/paper/1520240504100009",
-  "https://montabaur.gremien.info/oparl/paper/1520242210100038",
-  "https://montabaur.gremien.info/oparl/paper/2020241305100020",
-  "https://montabaur.gremien.info/oparl/paper/20230808100141",
-  "https://montabaur.gremien.info/oparl/paper/20252105100062",
-  "https://montabaur.gremien.info/oparl/paper/2220251706100024",
-  "https://montabaur.gremien.info/oparl/paper/420241009100022",
-  "https://montabaur.gremien.info/oparl/paper/420242103100011",
-  "https://montabaur.gremien.info/oparl/paper/720251303100006",
-  "https://montabaur.gremien.info/oparl/paper/720252705100014",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202422008100044",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202422910100094",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202422910100098",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/20242706100003",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202431504100019",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202432204100023",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202441211100096",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202511001100019",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202512403100087",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202520411100190",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202522003100054",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202522701100018",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202532701100008",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202540212100148",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202541401100009",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202542811100147",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202551607100102",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202551812100201",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202552101100202",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202552307100103",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202552411100185",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202552506100093",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202552701100024",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202621205100077",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202621501100009",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202631310100124",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202641609100114",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202641709100116",
-  "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202651610100187",
-  "https://rhein-selz.gremien.info/oparl/paper/3373101100025",
-  "https://rhein-selz.gremien.info/oparl/paper/3510404100011",
-  "https://rhein-selz.gremien.info/oparl/paper/3520609100039",
-  "https://rhein-selz.gremien.info/oparl/paper/3521611100054",
-  "https://rhein-selz.gremien.info/oparl/paper/3650304100016",
-  "https://rhein-selz.gremien.info/oparl/paper/3652106100033",
-  "https://rhein-selz.gremien.info/oparl/paper/3691003100063",
-  "https://rhein-selz.gremien.info/oparl/paper/3692401100021",
-  "https://rhein-selz.gremien.info/oparl/paper/3771306100049",
-  "https://rhein-selz.gremien.info/oparl/paper/3831306100057",
-  "https://rhein-selz.gremien.info/oparl/paper/3852902100003",
-  "https://rhein-selz.gremien.info/oparl/paper/3860703100040",
-  "https://rhein-selz.gremien.info/oparl/paper/3881306100021",
-  "https://rhein-selz.gremien.info/oparl/paper/3891306100021",
-  "https://rhein-selz.gremien.info/oparl/paper/3891311100046",
-  "https://rhein-selz.gremien.info/oparl/paper/3972701100003",
-  "https://rhein-selz.gremien.info/oparl/paper/4002701100009",
-  "https://rhein-selz.gremien.info/oparl/paper/4061109100083",
-  "https://rhein-selz.gremien.info/oparl/paper/4072702100029",
-  "https://rhein-selz.gremien.info/oparl/paper/4180203100014",
-  "https://rhein-selz.gremien.info/oparl/paper/4270501100000",
-  "https://rhein-selz.gremien.info/oparl/paper/4282904100027",
-  "https://rhein-selz.gremien.info/oparl/paper/4290508100068",
-  "https://rhein-selz.gremien.info/oparl/paper/4292304100036",
-  "https://ris.kirchberg-hunsrueck.de/oparl/paper/20232903100042",
-  "https://ris.kirchberg-hunsrueck.de/oparl/paper/20241609100183",
-  "https://ris.kirchberg-hunsrueck.de/oparl/paper/20242601100023",
-  "https://ris.kirchberg-hunsrueck.de/oparl/paper/20250311100254",
-  "https://ris.kirchberg-hunsrueck.de/oparl/paper/20251104100102",
-  "https://ris.kirchberg-hunsrueck.de/oparl/paper/20251206100142",
-  "https://ris.kirchberg-hunsrueck.de/oparl/paper/20251908100192",
-  "https://ris.kirchberg-hunsrueck.de/oparl/paper/20251908100193",
-  "https://ris.kirchberg-hunsrueck.de/oparl/paper/20252602100038",
-  "https://ris.kirchberg-hunsrueck.de/oparl/paper/20260107100156",
-  "https://ris.kirchberg-hunsrueck.de/oparl/paper/20260204100070",
-  "https://session.gerolstein.de/oparl/bodies/0001/papers/vo/13724",
-  "https://session.gerolstein.de/oparl/bodies/0001/papers/vo/15170",
-  "https://session.gerolstein.de/oparl/bodies/0001/papers/vo/15276",
-  "https://session.lahnstein.de/bi/to0050.asp?__ktonr=17281",
-  "https://session.lahnstein.de/bi/to0050.asp?__ktonr=17390",
-  "https://session.lahnstein.de/bi/to0050.asp?__ktonr=17481",
-  "https://session.lahnstein.de/bi/to0050.asp?__ktonr=17586",
-  "https://session.lahnstein.de/bi/to0050.asp?__ktonr=18341",
-  "https://session.lahnstein.de/bi/to0050.asp?__ktonr=18520",
-  "https://session.lahnstein.de/bi/to0050.asp?__ktonr=18550",
-  "https://session.lahnstein.de/bi/to0050.asp?__ktonr=18747",
-  "https://session.lahnstein.de/bi/to0050.asp?__ktonr=21251",
-  "https://session.lahnstein.de/bi/vo0050.asp?__kvonr=4539",
-  "https://session.lahnstein.de/bi/vo0050.asp?__kvonr=4579",
-  "https://session.lahnstein.de/bi/vo0050.asp?__kvonr=4818",
-  "https://session.lahnstein.de/bi/vo0050.asp?__kvonr=4891",
-  "https://session.lahnstein.de/bi/vo0050.asp?__kvonr=4911",
-  "https://session.lahnstein.de/bi/vo0050.asp?__kvonr=4997",
-  "https://session.lahnstein.de/bi/vo0050.asp?__kvonr=6519",
-  "https://speicher.gremien.info/oparl/paper/270112100472",
-  "https://speicher.gremien.info/oparl/paper/270112100473",
-  "https://speicher.gremien.info/oparl/paper/270112100474",
-  "https://speicher.gremien.info/oparl/paper/270201100506",
-  "https://speicher.gremien.info/oparl/paper/271609100310",
-  "https://speicher.gremien.info/oparl/paper/271909100314",
-  "https://speicher.gremien.info/oparl/paper/280401100016",
-  "https://speicher.gremien.info/oparl/paper/280711100558",
-  "https://speicher.gremien.info/oparl/paper/280811100562",
-  "https://speicher.gremien.info/oparl/paper/281011100576",
-  "https://speicher.gremien.info/oparl/paper/281511100583",
-  "https://speicher.gremien.info/oparl/paper/282104100227",
-  "https://speicher.gremien.info/oparl/paper/282310100533",
-  "https://speicher.gremien.info/oparl/paper/283011100618",
-  "https://speicher.gremien.info/oparl/paper/283011100619",
-  "https://speicher.gremien.info/oparl/paper/283011100620",
-  "https://speicher.gremien.info/oparl/paper/291101100015",
-  "https://speicher.gremien.info/oparl/paper/291501100017",
-  "https://speicher.gremien.info/oparl/paper/291904100147",
-  "https://speicher.gremien.info/oparl/paper/292509100344",
-  "https://speicher.gremien.info/oparl/paper/292511100510",
-  "https://speicher.gremien.info/oparl/paper/292511100511",
-  "https://speicher.gremien.info/oparl/paper/292511100513",
-  "https://speicher.gremien.info/oparl/paper/292803100114",
-  "https://speicher.gremien.info/oparl/paper/293110100430",
-  "https://speicher.gremien.info/oparl/paper/300112100500",
-  "https://speicher.gremien.info/oparl/paper/300112100501",
-  "https://speicher.gremien.info/oparl/paper/300112100503",
-  "https://speicher.gremien.info/oparl/paper/300201100000",
-  "https://speicher.gremien.info/oparl/paper/300605100217",
-  "https://speicher.gremien.info/oparl/paper/301211100458",
-  "https://speicher.gremien.info/oparl/paper/301712100530",
-  "https://speicher.gremien.info/oparl/paper/302708100347",
-  "https://speicher.gremien.info/oparl/paper/303010100415",
-  "https://speicher.gremien.info/oparl/paper/310911100516",
-  "https://suedeifel.gremien.info/oparl/paper/120002302100047",
-  "https://suedeifel.gremien.info/oparl/paper/120221207100053",
-  "https://suedeifel.gremien.info/oparl/paper/120231406100049",
-  "https://suedeifel.gremien.info/oparl/paper/120231909100069",
-  "https://suedeifel.gremien.info/oparl/paper/120242811100113",
-  "https://suedeifel.gremien.info/oparl/paper/120252305100021",
-  "https://suedeifel.gremien.info/oparl/paper/200220812100547",
-  "https://suedeifel.gremien.info/oparl/paper/200220911100502",
-  "https://suedeifel.gremien.info/oparl/paper/200232504100201",
-  "https://suedeifel.gremien.info/oparl/paper/220242905100159",
-  "https://suedeifel.gremien.info/oparl/paper/220251112100369",
-  "https://suedeifel.gremien.info/oparl/paper/220262502100077",
-  "https://suedeifel.gremien.info/oparl/paper/220262808100410",
-  "https://vg-sg.gremien.info/oparl/paper/20240804100144",
-  "https://vg-sg.gremien.info/oparl/paper/20240808100350",
-  "https://vg-sg.gremien.info/oparl/paper/20241006100269",
-  "https://vg-sg.gremien.info/oparl/paper/20242504100198",
-  "https://vg-sg.gremien.info/oparl/paper/20242604100202",
-  "https://vg-sg.gremien.info/oparl/paper/20242604100203",
-  "https://vg-sg.gremien.info/oparl/paper/20242908100376",
-  "https://vg-sg.gremien.info/oparl/paper/20250701100016",
-  "https://vg-sg.gremien.info/oparl/paper/20250705100222",
-  "https://vg-sg.gremien.info/oparl/paper/20251006100266",
-  "https://vg-sg.gremien.info/oparl/paper/20251908100358",
-  "https://vg-sg.gremien.info/oparl/paper/20252807100311",
-  "https://vg-sg.gremien.info/oparl/paper/20260303100079",
-  "https://vgcochem.gremien.info/oparl/paper/20220806100508",
-  "https://vgcochem.gremien.info/oparl/paper/20221103100237",
-  "https://vgcochem.gremien.info/oparl/paper/20222401100082",
-  "https://vgcochem.gremien.info/oparl/paper/20223101100103",
-  "https://vgcochem.gremien.info/oparl/paper/20230504100328",
-  "https://vgcochem.gremien.info/oparl/paper/20231703100261",
-  "https://vgcochem.gremien.info/oparl/paper/20242110101066",
-  "https://vgcochem.gremien.info/oparl/paper/20242409100942",
-  "https://vgcochem.gremien.info/oparl/paper/20250411100985",
-  "https://vgcochem.gremien.info/oparl/paper/20260810100796",
-  "https://vgcochem.gremien.info/oparl/paper/20260903100195",
-  "https://vgcochem.gremien.info/oparl/paper/20260907100518",
-  "https://vgdaaden.gremien.info/oparl/paper/410306100354",
-  "https://vgdaaden.gremien.info/oparl/paper/411401100324",
-  "https://vgdaaden.gremien.info/oparl/paper/411402100335",
-  "https://vgdaaden.gremien.info/oparl/paper/510703100507",
-  "https://vgdaaden.gremien.info/oparl/paper/510906100552",
-  "https://vgdaaden.gremien.info/oparl/paper/512103100522",
-  "https://vgdaaden.gremien.info/oparl/paper/512706100577",
-  "https://westerburg.gremien.info/oparl/paper/20230205100300",
-  "https://westerburg.gremien.info/oparl/paper/20230711100552",
-  "https://westerburg.gremien.info/oparl/paper/20231211100579",
-  "https://westerburg.gremien.info/oparl/paper/20232703100224",
-  "https://westerburg.gremien.info/oparl/paper/20241408100375",
-  "https://westerburg.gremien.info/oparl/paper/20241604100214",
-  "https://westerburg.gremien.info/oparl/paper/20252208100430",
-  "https://westerburg.gremien.info/oparl/paper/20252503100207",
-  "https://westerburg.gremien.info/oparl/paper/20261102100089",
-  "https://westerburg.gremien.info/oparl/paper/20261610100484",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=20276",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=21156",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=21993",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=22124",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=22167",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=22281",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=24095",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=24160",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=25695",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=25750",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=26200",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=26257",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=26668",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=27322",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=27459",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=27891",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=28299",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=28376",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=28984",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=29494",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=31785",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=32232",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=32954",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=33014",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=33155",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=33352",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=33847",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=34346",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=34379",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=34414",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=34956",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=36638",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=36797",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=36846",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=36892",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=36910",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=37097",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=37584",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=37603",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=37995",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=38445",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=39817",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=40130",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=40856",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=41134",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=44062",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=44265",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=44405",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=45888",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=46118",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=48138",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=49052",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=49657",
+  "https://niersbach-greverath.de/wp-content/uploads/2024/10/BH-Bestellschein-Niersbach-4.pdf",
+  "https://resc.deskline.net/documents/1/RPT/dcb2c14d-54b4-4053-ae65-3b425b66935e/UKV_2627.pdf",
+  "https://tawern.de/dokumente-kategorie/bekanntmachungen/",
+  "https://tawern.de/dokumente/bekanntmachung-3-aenderung-b-plan-in-den-14-bruehlmorgen/",
+  "https://tawern.de/dokumente/haushaltssatzung-2022-23/",
+  "https://tawern.de/dokumente/veranstaltungskalender-2023/",
+  "https://tawern.de/wp-content/uploads/2021/03/DE-Konzept-Tawern.pdf",
+  "https://tawern.de/wp-content/uploads/2023/02/Tawern_VK2023_Web.pdf",
+  "https://tawern.de/wp-content/uploads/2023/04/Stellenausschreibung-Gemeindearbeiter-Tawern.pdf",
+  "https://tawern.de/wp-content/uploads/2023/12/strassenreinigungssatzung-tawern.pdf",
+  "https://westrich-glantal.de/wp-content/uploads/2025/12/LAG-WG_LILE_-2024_3-Anderung_04_2025_entra-1-1.pdf",
+  "https://winningen.de/wp-content/uploads/2026/11/TO02122026.pdf",
+  "https://www.adenau.de/aktuelles/mitteilungsblatt/an-cmsweb-2.pdf?cid=227",
+  "https://www.adenau.de/aktuelles/mitteilungsblatt/antrag-auf-einrichtung-einer-uebermittlungssperre.pdf?cid=7jm",
+  "https://www.alzey-land.de/vg-wAssets/docs/infrastruktur-umwelt/Hitzeknigge-VG-Alzey-Land.pdf",
+  "https://www.alzey-land.de/vg-wAssets/docs/rathaus-buergerservice/Oeffentliche-Bekanntmachungen/2026-11-16_Bekanntmachung_Nachrichtenblatt.pdf",
+  "https://www.alzey-land.de/vg-wAssets/docs/rathaus-buergerservice/Rathaus_Aktuelles_Oeffentliche-Bekanntmachungen/2025-12-15-Kostenerstattung-Feuerwehr-Lesefassung.pdf",
+  "https://www.alzey-land.de/vg-wAssets/docs/rathaus-buergerservice/Rathaus_Aktuelles_Oeffentliche-Bekanntmachungen/2025-12-15-Verpflegungskosten-Schulen-Lesefassung.pdf",
+  "https://www.alzey-land.de/vg-wAssets/docs/rathaus-buergerservice/Rathaus_Aktuelles_Oeffentliche-Bekanntmachungen/Foerderrichtlinie-BKW_Batteriespeicher.pdf",
+  "https://www.alzey-land.de/vg-wAssets/docs/rathaus-buergerservice/Rathaus_Aktuelles_Oeffentliche-Bekanntmachungen/Merkblatt-Weinbergsrundfahrten.pdf",
+  "https://www.alzey-land.de/vg-wAssets/docs/rathaus-buergerservice/Rathaus_Aktuelles_Oeffentliche-Bekanntmachungen/Satzung-ueber-die-betreuenden-Grundschulen-2026-06-30-Zweite-Aenderung.pdf",
+  "https://www.alzey-land.de/vg-wAssets/docs/startseite/VG-Parkplaetze-fuer-Buerger_2025-07-17.pdf",
+  "https://www.alzey.de/rathaus-buergerservice/aktuelles-bekanntmachungen/aktuelles/2025/mai/ein-jahr-alzey-app-5-477-downloads-140-000-aufrufe-und-kein-ende-in-sicht/",
+  "https://www.andernach.de/verwaltung/oeffentliche-bekanntmachungen/1-oeb-aufstellungsbeschluss-und-fruehzeitige-beteiligung-1.pdf?cid=1g3v",
+  "https://www.andernach.de/verwaltung/oeffentliche-bekanntmachungen/2026-oeffentliche-bekanntmachung-der-stadt-andernach-zur-2.-erneuten-beteiligung-bebauungsplan-nettestrasse-zwischen-muehlgraben-und-nette.pdf?cid=1en1",
+  "https://www.andernach.de/verwaltung/oeffentliche-bekanntmachungen/250908-oeb-ablauf-von-ruhefristen.pdf?cid=1c4p",
+  "https://www.andernach.de/verwaltung/oeffentliche-bekanntmachungen/251028-oeb-auf-dem-hammerweg.pdf?cid=1clj",
+  "https://www.andernach.de/verwaltung/oeffentliche-bekanntmachungen/261111-bekanntmachung-vorberunters-oea.pdf?cid=1gf4",
+  "https://www.andernach.de/verwaltung/oeffentliche-bekanntmachungen/6.-aenderung-bebauungsplan-meringstrasse-neugasse-bekanntmachung.pdf?cid=1bl1",
+  "https://www.andernach.de/verwaltung/oeffentliche-bekanntmachungen/jahresabschluss-der-stadt-andernach-fuer-das-haushaltsjahr-2022.pdf?cid=178a",
+  "https://www.andernach.de/verwaltung/oeffentliche-bekanntmachungen/oeb-bekanntmachung-der-wahlkreisvorschlaege.pdf?cid=1dqa",
+  "https://www.andernach.de/verwaltung/oeffentliche-bekanntmachungen/oeb-satzungsbeschluss-mit-unterschrift.pdf?cid=1dsy",
+  "https://www.andernach.de/verwaltung/oeffentliche-bekanntmachungen/oeb-sgd-bescheid-fa.-finzelberg.pdf?cid=1cap",
+  "https://www.andernach.de/verwaltung/oeffentliche-bekanntmachungen/oeffentliche-bekanntmachung-bekanntmachung-wahlbekanntmachung2026.pdf?cid=1dzy",
+  "https://www.andernach.de/verwaltung/oeffentliche-bekanntmachungen/oeffentliche-bekanntmachung-briefwahlvorstaende-bekanntmachung2026.pdf?cid=1dzv",
+  "https://www.andernach.de/verwaltung/oeffentliche-bekanntmachungen/oeffentliche-bekanntmachung-der-stadt-andernach-ausschusssitzung-am-21.01.2026.pdf?cid=1dks",
+  "https://www.andernach.de/verwaltung/oeffentliche-bekanntmachungen/oeffentliche-bekanntmachung-der-stadt-andernach-ueber-das-inkrafttreten-der-4.-aenderung-des-bebauungsplans-gewerbegebiet-an-der-b256-2.pdf?cid=1gey",
+  "https://www.andernach.de/verwaltung/oeffentliche-bekanntmachungen/oeffentliche-bekanntmachung-der-stadt-andernach-ueber-das-inkrafttreten-der-5.-aenderung-des-bebauungsplans-gewerbegebiet-an-der-b-256.pdf?cid=1eg7",
+  "https://www.andernach.de/verwaltung/oeffentliche-bekanntmachungen/oeffentliche-bekanntmachung-der-stadt-andernach-zur-fruehzeitigen-beteiligung-bebauungsplan-am-burgerbergweg-ii-2.pdf?cid=1f31",
+  "https://www.andernach.de/verwaltung/oeffentliche-bekanntmachungen/oeffentliche-bekanntmachung-der-stadt-andernach-zur-fruehzeitigen-beteiligung-der-7.-aenderung-des-flaechennutzungsplans-2.pdf?cid=1f34",
+  "https://www.andernach.de/verwaltung/oeffentliche-bekanntmachungen/oeffentliche-bekanntmachung2-4.-aenderung-bebauungsplan-ge-b256.pdf?cid=1eb1",
+  "https://www.andernach.de/verwaltung/oeffentliche-bekanntmachungen/oeffentliche-bekanntmachung2-4.-aenderung-des-flaechennutzungsplans.pdf?cid=1eb4",
+  "https://www.andernach.de/verwaltung/oeffentliche-bekanntmachungen/verlaengerung-bekanntmachung-veraenderungssperre-1.pdf?cid=1gc4",
+  "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/amtsblatt/amtsblatt-29.-kw-16.07.2026.pdf?cid=20qs",
+  "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/amtsblatt/amtsblatt-30.-kw-23.07.2026.pdf?cid=20sj",
+  "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/amtsblatt/amtsblatt-31.-kw-30.07.2026.pdf?cid=20t7",
+  "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/amtsblatt/amtsblatt-32.-kw-06.08.2026.pdf?cid=20wg",
+  "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/amtsblatt/amtsblatt-33.-kw-13.08.2026.pdf?cid=20ys",
+  "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/amtsblatt/amtsblatt-34.-kw-20.08.2026.pdf?cid=2114",
+  "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/amtsblatt/amtsblatt-35.-kw-27.08.2026.pdf?cid=212v",
+  "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/amtsblatt/amtsblatt-36.-kw-03.09.2026.pdf?cid=214p",
+  "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/amtsblatt/amtsblatt-37.-kw-10.09.2026.pdf?cid=217a",
+  "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/amtsblatt/amtsblatt-38.-kw-17.09.2026.pdf?cid=2194",
+  "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/amtsblatt/amtsblatt-39.-kw-24.09.2026.pdf?cid=21cs",
+  "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/amtsblatt/amtsblatt-40.-kw-01.10.2026.pdf?cid=21fy",
+  "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/amtsblatt/amtsblatt-41.-kw-08.10.2026.pdf?cid=21ij",
+  "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/amtsblatt/amtsblatt-42.-kw-15.10.2026.pdf?cid=21j4",
+  "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/amtsblatt/amtsblatt-43.-kw-22.10.2026.pdf?cid=21k7",
+  "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/amtsblatt/amtsblatt-44.-kw-29.10.2026.pdf?cid=21ld",
+  "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/amtsblatt/amtsblatt-45.-kw-05.11.2026.pdf?cid=21mp",
+  "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/amtsblatt/amtsblatt-46.-kw-12.11.2026.pdf?cid=21ov",
+  "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/amtsblatt/amtsblatt-47.-kw-19.11.2026.pdf?cid=21us",
+  "https://www.bad-duerkheim.de/rathaus-buergerservice/aktuelles/amtsblatt/amtsblatt-48.-kw-26.11.2026.pdf?cid=222a",
+  "https://www.bad-marienberg.de/dateien/zukunftsinitiative-2030/flyer-ich-bin-dabei.pdf?cid=zgj",
+  "https://www.bad-marienberg.de/dateien/zukunftsinitiative-2030/zukunftsinitiative-vg-2030-abschlusspraesentation.pdf?cid=zlp",
+  "https://www.bad-marienberg.de/dateien/zukunftsinitiative-2030/zukunftsinitiative-vg-2030.pdf?cid=zlm",
+  "https://www.bpb.de/system/files/dokument_pdf/einfachPOLITIK_Bundestagswahl_2025_Das_Heft_20250110.pdf",
+  "https://www.dahner-felsenland.net/vg_dahner_felsenland/Tourismus/AGB_2017Sep_Dahn_deutsch_Deskline_Vermittlung_Onlineshop_%C3%BCberarbeitet.pdf",
+  "https://www.dahner-felsenland.net/vg_dahner_felsenland/Verwaltung/Amtsblatt/2026/KW%2030%20WAZ%20amtlich.pdf",
+  "https://www.dahner-felsenland.net/vg_dahner_felsenland/Verwaltung/Amtsblatt/2026/KW%2033%20amtl.%20Teil.pdf",
+  "https://www.dahner-felsenland.net/vg_dahner_felsenland/Verwaltung/Amtsblatt/2026/KW%2034%20WAZ%20amtlich.pdf",
+  "https://www.dahner-felsenland.net/vg_dahner_felsenland/Verwaltung/Amtsblatt/2026/KW%2035%20WAZ%20amtlich.pdf",
+  "https://www.dahner-felsenland.net/vg_dahner_felsenland/Verwaltung/Amtsblatt/2026/KW%2036%20WAZ%20amtlich.pdf",
+  "https://www.dahner-felsenland.net/vg_dahner_felsenland/Verwaltung/Amtsblatt/2026/KW%2037%20WAZ%20amtlich.pdf",
+  "https://www.dahner-felsenland.net/vg_dahner_felsenland/Verwaltung/Amtsblatt/2026/KW%2038%20WAZ%20amtlich.pdf",
+  "https://www.dahner-felsenland.net/vg_dahner_felsenland/Verwaltung/Amtsblatt/2026/KW%2039%20WAZ%20amtlich.pdf",
+  "https://www.dahner-felsenland.net/vg_dahner_felsenland/Verwaltung/Amtsblatt/2026/KW%2040%20WAZ%20amtlich.pdf",
+  "https://www.dahner-felsenland.net/vg_dahner_felsenland/Verwaltung/Amtsblatt/2026/KW%2041%20WAZ%20amtlich.pdf",
+  "https://www.dahner-felsenland.net/vg_dahner_felsenland/Verwaltung/Amtsblatt/2026/KW%2042%20WAZ%20amtlich.pdf",
+  "https://www.dahner-felsenland.net/vg_dahner_felsenland/Verwaltung/Amtsblatt/2026/KW%2043%20WAZ%20amtlich.pdf",
+  "https://www.dahner-felsenland.net/vg_dahner_felsenland/Verwaltung/Amtsblatt/2026/KW%2044%20WAZ%20amtlich.pdf",
+  "https://www.dahner-felsenland.net/vg_dahner_felsenland/Verwaltung/Amtsblatt/2026/KW%2045%20WAZ%20amtlich.pdf",
+  "https://www.dahner-felsenland.net/vg_dahner_felsenland/Verwaltung/Amtsblatt/2026/KW%2046%20WAZ%20amtlich.pdf",
+  "https://www.dahner-felsenland.net/vg_dahner_felsenland/Verwaltung/Amtsblatt/2026/KW%2047%20WAZ%20amtlich.pdf",
+  "https://www.dahner-felsenland.net/vg_dahner_felsenland/Verwaltung/Amtsblatt/2026/KW%2048%20WAZ%20amtlich.pdf",
+  "https://www.dahner-felsenland.net/vg_dahner_felsenland/Verwaltung/Amtsblatt/Erkl%C3%A4rung%20%C3%BCber%20den%20Bezug%20des%20Amtsblattes.pdf",
+  "https://www.ellern.de/media/einwohnerinformation_20260903.pdf",
+  "https://www.enkenbach-alsenborn.de/aktuelles/2025-1/ratgeber-fuer-notfallvorsorge-und-richtiges-handeln-in-notsituationen/ratgeber-fuer-notfallvorsorge-und-richtiges-handeln-in-notsituationen.pdf?cid=16ap",
+  "https://www.enkenbach-alsenborn.de/rat-verwaltung/wahlen/ergebnisse/wahlergebnisse-2019/wahlergebnis-2019-bezirkstag.pdf?cid=72z",
+  "https://www.enkenbach-alsenborn.de/rat-verwaltung/wahlen/ergebnisse/wahlergebnisse-2019/wahlergebnis-2019-europaeisches-parlament.pdf?cid=75m",
+  "https://www.enkenbach-alsenborn.de/rat-verwaltung/wahlen/ergebnisse/wahlergebnisse-2019/wahlergebnis-2019-kreistag.pdf?cid=733",
+  "https://www.enkenbach-alsenborn.de/rat-verwaltung/wahlen/ergebnisse/wahlergebnisse-2019/wahlergebnis-2019-og-rat-og-ea.pdf?cid=745",
+  "https://www.enkenbach-alsenborn.de/rat-verwaltung/wahlen/ergebnisse/wahlergebnisse-2019/wahlergebnis-2019-og-rat-og-fischbach.pdf?cid=74f",
+  "https://www.enkenbach-alsenborn.de/rat-verwaltung/wahlen/ergebnisse/wahlergebnisse-2019/wahlergebnis-2019-og-rat-og-frankenstein.pdf?cid=74i",
+  "https://www.enkenbach-alsenborn.de/rat-verwaltung/wahlen/ergebnisse/wahlergebnisse-2019/wahlergebnis-2019-og-rat-og-hochspeyer.pdf?cid=74l",
+  "https://www.enkenbach-alsenborn.de/rat-verwaltung/wahlen/ergebnisse/wahlergebnisse-2019/wahlergebnis-2019-og-rat-og-mehlingen.pdf?cid=74q",
+  "https://www.enkenbach-alsenborn.de/rat-verwaltung/wahlen/ergebnisse/wahlergebnisse-2019/wahlergebnis-2019-og-rat-og-neuhemsbach.pdf?cid=74w",
+  "https://www.enkenbach-alsenborn.de/rat-verwaltung/wahlen/ergebnisse/wahlergebnisse-2019/wahlergebnis-2019-og-rat-og-sembach.pdf?cid=750",
+  "https://www.enkenbach-alsenborn.de/rat-verwaltung/wahlen/ergebnisse/wahlergebnisse-2019/wahlergebnis-2019-og-rat-og-waldleiningen.pdf?cid=754",
+  "https://www.enkenbach-alsenborn.de/rat-verwaltung/wahlen/ergebnisse/wahlergebnisse-2019/wahlergebnis-2019-ortsbuergermeister-og-ea.pdf?cid=73o",
+  "https://www.enkenbach-alsenborn.de/rat-verwaltung/wahlen/ergebnisse/wahlergebnisse-2019/wahlergebnis-2019-ortsbuergermeister-og-fischbach.pdf?cid=73r",
+  "https://www.enkenbach-alsenborn.de/rat-verwaltung/wahlen/ergebnisse/wahlergebnisse-2019/wahlergebnis-2019-ortsbuergermeister-og-frankenstein.pdf?cid=73t",
+  "https://www.enkenbach-alsenborn.de/rat-verwaltung/wahlen/ergebnisse/wahlergebnisse-2019/wahlergebnis-2019-ortsbuergermeister-og-hochspeyer.pdf?cid=73v",
+  "https://www.enkenbach-alsenborn.de/rat-verwaltung/wahlen/ergebnisse/wahlergebnisse-2019/wahlergebnis-2019-ortsbuergermeister-og-mehlingen.pdf?cid=73x",
+  "https://www.enkenbach-alsenborn.de/rat-verwaltung/wahlen/ergebnisse/wahlergebnisse-2019/wahlergebnis-2019-ortsbuergermeister-og-neuhemsbach.pdf?cid=73z",
+  "https://www.enkenbach-alsenborn.de/rat-verwaltung/wahlen/ergebnisse/wahlergebnisse-2019/wahlergebnis-2019-ortsbuergermeister-og-sembach.pdf?cid=741",
+  "https://www.enkenbach-alsenborn.de/rat-verwaltung/wahlen/ergebnisse/wahlergebnisse-2019/wahlergebnis-2019-vg-rat-ea.pdf?cid=757",
+  "https://www.fischbach-pfalz.de/app/download/14019103/Aktivit%C3%A4ten+2013-2014+Seite+1.pdf",
+  "https://www.fischbach-pfalz.de/app/download/14019170/Aktivit%C3%A4ten+2013-2014+Seite+2.pdf",
+  "https://www.fischbach-pfalz.de/app/download/15220232/Amtsblatt+Herbstfest+14.pdf",
+  "https://www.fischbach-pfalz.de/app/download/15220272/Aktionstermine+2014.pdf",
+  "https://www.flussbach.de/wp-content/uploads/2014/09/Kindergarten-Arche-Noah-feiert-sein-10.pdf",
+  "https://www.gemeinde-grafschaft.de/aktuelles/dauerbekanntmachungen/verloren-gefunden/fundsachen-10-2022.pdf?cid=kwy",
+  "https://www.gemeinde-grafschaft.de/aktuelles/dauerbekanntmachungen/verloren-gefunden/fundsachen-11-2022.pdf?cid=l1p",
+  "https://www.gemeinde-grafschaft.de/aktuelles/dauerbekanntmachungen/verloren-gefunden/fundsachen-12-2022.pdf?cid=l1s",
+  "https://www.gemeinde-grafschaft.de/aktuelles/dauerbekanntmachungen/verloren-gefunden/fundsachen-13-2022.pdf?cid=l1v",
+  "https://www.gemeinde-grafschaft.de/aktuelles/dauerbekanntmachungen/verloren-gefunden/fundschen-01-2023.pdf?cid=mny",
+  "https://www.gemeinde-grafschaft.de/bilder/wahlen/einwohnerbefragung-2020.pdf?cid=57n",
+  "https://www.gemeinde-grafschaft.de/rathaus/wahlen/landtagswahl-2026/bengen.pdf?cid=tr1",
+  "https://www.gemeinde-grafschaft.de/rathaus/wahlen/landtagswahl-2026/birresdorf.pdf?cid=tr4",
+  "https://www.gemeinde-grafschaft.de/rathaus/wahlen/landtagswahl-2026/eckendorf.pdf?cid=tr7",
+  "https://www.gemeinde-grafschaft.de/rathaus/wahlen/landtagswahl-2026/gelsdorf.pdf?cid=tra",
+  "https://www.gemeinde-grafschaft.de/rathaus/wahlen/landtagswahl-2026/holzweiler.pdf?cid=trd",
+  "https://www.gemeinde-grafschaft.de/rathaus/wahlen/landtagswahl-2026/karweiler.pdf?cid=trg",
+  "https://www.gemeinde-grafschaft.de/rathaus/wahlen/landtagswahl-2026/lantershofen.pdf?cid=trj",
+  "https://www.gemeinde-grafschaft.de/rathaus/wahlen/landtagswahl-2026/leimersdorf.pdf?cid=tqp",
+  "https://www.gemeinde-grafschaft.de/rathaus/wahlen/landtagswahl-2026/nierendorf.pdf?cid=tqs",
+  "https://www.gemeinde-grafschaft.de/rathaus/wahlen/landtagswahl-2026/ringen.pdf?cid=tqv",
+  "https://www.gemeinde-grafschaft.de/rathaus/wahlen/landtagswahl-2026/vettelhoven.pdf?cid=tqy",
+  "https://www.gemeinde-grafschaft.de/wirtschaft/news/ahrweiler-naturtalente-ausbildungsinitiative-der-kreiswirtschaftsfoerderung-fuer-2024/5445-ahrweiler-naturtalente-2023-2024-praesentation-short-f.pdf?cid=o3d",
+  "https://www.gerolstein.de/bilder/mitteilungsblatt/leitfaden-registerierung.pdf?cid=1ml",
+  "https://www.gerolstein.de/dokumente/linus-wittich-medien-kg-kontaktdaten-anzeigenannahme.pdf?cid=2041",
+  "https://www.gerolstein.de/dokumente/redaktionsschluss-vorverlegungen-2026-fuer-homepage.pdf?cid=1z9m",
+  "https://www.grossbundenbach.de/aktuelles/details/article/aktuelles.html?L=198fileadmin%2FDateien_Redakteur%2FPDF%2F2020%2F2026-10-30_rp_Ja_zum_Neubau.pdf",
+  "https://www.grossbundenbach.de/aktuelles/details/article/dorfleben.html?L=198fileadmin%2FDateien_Redakteur%2FPDF%2F2020%2F2026-10-30_rp_Ja_zum_Neubau.pdf",
+  "https://www.grossbundenbach.de/aktuelles/details/article/dorfleben/aktuelle-aktivitaeten.html?L=198fileadmin%2FDateien_Redakteur%2FPDF%2F2020%2F2026-10-30_rp_Ja_zum_Neubau.pdf",
+  "https://www.grossbundenbach.de/aktuelles/details/article/dorfleben/feuerwehr.html?no_cache=1&L=198fileadmin%2FDateien_Redakteur%2FPDF%2F2020%2F2026-10-30_rp_Ja_zum_Neubau.pdf",
+  "https://www.grossbundenbach.de/aktuelles/details/article/dorfleben/kirche.html?L=198fileadmin%2FDateien_Redakteur%2FPDF%2F2020%2F2026-10-30_rp_Ja_zum_Neubau.pdf",
+  "https://www.grossbundenbach.de/aktuelles/details/article/dorfleben/kultur.html?L=198fileadmin%2FDateien_Redakteur%2FPDF%2F2020%2F2026-10-30_rp_Ja_zum_Neubau.pdf",
+  "https://www.grossbundenbach.de/aktuelles/details/article/dorfleben/kultur/kunst.html?no_cache=1&L=198fileadmin%2FDateien_Redakteur%2FPDF%2F2020%2F2026-10-30_rp_Ja_zum_Neubau.pdf",
+  "https://www.grossbundenbach.de/aktuelles/details/article/dorfleben/spielplatz-steinkallenfelsstrasse.html?L=198fileadmin%2FDateien_Redakteur%2FPDF%2F2020%2F2026-10-30_rp_Ja_zum_Neubau.pdf",
+  "https://www.grossbundenbach.de/aktuelles/details/article/dorfleben/vereine-von-a-z.html?L=198fileadmin%2FDateien_Redakteur%2FPDF%2F2020%2F2026-10-30_rp_Ja_zum_Neubau.pdf",
+  "https://www.grossbundenbach.de/aktuelles/details/article/startseite.html?L=198fileadmin%2FDateien_Redakteur%2FPDF%2F2020%2F2026-10-30_rp_Ja_zum_Neubau.pdf",
+  "https://www.grossbundenbach.de/aktuelles/details/article/wissenswertes.html?L=198fileadmin%2FDateien_Redakteur%2FPDF%2F2020%2F2026-10-30_rp_Ja_zum_Neubau.pdf",
+  "https://www.grossbundenbach.de/aktuelles/details/article/wissenswertes/auszeichnungen.html?no_cache=1&L=198fileadmin%2FDateien_Redakteur%2FPDF%2F2020%2F2026-10-30_rp_Ja_zum_Neubau.pdf",
+  "https://www.grossbundenbach.de/aktuelles/details/article/wissenswertes/betriebe-unternehmen-gewerbe.html?no_cache=1&L=198fileadmin%2FDateien_Redakteur%2FPDF%2F2020%2F2026-10-30_rp_Ja_zum_Neubau.pdf",
+  "https://www.grossbundenbach.de/aktuelles/details/article/wissenswertes/die-grossbundenbacher-gerichtsulme.html?L=198fileadmin%2FDateien_Redakteur%2FPDF%2F2020%2F2026-10-30_rp_Ja_zum_Neubau.pdf",
+  "https://www.grossbundenbach.de/aktuelles/details/article/wissenswertes/dorfmoderation.html?no_cache=1&L=198fileadmin%2FDateien_Redakteur%2FPDF%2F2020%2F2026-10-30_rp_Ja_zum_Neubau.pdf",
+  "https://www.grossbundenbach.de/aktuelles/details/article/wissenswertes/landschaft.html?L=198fileadmin%2FDateien_Redakteur%2FPDF%2F2020%2F2026-10-30_rp_Ja_zum_Neubau.pdf",
+  "https://www.grossbundenbach.de/aktuelles/details/article/wissenswertes/naturschutz.html?L=198fileadmin%2FDateien_Redakteur%2FPDF%2F2020%2F2026-10-30_rp_Ja_zum_Neubau.pdf",
+  "https://www.grossbundenbach.de/aktuelles/details/article/wissenswertes/ortswappen.html?L=198fileadmin%2FDateien_Redakteur%2FPDF%2F2020%2F2026-10-30_rp_Ja_zum_Neubau.pdf",
+  "https://www.grossbundenbach.de/aktuelles/details/article/wissenswertes/pressearchiv.html?L=198fileadmin%2FDateien_Redakteur%2FPDF%2F2020%2F2026-10-30_rp_Ja_zum_Neubau.pdf",
+  "https://www.grossbundenbach.de/aktuelles/details/article/wissenswertes/zeittafel.html?no_cache=1&L=198fileadmin%2FDateien_Redakteur%2FPDF%2F2020%2F2026-10-30_rp_Ja_zum_Neubau.pdf",
+  "https://www.hargesheim.de/images/rathaus/niederschriften/2014/niederschrift_grs_140710.pdf",
+  "https://www.hargesheim.de/images/rathaus/niederschriften/2014/niederschrift_grs_140918.pdf",
+  "https://www.hargesheim.de/images/rathaus/niederschriften/2015/niederschrift_grs_150618.pdf",
+  "https://www.hargesheim.de/images/rathaus/niederschriften/2015/niederschrift_grs_150716.pdf",
+  "https://www.hargesheim.de/images/rathaus/niederschriften/2015/niederschrift_grs_150811.pdf",
+  "https://www.hargesheim.de/images/rathaus/niederschriften/2015/niederschrift_grs_151217.pdf",
+  "https://www.hargesheim.de/images/rathaus/niederschriften/2016/niederschrift_grs_160421.pdf",
+  "https://www.hargesheim.de/images/rathaus/niederschriften/2016/niederschrift_grs_160615.pdf",
+  "https://www.hargesheim.de/images/rathaus/niederschriften/2016/niederschrift_grs_160714.pdf",
+  "https://www.hargesheim.de/images/rathaus/niederschriften/2017/niederschrift_grs_170406.pdf",
+  "https://www.hargesheim.de/images/rathaus/niederschriften/2017/niederschrift_grs_170914.pdf",
+  "https://www.hargesheim.de/images/rathaus/satzungen/erhebung_einmalbetraege_ausbau_verkehrsanlagen.pdf",
+  "https://www.hargesheim.de/images/rathaus/satzungen/friedhofsgebuehrensatzung.pdf",
+  "https://www.hargesheim.de/images/rathaus/satzungen/friedhofssatzung.pdf",
+  "https://www.hargesheim.de/images/rathaus/satzungen/gefahrenabwehrverordnung.pdf",
+  "https://www.hargesheim.de/images/rathaus/satzungen/geschaeftsordnung_fuer_gemeinderaete.pdf",
+  "https://www.hargesheim.de/images/rathaus/satzungen/hauptsatzung.pdf",
+  "https://www.hargesheim.de/images/rathaus/satzungen/reinigung_oeffentlicher_strassen.pdf",
+  "https://www.hargesheim.de/images/rathaus/satzungen/steuerbeguenstigte_betriebe.pdf",
+  "https://www.hargesheim.de/images/rathaus/satzungen/vorkaufsrechtsatzung_in_der_niederwiese.pdf",
+  "https://www.kaiserslautern.de/mb/presse/amtsblatt_260918.pdf",
+  "https://www.kaiserslautern.de/mb/presse/amtsblatt_261127.pdf",
+  "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_260717.pdf",
+  "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_260724.pdf",
+  "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_260731.pdf",
+  "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_260807.pdf",
+  "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_260814.pdf",
+  "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_260821.pdf",
+  "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_260828.pdf",
+  "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_260904.pdf",
+  "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_260911.pdf",
+  "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_260925.pdf",
+  "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_261002.pdf",
+  "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_261009.pdf",
+  "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_261016.pdf",
+  "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_261023.pdf",
+  "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_261030.pdf",
+  "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_261106.pdf",
+  "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_261113.pdf",
+  "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_261120.pdf",
+  "https://www.kirn.de/fileadmin/Dateien/Aktuelles/Bekanntmachungen/14.11.2024/2026.04.08_Anschreiben_T%C3%96B_Offenlage.pdf",
+  "https://www.kirn.de/fileadmin/Dateien/Aktuelles/Bekanntmachungen/14.11.2024/Begr%C3%BCndung.pdf",
+  "https://www.kirn.de/fileadmin/Dateien/Aktuelles/Bekanntmachungen/14.11.2024/Planurkunde.pdf",
+  "https://www.kirn.de/fileadmin/Dateien/Aktuelles/Bekanntmachungen/14.11.2024/Textliche_Festsetzungen.pdf",
+  "https://www.kirn.de/fileadmin/Dateien/Aktuelles/Bekanntmachungen/14.11.2024/Umweltinformationen.pdf",
+  "https://www.landau-land.de/politik-verwaltung/buergerservice/steuerhebesaetze-2026/steuerhebesaetze-2026-4.pdf?cid=1pxj",
+  "https://www.langenlonsheim-stromberg.de/verbandsgemeinde-langenlonsheim-stromberg/verwaltung-politik/verwaltung/telefonliste-und-erreichbarkeit/telefonliste-vgv-2026.10.pdf?cid=118v",
+  "https://www.limburgerhof.de/aktuelle-informationen/nachrichten/2020/nachrichten-2020-als-pdf.pdf?cid=ead",
+  "https://www.limburgerhof.de/aktuelle-informationen/nachrichten/2025/dokumentation-und-deeskalation-bei-gefahr/",
+  "https://www.limburgerhof.de/aktuelle-informationen/nachrichten/2025/rechtzeitig-reisedokumente-auf-gueltigkeit-ueberpruefen/",
+  "https://www.moerstadt.de/userfiles/downloads/Kalender%20alles 2026 Veranstaltungen -Stand 11.11.2026.pdf",
+  "https://www.offenbach-queich.de/freizeit-kultur/einrichtungen/mehrgenerationenhaus/unser-programm-kw-48-2026/mgh-amtsblatt-kw-48.pdf?cid=14yd",
+  "https://www.offenbach-queich.de/rathaus/aktuelles/aktuelles/2024/dezember/oeffentliche-bekanntmachung-des-wahlleiters-zur-eintragung-der-von-der-meldepflicht-befreiten-wahlberechtigten-staatsangehoerigen-anderer-mitgliedstaaten-der-europaeischen-union-in-das-waehlerverzeichnis/nr.-77-vom-17.12.2024.pdf",
+  "https://www.offenbach-queich.de/rathaus/aktuelles/aktuelles/2025/dezember/niederschrift-der-einwohnerversammlung-der-ortsgemeinde-hochstadt-und-verbandsgemeinde-offenbach-vom-24-11-2025/einwohnerversammlung-hochstadt-2025.pdf",
+  "https://www.offenbach-queich.de/rathaus/ortsrecht/satzungen/bornheim/satzung-bornheim-steuerbeguenstigte-betriebe.pdf",
+  "https://www.offenbach-queich.de/rundum-versorgt/seniorenbeirat/seniorenseite-kw-47-2026/seniorenseite-kw-47-2026.docx.pdf?cid=14ws",
+  "https://www.pirmasens-land.de/gemeinden/kroeppen/weitere-dateien/2024-08-27-dek-og-kroeppen-nach-toeb.pdf",
+  "https://www.pirmasens-land.de/gemeinden/kroeppen/weitere-dateien/2024-08-27-dek-og-kroeppen-nach-toeb.pdf?cid=18a4",
+  "https://www.pirmasens-land.de/gemeinden/obersimten/weitere-dateien/2024-08-27-dek-ortsgemeinde-obersimten-nach-toeb.pdf",
+  "https://www.pirmasens-land.de/gemeinden/obersimten/weitere-dateien/2024-08-27-dek-ortsgemeinde-obersimten-nach-toeb.pdf?cid=18a1",
+  "https://www.pirmasens-land.de/rathaus/buergerservice/amtsblatt/anmeldeformular-cms.pdf?cid=9c",
+  "https://www.ramstein-miesenbach.de/de/stadt/bauernmarkt-ramstein/gebuehrensatzung/bauernmarkt-2018-gebuehrensatzung.pdf?cid=vw",
   "https://www.rat-vgben.de/bi/to0050.php?__ktonr=52851",
   "https://www.rat-vgben.de/bi/to0050.php?__ktonr=53224",
   "https://www.rat-vgben.de/bi/to0050.php?__ktonr=53917",
-  "https://www.rat-vgben.de/bi/to0050.php?__ktonr=9967",
-  "https://www.rat-vgben.de/bi/vo0050.php?__kvonr=4864",
-  "https://www.rat-vgben.de/bi/vo0050.php?__kvonr=6124",
-  "https://www.rat-vgben.de/bi/vo0050.php?__kvonr=7248",
-  "https://www.rat-vgben.de/bi/vo0050.php?__kvonr=7283",
   "https://www.rat-vgben.de/bi/vo0050.php?__kvonr=8131",
   "https://www.rat-vgben.de/bi/vo0050.php?__kvonr=8330",
+  "https://www.rengsdorf-waldbreitbach.de/rathaus-buergerservice/rathaus/geschaeftsverteilungsplan/07-juli-2026-geschaeftsverteilungsplan.pdf?cid=w61",
+  "https://www.rengsdorf-waldbreitbach.de/rathaus-buergerservice/rathaus/sitzungskalender-2026/sitzungskalender.pdf?cid=thm",
+  "https://www.rengsdorf-waldbreitbach.de/rathaus-buergerservice/rathaus/telefonverzeichnis/07-juli-2026-telefonverzeichnis.pdf?cid=w64",
+  "https://www.rengsdorf-waldbreitbach.de/rathaus-buergerservice/weitere-informationen/ausbildungsmesse/flyer-ausbildungsmesse-2027.pdf?cid=wkj",
+  "https://www.ruelzheim.de/vg_ruelzheim/de/Bauen%20-%20Wirtschaft%20-%20Umwelt/Informationen%20rund%20ums%20Bauen/Download%20Ergebnisse%20Studienprojekt%202024/",
+  "https://www.ruelzheim.de/vg_ruelzheim/de/Bauen%20-%20Wirtschaft%20-%20Umwelt/Informationen%20rund%20ums%20Bauen/Handreichung%20klimagerechte%20Geb%C3%A4udeplanung/Handreichung%20Bauherren_R%C3%BClzheim_web.pdf",
+  "https://www.ruelzheim.de/vg_ruelzheim/de/Leben%20&%20Bildung/Senioren/Brosch%C3%BCre%20Hitzeknigge%20-%20Download/Hitzeknigge_final.pdf",
+  "https://www.ruelzheim.de/vg_ruelzheim/de/Verwaltung%20&%20Gemeinden/Feuerwehren/Download%20Flyer%20%22Stromausfall%22/Flyer%20Stromausfall.pdf",
+  "https://www.ruemmelsheim.de/wp-content/uploads/2023/03/Schottergaerten-Information-Buergerversammlung-Mrz-2023.pdf",
+  "https://www.ruemmelsheim.de/wp-content/uploads/2023/09/Plakat_Disco_14-10-23_final.pdf",
+  "https://www.ruemmelsheim.de/wp-content/uploads/2023/11/2023-11-07-Praesentation-Buergerversammlung_Homepage.pdf",
+  "https://www.ruemmelsheim.de/wp-content/uploads/2023/11/Veroeffentlichung-7.-Adventsfensteraktion-Ruemmelsheim-Burg-Layen_-1.pdf",
+  "https://www.ruemmelsheim.de/wp-content/uploads/2023/11/Weihnachtsmarkt-2023-Flyer_.pdf",
+  "https://www.ruemmelsheim.de/wp-content/uploads/2024/08/240625-856-LAGE_Defizitanalyse-6-Ruemmelsheim_6000_A3.pdf",
+  "https://www.ruemmelsheim.de/wp-content/uploads/2024/08/240625-856-LAGE_Erosionskarten-6-Ruemmelsheim_6000_A3.pdf",
+  "https://www.ruemmelsheim.de/wp-content/uploads/2024/08/240625_HSVK_Ruemmelsheim_Manuskript_nachBIV.pdf",
+  "https://www.ruemmelsheim.de/wp-content/uploads/2024/08/240625_HSVK_Ruemmelsheim_Massnahmenkatalog.pdf",
+  "https://www.ruemmelsheim.de/wp-content/uploads/2024/08/240625_HSVK_Ruemmelsheim_PPT_BIV.pdf",
+  "https://www.ruemmelsheim.de/wp-content/uploads/2024/09/Ruemmelsheim_PraesentationEinwohnerversammlung_2024.09.10.pdf",
+  "https://www.ruemmelsheim.de/wp-content/uploads/2025/03/fp_gesundheit_wasistdas_kommune_ruemmelsheim_110325.pdf",
+  "https://www.ruemmelsheim.de/wp-content/uploads/2025/08/Flyer-historische-Zeitreise-mit-Plan.pdf",
+  "https://www.ruemmelsheim.de/wp-content/uploads/2025/10/Flyer-Festkommers_15.11.2025.pdf",
+  "https://www.schifferstadt.de/bilder/pdf/2018/november/stadtkurier-erstausgabe-november-2018.pdf?cid=17u",
+  "https://www.schifferstadt.de/bilder/pdf/2019/juli-2019/stadtkurier-2.-ausgabe-juli-2019.pdf?cid=241",
+  "https://www.schifferstadt.de/bilder/pdf/stadtkurier/final-stadtkurier10-etjanuar2023.pdf?cid=e3v",
+  "https://www.schifferstadt.de/bilder/pdf/stadtkurier/stadtkurier12-etnov2023.pdf?cid=fwd",
+  "https://www.schifferstadt.de/bilder/pdf/stadtkurier/stadtkurier13-et12024.pdf?cid=gcp",
+  "https://www.schifferstadt.de/bilder/pdf/stadtkurier/stadtkurier14-etjuni2024.pdf?cid=h5y",
+  "https://www.schifferstadt.de/bilder/pdf/stadtkurier/stadtkurier15-etokt24.pdf?cid=i1j",
+  "https://www.schifferstadt.de/bilder/pdf/stadtkurier/stadtkurier16-et125.pdf?cid=iuz",
+  "https://www.schifferstadt.de/bilder/pdf/stadtkurier/stadtkurier17-16s-etjuni2025.pdf?cid=ll4",
+  "https://www.schifferstadt.de/bilder/pdf/stadtkurier/stadtkurier18-3.25-final.pdf?cid=mgm",
+  "https://www.schifferstadt.de/bilder/pdf/stadtkurier/stadtkurier19-16s-feb2026.pdf?cid=n5y",
+  "https://www.schifferstadt.de/bilder/pdf/stadtkurier/stadtkurier20-et6.26.pdf?cid=nwy",
+  "https://www.schifferstadt.de/bilder/pdf/stadtkurier/stadtkurier21-et102026.pdf?cid=ooa",
+  "https://www.schifferstadt.de/bilder/pdf/stadtkurier/stadtkurier7-12seiten.pdf?cid=b44",
+  "https://www.schifferstadt.de/bilder/pdf/stadtkurier/stadtkurier8-et-juni2022.pdf?cid=c3s",
+  "https://www.schifferstadt.de/bilder/pdf/stadtkurier/stadtkurier9-et92022-12s.pdf?cid=d6v",
+  "https://www.schifferstadt.de/bilder/stadtkurier-amtsblatt/2023-07-stadtkurier11-finals-fuers-web.pdf?cid=f84",
+  "https://www.schneppenbach.eu/images/aktuelles/oepnv/Fahrplan.pdf",
+  "https://www.sim-rhb.de/rathaus/verwaltung/mitteilungsblatt/cmsweb-anleitung-linus-wittich-verlag.pdf?cid=7m",
+  "https://www.trier.de/media/www.trier.de/org/med_4038/18657_amtsblatttrier_nr46_13102026.pdf",
+  "https://www.trier.de/media/www.trier.de/org/med_4038/18667_amtsblatttrier_nr47_140102026.pdf",
+  "https://www.trier.de/media/www.trier.de/org/med_4038/18804_amtsblatttrier_nr48_20102026.pdf",
+  "https://www.trier.de/media/www.trier.de/org/med_4038/18920_amtsblatttrier_nr49_27102026.pdf",
+  "https://www.trier.de/media/www.trier.de/org/med_4038/18994_amtsblatttrier_nr50_03112026.pdf",
+  "https://www.trier.de/media/www.trier.de/org/med_4038/19156_amtsblatttrier_nr51_10112026.pdf",
+  "https://www.trier.de/media/www.trier.de/org/med_4038/19262_amtsblatttrier_nr52_17112026.pdf",
+  "https://www.trier.de/media/www.trier.de/org/med_4038/19354_amtsblatttrier_nr53_19112026.pdf",
+  "https://www.trier.de/media/www.trier.de/org/med_4038/19405_amtsblatttrier_nr54_24112026.pdf",
+  "https://www.trier.de/media/www.trier.de/org/med_4392/5492_jahresrueckblick_wirtschaftsfoerderung-2022.pdf",
+  "https://www.trier.de/media/www.trier.de/org/med_4392/5541_jahresrueckblick-wirtschaftsfoerderung-2023.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-14-2026/14-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-15-2026/15-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-16-1-2026/16-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-16-2026/16-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-17-2026/17-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-18-2026/18-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-19-2026/19-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-20-2026/20-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-21-2026/21-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-22-2026/22-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-23-2026/23-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-24-2026/24-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-25-2026/25-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-26-2026/26-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-27-2026/27-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-28-2026/28-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-29-2026/29-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-30-2026/30-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-31-2026/31-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-32-2026/32-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-33-2026/33-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-34-2026/34-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-35-2026/35-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-36-2026/36-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-37-2026/37-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-38-1-2026/38-1-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-38-2026/38-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-39-2026/39-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-40-2026/40-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-41-2026/41-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-42-2026/42-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-43-2026/43-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-44-2026/44-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-45-2026/45-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-46-2026/46-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-47-2026/47-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-48-2026/48-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/buergerservice-rathaus/jugend-familie-bildung/kindertageseinrichtungen/schliesstage-2026/schliesstage-2026.pdf?cid=1ahg",
+  "https://www.verbandsgemeindeweissenthurm.de/buergerservice-rathaus/kommunale-betriebe/entgelte-und-gebuehren/gebuehren-und-entgelte-stand-jan2019.pdf?cid=yqm",
+  "https://www.verbandsgemeindeweissenthurm.de/wirtschaft/einzelhandelskonzept/bbe-ehk-vg-weissenthurm-27-02-2020.pdf?cid=b4v",
+  "https://www.vg-aar-einrich.de/aktuelles/mitteilungsblatt-aar-einrich-aktuell/erw-richtlinen-redaktion.pdf?cid=1s4p",
+  "https://www.vg-aar-einrich.de/aktuelles/mitteilungsblatt-aar-einrich-aktuell/richtlinen-redaktion.pdf?cid=1s4m",
+  "https://www.vg-altenkirchen-flammersfeld.de/fileadmin/user_upload/Aktuell/Mitteilungsblatt/Anzeigen_aufgeben_bei_Linus_Wittich.pdf",
+  "https://www.vg-asbach.de/aktuelles/mitteilungsblatt/bestaetigung.pdf?cid=hog",
+  "https://www.vg-asbach.de/aktuelles/mitteilungsblatt/cmsweb-ausfuehrliche-anleitung.pdf?cid=1ed",
+  "https://www.vg-asbach.de/aktuelles/mitteilungsblatt/cmsweb-kurzanleitung.pdf?cid=1eg",
+  "https://www.vg-asbach.de/aktuelles/mitteilungsblatt/meinort-broschuere-webapp-a5-hg.pdf?cid=rea",
+  "https://www.vg-asbach.de/aktuelles/mitteilungsblatt/meinort-mediadaten-2022-hg-online.pdf?cid=red",
+  "https://www.vg-asbach.de/aktuelles/mitteilungsblatt/vorgaben-mitteilungsblatt-0324.pdf?cid=yn1",
+  "https://www.vg-asbach.de/klima-umweltschutz/foerderungen/pv-foerderprogramm-der-ortsgemeinde-buchholz-2024/2022-08-02-anlage-3-datenschutzinformation-pv-foerderprogramm-ogb.pdf?cid=15qp",
+  "https://www.vg-asbach.de/wirtschaftsfoerderung/markt-der-berufe/markt-der-berufe-2025/20250311-berufe.pdf?cid=15rm",
+  "https://www.vg-asbach.de/wirtschaftsfoerderung/markt-der-berufe/markt-der-berufe-2025/aussteller-mdb.pdf?cid=15s4",
+  "https://www.vg-asbach.de/wirtschaftsfoerderung/markt-der-berufe/markt-der-berufe-2025/mdbstandplan25-2.pdf?cid=15rp",
+  "https://www.vg-asbach.de/wirtschaftsfoerderung/markt-der-berufe/markt-der-berufe-2025/parkplaetze-2025.pdf?cid=vd1",
+  "https://www.vg-asbach.de/wirtschaftsfoerderung/markt-der-berufe/markt-der-berufe-2025/plakatmdb25-a2-3.pdf?cid=15rs",
+  "https://www.vg-asbach.de/wirtschaftsfoerderung/markt-der-berufe/markt-der-berufe-2026/03-detailplan.pdf?cid=1b91",
+  "https://www.vg-asbach.de/wirtschaftsfoerderung/markt-der-berufe/markt-der-berufe-2026/20260415-berufe.pdf?cid=1b31",
+  "https://www.vg-asbach.de/wirtschaftsfoerderung/markt-der-berufe/markt-der-berufe-2026/berufsparcour.pdf?cid=1b2s",
+  "https://www.vg-asbach.de/wirtschaftsfoerderung/markt-der-berufe/markt-der-berufe-2026/mdbnachbericht2026-2.pdf?cid=1bn7",
+  "https://www.vg-asbach.de/wirtschaftsfoerderung/markt-der-berufe/markt-der-berufe-2026/plakat26mdb-aussteller-1.pdf?cid=187v",
+  "https://www.vg-asbach.de/wirtschaftsfoerderung/markt-der-berufe/markt-der-berufe-2026/standplaene-2026.pdf?cid=1b5d",
+  "https://www.vg-asbach.de/wirtschaftsfoerderung/markt-der-berufe/markt-der-berufe-2026/standplan-2026-final.pdf?cid=1b2v",
+  "https://www.vg-asbach.de/wirtschaftsfoerderung/markt-der-berufe/markt-der-berufe-2027/20260415-berufe.pdf?cid=1b31",
+  "https://www.vg-bad-bergzabern.de/aktuelles/amtsblatt-suedpfalz-kurier/suedpfalzkurier-richtlinien-final-sgamtsblatt.pdf?cid=1dvv",
+  "https://www.vg-bad-bergzabern.de/impressum/2026-10-01-grundsaetze-der-elektronischen-kommunikation-mit-der-vg-bza.pdf?cid=1e3m",
+  "https://www.vg-bad-bergzabern.de/rat-verwaltung/klimaschutz-und-klimaanpassung/laermaktionsplan/lap-2018.pdf?cid=5m",
+  "https://www.vg-bg.de/buergernah/aktuelles/mitteilungsblatt/cms-handbuch.pdf?cid=1h1",
+  "https://www.vg-bg.de/buergernah/aktuelles/mitteilungsblatt/cms-registrierung.pdf?cid=1h4",
+  "https://www.vg-bg.de/buergernah/aktuelles/mitteilungsblatt/faq-mitteilungsblatt-betzdorf-gebhardshain.pdf?cid=s0g",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw29-2026.pdf?cid=95y",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw30-2026-2.pdf?cid=974",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw31-2026.pdf?cid=97y",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw32-2026.pdf?cid=99p",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw33-2026.pdf?cid=9av",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw34-2026.pdf?cid=9bg",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw35-2026.pdf?cid=9es",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw36-2026.pdf?cid=9i7",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw37-2026.pdf?cid=9j4",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw38-2026.pdf?cid=9ls",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw39-2026.pdf?cid=9o4",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw40-2026.pdf?cid=9oy",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw41-2026.pdf?cid=9qp",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw42-2026.pdf?cid=9rd",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw43-2026.pdf?cid=9t7",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw44-2026.pdf?cid=9vg",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw45-2026.pdf?cid=9wg",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw46-2026.pdf?cid=9xg",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw47-2026.pdf?cid=9z1",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw48-2026.pdf?cid=a0y",
+  "https://www.vg-edenkoben.de/feuerwehr/flyer-stromausfall-und-dann-januar-2023.pdf?cid=1krs",
+  "https://www.vg-edenkoben.de/leben-und-arbeiten/senioren/seniorenwegweiser-edenkoben-2025-web-version.pdf?cid=29bp",
+  "https://www.vg-edenkoben.de/service/amtsblatt-und-meinort-app/anleitung-foehren-ohne-berechtigung-neu.pdf?cid=1stj",
+  "https://www.vg-edenkoben.de/service/amtsblatt-und-meinort-app/richtlinien-ueber-veroeffentlichungen-mit-anleitung-anmeldung-cmsweb.pdf?cid=10a1",
+  "https://www.vg-eisenberg.de/rathaus/amtsblatt/rueckmeldung-zur-zustellung-ausfuellbar.pdf?cid=hm7",
+  "https://www.vg-freinsheim.de/wohnen-leben/amtsblatt/amtsblaetter/2023-08-11-amtsblatt-vg-freinsheim.pdf?cid=14qj",
+  "https://www.vg-freinsheim.de/wohnen-leben/amtsblatt/amtsblaetter/2023-08-25-amtsblatt-vg-freinsheim.pdf?cid=14r7",
+  "https://www.vg-freinsheim.de/wohnen-leben/amtsblatt/amtsblaetter/2023-09-29-amtsblatt-vg-freinsheim.pdf?cid=14tp",
+  "https://www.vg-freinsheim.de/wohnen-leben/amtsblatt/amtsblaetter/2023-10-20-amtsblatt-vg-freinsheim.pdf?cid=14uy",
+  "https://www.vg-freinsheim.de/wohnen-leben/amtsblatt/amtsblaetter/2026-02-06-amtsblatt-vg-freinsheim.pdf?cid=1a67",
+  "https://www.vg-freinsheim.de/wohnen-leben/amtsblatt/amtsblaetter/2026-02-13-amtsblatt-vg-freinsheim.pdf?cid=1a7j",
+  "https://www.vg-freinsheim.de/wohnen-leben/amtsblatt/amtsblaetter/2026-03-06-amtsblatt-vg-freinsheim.pdf?cid=1a8p",
+  "https://www.vg-l.de/rathaus/amtsblatt/richtlinien-fuer-veroeffentlichungen.pdf?cid=1q1",
+  "https://www.vg-l.de/rathaus/rat-politik/wahlen/buergermeisterwahl-2025/1-wahltag-und-einreichung-wahlvorschlaege.pdf?cid=302",
+  "https://www.vg-l.de/rathaus/rat-politik/wahlen/buergermeisterwahl-2025/2-eintragung-eu.pdf?cid=304",
+  "https://www.vg-l.de/rathaus/rat-politik/wahlen/buergermeisterwahl-2025/3-vg-bgm-bekanntmachung-1-sitzung-wa-zulassung-wahlvorschlaege.pdf?cid=303",
+  "https://www.vg-l.de/rathaus/rat-politik/wahlen/buergermeisterwahl-2025/4-zulassung-wahlvorschlaege.pdf?cid=305",
+  "https://www.vg-l.de/rathaus/rat-politik/wahlen/buergermeisterwahl-2025/5-einsichtnahme-wvz.pdf?cid=306",
+  "https://www.vg-l.de/rathaus/rat-politik/wahlen/buergermeisterwahl-2025/6-wahlbekanntmachung.pdf?cid=33z",
+  "https://www.vg-l.de/rathaus/rat-politik/wahlen/buergermeisterwahl-2025/8-wahlergebnis.pdf?cid=37m",
+  "https://www.vg-l.de/rathaus/rat-politik/wahlen/landtagswahl-2026/bekanntmachung-einreichung-kreiswahlvorschlaege-ltw-2026-gez.pdf?cid=36b",
+  "https://www.vg-l.de/rathaus/rat-politik/wahlen/landtagswahl-2026/bekanntmachung-kreiswahlleiter-ueber-die-zugelassenen-wahlvorschlaege-vom-14.01.2026-gez.pdf?cid=4os",
+  "https://www.vg-l.de/rathaus/rat-politik/wahlen/landtagswahl-2026/bekanntmachung-recht-einsicht-waehlerverzeichnis.pdf?cid=5ds",
+  "https://www.vg-lingenfeld.de/neuigkeiten/2024/januar/wahlvorschlagsportal-wpv-online/arbeiten-mit-dem-wahlvorschlagsportalwvp-v1-1.pdf?cid=kvg",
+  "https://www.vg-lingenfeld.de/rathaus-politik/politik/wahlen/europa-und-kommunalwahlen-2024/kw2024-informationsbroschuere-fuer-parteien-und-waehlergruppen-als-wahlvorschlagstraeger-neu-1.pdf?cid=kta",
+  "https://www.vg-lingenfeld.de/rathaus-politik/politik/wahlen/europa-und-kommunalwahlen-2024/kw2024-leitfaden-aufstellung.pdf?cid=ktd",
+  "https://www.vg-lingenfeld.de/rathaus-politik/politik/wahlen/kommunalwahlen/bestaetigung-ueber-die-einreichung-eines-wahlvorschlages-09.2013-1.pdf?cid=kz1",
+  "https://www.vg-lingenfeld.de/rathaus-politik/verwaltung/amtsblatt/richtlinien-amtsblatt-stand-08.2025.pdf?cid=rca",
+  "https://www.vg-lingenfeld.de/wohnen-leben/soziales/ferienangebote/weihnachtswerkstatt-2026/anmeldung-weihnachtswerkstatt.pdf?cid=t8v",
+  "https://www.vg-lingenfeld.de/wohnen-leben/soziales/ferienangebote/weihnachtswerkstatt-2026/weihnachtswerkstatt-einladung-003.pdf?cid=t8s",
+  "https://www.vg-lw.de/aktuelles/amtsblatt/anleitung-amtsblattanmeldung.pdf?cid=54t",
+  "https://www.vg-maxdorf.de/bildung-soziales/kinder-jugend/schulen/anmeldung-schuljahr-2023-24/anmeldung-schule-23-24.pdf?cid=kr4",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/bekanntmachungen-og-stadt-vg/vg/bekanntmachung-btw-lrw-und-stichwahl-einsichtnahme-in-das-wahlerverzeichnis.pdf?cid=8pg",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/inklusion/2024-heft-kommunal-wahlen-rlp-in-leichter-sprache.pdf?cid=63v",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/social-media-konzept-vg-nieder-olm-juni-2024.pdf?cid=6tp",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/01-wahl-zum-ortsbuergermeister-am-18.08.2019.pdf?cid=3wa",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/01-wahl-zum-ortsbuergermeister-am-26.05.2019.pdf?cid=3wd",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/04-wahl-zum-stadtbuergermeister-am-26.05.2019.pdf?cid=3x1",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/07-wahl-zum-ortsbuergermeister-am-26.05.2019.pdf?cid=3yp",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/btw-und-lrw-2025/20241205-bw-2025-wahlbekanntmachung-verbundene-wahlen-direktwahlen.pdf?cid=8v1",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/btw-und-lrw-2025/antrag-auf-briefwahl-btw-und-moegl.-lrw-handschriftlich-ausfuellbar.pdf?cid=8fv",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/btw-und-lrw-2025/antrag-auf-briefwahl-lrw-stichwahl-16.03.2025.pdf?cid=b0y",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/btw-und-lrw-2025/bekanntmachung-der-verbandsgemeinde-nieder-olm-stichwahl.pdf?cid=b1z",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/btw-und-lrw-2025/handreichung-barrierefreie-wahlen.pdf?cid=8vj",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/btw-und-lrw-2025/vordruck-bescheinigung-der-waehlbarkeit-lrw.pdf?cid=8g7",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/btw-und-lrw-2025/vordruck-bescheinigung-der-waehlbarkeit.pdf?cid=8g1",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/btw-und-lrw-2025/wahlkampf-onepager-wahlkampfhelfende.pdf?cid=8r7",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/btw-und-lrw-2025/wahllokal-in-der-verbandsgemeinde-uebersicht-2025-2.pdf?cid=8q4",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/ortsbuergermeisterwahl-stadecken-elsheim-2025/bescheinigung-der-waehlbarkeit.pdf?cid=bfa",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/ortsbuergermeisterwahl-stadecken-elsheim-2025/erklaerung-der-bewerberin-bzw.-des-bewerbers.pdf?cid=bfd",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/ortsbuergermeisterwahl-stadecken-elsheim-2025/niederschrift-bewerberaufstellung-direktwahlen.pdf?cid=bf7",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/ortsbuergermeisterwahl-stadecken-elsheim-2025/obgm-07-bekanntmachuing-einsichtnahme-in-das-waehlerverzeichnis.pdf?cid=brp",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/ortsbuergermeisterwahl-stadecken-elsheim-2025/obgm-07-bekanntmachung-wahltag-und-einreichung-wahlvorschlag.pdf?cid=bh7",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/ortsbuergermeisterwahl-stadecken-elsheim-2025/obgm-07-bekanntmachung-zugelassung-der-wahlvorschlaege-direktwahlen.pdf?cid=brs",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/ortsbuergermeisterwahl-stadecken-elsheim-2025/wahlvorschlag.pdf?cid=bfg",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/wahlen-2024/19-03-09-verbandsgemeinderat-nieder-olm.pdf?cid=65s",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/wahlen-2024/europawahl-2024-rlp-information.pdf?cid=6bj",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/wahlen-2024/ortsgemeinde-essenheim-wahlvorschlaege.pdf?cid=67a",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/wahlen-2024/ortsgemeinde-jugenheim-wahlvorschlaege.pdf?cid=67d",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/wahlen-2024/ortsgemeinde-klein-winternheim-wahlvorschlaege.pdf?cid=67g",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/wahlen-2024/ortsgemeinde-ober-olm-wahlvorschlaege.pdf?cid=67m",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/wahlen-2024/ortsgemeinde-soergenloch-wahlvorschlaege.pdf?cid=67p",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/wahlen-2024/ortsgemeinde-stadecken-elsheimwahlvorschlaege.pdf?cid=67s",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/wahlen-2024/ortsgemeinde-zornheim-wahlvorschlaege.pdf?cid=67v",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/wahlen-2024/stadt-nieder-olm-wahlvorschlaege.pdf?cid=67j",
+  "https://www.vg-nieder-olm.de/bilder/pdfs/wahlen/wahlen-2024/unfallversicherungsschutz-wahlhelfende.pdf?cid=6h4",
+  "https://www.vg-nieder-olm.de/politik-verwaltung/wahlen/wahl-der-buergermeisterin-des-buergermeisters-der-verbandsgemeinde-nieder-olm-und-landtagswahl-rheinland-pfalz-2026/01-d-anl23-wahlvorschlag-direktwahlen.pdf?cid=bfg",
+  "https://www.vg-nieder-olm.de/politik-verwaltung/wahlen/wahl-der-buergermeisterin-des-buergermeisters-der-verbandsgemeinde-nieder-olm-und-landtagswahl-rheinland-pfalz-2026/02-d-anl24-erklaerung-des-bewerbers.pdf?cid=bfd",
+  "https://www.vg-nieder-olm.de/politik-verwaltung/wahlen/wahl-der-buergermeisterin-des-buergermeisters-der-verbandsgemeinde-nieder-olm-und-landtagswahl-rheinland-pfalz-2026/03-d-anl25-bescheinigung-der-waehlbarkeit.pdf?cid=bfa",
+  "https://www.vg-nieder-olm.de/politik-verwaltung/wahlen/wahl-der-buergermeisterin-des-buergermeisters-der-verbandsgemeinde-nieder-olm-und-landtagswahl-rheinland-pfalz-2026/04-d-anl26-niederschrift-bewerberaufstellung-direktwahlen.pdf?cid=bf7",
+  "https://www.vg-nieder-olm.de/politik-verwaltung/wahlen/wahl-der-buergermeisterin-des-buergermeisters-der-verbandsgemeinde-nieder-olm-und-landtagswahl-rheinland-pfalz-2026/05-d-anl27-unterschriftsliste-zum-wahlvorschlag.pdf?cid=c7d",
+  "https://www.vg-nieder-olm.de/politik-verwaltung/wahlen/wahl-der-buergermeisterin-des-buergermeisters-der-verbandsgemeinde-nieder-olm-und-landtagswahl-rheinland-pfalz-2026/06-d-anl27-formblatt-einzelunterschrift-zum-wahlvorschlag-direktwahl.pdf?cid=c7j",
+  "https://www.vg-nieder-olm.de/politik-verwaltung/wahlen/wahl-der-buergermeisterin-des-buergermeisters-der-verbandsgemeinde-nieder-olm-und-landtagswahl-rheinland-pfalz-2026/07-d-anl11a-versicherung-an-eides-statt-direktwahlen.pdf?cid=c7m",
+  "https://www.vg-nieder-olm.de/politik-verwaltung/wahlen/wahl-der-buergermeisterin-des-buergermeisters-der-verbandsgemeinde-nieder-olm-und-landtagswahl-rheinland-pfalz-2026/bekanntmachung-der-zugelassenen-wahlvorschlaege-fuer-die-wahl-der-buergermeisterin-des-buergermeisters-der-verbandsgemeinde-nieder.pdf?cid=d97",
+  "https://www.vg-nieder-olm.de/politik-verwaltung/wahlen/wahl-der-buergermeisterin-des-buergermeisters-der-verbandsgemeinde-nieder-olm-und-landtagswahl-rheinland-pfalz-2026/bekanntmachung-des-tages-der-wahl-der-buergermeisterin-bzw.-des-buergermeisters-und-einreichung-von-wahlvorschlaegen.pdf?cid=ci7",
+  "https://www.vg-nieder-olm.de/politik-verwaltung/wahlen/wahl-der-buergermeisterin-des-buergermeisters-der-verbandsgemeinde-nieder-olm-und-landtagswahl-rheinland-pfalz-2026/bekanntmachung-eintragung-der-von-der-meldepflicht-befreiten-wahlberechtigten-staatsangehoerigen-anderer-mitgliedstaaten-der-europaeischen-union-in-das-waehlerverzeichnis.pdf?cid=cvy",
+  "https://www.vg-nieder-olm.de/politik-verwaltung/wahlen/wahl-der-buergermeisterin-des-buergermeisters-der-verbandsgemeinde-nieder-olm-und-landtagswahl-rheinland-pfalz-2026/belehrung-ueber-die-gesteigerte-pflicht-zur-verfassungstreue-aufgrund-einer-herausgehobenen-funktion-im-oeffentlichen-dienst-1.pdf?cid=ci1",
+  "https://www.vg-nieder-olm.de/politik-verwaltung/wahlen/wahl-der-buergermeisterin-des-buergermeisters-der-verbandsgemeinde-nieder-olm-und-landtagswahl-rheinland-pfalz-2026/ltw-u-bgmw-bekanntmachung-recht-auf-einsicht-in-das-waehlerverzeichnis-lw-direktwahl-gemeinsam.pdf?cid=d94",
+  "https://www.vg-nieder-olm.de/politik-verwaltung/wahlen/wahl-der-buergermeisterin-des-buergermeisters-der-verbandsgemeinde-nieder-olm-und-landtagswahl-rheinland-pfalz-2026/wahlbekanntmachung-lw-direktwahl-gemeinsam.pdf?cid=dg1",
+  "https://www.vg-nieder-olm.de/politik-verwaltung/wahlen/wahl-der-buergermeisterin-des-buergermeisters-der-verbandsgemeinde-nieder-olm-und-landtagswahl-rheinland-pfalz-2026/wahllokal-in-der-verbandsgemeinde-uebersicht-ltw-und-bgm-wahl-2026.pdf?cid=d8a",
+  "https://www.vg-nieder-olm.de/politik-verwaltung/wahlen/wahl-der-buergermeisterin-des-buergermeisters-der-verbandsgemeinde-nieder-olm-und-landtagswahl-rheinland-pfalz-2026/zusammengef.-bekanntmachung-wk-30-31-der-kwl-zur-einreichung-von-wahlvorschlaegen.pdf?cid=c77",
+  "https://www.vg-rhein-selz.de/rathaus-politik/aktuelles/bekanntmachungen/dalheim/ortsgemeinde-dalheim-nachruecker-gemeinderat.pdf?cid=10om",
+  "https://www.vg-rhein-selz.de/rathaus-politik/aktuelles/bekanntmachungen/dexheim/ortsgemeinde-dexheim-nachruecker-gemeinderat.pdf?cid=10op",
+  "https://www.vg-rhein-selz.de/rathaus-politik/aktuelles/bekanntmachungen/dienheim/ortsgemeinde-dienheim-nachruecker-rat.pdf?cid=10ov",
+  "https://www.vg-rhein-selz.de/rathaus-politik/aktuelles/bekanntmachungen/dienheim/sitzung-des-gemeinderates-der-ortsgemeinde-dienheim-01.12.26-1.pdf?cid=1e1a",
+  "https://www.vg-rhein-selz.de/rathaus-politik/aktuelles/bekanntmachungen/dolgesheim/sitzung-GR-dolgesheim-07.12.2026.pdf?cid=1e1s",
+  "https://www.vg-rhein-selz.de/rathaus-politik/aktuelles/bekanntmachungen/dorn-duerkheim/ortsgemeinde-dorn-duerkheim-nachruecker-gemeinderat.pdf?cid=10oy",
+  "https://www.vg-rhein-selz.de/rathaus-politik/aktuelles/bekanntmachungen/friesenheim/ortsgemeinde-friesenheim-nachruecker-gemeinderat.pdf?cid=10p1",
+  "https://www.vg-rhein-selz.de/rathaus-politik/aktuelles/bekanntmachungen/friesenheim/sitzung-des-gemeinderates-der-ortsgemeinde-friesenheim-30.11.2026.pdf?cid=1dz7",
+  "https://www.vg-rhein-selz.de/rathaus-politik/aktuelles/bekanntmachungen/hahnheim/bekanntmachung-haushaltssatzung-hahnheim-2026.pdf?cid=1c47",
+  "https://www.vg-rhein-selz.de/rathaus-politik/aktuelles/bekanntmachungen/hahnheim/ortsgemeinde-hahnheim-nachruecker-gemeinderat.pdf?cid=10p7",
+  "https://www.vg-rhein-selz.de/rathaus-politik/aktuelles/bekanntmachungen/hillesheim/ortsgemeinde-hillesheim-nachruecker-gemeinderat.pdf?cid=10pd",
+  "https://www.vg-rhein-selz.de/rathaus-politik/aktuelles/bekanntmachungen/koengernheim/og-koengernheim-bekanntmachung-gemeindestrassen.pdf?cid=1251",
+  "https://www.vg-rhein-selz.de/rathaus-politik/aktuelles/bekanntmachungen/koengernheim/sitzung-des-rechnungspruefungsausschusses-der-ortsgemeinde-koengernheim.pdf?cid=1dzd",
+  "https://www.vg-rhein-selz.de/rathaus-politik/aktuelles/bekanntmachungen/rhein-selz-aktuell/cmsweb-registrierungsanleitung-neu.pdf?cid=14",
+  "https://www.vg-rhein-selz.de/rathaus-politik/aktuelles/bekanntmachungen/vg-rhein-selz/amtliche-bekanntmachung-zum-vorhaben-der-dyckerhoff-kieswerk-trebur-gmbh.pdf?cid=1du1",
+  "https://www.vg-rhein-selz.de/rathaus-politik/aktuelles/bekanntmachungen/vg-rhein-selz/auflistung-der-nebentaetigkeiten-und-ehrenaemter-sowie-hoehe-der-verguetungen-in-2024.pdf?cid=16qv",
+  "https://www.vg-rhein-selz.de/rathaus-politik/aktuelles/bekanntmachungen/vg-rhein-selz/bekanntmachung-der-offenlage-des-haushalt-2026-der-verbandsgemeinde-rhein-selz.pdf?cid=19uv",
+  "https://www.vg-rhein-selz.de/rathaus-politik/aktuelles/bekanntmachungen/vg-rhein-selz/entwurf-der-haushaltssatzung-2027-1.pdf?cid=1e14",
+  "https://www.vg-rhein-selz.de/rathaus-politik/aktuelles/bekanntmachungen/vg-rhein-selz/sitzung-SenB-rhein-selz-07.12.2026.pdf?cid=1e1v",
+  "https://www.vg-rhein-selz.de/rathaus-politik/aktuelles/bekanntmachungen/vg-rhein-selz/sitzung-des-verbandsgemeinderates-03.12.26.pdf?cid=1dzv",
+  "https://www.vg-rhein-selz.de/rathaus-politik/aktuelles/bekanntmachungen/vg-rhein-selz/vg-rhein-selz-1.-satzung-zur-aenderung-der-h-a-u-p-t-s-a-t-z-u-n-g-der-verbandsgemeinde-rhein-selz-vom-02.10.2024.pdf?cid=11b7",
+  "https://www.vg-wachenheim.de/dokumente/klimaschutz/2021-vgw-energiebericht-ref2019-u.pdf?cid=84a",
+  "https://www.vg-wachenheim.de/dokumente/klimaschutz/energiebericht-fw-wa-2023-gross.pdf?cid=8yj",
+  "https://www.vg-wachenheim.de/dokumente/klimaschutz/energiebericht-gs-kita-fri-goe-gross.pdf?cid=8yg",
+  "https://www.vg-wachenheim.de/dokumente/klimaschutz/energiebericht-kita-wa-2023-gross.pdf?cid=8yd",
+  "https://www.vg-wachenheim.de/dokumente/klimaschutz/energiebericht-rathaus-wa-2023-gross.pdf?cid=8yy",
+  "https://www.vg-wachenheim.de/dokumente/klimaschutz/jahresenergiebericht-kita-wa-2022-endfassung-u.pdf?cid=84m",
+  "https://www.vg-wachenheim.de/dokumente/klimaschutz/jahresenergiebericht-rathaus-vgw2022-endfassung-u.pdf?cid=84g",
   "https://www.vgdiez.de/vg_diez/B%C3%BCrgerservice/Senioren/R%C3%BCckblick%3A%20Fahrt%20der%20Seniorenkonferenz%202019/flyer_prag_reise.pdf",
   "https://www.vgdiez.de/vg_diez/Verwaltung/Kontaktformular/SEPA%20Lastschriftmandat/SEPA-Mandat.pdf",
-  "https://www.vgdiez.de/vg_diez/Verwaltung/TelefonverzeichnisVGDiez.pdf"
+  "https://www.vgdiez.de/vg_diez/Verwaltung/TelefonverzeichnisVGDiez.pdf",
+  "https://www.vgtt.de/rathaus-politik/politik/landtagswahl-2026/ergebnis-traben-trarbach-vg.pdf?cid=113p",
+  "https://www.vgwaldfischbach-burgalben.de/aktuelles/wahlen/kommunalwahlen-am-09-06-2024/heft-kommunal-wahlen-rlp.pdf?cid=vfg",
+  "https://www.vgwaldfischbach-burgalben.de/aktuelles/wahlen/kommunalwahlen-am-09-06-2024/wahlvorschlaege/41-bekanntmachung-wahlvorschlaege-geiselberg.pdf?cid=vam",
+  "https://www.vgwaldfischbach-burgalben.de/aktuelles/wahlen/kommunalwahlen-am-09-06-2024/wahlvorschlaege/41-bekanntmachung-wahlvorschlaege-heltersberg.pdf?cid=vap",
+  "https://www.vgwaldfischbach-burgalben.de/aktuelles/wahlen/kommunalwahlen-am-09-06-2024/wahlvorschlaege/41-bekanntmachung-wahlvorschlaege-hermersberg.pdf?cid=vas",
+  "https://www.vgwaldfischbach-burgalben.de/aktuelles/wahlen/kommunalwahlen-am-09-06-2024/wahlvorschlaege/41-bekanntmachung-wahlvorschlaege-hoeheinoed.pdf?cid=vay",
+  "https://www.vgwaldfischbach-burgalben.de/aktuelles/wahlen/kommunalwahlen-am-09-06-2024/wahlvorschlaege/41-bekanntmachung-wahlvorschlaege-horbach.pdf?cid=vav",
+  "https://www.vgwaldfischbach-burgalben.de/aktuelles/wahlen/kommunalwahlen-am-09-06-2024/wahlvorschlaege/41-bekanntmachung-wahlvorschlaege-schmalenberg.pdf?cid=vb1",
+  "https://www.vgwaldfischbach-burgalben.de/aktuelles/wahlen/kommunalwahlen-am-09-06-2024/wahlvorschlaege/41-bekanntmachung-wahlvorschlaege-steinalben.pdf?cid=vb4",
+  "https://www.vgwaldfischbach-burgalben.de/aktuelles/wahlen/kommunalwahlen-am-09-06-2024/wahlvorschlaege/41-bekanntmachung-wahlvorschlaege-verbandsgemeinderat.pdf?cid=vb7",
+  "https://www.vgwaldfischbach-burgalben.de/aktuelles/wahlen/kommunalwahlen-am-09-06-2024/wahlvorschlaege/41-bekanntmachung-wahlvorschlaege-waldfischbach-burgalben.pdf?cid=vba",
+  "https://www.wahlen.rlp.de/fileadmin/wahlen.rlp.de/dokumente-wahlen/ltw/PDF/026_25_Flyer_RepWahlstatistik_Web.pdf",
+  "https://www.wallhausen.de/bekanntmachungen/article/gemeinde/downloads.html",
+  "https://www.wattenheim.de/wp-content/uploads/2018/07/Präsentation-Abschluss-Wattenheim.pdf",
+  "https://www.weilerbach.de/news/veranstaltungskalender-2027/meldeformular-veranstaltungen-2027.pdf?cid=luy",
+  "https://www.wirges.de/gemeinden/dernbach/dorfmoderation/09-11-2017-einladung-dorfrundgang/einladung-auftakt.pdf?cid=3dq",
+  "https://www.wirges.de/gemeinden/dernbach/dorfmoderation/12-10-2017-einladung-auftaktveranstaltung/einladung-auftakt.pdf?cid=3dq",
+  "https://www.wirges.de/gemeinden/dernbach/dorfmoderation/16-11-2017-einladung-arbeitskreissitzungen/einladung-arbeitskreise.pdf?cid=3cw",
+  "https://www.wirges.de/gemeinden/dernbach/dorfmoderation/29-03-2018-einladung-zur-perspektivenveranstaltung/einladung-plakat-abschluss-dernbach-2.pdf?cid=3ac",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2023/2023-05-02022023.pdf?cid=58s",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2023/2023-06-09022023.pdf?cid=58v",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2023/2023-07-16022023.pdf?cid=5av",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2023/2023-08-23022023.pdf?cid=5g4",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2023/2023-09-02032023.pdf?cid=5os",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2023/2023-10-09032023.pdf?cid=5x1",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2023/2023-11-16032023.pdf?cid=5x4",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2023/2023-12-23032023.pdf?cid=5xd",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-01-04012024.pdf?cid=6wj",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-02-11012024.pdf?cid=6vj",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-03-18012024.pdf?cid=6w1",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-04-25012024.pdf?cid=6xj",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-05-01022024.pdf?cid=6xp",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-06-08022024.pdf?cid=6xy",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-07-15022024.pdf?cid=6zm",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-08-22022024.pdf?cid=70s",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-09-29022024.pdf?cid=711",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-10-07032024.pdf?cid=72d",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-11-14032024.pdf?cid=72s",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-12-12032024.pdf?cid=73y",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/2023-gutachten-1981.pdf?cid=dsp",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/2023-gutachten-1995.pdf?cid=e27",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/2023-in-kraft-getretener-bebauungsplan-begruendung.pdf?cid=hm1",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/2023-in-kraft-getretener-bebauungsplan-planurkunde.pdf?cid=hly",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/2023-in-kraft-getretener-bebauungsplan-textliche-festsetzungen.pdf?cid=hhy",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/2023-in-kraft-getretener-bebauungsplan-umweltbericht.pdf?cid=hhv",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/alsenz-sammelmappe-umweltbezogene-stellungnahmen.pdf?cid=171y",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/bebauungsplanentwurf-1.pdf?cid=171m",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/bebauungsplanvorentwurf.pdf?cid=17gd",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/begruendung-2.pdf?cid=171j",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/bekanntmachung-inkrafttreten-klarstellungs-und-ergaenzungssatzung-hauptstrasse-38.pdf?cid=csy",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/in-kraft-getretene-klarstellungs-und-ergaenzungssatzung-planurkunde.pdf?cid=cmg",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/in-kraft-getretene-klarstellungs-und-ergaenzungssatzung-textteil.pdf?cid=cmj",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/lageplan.pdf?cid=171s",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/oeffentliche-bekanntmachung-4.pdf?cid=171g",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/oeffentliche-bekanntmachung-5.pdf?cid=17ga",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/oekologische-untersuchungen-artenschutzrechtl.-betrachtung.pdf?cid=170j",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/umweltbericht-1.pdf?cid=1724",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/vorentwurf-textteil-bplgerbersrech-alsenz.pdf?cid=17gj",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/zusammenstellung-fruehzeitige-oeffentlichkeits-behoerdenbeteiligung-und-abwaegung-gemeinderat-alsenz.pdf?cid=1727",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/wahl-der-ortsbuergermeisterin-der-ortsgemeinde-winterborn-am-25-10-2026/1.-bekanntmachung-wahltag-und-einreichung-von-wahlvorschlaegen.pdf?cid=18as",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/wahl-der-ortsbuergermeisterin-der-ortsgemeinde-winterborn-am-25-10-2026/2.-bekanntmachung-zur-eintragung-der-von-der-meldepflicht-befreiten-p000145649.pdf?cid=18ay",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/wahl-der-ortsbuergermeisterin-der-ortsgemeinde-winterborn-am-25-10-2026/3.-bekanntmachung-einsichtnahme-waehlerverzeichnis.pdf?cid=18av",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/wahl-der-ortsbuergermeisterin-der-ortsgemeinde-winterborn-am-25-10-2026/4.-bekanntmachung-der-zugelassenen-wahlvorschlaege-p000150094-v1.pdf?cid=18js",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/wahl-der-ortsbuergermeisterin-der-ortsgemeinde-winterborn-am-25-10-2026/5.-bekanntmachung-zur-wahl-in-winterborn-kw-41-p000150095-v1.pdf?cid=18jv",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/wahl-der-ortsbuergermeisterin-der-ortsgemeinde-winterborn-am-25-10-2026/vorlaeufige-bekanntmachung-wahlergebnis.pdf?cid=18oa",
+  "https://www.zell-mosel.de/Aktuelles/mitteilungsblatt/anmeldung-web-zeitung.pdf?cid=zee",
+  "https://www.zell-mosel.de/Aktuelles/mitteilungsblatt/meinort-pm-100-prozent-barrierefreiheit-vertragspartner.pdf?cid=1347",
+  "https://www.zell-mosel.de/buergerservice-rathaus/stellen-und-ausbildungsangebote/ausbildung-studium-2027/2026-07-10-stellenausschreibung-azubi-alle-bereiche-ohne-frist-2027.pdf?cid=1e4p",
+  "https://www.zell-mosel.de/buergerservice-rathaus/wahlen/landtagswahl-2026/av-wahlwerbung-ltw-2026-vg-zell-mosel.pdf?cid=1cid",
+  "https://www.zell-mosel.de/buergerservice-rathaus/wahlen/landtagswahl-2026/beantragung-briefwahl.pdf?cid=1cvd",
+  "https://www.zell-mosel.de/buergerservice-rathaus/wahlen/landtagswahl-2026/bm-recht-einsicht-waehlerverzeichnis.pdf?cid=1csm",
+  "https://www.zell-mosel.de/buergerservice-rathaus/wahlen/landtagswahl-2026/briefwahl-rechtzeitig-vornehmen.pdf?cid=1cwj",
+  "https://www.zell-mosel.de/buergerservice-rathaus/wahlen/landtagswahl-2026/ltw-2026.pdf?cid=1d1j",
+  "https://www.zell-mosel.de/buergerservice-rathaus/wahlen/landtagswahl-2026/wahlbekanntmachung-ltw2026-vg-zell.pdf?cid=1cwy"
  ],
  "Ötzingen": {
   "zuletzt": "2026-11-27"
@@ -6708,6 +7854,9 @@
  },
  "Üttfeld": {
   "zuletzt": "2026-11-27"
+ },
+ "Üttfeld|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Üxheim": {
   "zuletzt": "2026-11-27"
