@@ -1,45 +1,48 @@
 {
  "BVV Charlottenburg-Wilmersdorf": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "BVV Friedrichshain-Kreuzberg": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "BVV Lichtenberg": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "BVV Marzahn-Hellersdorf": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "BVV Mitte": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "BVV Neukölln": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "BVV Pankow": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "BVV Reinickendorf": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "BVV Spandau": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "BVV Steglitz-Zehlendorf": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "BVV Tempelhof-Schöneberg": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "BVV Treptow-Köpenick": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Berlin": {
   "zuletzt": "2026-11-27"
  },
  "Portal DiPlanung Berlin": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
+ },
+ "_regex": {
+  "version": 2
  },
  "_verworfen": []
 }
