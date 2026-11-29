@@ -585,6 +585,9 @@
  "Breddorf": {
   "zuletzt": "2026-11-27"
  },
+ "Breddorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Bremervörde": {
   "zuletzt": "2026-11-27"
  },
@@ -635,7 +638,7 @@
   "zuletzt": "2026-11-29"
  },
  "Buchholz in der Nordheide": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Buchholz in der Nordheide|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -740,7 +743,7 @@
   "zuletzt": "2026-11-29"
  },
  "Celle": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Celle|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -779,7 +782,7 @@
   "zuletzt": "2026-11-29"
  },
  "Cuxhaven": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Cuxhaven|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -830,7 +833,7 @@
   "zuletzt": "2026-11-29"
  },
  "Delmenhorst": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Delmenhorst|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -1246,7 +1249,7 @@
   "zuletzt": "2026-11-27"
  },
  "Garbsen": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Garbsen|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -1352,7 +1355,7 @@
   "zuletzt": "2026-11-27"
  },
  "Goslar": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Goslar|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -1446,7 +1449,7 @@
   "zuletzt": "2026-11-27"
  },
  "Göttingen": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Göttingen|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -1500,7 +1503,7 @@
   "zuletzt": "2026-11-27"
  },
  "Hameln": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Hameln|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -1537,7 +1540,7 @@
   "zuletzt": "2026-11-29"
  },
  "Hannover": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Hannover|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -1637,6 +1640,9 @@
  "Hehlen": {
   "zuletzt": "2026-11-27"
  },
+ "Heidekreis|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Heidekreis|verwaltung": {
   "zuletzt": "2026-11-29"
  },
@@ -1688,6 +1694,9 @@
  "Hepstedt": {
   "zuletzt": "2026-11-27"
  },
+ "Hepstedt|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Hermannsburg": {
   "zuletzt": "2026-11-27"
  },
@@ -1714,7 +1723,7 @@
   "zuletzt": "2026-11-29"
  },
  "Hildesheim": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Hildesheim|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -2056,7 +2065,7 @@
   "zuletzt": "2026-11-29"
  },
  "Laatzen": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Laatzen|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -2118,6 +2127,9 @@
  "Landkreis Hameln-Pyrmont|verwaltung": {
   "zuletzt": "2026-11-29"
  },
+ "Landkreis Harburg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Landkreis Harburg|verwaltung": {
   "zuletzt": "2026-11-29"
  },
@@ -2130,7 +2142,13 @@
  "Landkreis Leer|verwaltung": {
   "zuletzt": "2026-11-29"
  },
+ "Landkreis Lüchow-Dannenberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Landkreis Lüchow-Dannenberg|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Nienburg/Weser|amtsblatt": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Nienburg/Weser|verwaltung": {
@@ -2145,10 +2163,16 @@
  "Landkreis Peine|verwaltung": {
   "zuletzt": "2026-11-29"
  },
+ "Landkreis Rotenburg (Wümme)|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Landkreis Rotenburg (Wümme)|verwaltung": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Schaumburg|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Stade|amtsblatt": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Stade|verwaltung": {
@@ -2257,7 +2281,7 @@
   "zuletzt": "2026-11-29"
  },
  "Lehrte": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Lehrte|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -2317,7 +2341,7 @@
   "zuletzt": "2026-11-27"
  },
  "Lingen": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Lingen|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -2394,7 +2418,7 @@
   "zuletzt": "2026-11-27"
  },
  "Lüneburg": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Lüneburg|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -2473,7 +2497,7 @@
   "zuletzt": "2026-11-27"
  },
  "Meppen": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Meppen|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -2616,7 +2640,7 @@
   "zuletzt": "2026-11-29"
  },
  "Nordhorn": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Nordleda": {
   "zuletzt": "2026-11-27"
@@ -2786,7 +2810,7 @@
   "zuletzt": "2026-11-29"
  },
  "Papenburg": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Papenburg|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -2804,7 +2828,7 @@
   "zuletzt": "2026-11-27"
  },
  "Peine": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Peine|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -3077,6 +3101,10 @@
  "Samtgemeinde Elbmarsch|verwaltung": {
   "zuletzt": "2026-11-29"
  },
+ "Samtgemeinde Elbtalaue": {
+  "si_max": 15403,
+  "zuletzt": "2026-11-29"
+ },
  "Samtgemeinde Emlichheim": {
   "zuletzt": "2026-11-28"
  },
@@ -3102,6 +3130,9 @@
   "zuletzt": "2026-11-28"
  },
  "Samtgemeinde Fintel|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Samtgemeinde Fredenbeck": {
   "zuletzt": "2026-11-29"
  },
  "Samtgemeinde Gartow": {
@@ -3488,7 +3519,7 @@
   "zuletzt": "2026-11-29"
  },
  "Stade": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Stadland": {
   "si_max": 813,
@@ -3992,13 +4023,13 @@
   "zuletzt": "2026-11-29"
  },
  "Wolfenbüttel": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Wolfenbüttel|amtsblatt": {
   "zuletzt": "2026-11-29"
  },
  "Wolfsburg": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Wolfsburg|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -4037,7 +4068,7 @@
   "zuletzt": "2026-11-27"
  },
  "Wunstorf": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Wurster Nordseeküste": {
   "zuletzt": "2026-11-28"
@@ -4110,11 +4141,43 @@
   "https://buergerinfo.spiekeroog.de/to0050.asp?__ktonr=16114": "2026-11-28",
   "https://buergerinfo.spiekeroog.de/to0050.asp?__ktonr=16115": "2026-11-28",
   "https://buergerinfo.spiekeroog.de/to0050.asp?__ktonr=16138": "2026-11-28",
+  "https://edewecht.de/wp-content/uploads/2026/11/Amtsblatt-Edewecht-56.2026.pdf#0": "2026-11-29",
   "https://emlichheim.gremien.info/oparl/paper/231605100137": "2026-11-28",
   "https://gmh.ris.itebo.de/bi/to0050.asp?__ktonr=245389": "2026-11-28",
   "https://gmh.ris.itebo.de/bi/vo0050.asp?__kvonr=21476": "2026-11-28",
   "https://gnarrenburg.ris.itebo.de/bi/to0050.asp?__ktonr=2360": "2026-11-28",
   "https://gnarrenburg.ris.itebo.de/bi/vo0050.asp?__kvonr=360": "2026-11-28",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=100383": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=101418": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=102390": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=105781": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=106098": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=107958": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=108423": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=108777": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=110529": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=110667": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=111181": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=112669": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=112812": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=113268": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=113982": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=113984": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=114205": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=114231": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=114335": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=114817": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=114818": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=114830": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=115857": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=116596": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=120795": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=123943": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=123966": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=99353": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=99755": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/vo0050.asp?__kvonr=23521": "2026-11-29",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/vo0050.asp?__kvonr=25935": "2026-11-29",
   "https://ratsinfo.harpstedt.info/bi/vo0050.asp?__kvonr=52923": "2026-11-28",
   "https://ratsinfo.luechow-wendland.de/luechow/buergerinfo/to0050.asp?__ktonr=40930": "2026-11-28",
   "https://ratsinfo.luechow-wendland.de/luechow/buergerinfo/to0050.asp?__ktonr=40953": "2026-11-28",
@@ -4167,12 +4230,24 @@
   "https://www.boesel.de/fileadmin/gemeinde-boesel/files/pdf/wirtschaft-wohnen-klimaschutz/Freiflaechenphotovoltaik/2025/Karte_5_Umsetzungsstrategie_Verortung.pdf": "2026-11-28",
   "https://www.ehra-lessien.de/wp-content/uploads/2026/10/AFB_PV-FFA_Final_Rev20240830.pdf": "2026-11-28",
   "https://www.ehra-lessien.de/wp-content/uploads/2026/10/FFH-VVP_PVA_P-202_Ehra-Lessien_Anlage3.pdf": "2026-11-28",
+  "https://www.fassberg.de/portal/dokumenteplus-900000084-29550.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0#1": "2026-11-29",
+  "https://www.fassberg.de/portal/dokumenteplus-900000122-29550.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0#1": "2026-11-29",
+  "https://www.fassberg.de/portal/dokumenteplus-900000168-29550.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0#1": "2026-11-29",
+  "https://www.fassberg.de/portal/dokumenteplus-900000174-29550.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0#0": "2026-11-29",
+  "https://www.fassberg.de/portal/dokumenteplus-900000174-29550.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0#1": "2026-11-29",
   "https://www.gemeinde-heyen.de/bauplaetze.php": "2026-11-28",
+  "https://www.gemeinde-jade.de/verwaltung-politik/bekanntmachungen-veroeffentlichungen-hinweise/downloadbereich/#0": "2026-11-29",
+  "https://www.gemeinde-meine.de/images/bekanntmachungen/20261102Plotfile%204-1_Moorkamp.pdf#0": "2026-11-29",
   "https://www.grasberg.de/images/gemeinde_grasberg/Aktuelle%20Bauleitplanverfahren/34.%20Anderung%20des%20Flachennutzungsplanes%20und%20Bebauungsplan%20Nr.%2055%20solarpark%20wilstedtermoor/Anhang-II_Naturschutzfachliche-Erfassungen.pdf": "2026-11-28",
   "https://www.hameln.de/fileadmin/media/Dokumente/Energie_und_Klimaschutz/Solarkataster/1894-solarkataster-10-schritte-zur-eigenen-solaranlage.pdf": "2026-11-28",
+  "https://www.hansestadt-uelzen.de/_Resources/Persistent/c/4/0/8/c408297c0637bdb39dacbf00a8ed5596f0b0076c/Erg%C3%A4nzungssatzung_Hanstedt%20II_Winkelberg%20_Hansestadt%20Uelzen.pdf#0": "2026-11-29",
   "https://www.hohenhameln.de/allris/vo020.asp?VOLFDNR=1267": "2026-11-28",
   "https://www.ihk.de/oldenburg/geschaeftsfelder/unsereregion/aktuell-vorliegende-bauleitplaene-3355742#0a2654fe6008": "2026-11-28",
   "https://www.ihk.de/oldenburg/geschaeftsfelder/unsereregion/aktuell-vorliegende-bauleitplaene-3355742#a2909dde0f74": "2026-11-28",
+  "https://www.landkreis-lueneburg.de/_Resources/Persistent/b/7/8/0/b780658ff07691349864d88f87db295fb7467943/06e-2026_241-247_Online.pdf#0": "2026-11-29",
+  "https://www.landkreis-lueneburg.de/_Resources/Persistent/e/e/2/4/ee24ba0c3b3c0925fec4d78ba377b45c00f3c698/04-2025_153-177_Online.pdf#0": "2026-11-29",
+  "https://www.landkreis-northeim.de/medien/dokumente/amtsblatt_67_2026.pdf?20260928123138#0": "2026-11-29",
+  "https://www.lingen.de/pdf_files/ab-2024/elektronisches-amtsblatt-lingen-nr-02-vom-15012025_12067_2.pdf#0": "2026-11-29",
   "https://www.luehe-online.de/seite/794488/photovoltaik-und-solarthermie-in-steinkirchen.html?modus=drucken": "2026-11-28",
   "https://www.ratsinfo-lohne.de/bi/to0050.asp?__ktonr=36785": "2026-11-28",
   "https://www.ratsinfo-lohne.de/bi/to0050.asp?__ktonr=39458": "2026-11-28",
@@ -4182,8 +4257,15 @@
   "https://www.samtgemeinde-brome.de/wp-content/uploads/2024/04/Konzept-Freiflaechen-Photovoltaik.pdf": "2026-11-29",
   "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/FNP14_14a_AEnd__Photovoltaik___Abgrenzung.pdf": "2026-11-28",
   "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/FNP14_14a_AEnd__Photovoltaik___Soellingen.pdf": "2026-11-28",
+  "https://www.stadt-bergen.de/portal/dokumenteplus-900000876-29501.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0#0": "2026-11-29",
+  "https://www.stadt-bergen.de/portal/dokumenteplus-900001002-29501.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0#0": "2026-11-29",
+  "https://www.stadt-bergen.de/portal/dokumenteplus-900001074-29501.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0#0": "2026-11-29",
+  "https://www.stadt-bergen.de/portal/dokumenteplus-900001172-29501.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0#0": "2026-11-29",
+  "https://www.stadt-helmstedt.de/rathaus/wahlen/kommunalwahl-2021/die-ergebnisse-zum-download.html#0": "2026-11-29",
   "https://www.tarmstedt.de/index.php/files/Tarmstedt/Rathaus/Satzungen/Kriterienkatalog Freiflächen-PV-Anlagen 1. geänderte Fassung vom 23.09.2025.pdf": "2026-11-28",
-  "https://www.tuelau.de/?loadCustomFile=Bekanntmachung/2026/Photovoltaik-Freiflachenanlage/PV-FF_Tulau_3-1_vhbz_Bplan-Orig.pdf": "2026-11-28"
+  "https://www.tuelau.de/?loadCustomFile=Bekanntmachung/2026/Photovoltaik-Freiflachenanlage/PV-FF_Tulau_3-1_vhbz_Bplan-Orig.pdf": "2026-11-28",
+  "https://www.tuelau.de/?loadCustomFile=RS-Einladungen_2026/2026.07.01-Einladung_Ratssitzung.pdf#0": "2026-11-29",
+  "https://www.tuelau.de/?loadCustomFile=RS_Niederschrift_2026/2026.07.01_Protokoll_Sitzung-oT.pdf#0": "2026-11-29"
  },
  "_regex": {
   "version": 2
@@ -4200,6 +4282,7 @@
   "http://buergerinfo.hinte.de/vo0050.asp?__kvonr=2008",
   "http://buergerinfo.hinte.de/vo0050.asp?__kvonr=2108",
   "http://elmasse.ris.itebo.de/bi/vo0050.asp?__kvonr=4483",
+  "http://nla.niedersachsen.de/download/47934/Benutzungsordnung_fuer_das_Niedersaechsische_Landesarchiv.pdf",
   "http://salzbergenris.itebo.de/bi/vo0050.asp?__kvonr=1802",
   "http://www.bad-bodenteich.de/home/ihre-samtgemeinde/aktuelles/PortalData/4/Resources/sga-dateien/dokumente/Einzugserm_chtigung.pdf",
   "http://www.bad-bodenteich.de/home/ihre-samtgemeinde/aktuelles/home/ihre-samtgemeinde/aktuelles/PortalData/4/Resources/sga-dateien/dokumente/Einzugserm_chtigung.pdf",
@@ -4219,6 +4302,7 @@
   "http://www.dammer-berge.de/freizeitaktiv_Maerz_2024_lowres_Einzelseiten.pdf",
   "http://www.doerpen.de/city_info/display/dokument/show.cfm?region_id=464&id=412078",
   "http://www.duensen.de/images/DÜNSEN_-_ergänzte_Auswertung_unser_Dorf_unsere_Zukunft_.pdf",
+  "http://www.gemeinde-himbergen.de/aktuell.html",
   "http://www.grasberg.de/images/gemeinde_grasberg/Bekanntmachung/Pressemitteilung evb.pdf",
   "http://www.hemmoor-services.de/Buergerbroschuere-SG-Hemmoor-2022.pdf",
   "http://www.landkreisgoettingen.de/Themen-Leistungen/Abfall-Entsorgung/Abfallwirtschaftsbetrieb/Downloads-Abfallwirtschaft/Abfalljournale-ab-2025/",
@@ -4248,6 +4332,7 @@
   "http://www.soehlde.de/Rathaus-Politik/Verwaltung/Mitteilungen/Ab-Mai-2025-nur-noch-digitale-Passfotos-f%C3%BCr-Ausweisdokumente.php?object=tx,4219.5.1&ModID=7&FID=4219.18195.1&NavID=4219.12&kat=4219.11",
   "http://www.stadt-helmstedt.de/fileadmin/user_upload/01_Rathaus/Ratsinfo/Protokolle/Verwaltungsbericht-2016.pdf",
   "http://www.stadt-helmstedt.de/fileadmin/user_upload/Stadtfuehrungen_2019.pdf",
+  "http://www.tarmstedt.de/index.php/files/Tarmstedt/Rathaus/Satzungen/Kriterienkatalog Freiflächen-PV-Anlagen 1. geänderte Fassung vom 23.09.2025.pdf",
   "https://badlaer.ris.itebo.de/bi/vo0050.asp?__kvonr=2042",
   "https://barendorf.info/wp-content/uploads/2024/12/Satzung-ueber-die-Festsetzung-der-Hebesaetze-fuer-die-Realsteuer.pdf",
   "https://barendorf.info/wp-content/uploads/2024/12/Veraenderungssperre-Altdorf-Neuaufstellung-am-29.12.2022-01.pdf",
@@ -4403,6 +4488,7 @@
   "https://gmh.ris.itebo.de/bi/vo0050.asp?__kvonr=23178",
   "https://gmh.ris.itebo.de/bi/vo0050.asp?__kvonr=23179",
   "https://gmh.ris.itebo.de/bi/vo0050.asp?__kvonr=23264",
+  "https://gnarrenburg.ris.itebo.de/bi/to0050.asp?__ktonr=1016",
   "https://gnarrenburg.ris.itebo.de/bi/to0050.asp?__ktonr=2349",
   "https://herzlakeris.itebo.de/bi/vo0050.asp?__kvonr=2162",
   "https://informiert.osnabrueck.de/fileadmin/demokratisch/Bekanntmachungen/Bekanntmachungen_2024/2024-12-06_Bekanntmachung_und_Auslegungsunterlagen_Festsetzung_UEberschwemmungsgebiet_Wilkenbach.pdf",
@@ -4446,6 +4532,66 @@
   "https://nla.niedersachsen.de/download/47934/Benutzungsordnung_fuer_das_Niedersaechsische_Landesarchiv.pdf",
   "https://ostfriesland.intercolocdn.com/werdum/Service/Karte_Werdum.pdf",
   "https://rat.gellersen.de/buergerinfo/vo0050.asp?__kvonr=70241",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=100211",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=101681",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=101932",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=102926",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=103176",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=103231",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=103432",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=103727",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=103873",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=103895",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=104620",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=104654",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=104870",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=105250",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=105592",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=105902",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=105976",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=106305",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=106533",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=106570",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=107040",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=107043",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=107049",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=108623",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=108933",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=109210",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=109423",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=109587",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=109588",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=110978",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=111100",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=111351",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=111355",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=111390",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=111640",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=112038",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=112379",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=112901",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=113028",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=113981",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=114686",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=115288",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=120200",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=120420",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=122500",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=122845",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=99333",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/to0050.asp?__ktonr=99810",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/vo0050.asp?__kvonr=22292",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/vo0050.asp?__kvonr=22741",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/vo0050.asp?__kvonr=22977",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/vo0050.asp?__kvonr=23077",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/vo0050.asp?__kvonr=23158",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/vo0050.asp?__kvonr=23164",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/vo0050.asp?__kvonr=23515",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/vo0050.asp?__kvonr=23661",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/vo0050.asp?__kvonr=23760",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/vo0050.asp?__kvonr=24313",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/vo0050.asp?__kvonr=24513",
+  "https://ratsinfo.elbtalaue.de/buergerinfo/vo0050.asp?__kvonr=26169",
   "https://ratsinfo.grossenkneten.de/bi/to0050.asp?__ktonr=14934",
   "https://ratsinfo.grossenkneten.de/bi/to0050.asp?__ktonr=14935",
   "https://ratsinfo.grossenkneten.de/bi/to0050.asp?__ktonr=15212",
@@ -4542,9 +4688,12 @@
   "https://wesermarsch.de/wp-content/uploads/2026/06/E-Amtsblatt_Nr_10.pdf",
   "https://wesermarsch.de/wp-content/uploads/2026/06/E-Amtsblatt_Nr_11-1.pdf",
   "https://wiefelstede.de/wp-content/uploads/2025/11/Elektronisches-Amtsblatt-der-Gemeinde-Wiefelstede-Jahrgang-2024.pdf",
+  "https://wiefelstede.de/wp-content/uploads/2025/11/Elektronisches-Amtsblatt-der-Gemeinde-Wiefelstede-Jahrgang-2024.pdf#0",
   "https://wiefelstede.de/wp-content/uploads/2025/12/Elektronisches-Amtsblatt-der-Gemeinde-Wiefelstede-Jahrgang-2022.pdf",
   "https://wiefelstede.de/wp-content/uploads/2025/12/Elektronisches-Amtsblatt-der-Gemeinde-Wiefelstede-Jahrgang-2023.pdf",
+  "https://wiefelstede.de/wp-content/uploads/2025/12/Elektronisches-Amtsblatt-der-Gemeinde-Wiefelstede-Jahrgang-2023.pdf#0",
   "https://wiefelstede.de/wp-content/uploads/2025/12/Elektronisches-Amtsblatt-der-Gemeinde-Wiefelstede-Jahrgang-2025-3.pdf",
+  "https://wiefelstede.de/wp-content/uploads/2025/12/Elektronisches-Amtsblatt-der-Gemeinde-Wiefelstede-Jahrgang-2025-3.pdf#0",
   "https://wilstedt.de/wilstedt2018/images/gross/Stellenausschreibungen/Flyer-Grundschule-Wilstedt.pdf",
   "https://wilstedt.de/wilstedt2018/images/gross/download-gemeinde-wilstedt/oeffentlich/Bauleitplanverfahren/B-Plan 15 Am alten Bahnhof/2023-11-03-Auslegungstext-mit-Unterschrift-Bgm.pdf",
   "https://wilstedt.de/wilstedt2018/images/gross/download-gemeinde-wilstedt/oeffentlich/Bauleitplanverfahren/B-Plan 15 Am alten Bahnhof/Bauleitplanung_C45823102312270.pdf",
@@ -4639,6 +4788,7 @@
   "https://www.bad-muender.de/alle-downloads/send/2-stadt-bad-muender/2382-oeffentliches-sitzungspaket-des-feuerschutzausschusses-am-02-12-2026.html",
   "https://www.bad-muender.de/alle-downloads/send/2-stadt-bad-muender/2383-oeffentliches-sitzungspaket-des-lehensausschusses-am-30-11-2026.html",
   "https://www.bad-muender.de/alle-downloads/send/2-stadt-bad-muender/2384-oeffentliches-sitzungspaket-des-planungsausschusses-am-01-12-2026.html",
+  "https://www.bad-muender.de/alle-downloads/send/2-stadt-bad-muender/2384-oeffentliches-sitzungspaket-des-planungsausschusses-am-01-12-2026.html#0",
   "https://www.badiburg.de/Rathaus/B%C3%BCrgerservice%20&%20Verwaltung/Verwaltung%20&%20Ansprechpartner/Karriere/Flyer-Ausbildung/Flyer-Ausbildung-VFA-2021.pdf",
   "https://www.badiburg.de/Rathaus/Rathaus%20Online/Brandschutzbedarfsplan%20Stadt%20Bad%20Iburg/Brandschutzbedarfsplan%20Stadt%20Bad%20Iburg.PDF",
   "https://www.bassum.de/medien/dokumente/2022_08_29_ltw_2022_gemeinsame_bekanntmachung_waehlerverzeichnis_002_.pdf?20220902123012",
@@ -4817,6 +4967,7 @@
   "https://www.cappeln.de/rathaus/aktuelles/2026-02-05_Bekanntmachung_fruehzeitige_Beteiligung_der_OEffentlichkeit_B-Plan_51.pdf?m=1770308290&",
   "https://www.cappeln.de/rathaus/aktuelles/2026-06-19_Amtliche_Bekanntmachung_Ratssitzung_am_29.06.2026.pdf?m=1781856454&",
   "https://www.cappeln.de/rathaus/verwaltung/2026-11-01_Verwaltungsgliederungsplan_beide_Seiten_(PDF).pdf",
+  "https://www.clausthal-zellerfeld.de/clausthal-zellerfeld/startseite/wirtschaft-bauen/bauleitplanung/bauleitplaene-im-verfahren/93-aenderung-des-flaechennutzungsplans-solarpark/2023-09-18-92-f-plan-komplett.pdf?cid=uh4",
   "https://www.cremlingen.de/files/Rundschau2025/2025_Rundschau_10.pdf",
   "https://www.cremlingen.de/files/Rundschau2025/2025_Rundschau_11.pdf",
   "https://www.cremlingen.de/files/Rundschau2025/2025_Rundschau_12.pdf",
@@ -4993,6 +5144,7 @@
   "https://www.flecken-ottersberg.de/downloads/datei/MjIwMDhkMjMwYTM0OGQwM1VBc2lvOVFsSngwOFF3NDNWMitMZnlhL3NoV1dVeFdOdnBUSEdGRklDbWlXVFhRYmk1N2IvMFJ5Z1FoOERVRVczalJlTFdKc1E1aDN2OFpkMnlFR01iVlYrcjFJcjFrenZTNklaSm9OSHVIM1NGck8vWEtJVE5XeVBNaCszT3pz",
   "https://www.flecken-ottersberg.de/downloads/datei/MjZkMmEzYWRkYTRhMDAzY2hjUWtrbDNLUm9LWE5jV25WVk1vaGkyT3EzS2xpMThsblByTzBDV0E1c1hTN3ZScGxQK1V5VnJZUlRmTndpd3NyWndVczhGWldhTmx5aTBIWU5HdTZZY3lvVEQyVS9FWnN1OHhiUUU4QitkNllOU0N6dTI1MEtuYlVmeXVQUUF6RjM4WWozRGdzQnFoZVZkSmExaFZWZz09",
   "https://www.flecken-ottersberg.de/downloads/datei/NDQwOWJiYTQ4MGQ4MzMwNWRLN0pJcU4rcGI0U3gwVGh4NlZBN3cyb2dCWEJyWTB2KzFMV1doR25KcUhNcCtqZ1JXUDJ1WW00NzczdmxEOEtXSnVkdVcwY2l0RWY4M1Mrdm5Qam81R2RGTnduU05lYTliVFlZQVkvQjcxbzRja2hoRUlRR1FhM2gyaHJRNTB1",
+  "https://www.flecken-ottersberg.de/downloads/datei/NDQwOWJiYTQ4MGQ4MzMwNWRLN0pJcU4rcGI0U3gwVGh4NlZBN3cyb2dCWEJyWTB2KzFMV1doR25KcUhNcCtqZ1JXUDJ1WW00NzczdmxEOEtXSnVkdVcwY2l0RWY4M1Mrdm5Qam81R2RGTnduU05lYTliVFlZQVkvQjcxbzRja2hoRUlRR1FhM2gyaHJRNTB1#0",
   "https://www.flecken-ottersberg.de/downloads/datei/NTQzYTU5ZmM5NjRkZTE4YWNEZFozeENpTnM0Z0RscHVJTWl0REZVTmRLdzJxU0t0OXlPaUhLamlLQWtSU3BDWXdsVjVnMFdyYXQvMHdpdjZqYllSVStBbnlETWVoN1grblFiNkJ2eFltd0pORmhFcFRMU1dUSENkYi83Q2srV2VNR0t5TE5TU29SMElXVEMx",
   "https://www.flecken-ottersberg.de/downloads/datei/NWYxODk1MDE1ZTVmMmI0OFBHemhWWGluUzhjZVgvMGU2WXY4Z1ZzRnc4SnRYNE9Sdm9sVlZnaXhKejBnM3RJc2JxaVlXZ1RpWWJZS0ZudzB1UXVCM0NJRTBoenJiOE1tNm1PWGt5cUVlamhmKzNZMkQ3SmlGeFFDWkFGanFLUERkNHo3cGxXUHZtSFRMVUtL",
   "https://www.flecken-ottersberg.de/downloads/datei/Njk4Y2RhZThjY2VlNzVkMGQxeExkNkkyZFE1d05UZ0xxUXUrYjZ6NDJMQUlHbTVMdWMzcTdZM2lXU09CakpJaGJzZGRHS24wcTlkS09tdXd5ZllrdHZqZnE5dG5wcE9TdWdkc1Bld1dZQUJ2STZicEpOOVo4eTY0dzQ3bjRzWTN3d1ExTGFYQ04xd0ZIMG5N",
@@ -5044,7 +5196,9 @@
   "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Gemeinde/Bekanntmachungen/2023/3._Quartal/CO2_Bilanz__Bunde.pdf",
   "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Gemeinde/Bekanntmachungen/2023/3._Quartal/Praesentation_Orientierungsberatung_Klimaschutz.pdf",
   "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Gemeinde/Bekanntmachungen/2026/HP_2026_wesentliche_Produkte_Urschrift_1.pdf",
+  "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Gemeinde/Bekanntmachungen/2026/HP_2026_wesentliche_Produkte_Urschrift_1.pdf#0",
   "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Gemeinde/Bekanntmachungen/2026/Widmung_Zuwegung_Steinhausstr._168A_170_170A_-_Amtsblatt.pdf",
+  "https://www.gemeinde-heyen.de/bauplaetze.php",
   "https://www.gemeinde-jade.de/downloads/datei/Nzc5MDJmOGI2ZDkwZGY2Zkpydm80ckFMTXJnV1F4ZE9WRVJIU0VpVDBrd0lQdXJDdStRU2lvczVyRlRtOGxRZ3J6bTlOMUxPMUw3SUV2Q1BObEtaa21OMjJwQ3dqNUp2TzlJclYrcFpraGJqMFdteTBBT3FxeEFPRk9XYlFCU05KQXpDWTN6aTRhY2hXa0RPVWF1bTFVZnBvM2ZwWVNlaXZObTczdz09",
   "https://www.gemeinde-jade.de/verwaltung-politik/bekanntmachungen-veroeffentlichungen-hinweise/downloadbereich/",
   "https://www.gemeinde-luedersburg.de/wp-content/uploads/07_AFB25.221_Koester_21379Lue_20251001_V1.pdf",
@@ -5062,6 +5216,7 @@
   "https://www.gemeinde-luedersburg.de/wp-content/uploads/Bekanntmachung_2022_03_17.pdf",
   "https://www.gemeinde-luedersburg.de/wp-content/uploads/Bekanntmachung_Ratssitzung_20231207.pdf",
   "https://www.gemeinde-luedersburg.de/wp-content/uploads/Entwurf-Begruendung-vorhabenbez.-B-Plan-Nr.-8-Vorhaben-im-Tessenfeld-Nr.-9-Juergenstorf_Gemeinde-Luedersburg-v.-August-2026.pdf",
+  "https://www.gemeinde-luedersburg.de/wp-content/uploads/Entwurf-Begruendung-vorhabenbez.-B-Plan-Nr.-8-Vorhaben-im-Tessenfeld-Nr.-9-Juergenstorf_Gemeinde-Luedersburg-v.-August-2026.pdf#0",
   "https://www.gemeinde-luedersburg.de/wp-content/uploads/Hebesatzung_20250101.pdf",
   "https://www.gemeinde-luedersburg.de/wp-content/uploads/Ratssitzung20221208.pdf",
   "https://www.gemeinde-luedersburg.de/wp-content/uploads/Vorhaben-und-Erschliessungsplan-vorhabenbez.-B-Plan-Nr.-8-Vorhaben-im-Tessenfeld-Nr.-9-Juergenstorf-v.-August-2026.pdf",
@@ -5089,9 +5244,13 @@
   "https://www.gemeinde-rosengarten.de/downloads/datei/ZWY0MTViYzBkYjEyZjkzOEI2NlZmNlpDbW9JSmxEUGhqTlBBUk0rN1VYME1vbDFjUEIxaFkyQmwvU1hwY29MY2RteFJGeC96YjNLYnJ3U051SkpiTTNCT2wvcWJ2U0s2K1R5ZWxmNHQwYkgyaTdhTjlta3lsaXY0eklnWGJUUUxtdVNlUzlPVzVISFhveTJDZHlWQ3U2cUtCakZoc1V3S2J0UWlLNG1JZ1RMNVIzVG1mMnRhRGtvUzRGbnZUMnIwcUliUnlJc0d2VTNTL3doWERZeGU1MmRuZVBLRmpqaGVWbm13UDNYRnpFcUZJdVBWZ2Y1c0VDQjBNT1E9",
   "https://www.gemeinde-rosengarten.de/portal/dokumenteplus-900000108-20170.html?ordner=1&containerSort=0&schwelle_zuklappen=5&naviID=0&brotID=0",
   "https://www.gemeinde-rosengarten.de/portal/dokumenteplus-900000219-20170.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.gemeinde-rosengarten.de/portal/dokumenteplus-900000219-20170.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0#0",
   "https://www.gemeinde-rosengarten.de/portal/dokumenteplus-900000220-20170.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.gemeinde-rosengarten.de/portal/dokumenteplus-900000220-20170.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0#0",
   "https://www.gemeinde-rosengarten.de/portal/dokumenteplus-900000274-20170.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.gemeinde-rosengarten.de/portal/dokumenteplus-900000274-20170.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0#0",
   "https://www.gemeinde-rosengarten.de/portal/dokumenteplus-900000299-20170.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.gemeinde-rosengarten.de/portal/dokumenteplus-900000299-20170.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0#0",
   "https://www.gemeinde-schwuelper.de/attachments/article/147/2022-12-19 Bekanntmachung Ratsbeschluss Skateranlage Okerhalle.pdf",
   "https://www.gemeinde-schwuelper.de/attachments/article/147/2025-03-26 geänderte Bekanntmachung Umlegungsbeschluss Braunschweiger Straße mit Lageplan.pdf",
   "https://www.gemeinde-schwuelper.de/attachments/article/147/2025-04-04_Bekanntmachung RM Hornstein.pdf",
@@ -5111,6 +5270,7 @@
   "https://www.gemeinde-schwuelper.de/attachments/article/147/Tab_13a_4-1_HarxbüttelerStrWest-mÖBV.pdf",
   "https://www.gemeinde-schwuelper.de/attachments/article/147/_B-Plan_13a_3-2-4-2_HarxbüttelerStrWest-mÖBV.pdf",
   "https://www.gemeinde-schwuelper.de/attachments/article/147/_Plotfile 4a-3_AlterOrtskern IIAB 3Änd.pdf",
+  "https://www.gemeinde-schwuelper.de/attachments/article/147/_Plotfile 4a-3_AlterOrtskern IIAB 3Änd.pdf#0",
   "https://www.gemeinde-schwuelper.de/attachments/article/147/unterschr.Bekanntm.erneute Auslegung_Alter Ortskern,II.Abschnitt,3.Änd_Internet.pdf",
   "https://www.gemeinde-stelle.de/downloads/datei/MmNjMWI1NTMxNDZhOWQ2MHJ0bWFrNjEwc0pqb3IyNTRvRk44bGhNdmZEbUZWRWRIVU05WXBnNmduYjVCdDRRTXVuTGxBdHU0ZlpzdUphK2lZbXByK0NWTzIyZ2xTeXRtM3kzaFlGNVhVUmdyY1l6K0MyV3lLc1E0TEduR24xQ1JKbXFzTFYvN1VRZzcyZ3M4Y1ZXYW9WenM3YUUyMU0rVlRmSDZDT0IyR0JscUp0c1NSbHJ1d1dXVDZsaz0",
   "https://www.gemeinde-stelle.de/downloads/datei/NmZlM2ExMTgwOGQ5ZWEzZm9QUmpKTWdIUE41MzROME5IdklMRnpHQ0pEa3FMUzlsS1hxT25UQzdoWUdvdzBtS1BqYnZQVEZmVWVMUko5TDFEb09hbU9ydU1pTklkYVdYbWdqd3NkbWUzVjlXV3VtR3FHaXQxN1U3bGZTZkRVREtUcjI0NDlqckNCNytEWDdDbndnU1NhVFBZVC94a0d1bFZJVEVhUT09",
@@ -5187,6 +5347,7 @@
   "https://www.hameln.de/fileadmin/media/Dokumente/Amtsblatt/2026/Amtsblatt_Stadt_Hameln_11K-2026.pdf",
   "https://www.hameln.de/fileadmin/media/Dokumente/Amtsblatt/2026/Amtsblatt_Stadt_Hameln_9J-2026.pdf",
   "https://www.hameln.de/fileadmin/media/Dokumente/Amtsblatt/2026/Amtsblatt_Stadt_Hameln_9K-2026.pdf",
+  "https://www.hameln.de/fileadmin/media/Dokumente/Energie_und_Klimaschutz/Solarkataster/1894-solarkataster-10-schritte-zur-eigenen-solaranlage.pdf",
   "https://www.hameln.de/fileadmin/media/Hameln_Fotos/Veranstaltungen/Hameln._Komm__wie_Du_bist/Umfragen_Klima-Kiste_Aktuell.pdf",
   "https://www.hansestadt-lueneburg.de/_Resources/Persistent/0/3/7/3/037387c43b26b4e749bc019177a31d7e8ab87378/01_Bleckeder%20Landstra%C3%9Fe_Bekanntmachung%20nach%20VA%20-Presse.pdf",
   "https://www.hansestadt-lueneburg.de/_Resources/Persistent/1/3/a/5/13a5b292d8a0a994d947e127579282fbf698bcfa/nderungsbekanntmachung_Wahlergebnis%20Gemeinderat.pdf",
@@ -5270,6 +5431,26 @@
   "https://www.hasbergen.de/city_info/display/dokument/show.cfm?region_id=5&id=766",
   "https://www.hasbergen.de/city_info/display/dokument/show.cfm?region_id=5&id=767",
   "https://www.hasbergen.de/city_info/display/dokument/show.cfm?region_id=5&id=884",
+  "https://www.heidekreis.de/_Resources/Persistent/0/a/b/f/0abf82e56439a26ad94c4ba4fb219988704a2b2a/Amtsblatt%2021_2025.pdf",
+  "https://www.heidekreis.de/_Resources/Persistent/2/1/8/9/21898ee8464e091d30f54b563de15630542bb51d/Amtsblatt%2017_2026.pdf",
+  "https://www.heidekreis.de/_Resources/Persistent/2/5/8/7/25872b6eecad0a4c5c49d5b03bfc7d5c07abab7e/Amtsblatt%2016_2026.pdf",
+  "https://www.heidekreis.de/_Resources/Persistent/3/9/0/9/39092248a022831d9924342611ebf7f313db2be2/Amtsblatt%205_2026.pdf",
+  "https://www.heidekreis.de/_Resources/Persistent/4/6/8/b/468bce789e6d495787991ff85e521cdecf06fdf9/Amtsblatt%2009_2026.pdf",
+  "https://www.heidekreis.de/_Resources/Persistent/4/f/3/2/4f322d939dbd6ea88b301145a8051a2ddc9bf719/Amtsblatt%206_2026.pdf",
+  "https://www.heidekreis.de/_Resources/Persistent/5/f/5/3/5f53e3ea938c8a17fd4c2bbb452e9944f86b4cdf/Amtsblatt%2010_2026.pdf",
+  "https://www.heidekreis.de/_Resources/Persistent/6/8/8/b/688bf498417ca6c7b7ff572b849b13c41aa9cd9f/Amtsblatt%2014_2026.pdf",
+  "https://www.heidekreis.de/_Resources/Persistent/7/b/9/0/7b90c56c74bac7d6530cd560c5f65599733638e1/Amtsblatt%20Nr.%2013.pdf",
+  "https://www.heidekreis.de/_Resources/Persistent/7/e/6/3/7e6386a498b9f5c12e728cb879dd5c628f265add/Amtsblatt%2008_2026.pdf",
+  "https://www.heidekreis.de/_Resources/Persistent/8/6/c/b/86cb5dc47c0aeaa8bebaaecc76382fc4939e56ea/Amtsblatt%2011_2026.pdf",
+  "https://www.heidekreis.de/_Resources/Persistent/9/2/9/8/9298d2bada85a510e6cc7a27a0df26295e41fec0/Amtsblatt%2007_2026.pdf",
+  "https://www.heidekreis.de/_Resources/Persistent/9/c/d/5/9cd5d9afa19eab5e1c36f7c2cd3f9195101d0487/Amtsblatt%2003_2026.pdf",
+  "https://www.heidekreis.de/_Resources/Persistent/a/1/5/9/a1598c23d99325d2f54ee9a3b1ae44c890accfde/Amtsblatt%202_2026.pdf",
+  "https://www.heidekreis.de/_Resources/Persistent/a/6/5/c/a65c463ab101c73f44917aedd47dd24cc152a57d/Amtsblatt%2012_2026.pdf",
+  "https://www.heidekreis.de/_Resources/Persistent/b/d/f/2/bdf256554564434304aee16572ced20f92e6b015/Amtsblatt%2004_2026.pdf",
+  "https://www.heidekreis.de/_Resources/Persistent/d/9/2/f/d92f0ba11e41f65779a4d4294fc555ccc8c61a5e/20261030_Amtsblatt%2018_2026.pdf",
+  "https://www.heidekreis.de/_Resources/Persistent/d/e/3/d/de3dfd2fbadbedd721293e489d9d67173f7c194f/Amtsblatt%2015_2026%20.pdf",
+  "https://www.heidekreis.de/_Resources/Persistent/f/0/5/f/f05fb6482f68096a850f0acb5dc0e0fc3cf270ba/Amtsblatt%2019_2026.pdf",
+  "https://www.heidekreis.de/_Resources/Persistent/f/f/c/7/ffc7afea1468d205261491f4255ab08164a2c7f4/Amtsblatt%2001_2026.pdf",
   "https://www.hessisch-oldendorf.de/portal/dokumenteplus-900000274-33910.html?ordner=1&containerSort=4&schwelle_zuklappen=-1&naviID=0&brotID=0",
   "https://www.hessisch-oldendorf.de/portal/dokumenteplus-900000275-33910.html?ordner=1&containerSort=4&schwelle_zuklappen=-1&naviID=0&brotID=0",
   "https://www.hessisch-oldendorf.de/portal/dokumenteplus-900000386-33910.html?ordner=1&containerSort=4&schwelle_zuklappen=-1&naviID=0&brotID=0",
@@ -5366,10 +5547,16 @@
   "https://www.jork.de/downloads/datei/ODFmN2FiMzE4MDE4MDEzOTJTRXhhKzROdHNtL1dPM3huY1JaQ0crcFFycktENVZ3cVp1VG5ZbXVaRVVGZW9qR1Q4VjAzaW5uOGNvS21ZZTdnVzVqZ3FsTDdpVFZ2dytTZHNVV1ZhWXNvUFFzcU1HZ3RydEFqMTNwcHMwMUVNcEk0bzBkYy96M05BN3BueUx1UCtwaTFTRWlCNXFOSGY4T05nQzFJd3R1SEk0eGo0U3c0WGJlTEhtb3BNMD0",
   "https://www.kirchdorf.de/portal/dokumenteplus-900000141-21900.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
   "https://www.kirchdorf.de/portal/dokumenteplus-900000142-21900.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.kirchdorf.de/portal/dokumenteplus-900000142-21900.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0#0",
   "https://www.kirchdorf.de/portal/dokumenteplus-900000156-21900.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.kirchdorf.de/portal/dokumenteplus-900000156-21900.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0#0",
   "https://www.kirchdorf.de/portal/dokumenteplus-900000169-21900.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.kirchdorf.de/portal/dokumenteplus-900000169-21900.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0#0",
   "https://www.kirchdorf.de/portal/dokumenteplus-900000180-21900.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.kirchdorf.de/portal/dokumenteplus-900000180-21900.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0#0",
   "https://www.kirchdorf.de/portal/dokumenteplus-900000190-21900.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.kirchdorf.de/portal/dokumenteplus-900000190-21900.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0#0",
+  "https://www.kirchdorf.de/portal/dokumenteplus-900000190-21900.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0#1",
   "https://www.kirchlinteln.de/downloads/visitenkarte/person/frau-laura-loock-910000131-20640.vcf?medium=1",
   "https://www.landkreis-celle.de/media/custom/3314_4583_1.PDF?1791282948",
   "https://www.landkreis-celle.de/media/custom/3314_4584_1.PDF?1791363829",
@@ -5391,13 +5578,34 @@
   "https://www.landkreis-celle.de/media/custom/3314_4650_1.PDF?1795087301",
   "https://www.landkreis-celle.de/media/custom/3314_4651_1.PDF?1795092516",
   "https://www.landkreis-celle.de/media/custom/3314_4652_1.PDF?1795101776",
+  "https://www.landkreis-harburg.de/portal/dokumenteplus-1000006-20100.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
+  "https://www.landkreis-harburg.de/portal/dokumenteplus-1000079-20100.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
+  "https://www.landkreis-harburg.de/portal/dokumenteplus-1000116-20100.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
+  "https://www.landkreis-harburg.de/portal/dokumenteplus-1000179-20100.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
+  "https://www.landkreis-harburg.de/portal/dokumenteplus-10149-20100.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
+  "https://www.landkreis-harburg.de/portal/dokumenteplus-10213-20100.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
+  "https://www.landkreis-harburg.de/portal/dokumenteplus-10244-20100.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
+  "https://www.landkreis-harburg.de/portal/dokumenteplus-901000065-20100.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
+  "https://www.landkreis-harburg.de/portal/dokumenteplus-901000215-20100.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
+  "https://www.landkreis-harburg.de/portal/dokumenteplus-901000344-20100.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
+  "https://www.landkreis-harburg.de/portal/dokumenteplus-901000413-20100.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
+  "https://www.landkreis-harburg.de/portal/dokumenteplus-901000503-20100.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
+  "https://www.landkreis-harburg.de/portal/dokumenteplus-901000585-20100.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
+  "https://www.landkreis-harburg.de/portal/dokumenteplus-901000660-20100.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
+  "https://www.landkreis-harburg.de/portal/dokumenteplus-901000773-20100.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
+  "https://www.landkreis-harburg.de/portal/dokumenteplus-901001060-20100.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
+  "https://www.landkreis-harburg.de/portal/dokumenteplus-901001277-20100.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
+  "https://www.landkreis-harburg.de/portal/dokumenteplus-901001395-20100.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
   "https://www.landkreis-harburg.de/portal/dokumenteplus-901001505-20100.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
+  "https://www.landkreis-harburg.de/portal/dokumenteplus-901001589-20100.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
+  "https://www.landkreis-harburg.de/portal/dokumenteplus-901001691-20100.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
   "https://www.landkreis-lueneburg.de/_Resources/Persistent/0/0/0/e/000edf9e3b33b377706ae88891787659dd66e64e/Amtsblatt%20Nr.%2011a-2%20vom%2025.11.2011.pdf",
   "https://www.landkreis-lueneburg.de/_Resources/Persistent/0/2/1/c/021cf4cdaf6881f51ff306506de9cfba91acbbc8/09-2026_367-413_Online.pdf",
   "https://www.landkreis-lueneburg.de/_Resources/Persistent/0/d/f/9/0df953ad3cf9f568fe5f0460c233dfb0ae424df9/08a-2026_362-364_Online.pdf",
   "https://www.landkreis-lueneburg.de/_Resources/Persistent/0/f/4/b/0f4bc7f612deb778416b435e540a23e573daf3f4/11-2025_329-357_Online.pdf",
   "https://www.landkreis-lueneburg.de/_Resources/Persistent/0/f/6/2/0f62930eb3d4ec8e05bb9e6dc49bcf66746a0d36/08-2026_351-361_Online.pdf",
   "https://www.landkreis-lueneburg.de/_Resources/Persistent/1/4/f/b/14fb1cf5d9d682215ec8471053945731f0901fe3/04-2026_130-158_Online.pdf",
+  "https://www.landkreis-lueneburg.de/_Resources/Persistent/1/4/f/b/14fb1cf5d9d682215ec8471053945731f0901fe3/04-2026_130-158_Online.pdf#0",
   "https://www.landkreis-lueneburg.de/_Resources/Persistent/1/b/8/8/1b88127da40517b526911ef561216ede5222d71d/12a-2025_378-380_Online.pdf",
   "https://www.landkreis-lueneburg.de/_Resources/Persistent/1/e/7/2/1e72b5a0e879e0e024d52bb700fc772e1b7b31ca/06-2026_198-224_Online.pdf",
   "https://www.landkreis-lueneburg.de/_Resources/Persistent/2/c/c/c/2ccc1735e0eebdf9a98fb72123cc53fab2cf6d2b/12b-2025_381-387_Online.pdf",
@@ -5473,6 +5681,13 @@
   "https://www.landkreis-northeim.de/medien/dokumente/amtsblatt_79_2026.pdf?20261118135450",
   "https://www.landkreis-northeim.de/medien/dokumente/amtsblatt_80_2026.pdf?20261125135848",
   "https://www.landkreis-osnabrueck.de/sites/default/files/2022-11/lkos_kulturberichtv_2022_web_kl_0_0.pdf",
+  "https://www.landkreis-stade.de/portal/dokumenteplus-901000380-20350.html?ordner=1&containerSort=3&schwelle_zuklappen=10&naviID=901001784&brotID=901001784",
+  "https://www.landkreis-stade.de/portal/dokumenteplus-901000381-20350.html?ordner=1&containerSort=3&schwelle_zuklappen=10&naviID=901001784&brotID=901001784",
+  "https://www.landkreis-stade.de/portal/dokumenteplus-901000382-20350.html?ordner=1&containerSort=3&schwelle_zuklappen=10&naviID=901001784&brotID=901001784",
+  "https://www.landkreis-stade.de/portal/dokumenteplus-901000385-20350.html?ordner=1&containerSort=3&schwelle_zuklappen=10&naviID=901001784&brotID=901001784",
+  "https://www.landkreis-stade.de/portal/dokumenteplus-901000398-20350.html?ordner=1&containerSort=3&schwelle_zuklappen=10&naviID=901001784&brotID=901001784",
+  "https://www.landkreis-stade.de/portal/dokumenteplus-901000454-20350.html?ordner=1&containerSort=3&schwelle_zuklappen=10&naviID=901001784&brotID=901001784",
+  "https://www.landkreis-stade.de/portal/dokumenteplus-901000474-20350.html?ordner=1&containerSort=3&schwelle_zuklappen=10&naviID=901001784&brotID=901001784",
   "https://www.landkreis-wittmund.de/media/custom/3105_3014_1.PDF?1709198677",
   "https://www.landkreis-wittmund.de/media/custom/3105_3097_1.PDF?1712066559",
   "https://www.landkreis-wittmund.de/media/custom/3105_3212_1.PDF?1719562216",
@@ -5496,6 +5711,7 @@
   "https://www.landkreisgoettingen.de/Themen-Leistungen/Abfall-Entsorgung/Abfallwirtschaftsbetrieb/Downloads-Abfallwirtschaft/Abfalljournale-ab-2025/",
   "https://www.langenhagen.de/downloads/datei/MDI2NTUxOWQwY2I2ZGNkM1VrbnRGdEJoSTFTK2VONnRVdVFxYnNheHRoQVNBZ0hyaHdZakJpV3YwVTViSUlKaSswQkw3bFNpdENZUDN3SGdQMTBpTXdLYndaR0ZSUVdwZmd5VEJmNWQ5WEVUOEI2M1oyMERPbER0UG9nRFVMeW16T2FVUXNNanNaOXQwNHZtTDFIS2ZzNkVBc2dWTkNtUlUzWGxCUmtMVEJyZ25qZVRnbjhyZWdWY2JNR2w0V1N4ZFNxbENUeFVsZkpVQ0RrVQ",
   "https://www.langenhagen.de/downloads/datei/MTk1YjllMmQ5NTkxMGMzOFNiK2pLejRCeENGWUpQd3kxTDd6VkJuTTBzTUxLV0ZYKzJ4THc3bzRuSmx4ZHhSN3cwdER2R2pHMnBLSkdlKzd0SnE3Z1ZUMnlJZyt3NFJsOUc2SmE4V3pSY1RER1IrZFUyU0d2USt2a1gvVW9lU1E0Sk1zUnhRU3NvSW8xTnNQTFZNM1dvSDFMTGNna20rWUphL2ZBNXlnSVlxZVdQZVd0OGZqOHd5VVVzQT0",
+  "https://www.langenhagen.de/downloads/datei/MTk1YjllMmQ5NTkxMGMzOFNiK2pLejRCeENGWUpQd3kxTDd6VkJuTTBzTUxLV0ZYKzJ4THc3bzRuSmx4ZHhSN3cwdER2R2pHMnBLSkdlKzd0SnE3Z1ZUMnlJZyt3NFJsOUc2SmE4V3pSY1RER1IrZFUyU0d2USt2a1gvVW9lU1E0Sk1zUnhRU3NvSW8xTnNQTFZNM1dvSDFMTGNna20rWUphL2ZBNXlnSVlxZVdQZVd0OGZqOHd5VVVzQT0#0",
   "https://www.langenhagen.de/downloads/datei/MjYxNjcxZmRmZDljNThiNzBwbmxhK09QYWxGemNnZGE1azJSWGNhdGxtbzdrUkZEM0ZjNjlPNEc3bk8wOTEvNlhIeE9RTzZJVDQvdVR2VGpGRW1QbkpUL0Y0UFpaWUxDTzdPanNFOTIwcHZ0VktWL0lIOExEakRjaW5od2FHMGUyTlVOelZscXptSGVWV1B3TnVaVzVuWE9rRDNxVXZjNC9Ec2dwZz09",
   "https://www.langenhagen.de/downloads/datei/MzczMzAzZmNlYTg1NjE0OUxBMzlhNjZCZmY3bjZ0SEhWQmE4aU5uQm80WnE1ZHllcERkQ1pJUFdCcmJWYXN2ZFhCLzJpUjZyZzl6REFHL0QzeUF2YWJ6ZHBtVDdaRklET1VxbXdvSngzVEpFWGUzQWwzRVVTTUpMS3Vrckw2Uzc5Q1Z0bENGU2FCNVJaNVZUa0FIRkpycWhIK3E3bGM2bkZ3MC8vM05NODY2OE9uM2pWVGxLRW9SK0psQ0MrM2lOdUZTcjVrNGJxWmNPSTVBZg",
   "https://www.langenhagen.de/downloads/datei/NzQzYzdkMGNhZWEzNmJkZmxVb2FZbURYU2taQjNDRUNyKytoUnVqTjR6dzlsWlFkMFVOMnZWSkxXY3NxMmpNdG1rek5rTUptOFBTcTNwSVUwbzMyWTFaMitrdVRnYjIyNWZ0MXNabUVEUnVBSjZLdkU1TFpsQUl4QXJxSGJ6VTc4MUtlOUNaWW43cnM2ZkNNcERTOVNMelo1M1d0TjFYb1Y1eVFXdVI2U0dGSWhtU2JaVkVNZTNvcnRmbz0",
@@ -5611,7 +5827,50 @@
   "https://www.lingen.de/pdf_files/elektronisches-amtsblatt-lingen-nr-25-vom-18112023_10072_1.pdf",
   "https://www.lingen.de/pdf_files/elektronisches-amtsblatt-lingen-nr-26-vom-30112023_10111_1.pdf",
   "https://www.lingen.de/pdf_files/elektronisches-amtsblatt-lingen-nr-27-vom-16122023_10200_1.pdf",
+  "https://www.lk-nienburg.de/downloads/datei/MDI1Y2RiNTkzYjM5ZWJkOEo3cmFXMUNDZlBvSUh5VSswSFh6QWIram1qWXpmd2xFNlVQaFc2Vytvek9SWUFiV0FsVTFPWHdmYlRBSnZxZUhxV3IyRXZJZVBxRGhIMmI5TDRxcElLREttaENnM2sweHZ2eldCelVmMCt5YkpRcFFTbENSSlQ0K1o0RjBsdnQ2",
+  "https://www.lk-nienburg.de/downloads/datei/MDRiOGJhNGZhNjMwMzAwMm5jYkZ3cHhubjhQM1NkTlFCQklKZUsrbFU3enVMR0h2MjcvOHdDYzZVVDJza0hXRXZIZDJ5VnNqZGV0cVQxN3FCdFIybFhXS2RqUDI4NEhTcUQxbi9BeWRjd3ZxNGhub01FOEp0SnR4QWpyTzdFN3VGMEpaRVZmekFSdGpyUDlV",
+  "https://www.lk-nienburg.de/downloads/datei/MDYzZWM3YmI0YzM1Yjk0YlF6WU9ienBkSHZoRkRuQXNLcURiUWRNaXkwWi8zMnJPQi8zZStxQzFLRktIaldlRlo1L2xHMHg0N212R25ycVFzcTJqOURjd2FzcEkyRVQ4aUxPWHhxL0R6b21lc3ZNWDBtLzI3TG16ek8zcFg3eDJOZUw2dE1vM2dOL1Fnenc5",
+  "https://www.lk-nienburg.de/downloads/datei/MTdjM2ExNTNhNTM4NTcyYTYrUjROcEVtcWxKQllIdEFNQWxaWmd2bHBJczFwdEg3K1p3bGxPVjRXWW9BSUlDcWRrYkhOOVY5SFhHM3czU2poWkh2NUFsTDRqQVJZdWlEVkJNWHF1WkJGc3dxNC94bHk2WlBGVW5oT1Z5cTNJOWNNTkp1M0NjUERaNzFIODN0",
+  "https://www.lk-nienburg.de/downloads/datei/MTk2ZmNiYTQ1NTkzZWVlOHJSUFViS0RjRk1kM2lPMzFZYkozWnN2NlhTeUlkM1htS2x1bnNmM1VQQitHeUpXM2ZXVmRFdjBMeGQ0QmJtcUZveWtPYS9FajVCMzg4RXhHd2xRQjdteGtsOUp5MWEraHhSajB0T3VaOTdHbXhmVU5HcjhOSUtleERvNWRncTJK",
+  "https://www.lk-nienburg.de/downloads/datei/MWIzY2U5NDdjZmFhY2U0YnBON3M5WkFHdE96cFFHQmx6V2Y4RDhHL2VkS2FieVV5MkZSYzFhYzZEMGxtMUhFQUhaRXVaQ2RJd29WZHp5Zzd0em51WlNUaHJLWWhvaHlDdVdnUS9VVU5iZHp6UXpRVzZEZTBHem12dTZBeUhmUkMrZGEyb2phU2NIOU9WU1NC",
+  "https://www.lk-nienburg.de/downloads/datei/MWY0M2FhNzE0ZThlNmFlZkkwOHZ5YTdHQlJRSnpKTXhUbUNTUTRZcmlXVFRoNUhvdHZDTzFqMlN4ZXZ0WUgyd1BzWHNTd1dFQzV1OHpHNGhBVUJlQkYzVGlLck5jb1FVTVV1T2RNV09tOW0xTGQwcUhwbUEwZDkrdlpxdkZRN3BXeFF1VWdVeE5NVGZtcVpl",
+  "https://www.lk-nienburg.de/downloads/datei/MjFiNjc3OWM3MjNiMzVmZVZDSW1BT2JkcWJYcWlQam9WeE1FenpNQlQwRyt2dmdHOGNicWg5Z3MyaWVXWGwxZzZBaVpTL09lMVhOK285UWdyMGR4cHBsc1pRTmhFQ3NwNTJHbGxzVG9acGFZL3dycCtRUFRuZElTTjN3Vnh1ZG5uRjlnQVVNN25JS2UyNE1i",
+  "https://www.lk-nienburg.de/downloads/datei/N2RhZjQ5MjMzZWFjMjg2ME9tUUFLRHVFTmtZQk1ROVBvYUpuSWREalVibW1hNHN2b1hpc2FyWUQ2KzZJSkdha0h3bmlCRGxIMnUvczVwaDVEbW1WQzhSeDFnVmk5Qk45NWRKRG5nbmtLU2hxdGYySm1lMFhFZmR4dTlMSkNDUG82TlJqakI2UFBqdW81NmNJ",
+  "https://www.lk-nienburg.de/downloads/datei/NDJjMWRhODQ5MDEyZTBmN21NN3hxa3FTR21ESlBEaEJ3NEk0MFRuVEIxbHdKS3Y1N0pFcFVNamZoMFl6UUQ5WUZtWm84NGdyV0RWVVdMNDdKVVE5Q1gyRVNIS2RUZ2JrcG9oVWJSZnJicTVWTkhRcStzUUtlSlNZZXFaVFdqMDVmUjdnTlRsNUpNYUMwQll3",
+  "https://www.lk-nienburg.de/downloads/datei/NDk3NmViNzFlN2Y4MDkyYTY5Rlh5bDhOT3RDcGNvdk5zU0JDTUJsR1k2SmxQcXFxa2R0U0dKaUxOaHd0MFcydWhwcS9nTUFwS0dlbkh1MVFtTXpwZWRydXdVT3hYdUxoeENoODlrNWhmeXNCaHJRUFYxejVpbE5vYXF4RE5FSXJrRmpKOGNja2tmWFpkV2Q3",
+  "https://www.lk-nienburg.de/downloads/datei/NmEyNjU2MjY1MDRmYWM3ZDFOSG50UFowK2M2cXNLazZmQXRMdXhWWFFVZEx5UGNJWTBFT0FnNmNaNnI2V1AzVzVEUE1TZnowdFJPMzJZQjFRRDd4cVhyaDZtRnAwblpvdHhnK0k5NkdaWFZ3Wit6NzBySFVGSWI4Njk0OGlyZldPZXA1TjJkOVcrb3pCcG8y",
+  "https://www.lk-nienburg.de/downloads/datei/NzQyMTdlMmQzODE4NGRiNGs5M2E2UzE2bTNDVEM4YXJqYTdtS2xFaDBveFdSRkVhRnBQakpXNmxTWVU5bTFsR2VuaXp1TnNoWmRKOHNFY1R3R2NNcEZTKzUzSkxJUlRXUGY5eEZEMFBDZ2NtNklRL21EMWlGUG1tMUxQaTVtRGttdjYvb3paMmhNZm14Mzlm",
+  "https://www.lk-nienburg.de/downloads/datei/ODk4ZmIyZmZhMjAxZjQ0YUhPclowaktyWHFDb1RrN0lORTk5WEQ4bW9UTlNSYzF6RTREQnc3L3ovS0xYL0I5SXVnWCtUK0o1SWtwN3lkclJ5S0JrUEg4ejE0My92aXFjc1o1bGRjR1B2bUxPS3ZwWmlvVUU1SHVmWmRFYjFQbkdmTjNDd3NKOUY4THp4c29D",
+  "https://www.lk-nienburg.de/downloads/datei/OTc5ZTYyOTAyMzgxOGE0NG5GbnFsanQ0MWhZT3Y0N1JBVlpjMHZ4d2d6STdhZUUrZzI5UFo0Yko0R1NDVHgwWEtsb2xMNWtmd01qM2hLSHhBZ3ZPN3NhaFJVK3JlVVc1ZEZaNWhFeHZQUWZua0lwTmhnbjJBMHR5czcvZGVlQll1bmF3VGlIdUVvakYrNlhD",
+  "https://www.lk-nienburg.de/downloads/datei/OWE3OTJjZjU1ZDhjZmM4YlhjR1ZFNWREeStONVJFS3laQyt1MWQ5dlg0SFBuL3Q2dmE2UGI4eC9IaXhVL1R4Y0c4dHZYbkszMXgxUy9VK2VXekoyenRXOTlTVXRicUx1TW1sVkRrcWoybkhhVG9XL3hWQ3d0RUFmQVpuazR5Skk4cnVtRUlGckhxWk5oVGdP",
+  "https://www.lk-nienburg.de/downloads/datei/YjllZTYwODlkNjg1OWFmNVpkQkg2UjZGeDBQRlRBREE5b2Jib25DTjZBZ3RVOWpPNTNIUFZ2MDRyV1RIa0dZcEFsOGVCQWVDMTRVbHBHTjFzb01VZk5DMSs2SEhTaWJrNEtWQzV4MmdLWXFRczNVMVQ3UWROWEx2aHhZTm56NkFzV2lzQWI2dG5JTW5MRmVZ",
+  "https://www.lk-nienburg.de/downloads/datei/YmViMzEwZjc3YmRiYzdiMjBlWFJrNmtOSE1FVkd2Um12ZUNvYWRoYkVla1RVUFJuOWdHU1pjMVdSMERBd3dVVjlMdmVmNVpBcU1HOVZiOENvQ1VwQTNVcFpjUlJoOFVkQW9yQlFKdUhYeStLcUhRQUlvVmpWeTlkUDJUeDFlc2tER0xxWXFUTC92a0daOWNU",
+  "https://www.lk-nienburg.de/downloads/datei/Yzc5Zjc0Y2ZhZDZiMWIzOHRBa2lBNEdNSUFkYWorTW5mbmtVZFlSVFhnbWEyRytsbDlkd1I5ZGdxY2U4eVAxaDZOR25KZWN2eDVhRkJuNERWSTdMZlhLUFE1Tk54dGFlcUg3TzdoeEZtUThQdTBOZmNDM3ZHM1lScnpGUzR4bVB1bEhQUnMrUi9FcXEyNVJT",
+  "https://www.lk-nienburg.de/downloads/datei/ZDcwYmU4NDEyMmMwYTE5N044UHYvOW1VUGM1b25yMlBBNGF1dmpObDI1N3ZzRXA3bU5xTDNOVlIyWkJhOVFRMWgzQ0FReFhGajZoakFKd2swcm5HU1U4RjNJZk0xS1ZZaFVVZmRNd01Ubk5qbTJVQ0ovNytxOHJPZVVUMFJCNTdGQ2ozK3ZadHVNRDEzTXRU",
+  "https://www.lk-row.de/portal/dokumenteplus-1005-23700.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
+  "https://www.lk-row.de/portal/dokumenteplus-900000279-23700.html?ordner=1&containerSort=0&schwelle_zuklappen=-2&naviID=0&brotID=0",
+  "https://www.lk-row.de/portal/dokumenteplus-900000326-23700.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.lk-row.de/portal/dokumenteplus-900000383-23700.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.lk-row.de/portal/dokumenteplus-900000465-23700.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.lk-row.de/portal/dokumenteplus-900000508-23700.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.lk-row.de/portal/dokumenteplus-900000586-23700.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
   "https://www.loeningen.de/downloads/datei/MTljZTljYmM2NzUzZWZjZEZ0TForQXB0QmhRQ2VrWjZoMTRaT3huai94TXI4S2dEa1c5TkdyWHJPS2FxR09DOEkxeElycG1TQWZzYkVnRWNpZjJrbUFLSjFudFRqc2FEaHZuSzlKNDNsZ0R3OTRNdEgyaVZZaiswK0xuZXQwUU16RU5scllGYXkyMm9vMFBsUjR5SWRLSlZWN05aYTYvQWc1VXJwQT09",
+  "https://www.luechow-dannenberg.de/downloads/datei/OGI1M2Q5NDEzMTVlOGQyNXMyWSs0bzJGUzhVWEEvUE44MEd3bzRVRXpBWHUxZ3Fac01BQlVpVUwwS3FwRlAzbjM3aHVuUk1TQ1FGeHJ3bWhlcjRrcWhVYUcvN21wOFM3Z2lvYlJSWnZxV2VVeXM3YzRwNTV4UmQ0ZCtJQ29VNDBxQk8vcWh2VlZMeXpaYkVi",
+  "https://www.luechow-dannenberg.de/medien/dokumente/amtsblatt_nr._33_vom_13.08.2026.pdf?20260811163437",
+  "https://www.luechow-dannenberg.de/medien/dokumente/amtsblatt_nr._34_vom_20.08.2026.pdf?20260819125723",
+  "https://www.luechow-dannenberg.de/medien/dokumente/amtsblatt_nr._35_vom_27.08.2026.pdf?20260826090207",
+  "https://www.luechow-dannenberg.de/medien/dokumente/amtsblatt_nr._36_vom_04.09.2026.pdf?20260902154429",
+  "https://www.luechow-dannenberg.de/medien/dokumente/amtsblatt_nr._37_vom_10.09.2026__1__.pdf?20260909090800",
+  "https://www.luechow-dannenberg.de/medien/dokumente/amtsblatt_nr._38_mit_anlage.pdf?20260921091000",
+  "https://www.luechow-dannenberg.de/medien/dokumente/amtsblatt_nr._39_vom_30.09.2026.pdf?20260928114049",
+  "https://www.luechow-dannenberg.de/medien/dokumente/amtsblatt_nr._40_vom_02.10.2026.pdf?20260930124706",
+  "https://www.luechow-dannenberg.de/medien/dokumente/amtsblatt_nr._41__1__.pdf?20261012103720",
+  "https://www.luechow-dannenberg.de/medien/dokumente/amtsblatt_nr._42.pdf?20261014105732",
+  "https://www.luechow-dannenberg.de/medien/dokumente/amtsblatt_nr._43_vom_29.10.2026.pdf?20261028103742",
+  "https://www.luechow-dannenberg.de/medien/dokumente/amtsblatt_nr._44_vom_13.11.2026.pdf?20261112101924",
+  "https://www.luechow-dannenberg.de/medien/dokumente/amtsblatt_nr._45_vom_20.11.2026.pdf?20261119132858",
+  "https://www.luechow-dannenberg.de/medien/dokumente/amtsblatt_nr._46.pdf?20261120112646",
+  "https://www.luechow-dannenberg.de/medien/dokumente/amtsblatt_nr._47.pdf?20261126114745",
   "https://www.luechow-wendland.de/downloads/datei/M2M5MzZhNzAyZGFlMTk3YlZyaUxTUDBBcGptM1MzK0gyR0hzQWl3bzgyRHJibUV1RWlyOFdRVytvRlhORnJaVFlaTjg1dExZWmhnblBSRzM3TGYxRlUxaGdMZnNjNHVQMUwrRXphOGlzL0Q4ZEdic3diN2pGaHprdnNnS21rbFBpbWRzbWlRdmk0Yk51Sml1bHBDZ2syQ2VzZGZqY2p4R0N0U2dYNnhSVzZwM25FS2ZyUk5mdjFkVURBbz0",
   "https://www.luechow-wendland.de/downloads/datei/MGY5YWQzMDhmZDk1NDIwYzI1SDFab1oybHVCSGZ0aDJYSzRLekZUS1MrMjFkQ0J1S0Z4eUxkVlJJZ1ZWMkJyTE5pcml3TExob052anFweUdkRW9kUVUzeTNadTJYVkY3OEd1Z3FSeWZaYkhaSVFYR3o4a0VHMkNHQXFNb2J5NGM1RDcxSWN6allTSFFGQjNEZHFTbHlnZC9NRkJ3a0lESWVZb0VkM0dmRmdJQnp1QXVDUEVaZFFJQktUdz0",
   "https://www.luechow-wendland.de/downloads/datei/MWIwOTk1MGJiYmY4YTY5YUNobmdINjllMEJSQnlkVUkycXRSSzFiVDZZSWFVWDU5d1pqbmtsY29KWVZmemVGMkVtNmFOYUdIUWN2aWZnMUsraitlOWdHOXgrMnRlNWFFQThEaGlldHY3MXo4SHdwekZpaEJ1SkhOTDBNaElnU2FMY3cwU1M5cDF6a1ppQjM3TGpMN2k1YWxwWS94VkwvNjNsWHBNeXpONFozSm5RZ2dCcE9VUGM4R3Z6RT0",
@@ -5768,6 +6027,8 @@
   "https://www.oldenburg-kreis.de/downloads/datei/ODM3ZThjYjBiMDJmNmNiOGhUUVlleWRTWE5qSXY1RWhLU28xOHJydXYzUy9VQ1doT3hvUUhDM2N2NnhJRlZ2T3pCT0I5b01qZThaWlpwWlpyelo5YjU2UVFvd2VNWUo3NlZFTnI3UC9pejloeCswN05VM2FsaXUwSFJlMXpoNktUSm1ma3JEdkg3cktIQlJo",
   "https://www.oldenburg-kreis.de/downloads/datei/OWIxZGI2YTRhZDdjZWZlNTBwNFh0VkNoMlhxcjc1MFNUQ2VJOFRYM3dDaUpkVmM4YkJyZndRV0lhMzk2K3c1NGErbDdFK25RMmROSGxXeThLRk9YSW85azBhM3pXT3l5dk5KYmg0dXZIZmszcWg1QlhOcnZNS2c0cXdiVisyMWh4aFZUM2dCOGpCdTFwM2Z5MlRsYU42UElYS3FpK1Y2TysxS1pmUT09",
   "https://www.oldenburg-kreis.de/portal/dokumenteplus-900000533-21700.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0",
+  "https://www.oldenburg-kreis.de/portal/dokumenteplus-900000533-21700.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0#0",
+  "https://www.oldenburg-kreis.de/portal/dokumenteplus-900000533-21700.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0#1",
   "https://www.oldendorf-himmelpforten.de/medien/dokumente/5._aend.pdf?20260827092335",
   "https://www.oldendorf-himmelpforten.de/medien/dokumente/anmeldung_v_rechten_.pdf?20260713115249",
   "https://www.oldendorf-himmelpforten.de/medien/dokumente/bekanntmachung_ergebnis_samtgemeindebuergermeister_gez._fuer_homepage_.pdf?20260925122312",
@@ -5916,10 +6177,15 @@
   "https://www.ritterhude.de/downloads/datei/ZGU0ODA3YzA2YTc0MDY5ZmZUNWFvQTRXL2V4NUt4dGZqNzB0VjBqVlI2dFlNbHpXUWczYUdtQmtKNVkvdmtEbjgxTUxoZHlOb1BySnBIV0xEdHhleWFpOVpPMW5CdUpCSzIwNklOSHM2UFhUWDM5aFoyQlZZREZjMVJ4NVJ5S0MvNGR0YjhYQjJXQndYU0NoWFgwdVZkN3dyTlc1R2pBR09iY1hqUT09",
   "https://www.ronnenberg.de/portal/dokumenteplus-914000390-21650.html?ordner=1&containerSort=3&schwelle_zuklappen=0&naviID=0&brotID=0",
   "https://www.ronnenberg.de/portal/dokumenteplus-914000391-21650.html?ordner=1&containerSort=3&schwelle_zuklappen=0&naviID=0&brotID=0",
+  "https://www.ronnenberg.de/portal/dokumenteplus-914000391-21650.html?ordner=1&containerSort=3&schwelle_zuklappen=0&naviID=0&brotID=0#0",
   "https://www.ronnenberg.de/portal/dokumenteplus-914000392-21650.html?ordner=1&containerSort=3&schwelle_zuklappen=0&naviID=0&brotID=0",
+  "https://www.ronnenberg.de/portal/dokumenteplus-914000392-21650.html?ordner=1&containerSort=3&schwelle_zuklappen=0&naviID=0&brotID=0#0",
   "https://www.ronnenberg.de/portal/dokumenteplus-914000393-21650.html?ordner=1&containerSort=3&schwelle_zuklappen=0&naviID=0&brotID=0",
+  "https://www.ronnenberg.de/portal/dokumenteplus-914000393-21650.html?ordner=1&containerSort=3&schwelle_zuklappen=0&naviID=0&brotID=0#0",
   "https://www.ronnenberg.de/portal/dokumenteplus-914000423-21650.html?ordner=1&containerSort=3&schwelle_zuklappen=0&naviID=0&brotID=0",
+  "https://www.ronnenberg.de/portal/dokumenteplus-914000423-21650.html?ordner=1&containerSort=3&schwelle_zuklappen=0&naviID=0&brotID=0#0",
   "https://www.ronnenberg.de/portal/dokumenteplus-914000465-21650.html?ordner=1&containerSort=3&schwelle_zuklappen=0&naviID=0&brotID=0",
+  "https://www.ronnenberg.de/portal/dokumenteplus-914000465-21650.html?ordner=1&containerSort=3&schwelle_zuklappen=0&naviID=0&brotID=0#0",
   "https://www.rullstorf.de/wp-content/uploads/2026/03/26-03-23-WahlBM-Wahlleit.pdf",
   "https://www.rullstorf.de/wp-content/uploads/2026/06/26-04-10-RU-Gemeindewahlausschuss.pdf",
   "https://www.rullstorf.de/wp-content/uploads/2026/06/26-05-28-SG-Wahlausschuss-Direktwahl-SG.pdf",
@@ -6045,6 +6311,7 @@
   "https://www.samtgemeinde-rosche.de/_Resources/Persistent/c/4/f/6/c4f65dae9c4a90e9113f1f80925a21c5c2274704/Biotope%20S%C3%BCttorf-zusammengef%C3%BCgt.pdf",
   "https://www.samtgemeinde-rosche.de/_Resources/Persistent/d/b/6/f/db6f81605f299cd61e14f63bacab1660ce138219/20260313_14_L%20265%20Nateln%20-%20Batensen_Fahrbahnerneuerung.pdf",
   "https://www.samtgemeinde-rosche.de/_Resources/Persistent/e/1/8/9/e189e434eacbd92ba1d0a1eca666b892a8456d33/Bekanntmachung-der-1-Sitzung-des-Rates-der-Gemeinde-Stoetze.pdf",
+  "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/FNP14_14a_AEnd__Photovoltaik___Abgrenzung.pdf",
   "https://www.sarstedt.de/downloads/datei/MDZhYzc2MzU0N2E4Y2FhNCtJOWYxRG5GczFZTlUyOE1iei9yejNZZkNkaW5SVjZ6dHJ2Uys0ZVNmYktHdk80djFNVE52UHZXeGhUOGVaRUdBbXhYdENUS255cm45L05SQkg2TUJFcmpNdEU0ZHlIdENYMDRkelJwWXF0NXRKekVaTDlsN1FWSC9PS2ZQR0ZSTWxKbVJQbXhUVU81UFlrSG83bVcyZz09",
   "https://www.sarstedt.de/downloads/datei/MGNiNWM5NTEzYmI3YjUwOW5wWC9TN1FaY2g3RlFkSitoR3JROHRvVmZYVDBBaS9XU0Nna08zMDBaOUZrVFlVVWFlUTFrK2J1clVEKzc4RFZ5aC9NMVR1R2lGTWFwZHYxUm5PamtYL2EzTHowNzhlV0ppUDRNVXlFMlpkcHpkcy9JWDVIaWhYWTRpUzFtOVF6R2FGNkk4ZGZ0UytTUkFZNkFMTTJxUjdwUjFJNWpXOG9rZWI5TlNQTWduUT0",
   "https://www.sarstedt.de/downloads/datei/MjYzNjVhMmUxNjY5N2U2ZTJRT3ZMUldSblJXcG9ZcGNjMVdNekF2aEdaa3JnY0Z1MmNnMlFBNEhmZUU4U1VTa0xjNjUrb00wS3FhM045YTdzUFptNGJuNUZwMEJsYTh2eDZQL3Q1ODg2Q0FRLzFqWlhFTUxDNWV5bHVKd0l2L1M3bjRBekQveTVLYXp6a2lyUE0xNDZJUmpIZ3oySU1FRXE3VE9Ib3dmdjFxallvY2ZJWjhBYmZCaGp0QT0",
@@ -6307,6 +6574,7 @@
   "https://www.syke.de/downloads/datei/MWQxNmU5MjI4YzRkNzE0ZFVNWHFLU2xweDFKNUFQY2drb2c1bjFUYTNVbEZCNFo1VGI1Mkd4TTkvRVNpOHlOZGRJNkxLM3RYemFDbkp0NlBXMVIzWVFnVy9uVVBzWWpobUtGVVZWM2xpSWQ4bXgwQnRsakRlTnRpRFJzT1pVYjcvU1VsdmxBSzg3ZzRJdGZQYkFKSGQ2aEZXRUlBUmxCMlVWNHNhREJ4V1U3d3Y5dTk0V2xSM3hXeStUejRxMjZsRnZjNDVyY04yOFVhUXI1UA",
   "https://www.syke.de/downloads/datei/NmM1MDEyNzQ5M2UwMDAxNElOd0tjbkVhdWVGckpkdHhuSU9ucWM0bDhqdXJiOVg0bXhNanJPcnI2TVRlYk9ya2lic2RJNENxWGloOGJjZnk5WkM2c3E2YmVtTDVNV0UyOHdsd3dhalRYU3J6TGlGRW1WL0s5NFkrSVJrcTNwNHRzaWhpbnZqSzFwNk9zUDV1UHJzamxNZ2g4VXRVZ2tnQU1QQ2pMUT09",
   "https://www.syke.de/downloads/datei/ZGM4YmQ0NDdkMTlmYmMyNC8xSHNYakRxelBRSFNqSE52UHJ3VTZnYll0OERzUWRnU21FamdlQURnbXM0S3NEb3RtaHNDZCs5dlVxVTFTYjhja24rNExZbGZ2dHU3eWpqbjFOb3lyVTdsT2ZpNTVHQlp3eTRBUkl1MmxkcngvVWx4STQzZG5OVzFEM1lZWElxYWw3Nk5ETXJVQ1NyU2l1OURkNFMxUT09",
+  "https://www.tarmstedt.de/index.php/files/Tarmstedt/Rathaus/Satzungen/Kriterienkatalog Freiflächen-PV-Anlagen 1. geänderte Fassung vom 23.09.2025.pdf",
   "https://www.tostedt.de/downloads/visitenkarte/poi/haus-der-begegnung-912000271-20240.vcf",
   "https://www.tostedt.de/medien/dokumente/bekanntmachung_konstituierende_sitzung_des_gemeinderates_handeloh.pdf?20261106130244",
   "https://www.tostedt.de/static/medien/km/lokalitaeten/912000271_20240_download_nutzungsanfrage_stand_21.03.2025_pdf.pdf",
@@ -6440,8 +6708,11 @@
   "https://www.westerstede.de/medien/dokumente/wahlbekanntmachung_nach_41_nkwo.pdf?20260904094158",
   "https://www.westerstede.de/medien/dokumente/wahlbekanntmachung_stichwahl_41_nkwo.pdf?20260918081901",
   "https://www.westerstede.de/portal/dokumenteplus-900000183-37280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0",
+  "https://www.westerstede.de/portal/dokumenteplus-900000183-37280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0#0",
   "https://www.westerstede.de/portal/dokumenteplus-900000211-37280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0",
+  "https://www.westerstede.de/portal/dokumenteplus-900000211-37280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0#0",
   "https://www.westerstede.de/portal/dokumenteplus-900000252-37280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0",
+  "https://www.westerstede.de/portal/dokumenteplus-900000252-37280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0#0",
   "https://www.wietze.de/rathaus-politik/amtliche-bekanntmachungen/haushalt-2024/haushaltsplan-2024.pdf?cid=gia",
   "https://www.wildeshausen.de/downloads/datei/ZjI4Yjg4NzM1MjdhMTFmYUZIMGt1VEdJU1FsaTBDeC8zNlNLaGZSUDA2YXNMMUNEYURab21oSkxNczl6ak0wOEZ4U2lwa1htK2puZFRwTjBpNXRuY1ZUV2F6cWJiUnNKbGhEL3I0dHBhbGJndEdQVngzMUdkeEozdTYvWGNySGJTZHdyeTNuWFFTNElDYUhlSU1UVFpQUHY1ZnZwaXNOWWZ5NjN4YkhQME1ESHNnY3R2QkdoeHVuNWNYUldXakNCU3RTTzlpTW9scnR5NWJCWmxUbGxpNEVSVDJvUDdUTlhTY0VJSkE9PQ",
   "https://www.winsen.de/downloads/datei/NmQ0Yjk3MTBkOTg2NjM3OTQrUkIvU3EwWEc4Z3l3M2l2ZmNmV0ZUZGE5NnByTUFlemFCRXFheG9qTm5jR1RPR29PVVNVbjdheTF3b2F6YlNNYzJGN083L2RoWG4vd0VwMGJQZTlDcFB1b1kvTm5MdkdrZjEySkRiVlB1bCt3WU9KMWFlUktGZnloalZZOHZQZzRwa3BIZk9NSzBuaW5ieUltQ1RTQT09",
