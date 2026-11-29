@@ -129,6 +129,7 @@ class Quelle:
     url: str            # OParl-System-URL, RIS-Basis-URL oder Vorlagenübersicht
     bundesland: str = "Brandenburg"
     liste: str = ""     # aus welcher Zusatzliste (amtsblatt, verzeichnis, ihk, verwaltung); trennt die Abfragemarke
+    hinweis: str = ""   # bei Amts-/Verbandsquellen: Namen der zugehörigen Gemeinden
 
 
 def marke_name(q: "Quelle") -> str:
@@ -1004,18 +1005,43 @@ def von_dict(d: dict) -> Beschluss:
 SPERRE = threading.RLock()   # schützt Zustand, Geocoder und Protokoll bei parallelen Quellen
 
 
+_LUECKEN: set | None = None
+
+
+def luecke(q: Quelle) -> bool:
+    """Quelle einer Gemeinde, die im Marktstammdatenregister (Freiflächenpark) steht, im Register aber noch fehlt.
+    Liste: entdeckung/mastr_luecken.csv (nach MW sortiert). Bei Amts-/Verbandsquellen zählen die Namen im Hinweis."""
+    global _LUECKEN
+    if _LUECKEN is None:
+        _LUECKEN = set()
+        try:
+            from mastr_abgleich import norm
+            with open(os.path.join("entdeckung", "mastr_luecken.csv"), encoding="utf-8") as f:
+                for r in csv.DictReader(f):
+                    _LUECKEN.add((norm(r["gemeinde"]), r["land"]))
+        except (OSError, ImportError, KeyError):
+            pass
+    if not _LUECKEN:
+        return False
+    from mastr_abgleich import norm
+    namen = [q.name] + [h for h in (q.hinweis or "").split(";")]
+    return any((norm(n.strip()), q.bundesland or "Brandenburg") in _LUECKEN for n in namen if n.strip())
+
+
 def reihenfolge(quellen: list[Quelle], z: Zustand) -> list[Quelle]:
     """Noch nie abgefragte Quellen zuerst, danach die am längsten nicht abgefragten. So kommt bei knapper Laufzeit
     jeder Lauf bei den Quellen weiter, statt immer wieder dieselben ersten abzuarbeiten."""
     nie = sum(1 for q in quellen if not z.marke(marke_name(q), "zuletzt"))
     if quellen:
         print(f"   {len(quellen)} Quellen, davon {nie} noch nie abgefragt (kommen zuerst)")
-    return sorted(quellen, key=lambda q: (z.marke(marke_name(q), "zuletzt") or "0000-00-00"))
+    return sorted(quellen, key=lambda q: (not luecke(q), z.marke(marke_name(q), "zuletzt") or "0000-00-00"))
 
 
 def sammle_quelle(http, q: Quelle, a, z: Zustand, geo, protokoll: list) -> None:
     """Eine Quelle abrufen. Neue Beschlüsse landen im Zustand z (und werden nie zweimal verarbeitet)."""
     erneut_nach = {"homepage": 21, "amtsblatt": 1, "ihk": 2}.get(q.typ.lower())   # Tage bis zur nächsten Abfrage
+    if erneut_nach and q.typ.lower() == "homepage" and luecke(q):
+        erneut_nach = 3     # MaStR-Lücke: nach der Korrektur der PV-Erkennung bald und tiefer erneut durchsuchen
     if erneut_nach:   # Massenquellen: nur alle paar Tage neu durchsuchen -> mehrere Läufe decken alle ab
         zz = z.marke(marke_name(q), "zuletzt")
         if zz and (dt.date.today() - dt.date.fromisoformat(zz)).days < erneut_nach:
@@ -1033,7 +1059,7 @@ def sammle_quelle(http, q: Quelle, a, z: Zustand, geo, protokoll: list) -> None:
             else:
                 typ = "html"
             print(f"   erkannt: {typ} {url if gefunden else ''}")
-        qq = Quelle(q.name, q.landkreis, typ, url, q.bundesland)
+        qq = Quelle(q.name, q.landkreis, typ, url, q.bundesland, q.liste, q.hinweis)
         zuletzt = z.marke(marke_name(q), "zuletzt")
         seit = a.seit
         if zuletzt:   # 14 Tage Überlapp, falls Vorlagen nachträglich ergänzt werden
