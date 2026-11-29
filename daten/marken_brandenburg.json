@@ -1,35 +1,59 @@
 {
  "Ahrensfelde": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
+ },
+ "Ahrensfelde|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Alt Tucheband": {
   "zuletzt": "2026-11-26"
+ },
+ "Alt Tucheband|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Alt Zauche-Wußwerk": {
   "zuletzt": "2026-11-26"
  },
  "Altdöbern": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Althüttendorf": {
   "zuletzt": "2026-11-26"
  },
+ "Althüttendorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Altlandsberg": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Am Mellensee": {
   "zuletzt": "2026-11-26"
  },
+ "Am Mellensee|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Amt Barnim-Oderbruch": {
   "si_max": 1994,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
+ },
+ "Amt Barnim-Oderbruch|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Amt Lebus": {
   "si_max": 4744,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
+ },
+ "Amt Lieberose/Oberspreewald|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Amt Neustadt (Dosse)|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Angermünde": {
   "zuletzt": "2026-11-26"
+ },
+ "Angermünde|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Bad Belzig": {
   "zuletzt": "2026-11-26"
@@ -41,7 +65,10 @@
   "zuletzt": "2026-11-26"
  },
  "Bad Liebenwerda": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Bad Liebenwerda|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Bad Saarow": {
   "zuletzt": "2026-11-26"
@@ -52,9 +79,12 @@
  "Baruth/Mark": {
   "zuletzt": "2026-11-26"
  },
+ "Baruth/Mark|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Beeskow": {
   "si_max": 759,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Beetzsee": {
   "zuletzt": "2026-11-26"
@@ -62,14 +92,26 @@
  "Beetzseeheide": {
   "zuletzt": "2026-11-26"
  },
+ "Beetzsee|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Beiersdorf-Freudenberg": {
   "zuletzt": "2026-11-26"
+ },
+ "Beiersdorf-Freudenberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Bensdorf": {
   "zuletzt": "2026-11-26"
  },
+ "Bensdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Berge": {
   "zuletzt": "2026-11-26"
+ },
+ "Berge|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Berkenbrück": {
   "zuletzt": "2026-11-26"
@@ -77,50 +119,92 @@
  "Berkholz-Meyenburg": {
   "zuletzt": "2026-11-26"
  },
+ "Berkholz-Meyenburg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Bernau bei Berlin": {
   "zuletzt": "2026-11-26"
+ },
+ "Bernau bei Berlin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Bersteland": {
   "zuletzt": "2026-11-26"
  },
+ "Bersteland|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Bestensee": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
+ },
+ "Bestensee|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Biesenthal": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Birkenwerder": {
   "zuletzt": "2026-11-26"
  },
+ "Birkenwerder|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Blankenfelde-Mahlow": {
   "zuletzt": "2026-11-26"
+ },
+ "Blankenfelde-Mahlow|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Bleyen-Genschmar": {
   "zuletzt": "2026-11-26"
  },
  "Boitzenburger Land": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Boitzenburger Land|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Borkheide": {
   "zuletzt": "2026-11-26"
  },
+ "Borkheide|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Borkwalde": {
   "zuletzt": "2026-11-26"
+ },
+ "Borkwalde|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Brandenburg an der Havel": {
   "zuletzt": "2026-11-26"
  },
+ "Brandenburg an der Havel|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
+ "Brandenburg|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Breddin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Breddin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Breese": {
   "zuletzt": "2026-11-26"
  },
+ "Breese|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Breydin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Brieselang": {
   "zuletzt": "2026-11-26"
+ },
+ "Brieselang|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Briesen": {
   "zuletzt": "2026-11-26"
@@ -128,23 +212,38 @@
  "Briesen (Mark)": {
   "zuletzt": "2026-11-26"
  },
+ "Briesen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Brieskow-Finkenheerd": {
   "zuletzt": "2026-11-26"
  },
  "Britz": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Bronkow": {
   "zuletzt": "2026-11-26"
  },
+ "Bronkow|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Brück": {
   "zuletzt": "2026-11-26"
+ },
+ "Brück|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Brüssow": {
   "zuletzt": "2026-11-26"
  },
+ "Brüssow|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Buckautal": {
   "zuletzt": "2026-11-26"
+ },
+ "Buckautal|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Buckow": {
   "zuletzt": "2026-11-26"
@@ -156,7 +255,10 @@
   "zuletzt": "2026-11-26"
  },
  "Calau": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Calau|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Carmzow-Wallmow": {
   "zuletzt": "2026-11-26"
@@ -164,76 +266,115 @@
  "Casekow": {
   "zuletzt": "2026-11-26"
  },
+ "Casekow|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Chorin": {
   "zuletzt": "2026-11-26"
  },
+ "Chorin|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Cottbus": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Crinitz": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Crinitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Cumlosen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Dabergotz": {
   "zuletzt": "2026-11-26"
  },
+ "Dabergotz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Dahme/Mark": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Dahme/Mark|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Dahmetal": {
   "zuletzt": "2026-11-26"
  },
  "Dallgow-Döberitz": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Dallgow-Döberitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Diensdorf-Radlow": {
   "zuletzt": "2026-11-26"
+ },
+ "Diensdorf-Radlow|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Dissen-Striesow": {
   "zuletzt": "2026-11-26"
  },
  "Doberlug-Kirchhain": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Doberlug-Kirchhain|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Drachhausen": {
   "si_max": 3615,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Drahnsdorf": {
   "zuletzt": "2026-11-26"
  },
  "Drebkau": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Drebkau|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Dreetz": {
   "zuletzt": "2026-11-26"
  },
  "Döbern": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Eberswalde": {
   "si_max": 1651,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Eichwalde": {
   "zuletzt": "2026-11-26"
  },
  "Eisenhüttenstadt": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Eisenhüttenstadt|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Elsterwerda": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Elsterwerda|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Erkner": {
   "zuletzt": "2026-11-26"
+ },
+ "Erkner|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Falkenberg": {
   "zuletzt": "2026-11-26"
  },
  "Falkenberg/Elster": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Falkenberg/Elster|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Falkenhagen": {
   "zuletzt": "2026-11-26"
@@ -241,50 +382,89 @@
  "Falkensee": {
   "zuletzt": "2026-11-26"
  },
+ "Falkensee|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Fehrbellin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Fehrbellin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Felixsee": {
   "zuletzt": "2026-11-26"
  },
+ "Felixsee|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Fichtenhöhe": {
   "zuletzt": "2026-11-26"
+ },
+ "Fichtenhöhe|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Fichtwald": {
   "zuletzt": "2026-11-26"
  },
  "Finsterwalde": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Finsterwalde|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Flieth-Stegelitz": {
   "zuletzt": "2026-11-26"
  },
+ "Flieth-Stegelitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Forst (Lausitz)": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Forst (Lausitz)|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Frankfurt (Oder)": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Frankfurt (Oder)|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Frauendorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Fredersdorf-Vogelsdorf": {
   "zuletzt": "2026-11-26"
  },
+ "Fredersdorf-Vogelsdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Friedland": {
   "zuletzt": "2026-11-26"
+ },
+ "Friedland|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Friedrichswalde": {
   "zuletzt": "2026-11-26"
  },
  "Friesack": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Friesack|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Fürstenberg/Havel": {
   "zuletzt": "2026-11-26"
  },
+ "Fürstenberg/Havel|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Fürstenwalde": {
   "zuletzt": "2026-11-26"
+ },
+ "Fürstenwalde|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Gartz": {
   "zuletzt": "2026-11-27"
@@ -293,23 +473,32 @@
   "zuletzt": "2026-11-26"
  },
  "Garzau-Garzin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Garzau-Garzin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Gemeinde Rietz-Neuendorf": {
   "si_max": 6476,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Gerdshagen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Gerdshagen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Gerswalde": {
   "zuletzt": "2026-11-26"
  },
  "Glienicke/Nordbahn": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Gollenberg": {
   "zuletzt": "2026-11-26"
+ },
+ "Gollenberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Golzow": {
   "zuletzt": "2026-11-26"
@@ -318,25 +507,46 @@
   "zuletzt": "2026-11-26"
  },
  "Golßen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Golßen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Gorden-Staupitz": {
   "zuletzt": "2026-11-26"
  },
+ "Gorden-Staupitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Gosen-Neu Zittau": {
   "zuletzt": "2026-11-26"
+ },
+ "Gosen-Neu Zittau|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Gramzow": {
   "zuletzt": "2026-11-26"
  },
+ "Gramzow|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Gransee": {
   "zuletzt": "2026-11-26"
+ },
+ "Gransee|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Groß Kreutz": {
   "zuletzt": "2026-11-26"
  },
+ "Groß Kreutz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Groß Köris": {
   "zuletzt": "2026-11-26"
+ },
+ "Groß Köris|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Groß Lindow": {
   "zuletzt": "2026-11-26"
@@ -344,8 +554,11 @@
  "Groß Pankow (Prignitz)": {
   "zuletzt": "2026-11-26"
  },
+ "Groß Pankow (Prignitz)|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Groß Schacksdorf-Simmersdorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Großbeeren": {
   "zuletzt": "2026-11-26"
@@ -357,13 +570,19 @@
   "zuletzt": "2026-11-26"
  },
  "Großräschen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Großräschen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Großthiemig": {
   "zuletzt": "2026-11-26"
  },
+ "Großthiemig|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Großwoltersdorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Grunow-Dammendorf": {
   "zuletzt": "2026-11-26"
@@ -374,26 +593,38 @@
  "Gröden": {
   "zuletzt": "2026-11-26"
  },
+ "Gröden|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Grünewald": {
   "zuletzt": "2026-11-26"
  },
  "Grünheide (Mark)": {
   "zuletzt": "2026-11-26"
  },
+ "Grünheide (Mark)|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Grünow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Guben": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Guben|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Guhrow": {
   "zuletzt": "2026-11-26"
  },
  "Gumtow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Gumtow|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Gusow-Platkow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Guteborn": {
   "zuletzt": "2026-11-26"
@@ -411,13 +642,16 @@
   "zuletzt": "2026-11-26"
  },
  "Halenbeck-Rohlsdorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Havelaue": {
   "zuletzt": "2026-11-26"
  },
  "Havelsee": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Havelsee|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Heckelberg-Brunow": {
   "zuletzt": "2026-11-26"
@@ -425,11 +659,20 @@
  "Heideblick": {
   "zuletzt": "2026-11-26"
  },
+ "Heideblick|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Heidesee": {
   "zuletzt": "2026-11-26"
  },
+ "Heidesee|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Heiligengrabe": {
   "zuletzt": "2026-11-26"
+ },
+ "Heiligengrabe|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Heinersbrück": {
   "zuletzt": "2026-11-26"
@@ -437,20 +680,29 @@
  "Hennigsdorf": {
   "zuletzt": "2026-11-26"
  },
+ "Hennigsdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Hermsdorf": {
   "zuletzt": "2026-11-26"
  },
  "Herzberg": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Herzberg (Elster)": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Herzberg (Elster)|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Hirschfeld": {
   "zuletzt": "2026-11-26"
  },
  "Hohen Neuendorf": {
   "zuletzt": "2026-11-26"
+ },
+ "Hohen Neuendorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Hohenbocka": {
   "zuletzt": "2026-11-26"
@@ -461,6 +713,9 @@
  "Hohenfinow": {
   "zuletzt": "2026-11-26"
  },
+ "Hohenfinow|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Hohenleipisch": {
   "zuletzt": "2026-11-26"
  },
@@ -470,23 +725,38 @@
  "Hoppegarten": {
   "zuletzt": "2026-11-26"
  },
+ "Hoppegarten|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Höhenland": {
   "zuletzt": "2026-11-26"
  },
  "IHK Ostbrandenburg": {
   "zuletzt": "2026-11-28"
  },
+ "IHK Ostbrandenburg|ihk": {
+  "zuletzt": "2026-11-29"
+ },
  "IHK Potsdam (Prignitz)": {
   "zuletzt": "2026-11-28"
+ },
+ "IHK Potsdam (Prignitz)|ihk": {
+  "zuletzt": "2026-11-29"
  },
  "Ihlow, Fläming": {
   "zuletzt": "2026-11-26"
  },
  "Jacobsdorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Jacobsdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Jamlitz": {
   "zuletzt": "2026-11-26"
+ },
+ "Jamlitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Joachimsthal": {
   "zuletzt": "2026-11-26"
@@ -495,31 +765,52 @@
   "zuletzt": "2026-11-26"
  },
  "Jüterbog": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Jüterbog|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Karstädt": {
   "zuletzt": "2026-11-26"
  },
+ "Karstädt|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Kasel-Golzig": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Ketzin/Havel": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Ketzin/Havel|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Kleinmachnow": {
   "zuletzt": "2026-11-26"
+ },
+ "Kleinmachnow|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Kleßen-Görne": {
   "zuletzt": "2026-11-26"
  },
  "Kloster Lehnin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Kloster Lehnin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Kolkwitz/Gołkojce": {
   "zuletzt": "2026-11-26"
  },
+ "Kolkwitz/Gołkojce|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Kotzen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Kotzen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Krausnick-Groß Wasserburg": {
   "zuletzt": "2026-11-26"
@@ -530,20 +821,68 @@
  "Kremmen": {
   "zuletzt": "2026-11-26"
  },
+ "Kremmen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Kroppen": {
   "zuletzt": "2026-11-26"
  },
  "Kyritz": {
   "zuletzt": "2026-11-26"
  },
+ "Kyritz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Königs Wusterhausen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Königs Wusterhausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Kümmernitztal": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Küstriner Vorland": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Barnim|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Dahme-Spreewald|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Elbe-Elster|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Havelland|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Märkisch-Oderland|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Oberhavel|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Oberspreewald-Lausitz|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Oder-Spree|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Ostprignitz-Ruppin|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Potsdam-Mittelmark|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Spree-Neiße|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Teltow-Fläming|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Uckermark|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Langewahl": {
   "zuletzt": "2026-11-26"
@@ -551,11 +890,17 @@
  "Lanz": {
   "zuletzt": "2026-11-26"
  },
+ "Lanz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Lauchhammer": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Lauchhammer|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Lawitz": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Lebus": {
   "zuletzt": "2026-11-26"
@@ -566,8 +911,14 @@
  "Leegebruch": {
   "zuletzt": "2026-11-26"
  },
+ "Leegebruch|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Legde/Quitzöbel": {
   "zuletzt": "2026-11-26"
+ },
+ "Legde/Quitzöbel|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Lenzen (Elbe)": {
   "zuletzt": "2026-11-26"
@@ -584,23 +935,26 @@
  "Liebenwalde": {
   "zuletzt": "2026-11-26"
  },
+ "Liebenwalde|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Lieberose": {
   "zuletzt": "2026-11-26"
  },
  "Lietzen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Lindenau": {
   "zuletzt": "2026-11-26"
  },
  "Lindendorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Lindow (Mark)": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Linthe": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Luckaitztal": {
   "zuletzt": "2026-11-26"
@@ -608,14 +962,23 @@
  "Luckau": {
   "zuletzt": "2026-11-26"
  },
+ "Luckau|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Ludwigsfelde": {
   "zuletzt": "2026-11-26"
  },
  "Lychen": {
   "zuletzt": "2026-11-26"
  },
+ "Lychen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Löwenberger Land": {
   "zuletzt": "2026-11-26"
+ },
+ "Löwenberger Land|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Lübben": {
   "zuletzt": "2026-11-27"
@@ -623,14 +986,20 @@
  "Lübben (Spreewald)": {
   "zuletzt": "2026-11-26"
  },
+ "Lübben (Spreewald)|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Lübbenau/Spreewald": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Lübbenau/Spreewald|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Marienfließ": {
   "zuletzt": "2026-11-26"
  },
  "Marienwerder": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Massen-Niederlausitz": {
   "zuletzt": "2026-11-26"
@@ -645,40 +1014,55 @@
   "zuletzt": "2026-11-26"
  },
  "Meyenburg": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Michendorf": {
   "zuletzt": "2026-11-26"
+ },
+ "Michendorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Milmersdorf": {
   "zuletzt": "2026-11-26"
  },
  "Milower Land": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Mittenwalde": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Mittenwalde|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Märkisch Buchholz": {
   "zuletzt": "2026-11-26"
  },
  "Märkisch Linden": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Märkisch Luch": {
   "zuletzt": "2026-11-26"
  },
  "Märkische Heide": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Märkische Heide|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Märkische Höhe": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Mühlberg/Elbe": {
   "zuletzt": "2026-11-26"
  },
+ "Mühlberg/Elbe|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Mühlenbecker Land": {
   "zuletzt": "2026-11-26"
+ },
+ "Mühlenbecker Land|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Mühlenberge": {
   "zuletzt": "2026-11-26"
@@ -692,11 +1076,17 @@
  "Müncheberg": {
   "zuletzt": "2026-11-26"
  },
+ "Müncheberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Münchehofe": {
   "zuletzt": "2026-11-26"
  },
  "Nauen": {
   "zuletzt": "2026-11-26"
+ },
+ "Nauen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Neiße-Malxetal": {
   "zuletzt": "2026-11-26"
@@ -708,28 +1098,37 @@
   "zuletzt": "2026-11-26"
  },
  "Neu-Seeland": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Neuhardenberg": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Neuhausen/Spree": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Neuhausen/Spree|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Neupetershain": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Neuruppin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Neuruppin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Neustadt (Dosse)": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Neutrebbin": {
   "zuletzt": "2026-11-26"
  },
  "Neuzelle": {
   "zuletzt": "2026-11-26"
+ },
+ "Neuzelle|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Niederer Fläming": {
   "zuletzt": "2026-11-26"
@@ -740,29 +1139,50 @@
  "Niedergörsdorf": {
   "zuletzt": "2026-11-26"
  },
+ "Niedergörsdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Niemegk": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Niemegk|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Nordwestuckermark": {
   "zuletzt": "2026-11-26"
  },
+ "Nordwestuckermark|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Nuthe-Urstromtal": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Nuthe-Urstromtal|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Nuthetal": {
   "zuletzt": "2026-11-26"
  },
+ "Nuthetal|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Oberbarnim": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Oberkrämer": {
   "zuletzt": "2026-11-26"
+ },
+ "Oberkrämer|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Oberuckersee": {
   "zuletzt": "2026-11-26"
  },
  "Oranienburg": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Oranienburg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Ortrand": {
   "zuletzt": "2026-11-26"
@@ -770,20 +1190,35 @@
  "Panketal": {
   "zuletzt": "2026-11-26"
  },
+ "Panketal|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Passow": {
   "zuletzt": "2026-11-26"
  },
  "Paulinenaue": {
   "zuletzt": "2026-11-26"
  },
+ "Paulinenaue|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Perleberg": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Perleberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Pessin": {
   "zuletzt": "2026-11-26"
  },
+ "Pessin|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Pinnow": {
   "zuletzt": "2026-11-26"
+ },
+ "Pinnow|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Pirow": {
   "zuletzt": "2026-11-26"
@@ -795,7 +1230,10 @@
   "zuletzt": "2026-11-26"
  },
  "Plattenburg": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Plattenburg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Plessa": {
   "zuletzt": "2026-11-26"
@@ -803,23 +1241,38 @@
  "Podelzig": {
   "zuletzt": "2026-11-26"
  },
+ "Podelzig|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Portal DiPlanung Brandenburg": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Potsdam": {
   "zuletzt": "2026-11-26"
  },
+ "Potsdam|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Premnitz": {
   "zuletzt": "2026-11-26"
  },
+ "Premnitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Prenzlau": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Prenzlau|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Pritzwalk": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Pritzwalk|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Putlitz": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Päwesin": {
   "zuletzt": "2026-11-26"
@@ -830,17 +1283,29 @@
  "Ragow-Merz": {
   "zuletzt": "2026-11-26"
  },
+ "Ragow-Merz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Randowtal": {
   "zuletzt": "2026-11-26"
  },
  "Rangsdorf": {
   "zuletzt": "2026-11-26"
  },
+ "Rangsdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Rathenow": {
   "zuletzt": "2026-11-26"
  },
+ "Rathenow|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Rauen": {
   "zuletzt": "2026-11-26"
+ },
+ "Rauen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Rehfelde": {
   "zuletzt": "2026-11-26"
@@ -863,6 +1328,9 @@
  "Rietz-Neuendorf": {
   "zuletzt": "2026-11-26"
  },
+ "Rietz-Neuendorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Rietzneuendorf-Staakow": {
   "zuletzt": "2026-11-26"
  },
@@ -876,13 +1344,22 @@
   "zuletzt": "2026-11-26"
  },
  "Röderland": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Röderland|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Rückersdorf": {
   "zuletzt": "2026-11-26"
  },
+ "Rückersdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Rüdersdorf bei Berlin": {
   "zuletzt": "2026-11-26"
+ },
+ "Rüdersdorf bei Berlin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Rüdnitz": {
   "zuletzt": "2026-11-26"
@@ -890,11 +1367,14 @@
  "Rühstädt": {
   "zuletzt": "2026-11-26"
  },
+ "Rühstädt|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Rüthnick": {
   "zuletzt": "2026-11-26"
  },
  "Sallgast": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Schenkenberg": {
   "zuletzt": "2026-11-26"
@@ -902,11 +1382,20 @@
  "Schenkendöbern": {
   "zuletzt": "2026-11-26"
  },
+ "Schenkendöbern|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Schilda": {
   "zuletzt": "2026-11-26"
  },
+ "Schilda|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Schipkau": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Schipkau|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Schlaubetal": {
   "zuletzt": "2026-11-26"
@@ -915,7 +1404,7 @@
   "zuletzt": "2026-11-26"
  },
  "Schlieben": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Schmogrow-Fehrow": {
   "zuletzt": "2026-11-26"
@@ -923,17 +1412,26 @@
  "Schorfheide": {
   "zuletzt": "2026-11-26"
  },
+ "Schorfheide|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Schraden": {
   "zuletzt": "2026-11-26"
  },
  "Schulzendorf": {
   "zuletzt": "2026-11-26"
  },
+ "Schulzendorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Schwarzbach": {
   "zuletzt": "2026-11-26"
  },
  "Schwarzheide": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Schwarzheide|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Schwedt/Oder": {
   "zuletzt": "2026-11-26"
@@ -947,6 +1445,9 @@
  "Schwielowsee": {
   "zuletzt": "2026-11-26"
  },
+ "Schwielowsee|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Schönborn": {
   "zuletzt": "2026-11-26"
  },
@@ -954,16 +1455,25 @@
   "zuletzt": "2026-11-26"
  },
  "Schönefeld": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Schönefeld|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Schöneiche bei Berlin": {
   "zuletzt": "2026-11-26"
+ },
+ "Schöneiche bei Berlin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Schönermark": {
   "zuletzt": "2026-11-26"
  },
  "Schönewalde": {
   "zuletzt": "2026-11-26"
+ },
+ "Schönewalde|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Schönfeld": {
   "zuletzt": "2026-11-26"
@@ -974,17 +1484,32 @@
  "Schönwalde-Glien": {
   "zuletzt": "2026-11-26"
  },
+ "Schönwalde-Glien|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
+ "Schönwald|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Seddiner See": {
   "zuletzt": "2026-11-26"
+ },
+ "Seddiner See|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Seeblick": {
   "zuletzt": "2026-11-26"
  },
  "Seelow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Seelow|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Senftenberg": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Senftenberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Siehdichum": {
   "zuletzt": "2026-11-26"
@@ -992,11 +1517,17 @@
  "Sieversdorf-Hohenofen": {
   "zuletzt": "2026-11-26"
  },
+ "Sieversdorf-Hohenofen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Sonnenberg": {
   "zuletzt": "2026-11-26"
  },
  "Sonnewalde": {
   "zuletzt": "2026-11-26"
+ },
+ "Sonnewalde|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Spreenhagen": {
   "zuletzt": "2026-11-26"
@@ -1005,7 +1536,7 @@
   "zuletzt": "2026-11-26"
  },
  "Spremberg": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Stahnsdorf": {
   "zuletzt": "2026-11-26"
@@ -1017,7 +1548,10 @@
   "zuletzt": "2026-11-26"
  },
  "Steinhöfel": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Steinhöfel|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Steinreich": {
   "zuletzt": "2026-11-26"
@@ -1028,17 +1562,23 @@
  "Storkow (Mark)": {
   "zuletzt": "2026-11-26"
  },
+ "Storkow (Mark)|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Straupitz (Spreewald)": {
   "zuletzt": "2026-11-26"
  },
  "Strausberg": {
   "zuletzt": "2026-11-26"
  },
+ "Strausberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Stüdenitz-Schönermark": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Sydower Fließ": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Tantow": {
   "zuletzt": "2026-11-26"
@@ -1046,8 +1586,14 @@
  "Tauche": {
   "zuletzt": "2026-11-26"
  },
+ "Tauche|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Teltow": {
   "zuletzt": "2026-11-26"
+ },
+ "Teltow|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Temmen-Ringenwalde": {
   "zuletzt": "2026-11-26"
@@ -1056,25 +1602,37 @@
   "zuletzt": "2026-11-26"
  },
  "Temnitztal": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Templin": {
   "zuletzt": "2026-11-26"
  },
+ "Templin|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Tettau": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Teupitz": {
   "zuletzt": "2026-11-26"
  },
+ "Teupitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Trebbin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Trebbin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Treplin": {
   "zuletzt": "2026-11-26"
  },
  "Treuenbrietzen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Treuenbrietzen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Triglitz": {
   "zuletzt": "2026-11-26"
@@ -1082,17 +1640,26 @@
  "Tröbitz": {
   "zuletzt": "2026-11-26"
  },
+ "Tröbitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Tschernitz": {
   "zuletzt": "2026-11-26"
  },
  "Uckerfelde": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Uckerland": {
   "zuletzt": "2026-11-26"
  },
+ "Uckerland|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Uebigau-Wahrenbrück": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Uebigau-Wahrenbrück|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Unterspreewald": {
   "zuletzt": "2026-11-26"
@@ -1100,29 +1667,44 @@
  "Velten": {
   "zuletzt": "2026-11-26"
  },
+ "Velten|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Vielitzsee": {
   "zuletzt": "2026-11-26"
  },
  "Vierlinden": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Vogelsang": {
   "zuletzt": "2026-11-26"
+ },
+ "Vogelsang|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Waldsieversdorf": {
   "zuletzt": "2026-11-26"
  },
  "Walsleben": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Wandlitz": {
   "zuletzt": "2026-11-26"
  },
+ "Wandlitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Weisen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Weisen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Welzow": {
   "zuletzt": "2026-11-26"
+ },
+ "Welzow|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Wendisch Rietz": {
   "zuletzt": "2026-11-26"
@@ -1136,6 +1718,9 @@
  "Werder (Havel)": {
   "zuletzt": "2026-11-26"
  },
+ "Werder (Havel)|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Wiesenau": {
   "zuletzt": "2026-11-26"
  },
@@ -1145,17 +1730,29 @@
  "Wiesenburg/Mark": {
   "zuletzt": "2026-11-26"
  },
+ "Wiesenburg/Mark|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Wiesengrund": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Wildau": {
   "zuletzt": "2026-11-26"
  },
+ "Wildau|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Wittenberge": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Wittenberge|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Wittstock/Dosse": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Wittstock/Dosse|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Wollin": {
   "zuletzt": "2026-11-26"
@@ -1163,14 +1760,26 @@
  "Woltersdorf": {
   "zuletzt": "2026-11-26"
  },
+ "Woltersdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Wriezen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Wriezen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Wusterhausen/Dosse": {
   "zuletzt": "2026-11-26"
  },
+ "Wusterhausen/Dosse|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Wustermark": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Wustermark|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Wusterwitz": {
   "zuletzt": "2026-11-26"
@@ -1181,8 +1790,14 @@
  "Zehdenick": {
   "zuletzt": "2026-11-26"
  },
+ "Zehdenick|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Zernitz-Lohm": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Zernitz-Lohm|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Zeschdorf": {
   "zuletzt": "2026-11-26"
@@ -1190,11 +1805,17 @@
  "Zeuthen": {
   "zuletzt": "2026-11-26"
  },
+ "Zeuthen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Zichow": {
   "zuletzt": "2026-11-26"
  },
  "Ziesar": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Ziesar|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Ziethen": {
   "zuletzt": "2026-11-26"
@@ -1204,6 +1825,9 @@
  },
  "Zossen": {
   "zuletzt": "2026-11-26"
+ },
+ "Zossen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "_nachklaeren": {
   "http://www.ihk.de/ostbrandenburg/zielgruppeneinstieg-unternehmer/raumordnung/stadt-umland-2965330#c1dc946b3737": "2026-11-26",
@@ -1249,23 +1873,74 @@
   "https://www.schoenewalde.de/seite/693762/solaranlagen-u.-windparks.html?modus=drucken": "2026-11-26",
   "https://www.zeuthen.de/Am-Zeuthener-See-2026-02-706425.pdf#0": "2026-11-26"
  },
+ "_regex": {
+  "version": 2
+ },
  "_verworfen": [
-  "http://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=46883",
-  "http://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=47349",
-  "http://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=47869",
   "http://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=48549",
   "http://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=49180",
   "http://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=49195",
   "http://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=49467",
   "http://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=51027",
   "http://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=51780",
-  "http://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=6855",
   "http://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=6950",
   "http://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=7019",
   "http://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=7020",
   "http://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=7077",
   "http://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=7287",
+  "http://wahlen.brandenburg.de/sixcms/media.php/9/2024_Anlage_5a__Wahlvorschlag_fuer_die_Wahl_der_Vertretung.pdf",
+  "http://wahlen.brandenburg.de/sixcms/media.php/9/2024_Anlage_7a__Zustimmungserklaerung_fuer_die_Wahl_zur_Vertretung_DSGV.pdf",
+  "http://wahlen.brandenburg.de/sixcms/media.php/9/2024_Anlage_8c__Versicherung_an_Eides_statt_eines_Unionsbuergers__DSGV.pdf",
+  "http://wahlen.brandenburg.de/sixcms/media.php/9/2024_Anlage_9a__Niederschrift_ueber_die_Bestimmung_der_Bewerber_fuer_die_Wahl_der_Vertretung.pdf",
+  "http://www.jueterbog.de/amtsblatt/ausgabe201708.pdf",
+  "http://www.jueterbog.de/amtsblatt/ausgabe201709.pdf",
+  "http://www.jueterbog.de/amtsblatt/ausgabe201710.pdf",
+  "http://www.jueterbog.de/amtsblatt/ausgabe201711.pdf",
+  "http://www.jueterbog.de/amtsblatt/ausgabe201712.pdf",
+  "http://www.jueterbog.de/amtsblatt/ausgabe201713.pdf",
+  "http://www.jueterbog.de/amtsblatt/ausgabe201801.pdf",
+  "http://www.jueterbog.de/amtsblatt/ausgabe201802.pdf",
+  "http://www.jueterbog.de/amtsblatt/ausgabe201803.pdf",
+  "http://www.jueterbog.de/amtsblatt/ausgabe201804.pdf",
+  "http://www.jueterbog.de/amtsblatt/ausgabe201805.pdf",
+  "http://www.jueterbog.de/amtsblatt/ausgabe201806.pdf",
+  "http://www.jueterbog.de/amtsblatt/ausgabe201807.pdf",
+  "http://www.jueterbog.de/amtsblatt/ausgabe201808.pdf",
+  "http://www.jueterbog.de/amtsblatt/ausgabe201809.pdf",
+  "http://www.jueterbog.de/amtsblatt/ausgabe201810.pdf",
+  "http://www.jueterbog.de/amtsblatt/ausgabe201811.pdf",
+  "http://www.jueterbog.de/amtsblatt/ausgabe201812.pdf",
+  "http://www.jueterbog.de/amtsblatt/ausgabe201901.pdf",
+  "http://www.jueterbog.de/amtsblatt/ausgabe201902.pdf",
+  "https://amt-niemegk.de/wp-content/uploads/2025/04/2025_5_amtsblatt.pdf",
+  "https://amt-niemegk.de/wp-content/uploads/2025/05/2025_07_amtsblatt.pdf",
+  "https://amt-niemegk.de/wp-content/uploads/2025/05/2025_6_amtsblatt.pdf",
+  "https://amt-niemegk.de/wp-content/uploads/2025/07/2025_08_amtsblatt.pdf",
+  "https://amt-niemegk.de/wp-content/uploads/2025/08/2025_09_amtsblatt.pdf",
+  "https://amt-niemegk.de/wp-content/uploads/2025/09/2025_10_amtsblatt.pdf",
+  "https://amt-niemegk.de/wp-content/uploads/2025/09/2025_11_amtsblatt.pdf",
+  "https://amt-niemegk.de/wp-content/uploads/2025/11/2025_12_amtsblatt.pdf",
+  "https://amt-niemegk.de/wp-content/uploads/2025/11/2025_13_amtsblatt.pdf",
+  "https://amt-niemegk.de/wp-content/uploads/2025/11/2026_01_amtsblatt.pdf",
+  "https://amt-niemegk.de/wp-content/uploads/2026/03/2026_03_amtsblatt.pdf",
+  "https://amt-niemegk.de/wp-content/uploads/2026/04/2026_04_amtsblatt.pdf",
+  "https://amt-niemegk.de/wp-content/uploads/2026/05/2026_05_amtsblatt.pdf",
+  "https://amt-niemegk.de/wp-content/uploads/2026/06/2026_06_amtsblatt.pdf",
+  "https://amt-niemegk.de/wp-content/uploads/2026/07/2026_07_amtsblatt.pdf",
+  "https://amt-niemegk.de/wp-content/uploads/2026/08/2026_08_amtsblatt.pdf",
+  "https://amt-niemegk.de/wp-content/uploads/2026/10/2026_09_amtsblatt.pdf",
+  "https://amt-niemegk.de/wp-content/uploads/2026/10/2026_10_amtsblatt.pdf",
+  "https://amt-niemegk.de/wp-content/uploads/2026/10/2026_11.pdf",
+  "https://amt-niemegk.de/wp-content/uploads/2026/11/2026_11_amtsblatt.pdf",
   "https://angermuende.de/cms/upload/pdf/Amtsblatt/2025/AngerAMT_10_25.pdf",
+  "https://angermuende.de/cms/upload/pdf/Amtsblatt/2025/AngerAMT_2_25.pdf",
+  "https://angermuende.de/cms/upload/pdf/Amtsblatt/2025/AngerAMT_3_25.pdf",
+  "https://angermuende.de/cms/upload/pdf/Amtsblatt/2025/AngerAMT_4_25.pdf",
+  "https://angermuende.de/cms/upload/pdf/Amtsblatt/2025/AngerAMT_5_25.pdf",
+  "https://angermuende.de/cms/upload/pdf/Amtsblatt/2025/AngerAMT_6_25.pdf",
+  "https://angermuende.de/cms/upload/pdf/Amtsblatt/2025/AngerAMT_7_25.pdf",
+  "https://angermuende.de/cms/upload/pdf/Amtsblatt/2025/AngerAMT_8_25.pdf",
+  "https://angermuende.de/cms/upload/pdf/Amtsblatt/2025/AngerAMT_9_25.pdf",
   "https://angermuende.de/cms/upload/pdf/Amtsblatt/2026/AngerAMT_01_26.pdf",
   "https://angermuende.de/cms/upload/pdf/Amtsblatt/2026/AngerAMT_02_26.pdf",
   "https://angermuende.de/cms/upload/pdf/Amtsblatt/2026/AngerAMT_03_26.pdf",
@@ -1277,6 +1952,42 @@
   "https://angermuende.de/cms/upload/pdf/Amtsblatt/2026/AngerAMT_09_26.pdf",
   "https://angermuende.de/cms/upload/pdf/Konzepte/Erholungsentwicklungskonzeption_Fortschreibung.pdf",
   "https://angermuende.de/cms/upload/pdf/Organigramm.pdf",
+  "https://bestensee.de/assets/uploads/2026/04/Festschrift_01.pdf",
+  "https://bestensee.de/assets/uploads/2026/06/April-2025-Beste-final.pdf",
+  "https://bestensee.de/assets/uploads/2026/06/Beste2531-FINAL-7-2025.pdf",
+  "https://bestensee.de/assets/uploads/2026/06/Beste2535-final-aug25.pdf",
+  "https://bestensee.de/assets/uploads/2026/06/Beste2622-final-5-2026.pdf",
+  "https://bestensee.de/assets/uploads/2026/06/Bestwiner-Final-Juni-2025.pdf",
+  "https://bestensee.de/assets/uploads/2026/06/Bestwiner-Final-Maerz-2026.pdf",
+  "https://bestensee.de/assets/uploads/2026/06/Bestwiner-Januar-2026-FINAL.pdf",
+  "https://bestensee.de/assets/uploads/2026/06/Bestwiner-September-2025.pdf",
+  "https://bestensee.de/assets/uploads/2026/06/Bestwiner-final-27.11.2025.pdf",
+  "https://bestensee.de/assets/uploads/2026/06/FINAL-Beste2551-Dezember-2025.pdf",
+  "https://bestensee.de/assets/uploads/2026/06/FINAL-Beste2618-29.04.2026.pdf",
+  "https://bestensee.de/assets/uploads/2026/06/MAI-2025-Beste-final-fuer-webseite.pdf",
+  "https://bestensee.de/assets/uploads/2026/06/NEU-Bestwiner-FINAL-25.02.2026.pdf",
+  "https://bestensee.de/assets/uploads/2026/06/final-Beste2544-10-25.pdf",
+  "https://bravors.brandenburg.de/sixcms/media.php/76/Amtsblatt%2042_23.pdf",
+  "https://britz-chorin-oderberg.de/amtsblatt/2024-02-amtsblatt-bco.pdf",
+  "https://britz-chorin-oderberg.de/amtsblatt/2024-03-amtsblatt-bco.pdf",
+  "https://britz-chorin-oderberg.de/amtsblatt/2024-04-amtsblatt-bco.pdf",
+  "https://britz-chorin-oderberg.de/amtsblatt/2024-05-amtsblatt-bco.pdf",
+  "https://britz-chorin-oderberg.de/amtsblatt/2024-06-amtsblatt-bco.pdf",
+  "https://britz-chorin-oderberg.de/amtsblatt/2024-07-amtsblatt-bco.pdf",
+  "https://britz-chorin-oderberg.de/amtsblatt/2024-08-amtsblatt-bco.pdf",
+  "https://britz-chorin-oderberg.de/amtsblatt/2025-01-amtsblatt-bco.pdf",
+  "https://britz-chorin-oderberg.de/amtsblatt/2025-02-amtsblatt-bco.pdf",
+  "https://britz-chorin-oderberg.de/amtsblatt/2025-03-amtsblatt-bco.pdf",
+  "https://britz-chorin-oderberg.de/amtsblatt/2025-04-amtsblatt-bco.pdf",
+  "https://britz-chorin-oderberg.de/amtsblatt/2025-05-amtsblatt-bco.pdf",
+  "https://britz-chorin-oderberg.de/amtsblatt/2025-06-amtsblatt-bco.pdf",
+  "https://britz-chorin-oderberg.de/amtsblatt/2025-07-amtsblatt-bco.pdf",
+  "https://britz-chorin-oderberg.de/amtsblatt/2025-08-amtsblatt-bco.pdf",
+  "https://britz-chorin-oderberg.de/amtsblatt/2025-09-amtsblatt-bco.pdf",
+  "https://britz-chorin-oderberg.de/amtsblatt/2025-10-amtsblatt-bco.pdf",
+  "https://britz-chorin-oderberg.de/amtsblatt/2025-11-amtsblatt-bco.pdf",
+  "https://britz-chorin-oderberg.de/amtsblatt/2025-12-amtsblatt-bco.pdf",
+  "https://britz-chorin-oderberg.de/amtsblatt/2025-13-amtsblatt-bco.pdf",
   "https://britz-chorin-oderberg.de/amtsblatt/2026-01-amtsblatt-bco.pdf",
   "https://britz-chorin-oderberg.de/amtsblatt/2026-02-amtsblatt-bco.pdf",
   "https://britz-chorin-oderberg.de/amtsblatt/2026-03-amtsblatt-bco.pdf",
@@ -1289,97 +2000,367 @@
   "https://britz-chorin-oderberg.de/amtsblatt/2026-10-amtsblatt-bco.pdf",
   "https://britz-chorin-oderberg.de/amtsblatt/2026-11-amtsblatt-bco.pdf",
   "https://britz-chorin-oderberg.de/wp-content/uploads/2026-Termine-Amtsblatt.pdf",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=15242",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=27576",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=37096",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=38845",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=39352",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=40851",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=40903",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=42142",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=42217",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=42372",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=42463",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=42514",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=42777",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=42876",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=42897",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=43340",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=43548",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=43637",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=44506",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=44796",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=44840",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=46883",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=47349",
-  "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=47869",
+  "https://britz-chorin-oderberg.de/wp-content/uploads/2027-Termine-Amtsblatt.pdf",
   "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=48549",
   "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=49180",
   "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=49195",
   "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=49467",
   "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=51027",
   "https://buergerinfo.barnim-oderbruch.de/to0050.php?__ktonr=51780",
-  "https://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=5951",
-  "https://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=5962",
-  "https://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=5973",
-  "https://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=6025",
-  "https://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=6117",
-  "https://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=6133",
-  "https://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=6262",
-  "https://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=6370",
-  "https://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=6855",
   "https://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=6950",
   "https://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=7019",
   "https://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=7020",
   "https://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=7077",
   "https://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=7287",
+  "https://gemeinde-kolkwitz.de/wp-content/uploads/2025/06/amtsblatt-juni-2025.pdf",
+  "https://gemeinde-kolkwitz.de/wp-content/uploads/2025/07/amtsblatt-juli-2025.pdf",
+  "https://gemeinde-kolkwitz.de/wp-content/uploads/2025/08/amtsblatt-august-2025.pdf",
+  "https://gemeinde-kolkwitz.de/wp-content/uploads/2025/08/pdf-sonderamtsblatt.pdf",
+  "https://gemeinde-kolkwitz.de/wp-content/uploads/2025/09/amtsblatt-september2.pdf",
+  "https://gemeinde-kolkwitz.de/wp-content/uploads/2025/10/amtsblatt-sonder-wahlen.pdf",
+  "https://gemeinde-kolkwitz.de/wp-content/uploads/2025/11/ab-november-2025.pdf",
+  "https://gemeinde-kolkwitz.de/wp-content/uploads/2025/11/amtsblatt-okt.2025_internet.pdf",
+  "https://gemeinde-kolkwitz.de/wp-content/uploads/2025/12/amtsblatt-internet-12_2025.pdf",
+  "https://gemeinde-kolkwitz.de/wp-content/uploads/2026/02/amtsblatt-januar-2026pdf.pdf",
+  "https://gemeinde-kolkwitz.de/wp-content/uploads/2026/02/amtsblatt_februar2026.pdf",
+  "https://gemeinde-kolkwitz.de/wp-content/uploads/2026/04/amtsblatt-april-2026-1.pdf",
+  "https://gemeinde-kolkwitz.de/wp-content/uploads/2026/04/amtsblatt-maerz-2026.pdf",
+  "https://gemeinde-kolkwitz.de/wp-content/uploads/2026/06/amtsblatt-07_2026.pdf",
+  "https://gemeinde-kolkwitz.de/wp-content/uploads/2026/06/amtsblatt_mai-2026.pdf",
+  "https://gemeinde-kolkwitz.de/wp-content/uploads/2026/07/amtsblatt-juli-2026.pdf",
+  "https://gemeinde-kolkwitz.de/wp-content/uploads/2026/08/amtsblatt-kolkwitz-august-2026.pdf",
+  "https://gemeinde-kolkwitz.de/wp-content/uploads/2026/09/amtsblatt-kolkwitz-sept.-2026.pdf",
+  "https://gemeinde-kolkwitz.de/wp-content/uploads/2026/11/ab-kolkwitz-oktober-2026.pdf",
+  "https://gemeinde-kolkwitz.de/wp-content/uploads/2026/11/ab-kolkwitz_nov.2026.pdf",
+  "https://gemeinde-schoenefeld.de/wp-content/uploads/2023/01/Gemeindeanzeiger-01_23.pdf",
+  "https://gemeinde-schoenefeld.de/wp-content/uploads/2023/03/Gemeindeanzeiger_03_2023.pdf",
+  "https://gemeinde-schoenefeld.de/wp-content/uploads/2023/05/Mai-2023.pdf",
+  "https://gemeinde-schoenefeld.de/wp-content/uploads/2023/07/Gemeindeanzeiger-Juli-2023.pdf",
+  "https://gemeinde-schoenefeld.de/wp-content/uploads/2023/09/Gemeindeanzeiger_09_2023.pdf",
+  "https://gemeinde-schoenefeld.de/wp-content/uploads/2024/01/Dezember-2023-1.pdf",
+  "https://gemeinde-schoenefeld.de/wp-content/uploads/2024/02/Januar-2024.pdf",
+  "https://gemeinde-schoenefeld.de/wp-content/uploads/2024/09/Gemeindeanzeiger-05_2024.pdf",
+  "https://gemeinde-schoenefeld.de/wp-content/uploads/2024/11/Gemeindeanzeiger-November-6-2024.pdf",
+  "https://gemeinde-schoenefeld.de/wp-content/uploads/2025/03/Gemeindeanzeiger_02_2025.pdf",
+  "https://gemeinde-schoenefeld.de/wp-content/uploads/2025/06/Gemeindeanzeiger_03_2025.pdf",
+  "https://gemeinde-schoenefeld.de/wp-content/uploads/2025/08/Gemeindeanzeiger_04_2025.pdf",
+  "https://gemeinde-schoenefeld.de/wp-content/uploads/2025/10/Gemeindeanzeiger_05_2025.pdf",
+  "https://gemeinde-schoenefeld.de/wp-content/uploads/2025/11/Gemeindeanzeiger_06_2025.pdf",
+  "https://gemeinde-schoenefeld.de/wp-content/uploads/2026/02/Gemeindeanzeiger_01_2026.pdf",
+  "https://gemeinde-schoenefeld.de/wp-content/uploads/2026/04/Gemeindeanzeiger_02_2026.pdf",
+  "https://gemeinde-schoenefeld.de/wp-content/uploads/2026/06/Gemeindeanzeiger_03_2026.pdf",
+  "https://gemeinde-schoenefeld.de/wp-content/uploads/2026/08/Gemeindeanzeiger_04_2026.pdf",
+  "https://gemeinde-schoenefeld.de/wp-content/uploads/2026/10/Gemeindeanzeiger_05_2026.pdf",
+  "https://gemeinde-schoenefeld.de/wp-content/uploads/2026/11/Gemeindeanzeiger_06_2026.pdf",
+  "https://hohen-neuendorf.de/sites/default/files/001-012_amtsblatt_hn_mai_26_b_b.pdf",
   "https://hohen-neuendorf.de/sites/default/files/20230609_wahlbekanntmachung_ss_64_iii_bbgkwahlg_20230608_final.pdf",
   "https://hohen-neuendorf.de/sites/default/files/20231106_bekanntmachung_sitzung_wahlausschuss_15-11-2023.pdf",
   "https://hohen-neuendorf.de/sites/default/files/20250223_bekanntmachung_repraesent_wahllokal_22.pdf",
   "https://hohen-neuendorf.de/sites/default/files/20250223_wahlbekanntmachung_btw_termin_wahl_und_briefwahl.pdf",
   "https://hohen-neuendorf.de/sites/default/files/20250223_wahlbekanntmachung_wahllokale_und_wahlverfahren.pdf",
+  "https://hohen-neuendorf.de/sites/default/files/amtsblatt_3_26_b.pdf",
+  "https://hohen-neuendorf.de/sites/default/files/amtsblatt_hn_0426_b.pdf",
+  "https://hohen-neuendorf.de/sites/default/files/amtsblatt_hn_feb_26_b.pdf",
+  "https://hohen-neuendorf.de/sites/default/files/amtsblatt_hn_jan_26_b_1.pdf",
+  "https://hohen-neuendorf.de/sites/default/files/amtsblatt_hn_juli_26_b.pdf",
+  "https://hohen-neuendorf.de/sites/default/files/amtsblatt_hn_juni_26_b.pdf",
   "https://hohen-neuendorf.de/sites/default/files/amtsblatt_hn_nov_26_barrierefrei.pdf",
   "https://hohen-neuendorf.de/sites/default/files/amtsblatt_hn_okt_26_barrierefrei.pdf",
+  "https://hohen-neuendorf.de/sites/default/files/amtsblatt_hn_sep_26_b.pdf",
   "https://hohen-neuendorf.de/sites/default/files/beteiligungsverfahren/20240115_bekanntmachung_aufforderung_mitglieder_wahlausschuss_benennen_0.pdf",
   "https://hohen-neuendorf.de/sites/default/files/beteiligungsverfahren/20240510_bekanntmachung_wahlbezirke.pdf",
   "https://hohen-neuendorf.de/sites/default/files/beteiligungsverfahren/20240605_bekanntmachung_wahlausschuss_2_wahlergebnis.pdf",
   "https://hohen-neuendorf.de/sites/default/files/beteiligungsverfahren/20240722_bekanntmachung_nachruecker_mehrere_0.pdf",
   "https://hohen-neuendorf.de/sites/default/files/ltw2024_praesentation_schulung_wahlvorstaende_briefwahl_-_stand_2024-07-16.pdf",
-  "https://session.beeskow.de:5848/bi/to0050.asp?__ktonr=7931",
+  "https://landkreis-prignitz.de/globalcontent/documents/amtsblatt/2023_amtsblatt/amtsblatt_2023_64_vom_2023_12_12__tourenplaene_abfallentsorgung.pdf",
+  "https://landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_38_vom-12.08.2026.pdf",
+  "https://landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_39_vom-19.08.2026.pdf",
+  "https://landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_40_vom-26.08.2026.pdf",
+  "https://landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_41_vom-27.08.2026.pdf",
+  "https://landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_42_vom-02.09.2026.pdf",
+  "https://landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_43_vom-03.09.2026.pdf",
+  "https://landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_44_vom-09.09.2026.pdf",
+  "https://landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_45_vom-15.09.2026.pdf",
+  "https://landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_46_vom-16.09.2026.pdf",
+  "https://landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_47_vom-30.09.2026.pdf",
+  "https://landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_48_vom-08.10.2026.pdf",
+  "https://landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_49_vom-14.10.2026.pdf",
+  "https://landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_50_vom-21.10.2026.pdf",
+  "https://landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_51_vom-28.10.2026.pdf",
+  "https://landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_52_vom-04.11.2026.pdf",
+  "https://landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_53_vom-11.11.2026.pdf",
+  "https://landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_54_vom-13.11.2026.pdf",
+  "https://landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_55_vom-18.11.2026.pdf",
+  "https://landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_56_vom-25.11.2026.pdf",
+  "https://mil.brandenburg.de/sixcms/media.php/9/Langfassung%202023-08-31_LNVP_2023-2027_final_V.32-CD-bunt.pdf",
+  "https://oranienburg.de/media/custom/2967_4427_1.PDF?1611918545",
+  "https://oranienburg.de/media/custom/2967_4520_1.PDF?1615590245",
+  "https://oranienburg.de/media/custom/2967_4668_1.PDF?1620387219",
+  "https://oranienburg.de/media/custom/2967_4886_1.PDF?1625750997",
+  "https://oranienburg.de/media/custom/2967_4969_1.PDF?1628854194",
+  "https://oranienburg.de/media/custom/2967_5044_1.PDF?1631698468",
+  "https://oranienburg.de/media/custom/2967_5060_1.PDF?1632479863",
+  "https://oranienburg.de/media/custom/2967_5320_1.PDF?1640108031",
+  "https://oranienburg.de/media/custom/2967_5430_1.PDF?1646008539",
+  "https://oranienburg.de/media/custom/2967_5458_1.PDF?1647039503",
+  "https://oranienburg.de/media/custom/2967_5675_1.PDF?1653304831",
+  "https://oranienburg.de/media/custom/2967_5840_1.PDF?1658400922",
+  "https://oranienburg.de/media/custom/2967_6044_1.PDF?1664523961",
+  "https://oranienburg.de/media/custom/2967_6155_1.PDF?1666916499",
+  "https://oranienburg.de/media/custom/2967_6355_1.PDF?1671807237",
+  "https://oranienburg.de/media/custom/2967_6478_1.PDF?1676679381",
+  "https://oranienburg.de/media/custom/2967_6626_1.PDF?1679617924",
+  "https://oranienburg.de/media/custom/2967_6739_1.PDF?1682298432",
+  "https://oranienburg.de/media/custom/2967_6825_1.PDF?1685018759",
+  "https://oranienburg.de/media/custom/2967_7061_1.PDF?1690365193",
+  "https://p-b9a6jm.project.space/assets/uploads/2026/11/Bestwiner_06_Juni_2026.pdf",
+  "https://p-b9a6jm.project.space/assets/uploads/2026/11/Bestwiner_07_Juli_2026.pdf",
+  "https://p-b9a6jm.project.space/assets/uploads/2026/11/Bestwiner_08_August_2026.pdf",
+  "https://p-b9a6jm.project.space/assets/uploads/2026/11/Bestwiner_09_September_2026.pdf",
+  "https://p-b9a6jm.project.space/assets/uploads/2026/11/Bestwiner_10_Oktober_2026.pdf",
+  "https://panketal.de/images/Downloads/Amtsblatt/2023/0106_Panke%20AB_01.pdf",
+  "https://panketal.de/images/Downloads/Amtsblatt/2024/0336_Amtsblatt_sonder2.pdf",
+  "https://panketal.de/images/Downloads/Amtsblatt/2024/AB_01_2024.pdf",
+  "https://panketal.de/images/Downloads/Amtsblatt/2024/AB_02_2024.pdf",
+  "https://panketal.de/images/Downloads/Amtsblatt/2024/AB_03_2024.pdf",
+  "https://panketal.de/images/Downloads/Amtsblatt/2024/AB_05_2024.pdf",
+  "https://panketal.de/images/Downloads/Amtsblatt/2024/AB_06_2024.pdf",
+  "https://panketal.de/images/Downloads/Amtsblatt/2024/AB_07_2024.pdf",
+  "https://panketal.de/images/Downloads/Amtsblatt/2024/AB_09_2024.pdf",
+  "https://panketal.de/images/Downloads/Amtsblatt/2024/AB_10_2024.pdf",
+  "https://panketal.de/images/Downloads/Amtsblatt/2024/AB_11_2024.pdf",
+  "https://panketal.de/images/Downloads/Amtsblatt/2024/AB_12_2024.pdf",
+  "https://panketal.de/images/Downloads/Amtsblatt/2024/AB_13_2024.pdf",
+  "https://panketal.de/images/Downloads/Amtsblatt/2024/AB_14_2024.pdf",
+  "https://panketal.de/images/Downloads/Amtsblatt/2024/AB_15_2024.pdf",
+  "https://panketal.de/images/Downloads/Amtsblatt/2024/AB_16_2024.pdf",
+  "https://panketal.de/images/Downloads/Amtsblatt/2024/Amtsblatt_08_2024.pdf",
+  "https://panketal.de/images/Downloads/Amtsblatt/2025/AB_01_2025.pdf",
+  "https://panketal.de/images/Downloads/Amtsblatt/2025/AB_02_2025.pdf",
+  "https://panketal.de/images/Downloads/Klimaschutz/5513_20230307_Burgerveranstaltung_final.pdf",
+  "https://schwedt.eu/media_fast/4/2025-1128_BEKA_Sitzverlust_Ebert_unbesetzt.pdf",
+  "https://schwedt.eu/media_fast/4/2025-1202_anmeldung_schulanfaenger_2026_2027.pdf",
+  "https://schwedt.eu/media_fast/4/2025-1209_MvAU_16122025.pdf",
+  "https://schwedt.eu/media_fast/4/2025-1210_SVV_02122025_beschlussliste.pdf",
+  "https://schwedt.eu/media_fast/4/2025-1210_haushaltssatzung_schwedt_2026.pdf",
+  "https://schwedt.eu/media_fast/4/2025-1215_einziehung_eigenheimsiedlung_felchower.pdf",
+  "https://schwedt.eu/media_fast/4/2025-1218_GVPi_10122025_beschlussliste.pdf",
+  "https://schwedt.eu/media_fast/4/2025-1218_strassenreinigung_hinweis_pinnow.pdf",
+  "https://schwedt.eu/media_fast/4/2025-1218_strassenreinigung_hinweis_schwedt.pdf",
+  "https://schwedt.eu/media_fast/4/2025-1219_mittagsversorgungssatzung.pdf",
+  "https://schwedt.eu/media_fast/4/2025-1219_ubs_entlastung.pdf",
+  "https://schwedt.eu/media_fast/4/2025-1219_ubs_jahresabschluss.pdf",
+  "https://schwedt.eu/media_fast/4/2025-1219_ubs_wirtschaftsplan.pdf",
+  "https://schwedt.eu/media_fast/4/2025-1222_MvAU_16122025_beschlussliste.pdf",
+  "https://schwedt.eu/media_fast/4/2025-1229_Beschlussliste_buehnenausschuss_0924.pdf",
+  "https://schwedt.eu/media_fast/4/2025-1229_Beschlussliste_buehnenausschuss_1009.pdf",
+  "https://schwedt.eu/media_fast/4/2025-1229_Beschlussliste_buehnenausschuss_1218.pdf",
+  "https://schwedt.eu/media_fast/4/2025-1231_vereinbarung_rpa.pdf",
+  "https://schwedt.eu/media_fast/4/2025-1231_verwaltungsgebuehrensatzung_pinnow_2026.pdf",
+  "https://schwedt.eu/media_fast/4/2025_1202_GVPi_10122025.pdf",
   "https://session.beeskow.de:5848/bi/to0050.asp?__ktonr=8021",
   "https://session.beeskow.de:5848/bi/vo0050.asp?__kvonr=2261",
   "https://session.beeskow.de:5848/bi/vo0050.asp?__kvonr=2683",
-  "https://sessionnet.amt-lebus.de/bi/vo0050.php?__kvonr=6822",
   "https://sessionnet.eberswalde.de/sessionnet/bi/vo0050.php?__kvonr=6208",
-  "https://sitzung.rietz-neuendorf.de/buergerinfo/to0050.php?__ktonr=10047",
-  "https://sitzung.rietz-neuendorf.de/buergerinfo/to0050.php?__ktonr=10527",
-  "https://sitzung.rietz-neuendorf.de/buergerinfo/to0050.php?__ktonr=10541",
-  "https://sitzung.rietz-neuendorf.de/buergerinfo/to0050.php?__ktonr=10897",
-  "https://sitzung.rietz-neuendorf.de/buergerinfo/to0050.php?__ktonr=12191",
   "https://sitzung.rietz-neuendorf.de/buergerinfo/to0050.php?__ktonr=13286",
   "https://sitzung.rietz-neuendorf.de/buergerinfo/to0050.php?__ktonr=14052",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/to0050.php?__ktonr=17937",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/to0050.php?__ktonr=19137",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/to0050.php?__ktonr=21600",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/to0050.php?__ktonr=22074",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/to0050.php?__ktonr=22418",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/to0050.php?__ktonr=22426",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/to0050.php?__ktonr=22651",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/to0050.php?__ktonr=23472",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/to0050.php?__ktonr=23675",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/to0050.php?__ktonr=24104",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/to0050.php?__ktonr=24482",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/to0050.php?__ktonr=24483",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/to0050.php?__ktonr=25412",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/vo0050.php?__kvonr=5033",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/vo0050.php?__kvonr=7821",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/vo0050.php?__kvonr=8070",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/vo0050.php?__kvonr=8094",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/vo0050.php?__kvonr=8169",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/vo0050.php?__kvonr=8548",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/vo0050.php?__kvonr=8660",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/vo0050.php?__kvonr=8662",
-  "https://www.amtpeitz.de/sessionnet/buergerinfo/vo0050.php?__kvonr=8905",
+  "https://velten.de/Soziales-Beteiligung/B%C3%BCrgerbeteiligung/B%C3%BCrgerhaushalt/R%C3%BCckblick/2019-20/Dokumentation/",
+  "https://velten.de/Soziales-Beteiligung/B%C3%BCrgerbeteiligung/B%C3%BCrgerhaushalt/R%C3%BCckblick/2020-21/Dokumentation/",
+  "https://verwaltung.gemeinde-fehrbellin.de/ris/ti-1/listen/Formular_15CD3583EB735102BE99C13D5775CCB0.pdf",
+  "https://wasserverband-lausitz.de/wp-content/uploads/2026/06/WAL_2026_jul_internet.pdf",
+  "https://www.ahrensfelde.de/downloads/datei/MGFjNjM0MDkwOWYxNmUxZXpZNTV0eXMvSXNlZ050eVlRQkp6T0g5Y21FVzdXbTEwRFNYSnlOY1hqVUo2OURXbEJTZHAycVhXd3VPdWdVNUVBUzEyaGlIanQ0U2NtMWxYbmc4UE5sajBmeW5EZjBIRkFodjlqY1QrZ3FmVmpjUWs1dm9qbkxBQ21jNUpveCtQd2JQSFgvY1g5eThZZnN3aVdJbFowR2VWd2YveFRONmx6ZGlEMDdnZUM3UWViVFVRUEw1ejF6OFd4ZndlaDltMHpYZWtYeHRMYlZVeG5LeHZxREdYZU5GUGVZSzdHRnZ0dVltY3piUTFOOVk9",
+  "https://www.ahrensfelde.de/downloads/datei/NzVkNGE0NTM1OTlmZTJiMTRoZGJ6NVJwUUFXY2ZLeXhyS3NRUFA5Z2Y0WTRpT3RlRXRUZ2lzRFpCL0txMHJGbitqWXJSOXdrUUpqYnBQUm93THErVkpiUGpxbXAvTHdjZGR3RTBFbTV6VVVnaHByZ2xQSFZwRHN3SG11VWlGOU9TL1dOMkRobDFSZDg4cXVLOUkwM3BINkowSnM1UGdxcDVJd0dmdno3V3VaQ2dqSit3aUZIcVE5WGFEYXZlaDZSUlcxbk5qQlY5bWdiTU1uWG03WS9VZkliclRtcU1RMkk1bm1lWWFLZHBHVjVSU01uTUV1eGplT2RxUUU9",
+  "https://www.ahrensfelde.de/downloads/datei/YzRlYzUyYjQ0M2U0MWE1MmI5NXJjZ3VJcDI5cGlVN2xzc1pTT04xQ2tLZldLcDJjTTNMNlpydEtXTWRSY0NFM1RVd1NDajBscE5ieC9lSStESTBJNzlkMTNGbWJVUWdSL2FKUjVzZGpNSzFqZFV0R01RWk5ObUJjOVVWcDBzN0MvVFNuNXJCSERuRjc3Q0l6MXl0R1lCdlZvY21ldWN1MUdsRFV1YVgxU08yMHlzOTFpRnE3RTVUS0dWUT0",
+  "https://www.ahrensfelde.de/portal/dokumenteplus-900000005-30601.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.ahrensfelde.de/portal/dokumenteplus-900000006-30601.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.ahrensfelde.de/portal/dokumenteplus-900000008-30601.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.ahrensfelde.de/portal/dokumenteplus-900000058-30601.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.ahrensfelde.de/portal/dokumenteplus-900000061-30601.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.ahrensfelde.de/portal/dokumenteplus-900000073-30601.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.ahrensfelde.de/portal/dokumenteplus-900000076-30601.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.ahrensfelde.de/portal/dokumenteplus-900000077-30601.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.ahrensfelde.de/portal/dokumenteplus-900000137-30601.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.ahrensfelde.de/portal/dokumenteplus-900000163-30601.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.ahrensfelde.de/portal/dokumenteplus-900000181-30601.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.ahrensfelde.de/portal/dokumenteplus-900000218-30601.html?ordner=1&containerSort=0&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.amt-kleine-elster.de/media/amtsblatt_massen_dezember_2025.pdf",
+  "https://www.amt-kleine-elster.de/media/amtsblatt_massen_februar_2026.pdf",
+  "https://www.amt-kleine-elster.de/media/amtsblatt_massen_juli_2025.pdf",
+  "https://www.amt-kleine-elster.de/media/amtsblatt_massen_juli_2026.pdf",
+  "https://www.amt-kleine-elster.de/media/amtsblatt_massen_juni_2025.pdf",
+  "https://www.amt-kleine-elster.de/media/amtsblatt_massen_juni_2026_1.pdf",
+  "https://www.amt-kleine-elster.de/media/amtsblatt_massen_maerz_2026.pdf",
+  "https://www.amt-kleine-elster.de/media/amtsblatt_massen_mai_2026.pdf",
+  "https://www.amt-kleine-elster.de/media/amtsblatt_massen_november_2025.pdf",
+  "https://www.amt-kleine-elster.de/media/amtsblatt_massen_november_2026.pdf",
+  "https://www.amt-kleine-elster.de/media/amtsblatt_massen_oktober_2025.pdf",
+  "https://www.amt-kleine-elster.de/media/amtsblatt_massen_oktober_2026.pdf",
+  "https://www.amt-kleine-elster.de/media/amtsblatt_massen_september_2025.pdf",
+  "https://www.amt-kleine-elster.de/media/sonder-amtsblatt_massen_dezember_2025_1.pdf",
+  "https://www.amt-kleine-elster.de/media/sonder-amtsblatt_massen_dezember_2025_tazv.pdf",
+  "https://www.amt-kleine-elster.de/media/sonder-amtsblatt_massen_januar_2026.pdf",
+  "https://www.amt-kleine-elster.de/media/sonder-amtsblatt_massen_juli_2025.pdf",
+  "https://www.amt-kleine-elster.de/media/sonder-amtsblatt_massen_juni_2025.pdf",
+  "https://www.amt-kleine-elster.de/media/sonder-amtsblatt_massen_november_2025.pdf",
+  "https://www.amt-kleine-elster.de/media/sonder-amtsblatt_massen_september_2025.pdf",
+  "https://www.amt-maerkische-schweiz.de/downloads/datei/MDM2MzBkYmZhZmU3YzQ0OXllcEVyWXJDc0VlWnRBRkZrc2hvSHVEUUNhbkdWaElwdE5ZeEM3S1hKSnN2SzAvZnd4QVVEcWUrUDZBdHdMeVRNT1pMYTQ4aVJFTUZGVHFxaUljSW5obHpCT2ZmMVNJeVFCOGNUeWVZVEtMQ01oUjhiZHkyenViS0tzaWMrUnZzdklYTTh5MXFDNFpZeHp2VElUck5mWGhUb3dFditnMkpwK3J5aFZhWVZDMD0",
+  "https://www.amt-maerkische-schweiz.de/downloads/datei/MWI5YTIxMDJhOWJmM2E1OFdPSytuZXBSVE1yRStaZGdnWXpSSFNEQ2xVN2FHeDBMMFB5QVZSZkZUQTIwQldvN2tmOUJUMk9xNDdQUzdHdlR4MjlDeE1DZm9uUFNjd1lBNEV5aUpsWld0YU13ZkZTTlBkN0gybHBCQUYrZkdtRDRrdHl6Nld4cUxLT2d2SFNFejFYekgzdUtxTmo5M2xWUGczUjNzVThlKzZaemNvQ3dudjhZOGREa1FBOD0",
+  "https://www.amt-maerkische-schweiz.de/downloads/datei/N2YwNjhkN2FjMWQwYWY2Y3BReExYYWI1TTl5ZHl3TzZyV0Z1M1plRXI2UE5mRFMwU2xhVVR6cXowdHI5bW1ZMTB0MW9vMWplN2JkNGxXYjAzT1ovS29DUHNpSko2ait6cjBzcEIrdURSZDU0WWxDYmJJQXA1UnRwT0NscllQNGViTjJNanQxV01mbGJpRmR4WFFvYXV5dXdiVWpvbEhrdnhsdTQvblU3eXRhMElkRWNoVFFNRFdMRXhCbDN3aG5XZ3VUR2VraVJjNWNFYUtXekFkM1ZVVWhveUxIcU1HODUxbE4venc9PQ",
+  "https://www.amt-maerkische-schweiz.de/downloads/datei/NGJhN2Q0NzA5YWI1MWVjMWQvYlI1Rms2ZytGdGk5SHgrS0dIbEJOaTlGYzJKeFFIUE1HVDNCeWwxYU9QY3M3MCtBU2lNWTFwVmRQSUdVTjhDeFR4ZXNsOVo5dnMrMStMVTNveUJ1aFFpYjBBUlFLT1pHbFRRNVFyRU1OdXFURVNoeG4zcTRmdytwSThCbEJ1QlZOWllEbWE1TXN2OHZ5TG9NY2hjeUhjNzB1YmVySEg4bDdCSnJYZmUvaz0",
+  "https://www.amt-maerkische-schweiz.de/downloads/datei/NTgxOTI4ZWFkMDZmNzAxYXltRDl2QkVGSWY1bmhDeCtKNC83TlMxY0hPdjBYalFWVVpNRlRaeDdSTStTRExlaEhlMkczU0M1MTlJSFo3YmV6VjA1dFg0a0xVWEpKblBwWG4yUlV3VzhMekdIUUZibTdrTDV1NDFJNkI3b1VGbndvSUVDcitkSE8ySWQwbG1IQjFZUURaTzVVeWRjQnIrM2l6cEVRdDNzL3M1T0w0MDZSbzNFK3pHaGV4TT0",
+  "https://www.amt-maerkische-schweiz.de/downloads/datei/NWEzMTEyMTAxYTE5ZTYzM3A2ZHltZjNJVUZiNmRWc0tHWEVZUTcrZTVnTnF0d282bmhneXN6SGtURmtsOWFaaWFnWG5EcXhBSTN6VndMaU43eG81cTZZdjZ4NXdOMDZmaHVnNDdjek9GTWFIY3BXcHh0Q1VQb3BRd0gxNW4weEhwMkpiYnI0VVd6R0dJYVlvOWdQeFhVZHhpNmUwb3Exb0pMc0pyZz09",
+  "https://www.amt-maerkische-schweiz.de/downloads/datei/NjFjOGM1MDU4OGMyMjY4N3lNTkRRUnp5c1NvNEoycDN1dTBueW9OcDE4dGNHNzlxT2hxOERvelZiZjZaaHBYSUt6cGs3by84OW9kMHJVZ0lTT1p2VXdlZTA4T1l1WG1iS2lHS3c0d2tPVUNzb3VIdUVURlFWS0VLZmVDSy90V1VIT1BzOHhJbUtmaGZPdjZScEpVaHl1bE0yTzh1UWNMWE5rQ2FIZz09",
+  "https://www.amt-maerkische-schweiz.de/downloads/datei/NjU0Yjk4MWRjYTI1YWY4YVliK1FqS2c1aHNqMmppUVYvTlFpRlVjN2c1c2VwNTcxbHRpTDZrR2FMdmhuRkNiby9tMk93SExqVEFtVUoyNTNuM0JrUFVOd2Y5NGpYbTVIalErS2pRLytBMU5teE1abVBKOVlBVEZVVEhkRXJJTldKVU04dS9BU3hRcGhDTVFEdk02OFNNaE9EUkZPRXFSS284MDZ5NlJKamk2ZlVlb0pGNmI1c1pLMUJNbz0",
+  "https://www.amt-maerkische-schweiz.de/downloads/datei/OGM1YWFhZjdiYjJiZThjMlBCa0kwcThLUTlvVEF2OFJoMGszb2hoRWdwcWN2dy9HSXVBSzJ2RzM4RjI2aXEvOWczVitwY2RCeEdEaEVVTmIydTJDa3NqUmtaRGF1MEdmeTE1ZUtqMnJGY1pwZWYvMHl5ek5lUnMwS1hhYVpSa3YxUjZBR2hOdTZlMDNPWTlCQ0l0QTMyekNkU0Z2Z2wvTEN0KzFNZz09",
+  "https://www.amt-maerkische-schweiz.de/downloads/datei/OTIzNmZkOTJhYzBjMDJlNkNsbXdIRGthTitBbWQ2S0VoalU2Sk91UGNrZUVwSkhqYmxnUzlweHJWd0g1QzJKaTljbE5UQjdpODF0WDBTTTRUUStzK2ozb2pVRm1IVlFIVlpISjBPa3dnWXNEMmMyZUFsYkpINy9BZkZHK0pZOU9hMFdvSlRraCtOTXlwS1pvN1BOQ2s1cHZ1SW01SlVOQXdwMlJnUT09",
+  "https://www.amt-maerkische-schweiz.de/downloads/datei/OTRhZWZkODhiN2JmMTgwMlVDb1VmU2xjdmp1OVlsSStuV1hPa3lsOXF5dHBaZGJlbUhIdVNIZGd2NmlmQk9yQ2R1OWxKdHlWMktjRjhSMi9DSHBlYWI4MUYrYm9Pa1RoYTJHek1tMFpTbUtnVDRtZ0h0aWgwTEIxODYxRWxOS3d1YiszU3E3a2xvYmtUUUFCTGJqWmpVOWkyK1BGSVZaUEc2ajc4UGNKRnRSbmJWWjJQaEFiRmRLZFFGTT0",
+  "https://www.amt-maerkische-schweiz.de/downloads/datei/YWI1NGFmNzc0OWE5OGUzMGlleWlIUE0yNUdSeHkwZjhKNE1HeTVzT3dJUEVkaTRodlJuV3A5NUltS0x0WkV4VUxrM2pMdytyZWVmREZwbW5kMDZWWCt5VEFaNlJySklWY0U0OGNLSlFUL3pSQkZ1VjNTd0UrNmloTlh5ajIyQlN5bGZxbHQ2SVdDMFNtSUR0QkNKV3RTbllXdHU2ZGlXTWUzZkVsZz09",
+  "https://www.amt-maerkische-schweiz.de/downloads/datei/YjgyMWEwNWI5MDk4NjE5ODNwMk5Xb0hjZmFPOFV1ZHRLREpmVk9PVGZJTTVHNlFxaWJiUE1vcEVmS2ZZK1RFUVhSMy9sYXZzY2Z5YnpaV3pZa00zNkZtb0MzUGQ4amovM0R3SytTM1dsd3JseC9CZENVR3VFTmw5cjRGblVrd0hTSFB2S1lJSEUvN0xuS05XMlRRN0FJRmZJN2JHMkwyT0VTVE43VHI5cWtJTmlVd0hRTXR4VXcxNi9CST0",
+  "https://www.amt-maerkische-schweiz.de/downloads/datei/YmQyY2IyMDRiZDA4OTZlZUxSNFhWWUdtNk9MUFVnSG9abTJEMlhZaXdzYkdITzc1a0tPTFN1aHVHVWtmVmIrd0tqMCs1YkJTMGdBcUFqSTRULzFrYXUyTmxzMkNiY001eEZ1VVg0NXBVMlNyeDVqdXgvUzJhZ3ZIdXlVU2w4ekJQL0dRTmY2SURGUDRLY2JBZTd6QjFWdUJWbHVKOUVtaFNGT0dEVDdzTmN4Qkw3MmZxQWdEUWtYelpoQT0",
+  "https://www.amt-maerkische-schweiz.de/downloads/datei/YmZjYWE5NzQ3YWE4ZjZhNlZIMGNUYXFBaE9BREJCRWQ4dG13ak1sTEdRYVpLajdpdXRPM3prS2FrWWxPOGcxOE1WY3Z1UTkwL3VLYTcwRHNwN0dwR1RSL3RJWDRZN0sxWlh6VklveFYxaStZVmEwekhwd094R3VvR1F2VFdGZDh6VmRQZmRMLzhhUG9Xd21qOHMxNUZCeGhyR0dnWGJpTHpsWnVqUT09",
+  "https://www.amt-maerkische-schweiz.de/downloads/datei/ZDczMzFiOTJlYTdiMTZiY1pQSmJNTjI3RWl5a2lBSlpML3cySXVqcWM3MjFjWktxLy9jUzgyUjBSamQySkc1L2VrM1IzcG1YSUZnckdRTzJGUDRPdm9yMXVTTlVGYjZWM1NteGsxZVJiaTdNamZtZ3ZSZm1XdWdBek1zQ0w0NXFqbVBJdXJSdHdnMExTOEllcmM3bm9YYUZLMkZOS2Z5VWM0UXBSdz09",
+  "https://www.amt-maerkische-schweiz.de/downloads/datei/ZGM2YzA3ZjE2MTMxNDg0NkEweHVuSXd3Q2E2VW5QQXA4Q0tqZ0x6TUNNSDMwVTd2QWw5UTB1OUJrRGRPM3E3YWNOYzIvU1JKVm9MWksvcFJHaUE0TmNGRVJ5b3Z6Skdtc25CZzA0VEVuZitWdzM4VEtORXlFSUJGNTBWOEZCa0JydWRSald3dFltbCtDM1RzaFFRcUhQeHFsWFpYbk5rZElEL0V5UT09",
+  "https://www.amt-maerkische-schweiz.de/downloads/datei/ZTZkOTBjMjA5MzBmNzQwNG96c2dKZG0yWmYrbTgxTDdibktjY3Z6cmkyNDAyL05TR2tQb2lmNkFuZTBiME54aWZhY0ZRUS9LaFZsK0FSOW9CdTZrTFJVdld1Tm1YZ1dqb3R3SG5Gd0paYVpPNUlZZU1zSGRxU3o4R1VsaEJzZGFUZkJOWlRzbDc0Z0NucG1qbmV5UkF2TkYzQVJacnYvOXJhQ0xNQ0xrcllnNkNWRm5sSDVhQVcvSVZlUT0",
+  "https://www.amt-maerkische-schweiz.de/downloads/datei/ZjViMzk1Y2M0ZDgxZjYxOVV6TGR5VXQ0VEovY0ZNTkw4V0tPL050TUxlS3JybnpXVG15K1ZPVmVxaUJnYWQyNFZTM0RsanQ3T2RGdG80ckFRQngyZEsrdS81dmZmSmd0Tms4K0N3a0hIMXo1c2RocU5RcG5KZGM5Zi9URHRqWWd0WHo3eUNCMGpOVDNhMFRjSGR3c2hXSmpqYSs1R2g4UStXQjBtdz09",
+  "https://www.amt-maerkische-schweiz.de/downloads/datei/ZmFjNDFkNmIwYmEyY2RmNHora1Nua0EvNERzK2lvSjh2WHZGcW1EVEtmYmtNckk0SVdIc2lVY21wRHdyMWk0NVNMYzVPVjFNMXQwRmF1UmQyUi8xT1c4MHloNUpYYlB6S3ZnbzgrNTBSQjRsVENKNnludlo4SFRzTkFORHc2RTR5SEZPTjExaWhOSklWUnJMS3dLUkZaOUpYV2VVNFRrODNWZTZTQT09",
+  "https://www.amt-ziesar.de/dokumente/111/Flaechennutzungsplan-3-Aenderung/893/Stellungnahme-Landkreis-0210202029032021",
+  "https://www.amt-ziesar.de/dokumente/111/Flaechennutzungsplan-3-Aenderung/893/Stellungnahme-Landkreis-0210202029032021pdf?preview=1",
+  "https://www.amt-ziesar.de/dokumente/115/Solarpark-an-der-Autobahn/865/Stellungnahme-Landkreis-0210202029032021",
+  "https://www.amt-ziesar.de/dokumente/115/Solarpark-an-der-Autobahn/865/Stellungnahme-Landkreis-0210202029032021pdf?preview=1",
+  "https://www.amt-ziesar.de/dokumente/118/23062023/1027/230622K-6938Pressemitteilung",
+  "https://www.amt-ziesar.de/dokumente/118/23062023/1027/230622K-6938Pressemitteilungpdf?preview=1",
+  "https://www.amt-ziesar.de/images/FNP_Gartenstr._Ecke_Am_Bahnhof/10._FNP-%C3%84nderung_Ziesar_Entwurf_09-2025.pdf",
+  "https://www.amt-ziesar.de/images/FNP_Gartenstr._Ecke_Am_Bahnhof/Abw%C3%A4gung_10._FNP-%C3%84nderung_Wohngebiet_Gartenstra%C3%9Fe_Ecke_Am_Bahnhof_Vorentwurf_November_2023.pdf",
+  "https://www.amt-ziesar.de/images/FNP_Gartenstr._Ecke_Am_Bahnhof/Artenschutzuntersuchung_10.2022.pdf",
+  "https://www.amt-ziesar.de/images/FNP_Gartenstr._Ecke_Am_Bahnhof/Begr%C3%BCndung_10._%C3%84nderung_FNP_Ziesar_Entwurf_09-2025.pdf",
+  "https://www.amt-ziesar.de/images/FNP_Gartenstr._Ecke_Am_Bahnhof/Bekanntmachung_FNP_Gartenstrasse_Entwurf.pdf",
+  "https://www.amt-ziesar.de/images/FNP_Gartenstr._Ecke_Am_Bahnhof/Bodengutachten_01.08.2022.pdf",
+  "https://www.amt-ziesar.de/images/FNP_Gartenstr._Ecke_Am_Bahnhof/Entwurf_des_Bebauungsplanes_Wohngebiet_Gartenstra%C3%9Fe_Ecke_Am_Bahnhof/Abw%C3%A4gung_BP_Wohngebiet_Gartenstra%C3%9Fe_Ecke_Am_Bahnhof_zum_Vorentwurf_November_2023.pdf",
+  "https://www.amt-ziesar.de/images/FNP_Gartenstr._Ecke_Am_Bahnhof/Entwurf_des_Bebauungsplanes_Wohngebiet_Gartenstra%C3%9Fe_Ecke_Am_Bahnhof/Artenschutzuntersuchung_10.2022.pdf",
+  "https://www.amt-ziesar.de/images/FNP_Gartenstr._Ecke_Am_Bahnhof/Entwurf_des_Bebauungsplanes_Wohngebiet_Gartenstra%C3%9Fe_Ecke_Am_Bahnhof/Begr%C3%BCndung_BP_Gartenstra%C3%9Fe_-_Ecke_Am_Bahnhof_Entwurf_September_2025.pdf",
+  "https://www.amt-ziesar.de/images/FNP_Gartenstr._Ecke_Am_Bahnhof/Immissionsprognose_10.10.2024.pdf",
+  "https://www.amt-ziesar.de/images/FNP_Gartenstr._Ecke_Am_Bahnhof/Landesamt_f%C3%BCr_Denkmalpflege_07.05.2024.pdf",
+  "https://www.amt-ziesar.de/images/FNP_Gartenstr._Ecke_Am_Bahnhof/Landesamt_f%C3%BCr_Umwelt_-_Immissionsschutz_16.05.2024.pdf",
+  "https://www.amt-ziesar.de/images/FNP_Gartenstr._Ecke_Am_Bahnhof/Landesbetrieb_Stra%C3%9Fenwesen_06.2024.pdf",
+  "https://www.amt-ziesar.de/images/FNP_Gartenstr._Ecke_Am_Bahnhof/Landkreis_Potsdam-Mittelmark_FNP_22.05.2024.pdf",
+  "https://www.birkenwerder.de/fileadmin/dokumente/Amtliche_Bekanntmachungen/2026-02-25_Beschluesse_GVV.pdf",
+  "https://www.birkenwerder.de/fileadmin/dokumente/Amtliche_Bekanntmachungen/2026-05-18_Bekanntmachung_foermliche_Beteiligung_Entwurf_Inet_BPlan33a_unterzeichnet.pdf",
+  "https://www.birkenwerder.de/fileadmin/dokumente/Amtliche_Bekanntmachungen/2026-05-18_Bekanntmachung_foermliche_Beteiligung_Entwurf_Inet_FNP_fuer_BPlan33a_unterzeichnet.pdf",
+  "https://www.birkenwerder.de/fileadmin/user_upload/130315_begl_Abschrift_Terminsbestimmung_v_02_11_2026.pdf",
+  "https://www.birkenwerder.de/fileadmin/user_upload/2026-03-03_Amtsblatt_BW_Feb_26_b.pdf",
+  "https://www.birkenwerder.de/fileadmin/user_upload/2026-04-24_Wasserschutzgebiet_OHV37087_012205.pdf",
+  "https://www.birkenwerder.de/fileadmin/user_upload/2026-04-28_Beschluesse_GVV.pdf",
+  "https://www.birkenwerder.de/fileadmin/user_upload/2026-05-18_Bekanntmachung_foermliche_Beteiligung_Entwurf_Inet_FNP_fuer_BPlan33a_unterzeichnet.pdf",
+  "https://www.birkenwerder.de/fileadmin/user_upload/2026-06-23_Beschluesse_GVV.pdf",
+  "https://www.birkenwerder.de/fileadmin/user_upload/2026-06-30_Vereinsfoerderrichtlinie.pdf",
+  "https://www.birkenwerder.de/fileadmin/user_upload/2026-08-25_Beschluesse_GVV.pdf",
+  "https://www.birkenwerder.de/fileadmin/user_upload/2026-09-22_Beschluesse_GVV.pdf",
+  "https://www.birkenwerder.de/fileadmin/user_upload/2026-11-17_Bekanntmachung_der_Gemeinde_Birkenwerder.pdf",
+  "https://www.birkenwerder.de/fileadmin/user_upload/2026_Haushaltssatzung_Bekanntmachung_mUS.pdf",
+  "https://www.birkenwerder.de/fileadmin/user_upload/Amtsblatt_BW_Jan_26_b.pdf",
+  "https://www.birkenwerder.de/fileadmin/user_upload/BV_2820_2026_JA2024.pdf",
+  "https://www.birkenwerder.de/fileadmin/user_upload/BV_2821_2026_JA2024_Entlastung_BM.pdf",
+  "https://www.birkenwerder.de/fileadmin/user_upload/Bekanntmachung_JA_2024_mU.pdf",
+  "https://www.birkenwerder.de/fileadmin/user_upload/Bekanntmachung_VU_24-06_Bi.pdf",
+  "https://www.birkenwerder.de/fileadmin/user_upload/oeffentliche_Bekanntmachung_Gewaesserunterhaltung_26_27.pdf",
+  "https://www.blankenfelde-mahlow.de/dokumente/betroffenenauskuenfte/betroffenen-hauptamt/archiv-benutzeranfragen-benutzerauskuenfte-pdf-14.03.2023-betroffeneninformation.pdf?cid=267",
+  "https://www.eisenhuettenstadt.de/media/custom/2852_7472_1.PDF?1786442362",
+  "https://www.eisenhuettenstadt.de/media/custom/2852_7476_1.PDF?1786521773",
+  "https://www.eisenhuettenstadt.de/media/custom/2852_7492_1.PDF?1787817240",
+  "https://www.eisenhuettenstadt.de/media/custom/2852_7500_1.PDF?1788358134",
+  "https://www.eisenhuettenstadt.de/media/custom/2852_7510_1.PDF?1789542498",
+  "https://www.eisenhuettenstadt.de/media/custom/2852_7541_1.PDF?1790682540",
+  "https://www.eisenhuettenstadt.de/media/custom/2852_7548_1.PDF?1791280902",
+  "https://www.eisenhuettenstadt.de/media/custom/2852_7623_1.PDF?1792505114",
+  "https://www.eisenhuettenstadt.de/media/custom/2852_7664_1.PDF?1793880396",
+  "https://www.eisenhuettenstadt.de/media/custom/2852_7694_1.PDF?1794905953",
+  "https://www.elsterwerda.de/download/197/",
+  "https://www.elsterwerda.de/download/198/",
+  "https://www.elsterwerda.de/download/200/",
+  "https://www.elsterwerda.de/download/201/",
+  "https://www.elsterwerda.de/download/203/",
+  "https://www.elsterwerda.de/download/205/",
+  "https://www.elsterwerda.de/download/207/",
+  "https://www.elsterwerda.de/download/209/",
+  "https://www.elsterwerda.de/download/210/",
+  "https://www.elsterwerda.de/download/217/",
+  "https://www.elsterwerda.de/download/218/",
+  "https://www.elsterwerda.de/download/220/",
+  "https://www.elsterwerda.de/download/221/",
+  "https://www.elsterwerda.de/download/222/",
+  "https://www.elsterwerda.de/download/223/",
+  "https://www.elsterwerda.de/download/224/",
+  "https://www.elsterwerda.de/download/227/",
+  "https://www.elsterwerda.de/download/229/",
+  "https://www.elsterwerda.de/download/230/",
+  "https://www.elsterwerda.de/download/231/",
+  "https://www.erkner.de/_Resources/Persistent/0/8/0/1/080148bc51fc94e0dbdecfa8c78c74fb6bb52b41/Amtsblatt%20Erkner%205I2026.pdf",
+  "https://www.erkner.de/_Resources/Persistent/1/e/6/d/1e6d3ca904ecc72c2aef3d53091253aa13e276ae/Amtsblatt%20Erkner%207I2026.pdf",
+  "https://www.erkner.de/_Resources/Persistent/2/3/5/3/2353f4d38f0f7ffc4713b260e3256c536b4f2f04/Amtsblatt%20Erkner%202I2026.pdf",
+  "https://www.erkner.de/_Resources/Persistent/2/6/6/e/266e50418cffc833990d7f616fdd9ca419682db3/Amtsblatt%2002_2025.pdf",
+  "https://www.erkner.de/_Resources/Persistent/2/e/8/0/2e8060cff99e304a0cc33cd7483514f139276f8a/Amtsblatt_2025-01.pdf",
+  "https://www.erkner.de/_Resources/Persistent/3/5/2/3/3523aa19142a72dff536887825e69a5b0f9fda51/Amtsblatt%20Erkner%2007I2025.pdf",
+  "https://www.erkner.de/_Resources/Persistent/4/6/8/9/46891c85327fcc0480ec6a9c596796cad0add629/Amtsblatt%20Erkner%208I2026.pdf",
+  "https://www.erkner.de/_Resources/Persistent/4/c/9/d/4c9debfb3e21dbc1a9a606e0908b181ae91daa6b/Amtsblatt%20Erkner%206I2026.pdf",
+  "https://www.erkner.de/_Resources/Persistent/5/d/e/3/5de33bafef0cc10600879a184fe77ff7cf4558a8/Amtsblatt_2024-08.pdf",
+  "https://www.erkner.de/_Resources/Persistent/6/b/6/e/6b6ebefd89da832352ce63c10927c1d0cecd6fbd/Amtsblatt%20Erkner%2006I2025.pdf",
+  "https://www.erkner.de/_Resources/Persistent/6/f/1/1/6f11f31b086c74aeb165b0fb6bf5fb885037944f/Amtsblatt%20Erkner%201I2026.pdf",
+  "https://www.erkner.de/_Resources/Persistent/7/4/d/7/74d780d9a1fcb26b1527626ad588c649bc06c361/Amtsblatt%20Erkner%204I2026%20Einleger.pdf",
+  "https://www.erkner.de/_Resources/Persistent/9/a/6/1/9a6150c0a51b1d60286907a8d6285801e706081c/Amtsblatt%2003_2025.pdf",
+  "https://www.erkner.de/_Resources/Persistent/a/e/6/c/ae6c66076d6b0872b212f47e040bce603704cd16/Amtsblatt%20Erkner%209I2025.pdf",
+  "https://www.erkner.de/_Resources/Persistent/b/0/a/c/b0acdbb43dc7b3cf4b844d81f674ff5eea11d1ca/Amtsblatt%2004_2025.pdf",
+  "https://www.erkner.de/_Resources/Persistent/c/2/4/c/c24cf0e8b591e013862a3f31efc38e58b8025322/Amtsblatt%20Erkner%203I2026.pdf",
+  "https://www.erkner.de/_Resources/Persistent/c/4/0/b/c40b32d0f04b01ee79a69576d6349b3132b011e5/Amtsblatt%20Erkner%208I2025.pdf",
+  "https://www.erkner.de/_Resources/Persistent/c/6/6/1/c661b6c21cf011f339b9984254fde15c28860d38/Amtsblatt%20Erkner%204I2026.pdf",
+  "https://www.erkner.de/_Resources/Persistent/d/f/e/a/dfea8aed024d4ed2e4c83bca7a65c12d79cd3cd9/Amtsblatt%2005_2025.pdf",
+  "https://www.erkner.de/_Resources/Persistent/f/e/f/3/fef3e723ae30523db77b620b4e2abe1da7b9a0a0/Amtsblatt_2024-09.pdf",
+  "https://www.forst-lausitz.de/sixcms/media.php/1019/Amtsblatt%20Nr.%204%202025%20vom%2025.%20Juli%202025.pdf",
+  "https://www.forst-lausitz.de/sixcms/media.php/1019/Amtsblatt%20Nr.%206_2025.pdf",
+  "https://www.forst-lausitz.de/sixcms/media.php/1019/Amtsblatt%20Nr.1_2026.4270414.pdf",
+  "https://www.forst-lausitz.de/sixcms/media.php/1019/Amtsblatt%20Stadt%20Forst%20%28Lausitz%29%20Nr.2_2026.pdf",
+  "https://www.forst-lausitz.de/sixcms/media.php/1019/Amtsblatt%20der%20Stadt%20Forst%20%28Lausitz%29%205_2025%20vom%2024.10.2025.pdf",
+  "https://www.forst-lausitz.de/sixcms/media.php/1019/Amtsblatt%20vom%2024.07.2026.pdf",
+  "https://www.forst-lausitz.de/sixcms/media.php/1019/Amtsblatt_Nr.3_2026.pdf",
+  "https://www.fuerstenberg-havel.de/fileadmin/Redaktion/Dokumente/Sitzungstermine/19_2023_05_04_bek_BA.pdf",
+  "https://www.fuerstenberg-havel.de/fileadmin/Redaktion/Dokumente/Sitzungstermine/19_2023_05_11_bek_BA.pdf",
+  "https://www.fuerstenberg-havel.de/fileadmin/Redaktion/Dokumente/Sitzungstermine/20_2023_06_01_bek_BA.pdf",
+  "https://www.fuerstenberg-havel.de/fileadmin/Redaktion/Dokumente/Sitzungstermine/21_2023_07_06_bek_BA.pdf",
+  "https://www.fuerstenberg-havel.de/fileadmin/Redaktion/Dokumente/Sitzungstermine/22_2023_09_07_bek_BA.pdf",
+  "https://www.fuerstenberg-havel.de/fileadmin/Redaktion/Dokumente/Sitzungstermine/34_2023-09-14_bek_HA_EDV.pdf",
+  "https://www.fuerstenberg-havel.de/fileadmin/Redaktion/Dokumente/Sitzungstermine/35_2023-10-12_beschl_HA_EDV.pdf",
+  "https://www.fuerstenberg-havel.de/fileadmin/Redaktion/Dokumente/Sitzungstermine/42_2023-05-25_bek_StvV_EDV.pdf",
+  "https://www.fuerstenberg-havel.de/fileadmin/Redaktion/Dokumente/Sitzungstermine/42_2023-05-25_beschl_StvV_EDV.pdf",
+  "https://www.fuerstenberg-havel.de/fileadmin/Redaktion/Dokumente/Sitzungstermine/42_2023-05-25_nieders_StvV_EDV.pdf",
+  "https://www.fuerstenberg-havel.de/fileadmin/Redaktion/Dokumente/Sitzungstermine/43_2023-06-29_beschl_StvV_EDV.pdf",
+  "https://www.fuerstenberg-havel.de/fileadmin/Redaktion/Dokumente/Sitzungstermine/43_2023-06-29_nieders_StvV_EDV.pdf",
+  "https://www.fuerstenberg-havel.de/fileadmin/Redaktion/Dokumente/Sitzungstermine/44_2023-08-31_bek_StvV_EDV..pdf",
+  "https://www.fuerstenberg-havel.de/fileadmin/Redaktion/Dokumente/Sitzungstermine/44_2023-08-31_beschl_StvV_EDV.pdf",
+  "https://www.fuerstenberg-havel.de/fileadmin/Redaktion/Dokumente/Sitzungstermine/44_2023-08-31_nieders_StvV_EDV.pdf",
+  "https://www.fuerstenberg-havel.de/fileadmin/Redaktion/Dokumente/Sitzungstermine/45_2023-09-28_nieders_StvV_EDV.pdf",
+  "https://www.fuerstenberg-havel.de/fileadmin/Redaktion/Dokumente/Sitzungstermine/G603-0__BA_05.10.2023_18.30__Vorschau_20230929123756.PDF",
+  "https://www.fuerstenberg-havel.de/fileadmin/Redaktion/Dokumente/Sitzungstermine/G608-0__SA_21.09.2023_18.30__Vorschau_20230915103635.PDF",
+  "https://www.fuerstenberg-havel.de/fileadmin/Redaktion/Dokumente/Sitzungstermine/G609-0__OR_17.10.2023_18.30__Vorschau_20231010100320.PDF",
+  "https://www.fuerstenberg-havel.de/fileadmin/Redaktion/Dokumente/Sitzungstermine/M587-0__SV_26.10.2023_18.32__Vorschau_20231130144403.PDF",
+  "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/amtsblatt/2025/amtsblatt_0125.pdf",
+  "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/amtsblatt/2026/amtsblatt_012026.pdf",
+  "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/amtsblatt/2026/amtsblatt_022026.pdf",
+  "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/amtsblatt/2026/amtsblatt_032026.pdf",
+  "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/amtsblatt/2026/amtsblatt_042026.pdf",
+  "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/amtsblatt/2026/amtsblatt_052026.pdf",
+  "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/amtsblatt/2026/amtsblatt_062026.pdf",
+  "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/amtsblatt/2026/amtsblatt_072026.pdf",
+  "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/amtsblatt/2026/amtsblatt_082026.pdf",
+  "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/amtsblatt/2026/amtsblatt_092026.pdf",
+  "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/amtsblatt/2026/amtsblatt_102026.pdf",
+  "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/amtsblatt/2026/amtsblatt_112026.pdf",
+  "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/amtsblatt/2026/amtsblatt_122026.pdf",
+  "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/amtsblatt/2026/amtsblatt_132026.pdf",
+  "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/amtsblatt/2026/amtsblatt_142026.pdf",
+  "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/amtsblatt/2026/amtsblatt_152026.pdf",
+  "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/amtsblatt/2026/amtsblatt_162026.pdf",
+  "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/amtsblatt/2026/amtsblatt_172026.pdf",
+  "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/amtsblatt/2026/amtsblatt_182026.pdf",
+  "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/amtsblatt/2026/amtsblatt_192026.pdf",
   "https://www.gemeinde-schorfheide.de/fileadmin/daten-gemeinde/buergerservice/Buergerservice_typo3/Amtsblatt/Amtsblatt_2026/Amtsblatt_Schorfheide_01_Februar_2026_web.pdf",
   "https://www.gemeinde-schorfheide.de/fileadmin/daten-gemeinde/buergerservice/Buergerservice_typo3/Amtsblatt/Amtsblatt_2026/Amtsblatt_Schorfheide_02_Februar_2026_web.pdf",
   "https://www.gemeinde-schorfheide.de/fileadmin/daten-gemeinde/buergerservice/Buergerservice_typo3/Amtsblatt/Amtsblatt_2026/Amtsblatt_Schorfheide_03_M%C3%A4rz_2026_web.pdf",
@@ -1388,6 +2369,191 @@
   "https://www.gemeinde-schorfheide.de/fileadmin/daten-gemeinde/buergerservice/Buergerservice_typo3/Amtsblatt/Amtsblatt_2026/Amtsblatt_Schorfheide_06_Juli_2026_web.pdf",
   "https://www.gemeinde-schorfheide.de/fileadmin/daten-gemeinde/buergerservice/Buergerservice_typo3/Amtsblatt/Amtsblatt_2026/Amtsblatt_Schorfheide_07_Oktober_2026_web.pdf",
   "https://www.gemeinde-schorfheide.de/fileadmin/daten-gemeinde/buergerservice/Buergerservice_typo3/Formulare_2025_neu/Formulare_2026/Internet-_Liste-Fundsachen_12_11_2026.pdf",
+  "https://www.geoportal-nuthetal.de/docs/nuth_wanderwege/Wanderwege_Nuthetal.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2025/Amtsblatt_02_2025_07.02.2025.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2025/Amtsblatt_05_2025_11.04.2025.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2025/Amtsblatt_06_2025_02.05.2025.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2025/Amtsblatt_09_2025_04.07.2025.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2025/Amtsblatt_12_2025_05.09.2025.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2025/Amtsblatt_15_2025_07.11.2025.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2025/NE_02_2025_07.02.2025.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2025/NE_05_2025_11.04.2025.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2025/NE_06_2025_02.05.2025.pdf.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2025/NE_09_2025_04.07.2025.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2025/NE_12_2025_05.09.2025.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2025/NE_15_2025_07.11.2025.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/Amt_08_2026_12.06..pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/Amt_09_2026_03.07..pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/Amt_12_2026_04.09..pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/Amt_14_2026_10_16.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/Amt_15_2026_11_06.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/Amt_16_2026_11_27.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/Amtsblatt_01_2026_16.01.2026.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/Amtsblatt_02_2026_06.02.2026.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/Amtsblatt_03_2026_27.02.2026.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/Amtsblatt_04_2026_20.03.2026.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/Amtsblatt_05_2026_10.04.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/Amtsblatt_07_2026_22.05.2026.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/Amtsblatt_10_2026_24.07.2026.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/NE_01_2026_16.01.2026.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/NE_02_2026_06.02.2026.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/NE_03_2026_27.02.2026.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/NE_04_2026_20.03.2026.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/NE_05_2026_10.04.2026.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/NE_07_2026_22.05.2026.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/NE_08_2026_12.06..pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/NE_09_2026_03.07..pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/NE_10_2026_24.07.2026.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/NE_12_2026_04.09..pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/NE_13_2026_09.25..pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/NE_14_2026-10-16.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/NE_15_2026_11_06.pdf",
+  "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/NE_16_2026_11_27.pdf",
+  "https://www.havelland.de/fileadmin/dateien/landrat/amtsblaetter/2024/Amtsblatt_01_2024.pdf",
+  "https://www.hennigsdorf.de/media/custom/2713_2018_1.PDF?1769427551",
+  "https://www.hennigsdorf.de/media/custom/3590_2223_1.PDF?1704714238",
+  "https://www.hennigsdorf.de/media/custom/3590_2495_1.PDF?1728459360",
+  "https://www.hennigsdorf.de/media/custom/3590_2506_1.PDF?1728459394",
+  "https://www.hennigsdorf.de/media/custom/3590_2614_1.PDF?1728459427",
+  "https://www.hennigsdorf.de/media/custom/3590_2826_1.PDF?1728459516",
+  "https://www.hennigsdorf.de/media/custom/3590_3856_1.PDF?1742555450",
+  "https://www.hennigsdorf.de/media/custom/3590_4068_1.PDF?1744793863",
+  "https://www.hennigsdorf.de/media/custom/3590_4274_1.PDF?1750248316",
+  "https://www.hennigsdorf.de/media/custom/3590_4908_1.PDF?1758719920",
+  "https://www.hennigsdorf.de/media/custom/3590_4914_1.PDF?1758863721",
+  "https://www.hennigsdorf.de/media/custom/3590_4985_1.PDF?1759995003",
+  "https://www.hennigsdorf.de/media/custom/3590_5052_1.PDF?1762167155",
+  "https://www.hennigsdorf.de/media/custom/3590_5156_1.PDF?1765867654",
+  "https://www.hennigsdorf.de/media/custom/3590_5471_1.PDF?1775727682",
+  "https://www.hennigsdorf.de/media/custom/3590_5540_1.PDF?1777444945",
+  "https://www.hennigsdorf.de/media/custom/3590_5656_1.PDF?1780311888",
+  "https://www.hennigsdorf.de/media/custom/3590_5809_1.PDF?1784538202",
+  "https://www.hennigsdorf.de/media/custom/3590_6012_1.PDF?1791983005",
+  "https://www.hennigsdorf.de/media/custom/3590_6071_1.PDF?1793873582",
+  "https://www.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2023_amtsblatt/amtsblatt_2023_64_vom_2023_12_12__tourenplaene_abfallentsorgung.pdf",
+  "https://www.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_38_vom-12.08.2026.pdf",
+  "https://www.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_39_vom-19.08.2026.pdf",
+  "https://www.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_40_vom-26.08.2026.pdf",
+  "https://www.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_41_vom-27.08.2026.pdf",
+  "https://www.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_42_vom-02.09.2026.pdf",
+  "https://www.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_43_vom-03.09.2026.pdf",
+  "https://www.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_44_vom-09.09.2026.pdf",
+  "https://www.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_45_vom-15.09.2026.pdf",
+  "https://www.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_46_vom-16.09.2026.pdf",
+  "https://www.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_47_vom-30.09.2026.pdf",
+  "https://www.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_48_vom-08.10.2026.pdf",
+  "https://www.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_49_vom-14.10.2026.pdf",
+  "https://www.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_50_vom-21.10.2026.pdf",
+  "https://www.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_51_vom-28.10.2026.pdf",
+  "https://www.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_52_vom-04.11.2026.pdf",
+  "https://www.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_53_vom-11.11.2026.pdf",
+  "https://www.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_54_vom-13.11.2026.pdf",
+  "https://www.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_55_vom-18.11.2026.pdf",
+  "https://www.landkreis-prignitz.de/globalcontent/documents/amtsblatt/2026_amtsblatt/Amtsblatt-2026_56_vom-25.11.2026.pdf",
+  "https://www.lieberose-oberspreewald.de/Media/public/Homepage/Datenschutz/20250522_Bewerber_Datenschutzhinweise.pdf",
+  "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2025/2025-01-amtsblatt.pdf?cid=13hd",
+  "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2025/2025-01-jahresrueckblick.pdf?cid=13i1",
+  "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2025/2025-01-stadtanzeiger.pdf?cid=13hg",
+  "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2025/2025-02-amtsblatt.pdf?cid=163g",
+  "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2025/2025-02-stadtanzeiger.pdf?cid=163j",
+  "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2025/2025-03-amtsblatt.pdf?cid=16dj",
+  "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2025/2025-03-stadtanzeiger.pdf?cid=16dg",
+  "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2025/2025-04-amtsblatt.pdf?cid=16jj",
+  "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2025/2025-04-stadtanzeiger.pdf?cid=16jm",
+  "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2025/2025-05-amtsblatt.pdf?cid=16wd",
+  "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2025/2025-05-stadtanzeiger.pdf?cid=16wg",
+  "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2025/2025-06-amtsblatt.pdf?cid=17bv",
+  "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2025/2025-06-stadtanzeiger.pdf?cid=17by",
+  "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2025/2025-07-amtsblatt.pdf?cid=17ps",
+  "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2025/2025-07-stadtanzeiger.pdf?cid=17pv",
+  "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2025/2025-08-amtsblatt.pdf?cid=186j",
+  "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2025/2025-08-stadtanzeiger.pdf?cid=186m",
+  "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2025/2025-09-amtsblatt.pdf?cid=18q4",
+  "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2026/2026-11-amtsblatt-et-13.11.26.pdf?cid=1dss",
+  "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2026/2026-11-stadtanzeiger-et-13.11.26.pdf?cid=1dsp",
+  "https://www.maerkische-heide.de/Media/public/Website/Upload/Termine-Amtsblatt-2025pdf.pdf",
+  "https://www.mittenwalde.de/de/service-wie-was-wo/downloadbereich/amtsblaetter/",
+  "https://www.mittenwalde.de/fileadmin/user_upload/Fotos_und_Dokumente/INSEK/Anlage_1_Checkliste_zur_Abwaegung_und_Priorisierung_bestehender_Alt-B-Plaene.pdf",
+  "https://www.mittenwalde.de/fileadmin/user_upload/Fotos_und_Dokumente/INSEK/Anlage_2_Standortabwaegung_Jugendclub.pdf",
+  "https://www.mittenwalde.de/fileadmin/user_upload/Fotos_und_Dokumente/INSEK/Anlage_3_Anforderungskatalog_Gewerbeflaechenentwicklung.pdf",
+  "https://www.mittenwalde.de/fileadmin/user_upload/Fotos_und_Dokumente/INSEK/Anlage_4_Online-Umfrage_Auswertung.pdf",
+  "https://www.mittenwalde.de/fileadmin/user_upload/Fotos_und_Dokumente/INSEK/Anlage_5_Massnahmenkatalog_mit_Finanzierungs-_und_Foerdermoeglichkeiten.pdf",
+  "https://www.mittenwalde.de/fileadmin/user_upload/Fotos_und_Dokumente/INSEK/Anlage_6_Abwaegung_der_Stellungnahmen_zum_INSEK_Mittenwalde.pdf",
+  "https://www.mittenwalde.de/fileadmin/user_upload/Fotos_und_Dokumente/INSEK/INSEK_Mittenwalde_final.pdf",
+  "https://www.mittenwalde.de/fileadmin/user_upload/Fotos_und_Dokumente/Ortsteile/Mittenwalde/Paul_Gerhardt_Vera_Schmidt.pdf",
+  "https://www.mittenwalde.de/fileadmin/user_upload/Tourismus/Leitbild_der_Stadt_Mittenwalde_Stand_26.03.2018.pdf",
+  "https://www.muehlenbecker-land.de/fileadmin/Dateien/Dateien/Rathaus_Verwaltung/Amtsblaetter/2023/Amtsblatt_23_01_20230302_Sonderamtsblatt01_Final.pdf",
+  "https://www.muehlenbecker-land.de/fileadmin/Dateien/Dateien/Rathaus_Verwaltung/Amtsblaetter/2023/WEB_20230515_Amtsblatt_Nr_2.pdf",
+  "https://www.muehlenbecker-land.de/fileadmin/Dateien/Dateien/Rathaus_Verwaltung/Amtsblaetter/2024/Amtsblatt-2024-03_5-web.pdf",
+  "https://www.muehlenbecker-land.de/fileadmin/Dateien/Dateien/Rathaus_Verwaltung/Amtsblaetter/2024/Amtsblatt-Nr-1_-_2024.pdf",
+  "https://www.muehlenbecker-land.de/fileadmin/Dateien/Dateien/Rathaus_Verwaltung/Amtsblaetter/2024/Amtsblatt-Nr-2_2024_04_web.pdf",
+  "https://www.muehlenbecker-land.de/fileadmin/Dateien/Dateien/Rathaus_Verwaltung/Amtsblaetter/2024/Amtsblatt_2024_04_Web-1.pdf",
+  "https://www.muehlenbecker-land.de/fileadmin/Dateien/Dateien/Rathaus_Verwaltung/Amtsblaetter/2024/Amtsblatt_Nr._05_WEB_.pdf",
+  "https://www.muehlenbecker-land.de/fileadmin/Dateien/Dateien/Rathaus_Verwaltung/Amtsblaetter/2024/Amtsblatt_Sonderwahlen-Nr-1_2024_07.pdf",
+  "https://www.muehlenbecker-land.de/fileadmin/Dateien/Dateien/Rathaus_Verwaltung/Amtsblaetter/2024/WEB_Sonderamtsblatt_Nr._2.pdf",
+  "https://www.muehlenbecker-land.de/fileadmin/Dateien/Dateien/Rathaus_Verwaltung/Amtsblaetter/2025/28_Amtsblatt-2025-05_2-web.pdf",
+  "https://www.muehlenbecker-land.de/fileadmin/Dateien/Dateien/Rathaus_Verwaltung/Amtsblaetter/2025/Amtsblatt-01-2025_WEB-1.pdf",
+  "https://www.muehlenbecker-land.de/fileadmin/Dateien/Dateien/Rathaus_Verwaltung/Amtsblaetter/2025/Amtsblatt-2025-03_Webversion.pdf",
+  "https://www.muehlenbecker-land.de/fileadmin/Dateien/Dateien/Rathaus_Verwaltung/Amtsblaetter/2025/Amtsblatt-2025-04_web.pdf",
+  "https://www.muehlenbecker-land.de/fileadmin/Dateien/Dateien/Rathaus_Verwaltung/Amtsblaetter/2025/WEB_Version_Amtsblatt-2025-2-04_72dpi-1.pdf",
+  "https://www.muehlenbecker-land.de/fileadmin/Dateien/Dateien/Rathaus_Verwaltung/Amtsblaetter/2026/23_-_Amtsblatt-2026-01_9-web.pdf",
+  "https://www.muehlenbecker-land.de/fileadmin/Dateien/Dateien/Rathaus_Verwaltung/Amtsblaetter/2026/Amtsblatt_002.pdf",
+  "https://www.muehlenbecker-land.de/fileadmin/Dateien/Dateien/Rathaus_Verwaltung/Amtsblaetter/2026/November_Dezember_2026/31-Webversion.pdf",
+  "https://www.muehlenbecker-land.de/fileadmin/Dateien/Dateien/Rathaus_Verwaltung/Amtsblaetter/2026/September_2026/12_-_Web_Version_Amtsblatt-2026-02_2_web.pdf",
+  "https://www.muehlenbecker-land.de/fileadmin/Dateien/Dateien/Rathaus_Verwaltung/Amtsblaetter/2026/September_2026/15_-_Web_Version_-_Amtsblatt-2026-S2_3-web.pdf",
+  "https://www.muehlenbecker-land.de/fileadmin/Dateien/Dateien/Rathaus_Verwaltung/Amtsblaetter/Amtsblatt-2026-03_4_web__1_.pdf",
+  "https://www.nauen.de/media/10137/20261020-geschaeftsverteilungplan-stadt-nauen.pdf",
+  "https://www.nauen.de/media/10138/organigramm_20261020-homepage.pdf",
+  "https://www.nauen.de/media/10149/nauen2644.pdf",
+  "https://www.nauen.de/media/7984/2024-10-15-berichterstattung-zum-laermaktionsplan-2024_nauen_unterschrieben-bm.pdf",
+  "https://www.nauen.de/media/8235/nauen2450_neu.pdf",
+  "https://www.nauen.de/media/8324/nr-1_17-januar-2025_a4.pdf",
+  "https://www.nauen.de/media/8605/nauen2518.pdf",
+  "https://www.nauen.de/media/8611/nauen2512_neu1.pdf",
+  "https://www.nauen.de/media/8817/nr-4_2-juli-2025_a4.pdf",
+  "https://www.nauen.de/media/8901/nr-5_14-juli-2025_a4.pdf",
+  "https://www.nauen.de/media/8962/nauen2531.pdf",
+  "https://www.nauen.de/media/9072/nr-7_5-september-2025_a4.pdf",
+  "https://www.nauen.de/media/9105/nr-8_17-september-2025.pdf",
+  "https://www.nauen.de/media/9156/nr-9_30-september-2025.pdf",
+  "https://www.nauen.de/media/9228/nauen2544.pdf",
+  "https://www.nauen.de/media/9430/nauen2552.pdf",
+  "https://www.nauen.de/media/9589/nr-1_25-februar-2026.pdf",
+  "https://www.nauen.de/media/9713/nauen2617.pdf",
+  "https://www.nauen.de/media/9819/nauen2624.pdf",
+  "https://www.nauen.de/media/9950/nr-4_3-august-2026.pdf",
+  "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2021-2022/Amtsblatt_22_01.pdf",
+  "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2021-2022/Amtsblatt_22_02.pdf",
+  "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2021-2022/Amtsblatt_22_04.pdf",
+  "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2021-2022/Neuruppin_22_03.pdf",
+  "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2023-2024/Amtsblatt_23_01.pdf",
+  "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2023-2024/Amtsblatt_23_02.pdf",
+  "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2023-2024/Amtsblatt_23_03.pdf",
+  "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2023-2024/Amtsblatt_23_04.pdf",
+  "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2023-2024/Amtsblatt_23_05.pdf",
+  "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2023-2024/Amtsblatt_23_06.pdf",
+  "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2023-2024/Amtsblatt_24_01.pdf",
+  "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2023-2024/Amtsblatt_24_02.pdf",
+  "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2023-2024/Amtsblatt_24_03.pdf",
+  "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2023-2024/Amtsblatt_24_04.pdf",
+  "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2023-2024/Amtsblatt_24_05.pdf",
+  "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2023-2024/Amtsblatt_24_06.pdf",
+  "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2023-2024/Amtsblatt_24_07.pdf",
+  "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2023-2024/Amtsblatt_24_08.pdf",
+  "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2023-2024/Amtsblatt_24_09.pdf",
+  "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/Amtsblatt_1_20250115_5te.pdf",
+  "https://www.nuthe-urstromtal.de/politik-verwaltung/amts-und-gemeindeblatt/redaktionsschluesse-und-erscheinungstage-2026.pdf?cid=2kp",
+  "https://www.nuthe-urstromtal.de/politik-verwaltung/amts-und-gemeindeblatt/redaktionsschluesse-und-erscheinungstage-2027.pdf?cid=3d7",
+  "https://www.potsdam.de/system/files/document/2026-10-01-Haushaltssperre-LHP.pdf",
+  "https://www.rathenow.de/fileadmin/rathenow-de/kultur/Bilder/Veranstaltungkalender/2026/260820_RN_Stadtfest_Flyer_Programm_NEU.pdf",
+  "https://www.ruedersdorf.de/politik-verwaltung/bekanntmachungen/amtliche-bekanntmachungen/bekanntmachungen-2024/kommunalwahlen/2024-04-03-bekanntmachung-sitzung-wahlausschuss.pdf?cid=6em",
+  "https://www.ruedersdorf.de/politik-verwaltung/bekanntmachungen/amtliche-bekanntmachungen/bekanntmachungen-2024/kommunalwahlen/2024-04-10-bekanntmachung-kandidaten-gv.pdf?cid=6fd",
+  "https://www.ruedersdorf.de/politik-verwaltung/bekanntmachungen/amtliche-bekanntmachungen/bekanntmachungen-2024/kommunalwahlen/2024-04-10-bekanntmachung-kandidaten-ob-hdf.pdf?cid=6f7",
+  "https://www.ruedersdorf.de/politik-verwaltung/bekanntmachungen/amtliche-bekanntmachungen/bekanntmachungen-2024/kommunalwahlen/2024-04-10-bekanntmachung-kandidaten-ob-hrzf.pdf?cid=6f1",
+  "https://www.ruedersdorf.de/politik-verwaltung/bekanntmachungen/amtliche-bekanntmachungen/bekanntmachungen-2024/kommunalwahlen/2024-04-10-bekanntmachung-kandidaten-ob-licht.pdf?cid=6ey",
+  "https://www.ruedersdorf.de/politik-verwaltung/bekanntmachungen/amtliche-bekanntmachungen/bekanntmachungen-2024/kommunalwahlen/2024-04-10-bekanntmachung-kandidaten-ob-rdf.pdf?cid=6ev",
+  "https://www.ruedersdorf.de/politik-verwaltung/bekanntmachungen/amtliche-bekanntmachungen/bekanntmachungen-2024/kommunalwahlen/2024-04-18-bekanntmachung-listenvereinigung.pdf?cid=6fm",
+  "https://www.ruedersdorf.de/politik-verwaltung/bekanntmachungen/amtliche-bekanntmachungen/bekanntmachungen-2024/kommunalwahlen/2024-04-30-bekanntmachung-einsicht-wvz-eu-und-kommunalwahlen.pdf?cid=6hd",
   "https://www.ruedersdorf.de/politik-verwaltung/bekanntmachungen/amtliche-bekanntmachungen/bekanntmachungen-2024/kommunalwahlen/2024-05-27-wahlbekanntmachung-der-wahlbehoerde.pdf?cid=6py",
   "https://www.ruedersdorf.de/politik-verwaltung/bekanntmachungen/amtliche-bekanntmachungen/bekanntmachungen-2024/kommunalwahlen/2024-06-04-bekanntmachung-sitzung-wahlausschuss.pdf?cid=6sy",
   "https://www.ruedersdorf.de/politik-verwaltung/bekanntmachungen/amtliche-bekanntmachungen/bekanntmachungen-2024/kommunalwahlen/2024-06-14-bekanntmachung-wahlergebnis-der-wahlen-zur-gemeindevertretung-und-ortsbeiraete.pdf?cid=6w7",
@@ -1400,6 +2566,55 @@
   "https://www.ruedersdorf.de/politik-verwaltung/bekanntmachungen/amtliche-bekanntmachungen/bekanntmachungen-2024/landtagswahl/2024-08-21-bekanntmachung-einsicht-wvz-landtagswahlen.pdf?cid=7ng",
   "https://www.ruedersdorf.de/politik-verwaltung/bekanntmachungen/amtliche-bekanntmachungen/bekanntmachungen-2024/landtagswahl/2024-09-04-wahlbekanntmachung-nach-45-bbgkwahlv.pdf?cid=7p4",
   "https://www.ruedersdorf.de/politik-verwaltung/bekanntmachungen/amtliche-bekanntmachungen/bekanntmachungen-2024/landtagswahl/2024-09-27-endgueltiges-ergebnis-der-lt-wahl-2024-amtsblatt-mol-nr.-282024.pdf?cid=7uy",
+  "https://www.schenkendoebern.de/images/Images/2025/12/2026_Erscheinungstage.pdf",
+  "https://www.schoeneiche-bei-berlin.de/files/uploads/Rathaus/Informationen/Amtsblatt/2025/20250916_Amtsblatt_Nr.11.pdf",
+  "https://www.schoeneiche-bei-berlin.de/files/uploads/Rathaus/Informationen/Amtsblatt/2025/20251002_Amtsblatt_Nr.12.pdf",
+  "https://www.schoeneiche-bei-berlin.de/files/uploads/Rathaus/Informationen/Amtsblatt/2025/20251111_Amtsblatt_Nr.13.pdf",
+  "https://www.schoeneiche-bei-berlin.de/files/uploads/Rathaus/Informationen/Amtsblatt/2025/20251128_Amtsblatt_Nr.14.pdf",
+  "https://www.schoeneiche-bei-berlin.de/files/uploads/Rathaus/Informationen/Amtsblatt/2026/20260109_Amtsblatt_Nr.01.pdf",
+  "https://www.schoeneiche-bei-berlin.de/files/uploads/Rathaus/Informationen/Amtsblatt/2026/20260130_Amtsblatt_Nr.02.pdf",
+  "https://www.schoeneiche-bei-berlin.de/files/uploads/Rathaus/Informationen/Amtsblatt/2026/20260220_Amtsblatt_Nr.03.pdf",
+  "https://www.schoeneiche-bei-berlin.de/files/uploads/Rathaus/Informationen/Amtsblatt/2026/20260313_Amtsblatt_Nr.4.pdf",
+  "https://www.schoeneiche-bei-berlin.de/files/uploads/Rathaus/Informationen/Amtsblatt/2026/20260417_Amtsblatt_Nr.05.pdf",
+  "https://www.schoeneiche-bei-berlin.de/files/uploads/Rathaus/Informationen/Amtsblatt/2026/20260508_Amtsblatt_Nr.07.pdf",
+  "https://www.schoeneiche-bei-berlin.de/files/uploads/Rathaus/Informationen/Amtsblatt/2026/20260605_Amtsblatt_Nr.08.pdf",
+  "https://www.schoeneiche-bei-berlin.de/files/uploads/Rathaus/Informationen/Amtsblatt/2026/20260626_Amtsblatt_Nr.09.pdf",
+  "https://www.schoeneiche-bei-berlin.de/files/uploads/Rathaus/Informationen/Amtsblatt/2026/20260717_Amtsblatt_Nr.10.pdf",
+  "https://www.schoeneiche-bei-berlin.de/files/uploads/Rathaus/Informationen/Amtsblatt/2026/20260728_Amtsblatt_Nr.11.pdf",
+  "https://www.schoeneiche-bei-berlin.de/files/uploads/Rathaus/Informationen/Amtsblatt/2026/20260821_Amtsblatt%20Nr.12.pdf",
+  "https://www.schoeneiche-bei-berlin.de/files/uploads/Rathaus/Informationen/Amtsblatt/2026/20260904_Amtsblatt_Nr.13.pdf",
+  "https://www.schoeneiche-bei-berlin.de/files/uploads/Rathaus/Informationen/Amtsblatt/2026/20260925_Amtsblatt_Nr.14.pdf",
+  "https://www.schoeneiche-bei-berlin.de/files/uploads/Rathaus/Informationen/Amtsblatt/2026/20261009_Amtsblatt_Nr.15.pdf",
+  "https://www.schoeneiche-bei-berlin.de/files/uploads/Rathaus/Informationen/Amtsblatt/2026/20261106_Amtsblatt_Nr.16.pdf",
+  "https://www.schoeneiche-bei-berlin.de/files/uploads/Rathaus/Informationen/Amtsblatt/2026/20261127_Amtsblatt_Nr.17.pdf",
+  "https://www.schwedt.eu/media_fast/4/2025-1128_BEKA_Sitzverlust_Ebert_unbesetzt.pdf",
+  "https://www.schwedt.eu/media_fast/4/2025-1202_anmeldung_schulanfaenger_2026_2027.pdf",
+  "https://www.schwedt.eu/media_fast/4/2025-1209_MvAU_16122025.pdf",
+  "https://www.schwedt.eu/media_fast/4/2025-1210_SVV_02122025_beschlussliste.pdf",
+  "https://www.schwedt.eu/media_fast/4/2025-1210_haushaltssatzung_schwedt_2026.pdf",
+  "https://www.schwedt.eu/media_fast/4/2025-1215_einziehung_eigenheimsiedlung_felchower.pdf",
+  "https://www.schwedt.eu/media_fast/4/2025-1218_GVPi_10122025_beschlussliste.pdf",
+  "https://www.schwedt.eu/media_fast/4/2025-1218_strassenreinigung_hinweis_pinnow.pdf",
+  "https://www.schwedt.eu/media_fast/4/2025-1218_strassenreinigung_hinweis_schwedt.pdf",
+  "https://www.schwedt.eu/media_fast/4/2025-1219_mittagsversorgungssatzung.pdf",
+  "https://www.schwedt.eu/media_fast/4/2025-1219_ubs_entlastung.pdf",
+  "https://www.schwedt.eu/media_fast/4/2025-1219_ubs_jahresabschluss.pdf",
+  "https://www.schwedt.eu/media_fast/4/2025-1219_ubs_wirtschaftsplan.pdf",
+  "https://www.schwedt.eu/media_fast/4/2025-1222_MvAU_16122025_beschlussliste.pdf",
+  "https://www.schwedt.eu/media_fast/4/2025-1229_Beschlussliste_buehnenausschuss_0924.pdf",
+  "https://www.schwedt.eu/media_fast/4/2025-1229_Beschlussliste_buehnenausschuss_1009.pdf",
+  "https://www.schwedt.eu/media_fast/4/2025-1229_Beschlussliste_buehnenausschuss_1218.pdf",
+  "https://www.schwedt.eu/media_fast/4/2025-1231_vereinbarung_rpa.pdf",
+  "https://www.schwedt.eu/media_fast/4/2025-1231_verwaltungsgebuehrensatzung_pinnow_2026.pdf",
+  "https://www.schwedt.eu/media_fast/4/2025_1202_GVPi_10122025.pdf",
+  "https://www.schwielowsee.de/images/downloads/Amtsblatt/2026/Amtsblatt_03_2026.pdf",
+  "https://www.schwielowsee.de/images/downloads/Amtsblatt/2026/Amtsblatt_04_2026.pdf",
+  "https://www.schwielowsee.de/images/downloads/Amtsblatt/2026/Amtsblatt_05_2026.pdf",
+  "https://www.schwielowsee.de/images/downloads/Amtsblatt/2026/Amtsblatt_06_2026.pdf",
+  "https://www.schwielowsee.de/images/downloads/Amtsblatt/2026/Amtsblatt_07_2026.pdf",
+  "https://www.schwielowsee.de/images/downloads/Amtsblatt/2026/Amtsblatt_08_2026.pdf",
+  "https://www.schwielowsee.de/images/downloads/Amtsblatt/2026/Amtsblatt_09_2026.pdf",
+  "https://www.schwielowsee.de/images/downloads/Amtsblatt/2026/Amtsblatt_10_2026.pdf",
   "https://www.schwielowsee.de/images/downloads/Amtsblatt/2026/Amtsblatt_11_2026.pdf",
   "https://www.schwielowsee.de/images/downloads/Amtsblatt/2026/Amtsblatt_12_2026.pdf",
   "https://www.schwielowsee.de/images/downloads/INSEK_2040/INSEK_Schwielowsee_2te_Ortsteilgespraeche_Dokumentation_2024_10_07.pdf",
@@ -1412,17 +2627,261 @@
   "https://www.schwielowsee.de/images/downloads/INSEK_2040/Ortsteilgespraech_Ferch_2023-11-07_INSEK_Schwielowsee_Dokumentation.pdf",
   "https://www.schwielowsee.de/images/downloads/INSEK_2040/Ortsteilgespraech_Ferch_2023-11-07_INSEK_Schwielowsee_Praesentation.pdf",
   "https://www.schwielowsee.de/images/downloads/INSEK_2040/Schwielowsee_INSEK_Bericht_2025-03-19_Endfassung_digital.pdf",
+  "https://www.seddiner-see.de/storage/Dokumente/Amtsblatt/Seddi1125_amt.pdf",
+  "https://www.seddiner-see.de/storage/Dokumente/Amtsblatt/Seddi1138_amt.pdf",
+  "https://www.seddiner-see.de/storage/Dokumente/Amtsblatt/Seddi1212_amt.pdf",
+  "https://www.seddiner-see.de/storage/Dokumente/Amtsblatt/Seddi1225_amt.pdf",
+  "https://www.seddiner-see.de/storage/Dokumente/Amtsblatt/Seddi1235_amt.pdf",
+  "https://www.seddiner-see.de/storage/Dokumente/Amtsblatt/Seddi1239_AMT.pdf",
+  "https://www.seddiner-see.de/storage/Dokumente/Amtsblatt/Seddi1247_amt.pdf",
+  "https://www.seddiner-see.de/storage/Dokumente/Amtsblatt/Seddi1250_amt.pdf",
+  "https://www.seddiner-see.de/storage/Dokumente/Amtsblatt/SeddiAMT1129.pdf",
+  "https://www.seddiner-see.de/storage/Dokumente/Amtsblatt/SeddiAMT1135.pdf",
+  "https://www.seddiner-see.de/storage/Dokumente/Amtsblatt/SeddiAMT1142.pdf",
+  "https://www.seddiner-see.de/storage/Dokumente/Amtsblatt/SeddiAMT1150.pdf",
+  "https://www.seddiner-see.de/storage/Dokumente/Amtsblatt/SeddiAMT1203.pdf",
+  "https://www.seddiner-see.de/storage/Dokumente/Amtsblatt/SeddiAMT1209.pdf",
+  "https://www.seddiner-see.de/storage/Dokumente/Amtsblatt/SeddiAMT1221.pdf",
+  "https://www.seddiner-see.de/storage/Dokumente/Amtsblatt/SeddiAMT1223.pdf",
+  "https://www.seddiner-see.de/storage/Dokumente/Amtsblatt/SeddiAMT1244.pdf",
+  "https://www.seddiner-see.de/storage/Dokumente/Amtsblatt/Seddi_AMT1217.pdf",
+  "https://www.seddiner-see.de/storage/Dokumente/Amtsblatt/Seddi_AMT1229.pdf",
+  "https://www.seddiner-see.de/storage/Dokumente/Amtsblatt/Seddin_11_2011.pdf",
+  "https://www.senftenberg.de/media/custom/2055_3765_1.PDF?1779870901",
+  "https://www.senftenberg.de/media/custom/2779_7229_1.PDF?1792050125",
+  "https://www.stadt-brandenburg.de/fileadmin/pdf/10/Buero_SVV/Amtsblatt/2026/Amtsblatt_01_26.pdf",
+  "https://www.stadt-brandenburg.de/fileadmin/pdf/10/Buero_SVV/Amtsblatt/2026/Amtsblatt_03_26.pdf",
+  "https://www.stadt-brandenburg.de/fileadmin/pdf/10/Buero_SVV/Amtsblatt/2026/Amtsblatt_04_26.pdf",
+  "https://www.stadt-brandenburg.de/fileadmin/pdf/10/Buero_SVV/Amtsblatt/2026/Amtsblatt_05_26.pdf",
+  "https://www.stadt-brandenburg.de/fileadmin/pdf/10/Buero_SVV/Amtsblatt/2026/Amtsblatt_06_26.pdf",
+  "https://www.stadt-brandenburg.de/fileadmin/pdf/10/Buero_SVV/Amtsblatt/2026/Amtsblatt_07_26.pdf",
+  "https://www.stadt-brandenburg.de/fileadmin/pdf/10/Buero_SVV/Amtsblatt/2026/Amtsblatt_08_26.pdf",
+  "https://www.stadt-brandenburg.de/fileadmin/pdf/10/Buero_SVV/Amtsblatt/2026/Amtsblatt_09_26.pdf",
+  "https://www.stadt-brandenburg.de/fileadmin/pdf/10/Buero_SVV/Amtsblatt/2026/Amtsblatt_10_26.pdf",
+  "https://www.stadt-brandenburg.de/fileadmin/pdf/10/Buero_SVV/Amtsblatt/2026/Amtsblatt_11_26.pdf",
+  "https://www.stadt-brandenburg.de/fileadmin/pdf/10/Buero_SVV/Amtsblatt/2026/Amtsblatt_12_26.pdf",
+  "https://www.stadt-brandenburg.de/fileadmin/pdf/10/Buero_SVV/Amtsblatt/2026/Amtsblatt_13_26.pdf",
+  "https://www.stadt-brandenburg.de/fileadmin/pdf/10/Buero_SVV/Amtsblatt/2026/Amtsblatt_14_26.pdf",
+  "https://www.stadt-brandenburg.de/fileadmin/pdf/10/Buero_SVV/Amtsblatt/2026/Amtsblatt_15_26.pdf",
+  "https://www.stadt-brandenburg.de/fileadmin/pdf/10/Buero_SVV/Amtsblatt/2026/Amtsblatt_16_26.pdf",
+  "https://www.stadt-brandenburg.de/fileadmin/pdf/10/Buero_SVV/Amtsblatt/2026/Amtsblatt_17_26.pdf",
+  "https://www.stadt-brandenburg.de/fileadmin/pdf/10/Buero_SVV/Amtsblatt/2026/Amtsblatt_18_26.pdf",
+  "https://www.stadt-brandenburg.de/fileadmin/pdf/10/Buero_SVV/Amtsblatt/2026/Amtsblatt_19_26.pdf",
+  "https://www.stadt-brandenburg.de/fileadmin/pdf/10/Buero_SVV/Amtsblatt/2026/Amtsblatt_20_26.pdf",
+  "https://www.stadt-brandenburg.de/fileadmin/pdf/10/Buero_SVV/Amtsblatt/2026/Amtsblatt_21_26.pdf",
+  "https://www.stadt-muencheberg.de/fileadmin/upload/_StadtMuencheberg/BauenundWohnen/Bauleitplanung/LaufendeVerfahren/3/0_Zusammenfasssende_Erklaerung_7.%20FNP-Aenderung.pdf",
+  "https://www.stadt-muencheberg.de/fileadmin/upload/_StadtMuencheberg/BauenundWohnen/Bauleitplanung/LaufendeVerfahren/3/Bekanntmachung_7.%20Aenderung%20FNP.pdf",
+  "https://www.stadt-muencheberg.de/fileadmin/upload/_StadtMuencheberg/BauenundWohnen/Bauleitplanung/LaufendeVerfahren/3/Planauszug_7.%20Aenderung_FNP.pdf",
+  "https://www.stadt-muencheberg.de/fileadmin/upload/_StadtMuencheberg/BauenundWohnen/Bauleitplanung/LaufendeVerfahren/3/Planzeichen_Begruendung_Anlage1_SV_394-23.pdf",
+  "https://www.stadt-muencheberg.de/fileadmin/upload/_StadtMuencheberg/BauenundWohnen/Bauleitplanung/LaufendeVerfahren/3/Umweltbericht_Anlage%202_SV_394-23.pdf",
+  "https://www.stadt-muencheberg.de/fileadmin/user_upload/Bekanntmachung_Planfeststellungsverfahren.pdf",
+  "https://www.stadt-muencheberg.de/fileadmin/user_upload/Bergbau-2026-01.pdf",
+  "https://www.stadt-muencheberg.de/fileadmin/user_upload/Bergbau-2026-02.pdf",
+  "https://www.stadt-muencheberg.de/fileadmin/user_upload/Bergbau-2026-03.pdf",
+  "https://www.stadt-muencheberg.de/fileadmin/user_upload/Material_zur_fruehzeitigen_Beteiligung_April_2026.pdf",
+  "https://www.stadt-muencheberg.de/fileadmin/user_upload/OEffentliche-Bekanntmachung-Bebauungsplan-Willes-Welt.pdf",
+  "https://www.stadt-perleberg.de/downloads/datei/ODBkMjY1NzNlMWU4MzA3NXlOa2tWNDJIb0wrRWY1SWU0STQ2aDNTaU51U1dyb0V0Z05pTDI1MC8yRDg2cTA3amxWYU0yYnJpdzZpZldPRVhHNkNCbGVXOUdtVUZTRDlySWNKWGZ5eEZWQUZoaGZ1bU45ZkRFMEx3Mld6SnNGTGh6cDdXd2hTUGJUSHkxQUFrQU9GY213eFVrUU9DVk53TytPTENPSklaRml6MnZzMXczZHYzTksrd3Z1bz0",
+  "https://www.stadt-strausberg.de/wp-content/uploads/2025/10/2025-10-02-Amtsblatt_06_2025.pdf",
+  "https://www.stadt-strausberg.de/wp-content/uploads/2025/10/2025-10-13-NSZ_korrigiert_web-min.pdf",
+  "https://www.stadt-strausberg.de/wp-content/uploads/2025/11/2025-11-NSZ_web.pdf",
+  "https://www.stadt-strausberg.de/wp-content/uploads/2025/11/2025_07_Amtsblatt_SRB.pdf",
+  "https://www.stadt-strausberg.de/wp-content/uploads/2025/12/2025-12-NSZ_web.pdf",
+  "https://www.stadt-strausberg.de/wp-content/uploads/2025/12/2025_08_Amtsblatt_SRB.pdf",
+  "https://www.stadt-strausberg.de/wp-content/uploads/2026/02/2026-01-Amtsblatt.pdf",
+  "https://www.stadt-strausberg.de/wp-content/uploads/2026/02/2026-01-NSZ_web.pdf",
+  "https://www.stadt-strausberg.de/wp-content/uploads/2026/04/2026-02-Amtsblatt.pdf",
+  "https://www.stadt-strausberg.de/wp-content/uploads/2026/04/2026-02-NSZ_web.pdf",
+  "https://www.stadt-strausberg.de/wp-content/uploads/2026/05/2026-03-Amtsblatt.pdf",
+  "https://www.stadt-strausberg.de/wp-content/uploads/2026/06/2026-03-NSZ_web.pdf",
+  "https://www.stadt-strausberg.de/wp-content/uploads/2026/06/2026_04_Amtsblatt_SRB.pdf",
+  "https://www.stadt-strausberg.de/wp-content/uploads/2026/07/2026-04-NSZ_web.pdf",
+  "https://www.stadt-strausberg.de/wp-content/uploads/2026/07/2026_05_Amtsblatt_SRB.pdf",
+  "https://www.stadt-strausberg.de/wp-content/uploads/2026/07/2026_06_Amtsblatt.pdf",
+  "https://www.stadt-strausberg.de/wp-content/uploads/2026/10/2026-05-NSZ_web.pdf",
+  "https://www.stadt-strausberg.de/wp-content/uploads/2026/10/2026_07_Amtsblatt.pdf",
+  "https://www.stadt-strausberg.de/wp-content/uploads/2026/11/2026-06-NSZ_web.pdf",
+  "https://www.stadt-strausberg.de/wp-content/uploads/2026/11/2026_08_Amtsblatt.pdf",
+  "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2020/August_II.pdf",
+  "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2020/Dezember_.pdf",
+  "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2020/Dezember_2017_Sonderamtsblatt_Winterdienst.pdf",
+  "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2020/November_I.pdf",
+  "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2020/November_II_2020.pdf",
+  "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2020/Oktober.pdf",
+  "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2021/August.pdf",
+  "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2021/Dezember.pdf",
+  "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2021/Juli.pdf",
+  "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2021/November.pdf",
+  "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2021/Oktober.pdf",
+  "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2021/September.pdf",
+  "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2022/Dezember.pdf",
+  "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2022/November.pdf",
+  "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2022/Oktober.pdf",
+  "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2026/Amtsblatt_August_2026.pdf",
+  "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2026/Amtsblatt_Juli_2026.pdf",
+  "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2026/Amtsblatt_Juni_2026.pdf",
+  "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2026/Amtsblatt_November_2026.pdf",
+  "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2026/Amtsblatt_September_2026.pdf",
+  "https://www.templin.de/wp-content/uploads/2026/10/26.10.2026-Oeffentliche-Bekanntmachung-Ortsbeirat-Beutel-09.11.2026.pdf",
+  "https://www.templin.de/wp-content/uploads/2026/11/05.11.2026-Oeffentliche-Bekanntmachung-Sitzung-Ortsbeirat-Herzfelde-am-12.11.2026.pdf",
+  "https://www.templin.de/wp-content/uploads/2026/11/05.11.2026-Oeffentliche-Bekanntmachung-Sitzung-Ortsbeirat-Hindenburg-amm-10.11.2026.pdf",
+  "https://www.templin.de/wp-content/uploads/2026/11/05.11.2026-Oeffentliche-Bekanntmachung-Sitzung-Ortsbeirat-Klosterwalde-am-11.11.2026.pdf",
+  "https://www.templin.de/wp-content/uploads/2026/11/05.11.2026-Oeffentliche-Bekanntmachung-Sitzung-Ortsbeirat-Roeddelin-am-12.11.2026.pdf",
+  "https://www.templin.de/wp-content/uploads/2026/11/09.11.2026-Oeffentiche-Bekanntmachung-Sitzung-Ausschuss-fuer-Stadtentwicklung-am-16.11.2026.pdf",
+  "https://www.templin.de/wp-content/uploads/2026/11/09.11.2026-Oeffentliche-Bekanntmachung-Sitzung-Ausschuss-fuer-Soziales_-Kultur_-Bildung-und-Sport-am-17.11.2026.pdf",
+  "https://www.templin.de/wp-content/uploads/2026/11/10.11.2026-Oeffentliche-Bekanntmachung-Sitzung-Bau-Ordnungs-und-Sicherheitsausschuss-am-18.11.2026.pdf",
+  "https://www.templin.de/wp-content/uploads/2026/11/10.11.2026-Oeffentliche-Bekanntmachung-Sitzung-Ortsbeirat-Densow-am-19.11.2026.pdf",
+  "https://www.templin.de/wp-content/uploads/2026/11/11.11.2026-Oeffentliche-Bekanntmachung-Sitzung-Finanzausschuss-am-19.11.2026-1.pdf",
+  "https://www.templin.de/wp-content/uploads/2026/11/11.11.2026-Oeffentliche-Bekanntmachung-Sitzung-Ortsbeirat-Grunewald-am-17.11.2026-1.pdf",
+  "https://www.templin.de/wp-content/uploads/2026/11/11.11.2026-Oeffentliche-Bekanntmachung-Sitzung-Ortsbeirat-Hammelspring-am-18.11.2026-1.pdf",
+  "https://www.templin.de/wp-content/uploads/2026/11/13.11.2026-Oeffentliche-Bekanntmachung-Sitzung-Ortsbeirat-Ahrensdorf-am-25.11.2026.pdf",
+  "https://www.templin.de/wp-content/uploads/2026/11/17.11.2026-Oeffentliche-Bekanntmachung-Sitzung-Ortsbeirat-Gross-Doelln-am-03.12.2026.pdf",
+  "https://www.templin.de/wp-content/uploads/2026/11/18.11.2026-Oeffentliche-Bekanntmachung-Sitzung-Ortsbeirat-Beutel-am-07.12.2026.pdf",
+  "https://www.templin.de/wp-content/uploads/2026/11/20.11.2026-Oeffentliche-Bekanntmachung-Sitzung-Ortsbeirat-Vietmannsdorf-am-26.11.2026.pdf",
+  "https://www.templin.de/wp-content/uploads/2026/11/20.11.2026-Oeffentlliche-Bekanntmachung-Sitzung-Ortsbeirat-Storkow-am-25.11.2026.pdf",
+  "https://www.templin.de/wp-content/uploads/2026/11/20261103-BK-§32.pdf",
+  "https://www.templin.de/wp-content/uploads/2026/11/20261104-BK-§32.pdf",
+  "https://www.templin.de/wp-content/uploads/2026/11/24.11.2026-Oeffentliche-Bekanntmachung-Sitzung-Hauptausschuss-am-01.12.2026.pdf",
+  "https://www.uckerland.de/wp-content/uploads/2024/04/11-2018_-_endfassung.pdf",
+  "https://www.uckerland.de/wp-content/uploads/2024/04/19-03_uckerland_end.pdf",
+  "https://www.uckerland.de/wp-content/uploads/2024/05/Ausgabe_05-2024_04.pdf",
+  "https://www.uckerland.de/wp-content/uploads/2024/07/Ausgabe_06-2024_web.pdf",
+  "https://www.uckerland.de/wp-content/uploads/2024/08/24-07-Uckerland-3-1.pdf",
+  "https://www.uckerland.de/wp-content/uploads/2024/10/24-08-Uckerland-Druck.pdf",
+  "https://www.uckerland.de/wp-content/uploads/2024/11/Amtsblatt.pdf",
+  "https://www.uckerland.de/wp-content/uploads/2025/02/25-0102-Uckerland-Druck.pdf",
+  "https://www.uckerland.de/wp-content/uploads/2025/04/25-03-04-Uckerland-Druck.pdf",
+  "https://www.uckerland.de/wp-content/uploads/2025/06/25-05-06-Uckerland-1.pdf",
+  "https://www.uckerland.de/wp-content/uploads/2025/09/25-07-08-Uckerland.pdf",
+  "https://www.uckerland.de/wp-content/uploads/2025/10/25-09-10-Uckerland.pdf",
+  "https://www.uckerland.de/wp-content/uploads/2025/12/25-11-12-Uckerland-4.pdf",
+  "https://www.uckerland.de/wp-content/uploads/2026/03/2026-Termine-kurz.pdf",
+  "https://www.uckerland.de/wp-content/uploads/2026/03/26-0102-Uckerland-Internetdatei.pdf",
+  "https://www.uckerland.de/wp-content/uploads/2026/03/26-0304-Uckerland-Internet-Datei.pdf",
+  "https://www.uckerland.de/wp-content/uploads/2026/05/26-0506-Uckerland-End-Internetdatei.pdf",
+  "https://www.uckerland.de/wp-content/uploads/2026/07/26-0708-Uckerland-Fass-End-Internetdatei.pdf",
+  "https://www.uckerland.de/wp-content/uploads/2026/10/09-10-2026-Amtsblatt.pdf",
+  "https://www.uckerland.de/wp-content/uploads/2026/10/11-2026-Amtsblatt.pdf",
+  "https://www.unterspreewald.de/city_info/display/dokument/show.cfm?region_id=5&id=1206",
+  "https://www.unterspreewald.de/city_info/display/dokument/show.cfm?region_id=5&id=1209",
+  "https://www.unterspreewald.de/city_info/display/dokument/show.cfm?region_id=5&id=1212",
+  "https://www.unterspreewald.de/city_info/display/dokument/show.cfm?region_id=5&id=1218",
+  "https://www.unterspreewald.de/city_info/display/dokument/show.cfm?region_id=5&id=1222",
+  "https://www.unterspreewald.de/city_info/display/dokument/show.cfm?region_id=5&id=1227",
+  "https://www.unterspreewald.de/city_info/display/dokument/show.cfm?region_id=5&id=1229",
+  "https://www.unterspreewald.de/city_info/display/dokument/show.cfm?region_id=5&id=1233",
+  "https://www.unterspreewald.de/city_info/display/dokument/show.cfm?region_id=5&id=1236",
+  "https://www.unterspreewald.de/city_info/display/dokument/show.cfm?region_id=5&id=1242",
+  "https://www.unterspreewald.de/city_info/display/dokument/show.cfm?region_id=5&id=1243",
+  "https://www.unterspreewald.de/city_info/display/dokument/show.cfm?region_id=5&id=1247",
+  "https://www.unterspreewald.de/city_info/display/dokument/show.cfm?region_id=5&id=1252",
+  "https://www.unterspreewald.de/city_info/display/dokument/show.cfm?region_id=5&id=1255",
+  "https://www.unterspreewald.de/city_info/display/dokument/show.cfm?region_id=5&id=1263",
+  "https://www.unterspreewald.de/city_info/display/dokument/show.cfm?region_id=5&id=1271",
+  "https://www.unterspreewald.de/city_info/display/dokument/show.cfm?region_id=5&id=1275",
+  "https://www.unterspreewald.de/city_info/display/dokument/show.cfm?region_id=5&id=1280",
+  "https://www.unterspreewald.de/city_info/display/dokument/show.cfm?region_id=5&id=1282",
+  "https://www.unterspreewald.de/city_info/display/dokument/show.cfm?region_id=5&id=1291",
+  "https://www.welzow.de/index.php/index.php/amtsblatt.html?file=files/Inhalt/Rathaus/Amtsblatt/2024/Amtblatt_Welzow_Januar_2024.pdf",
+  "https://www.welzow.de/index.php/index.php/amtsblatt.html?file=files/Inhalt/Rathaus/Amtsblatt/2025/Amtsblatt_Welzow_April%202025.pdf",
+  "https://www.welzow.de/index.php/index.php/amtsblatt.html?file=files/Inhalt/Rathaus/Amtsblatt/2025/Amtsblatt_Welzow_August%202025.pdf",
+  "https://www.welzow.de/index.php/index.php/amtsblatt.html?file=files/Inhalt/Rathaus/Amtsblatt/2025/Amtsblatt_Welzow_Dezember_2025.pdf",
+  "https://www.welzow.de/index.php/index.php/amtsblatt.html?file=files/Inhalt/Rathaus/Amtsblatt/2025/Amtsblatt_Welzow_Februar%202025.pdf",
+  "https://www.welzow.de/index.php/index.php/amtsblatt.html?file=files/Inhalt/Rathaus/Amtsblatt/2025/Amtsblatt_Welzow_Januar%202025.pdf",
+  "https://www.welzow.de/index.php/index.php/amtsblatt.html?file=files/Inhalt/Rathaus/Amtsblatt/2025/Amtsblatt_Welzow_Juli%202025.pdf",
+  "https://www.welzow.de/index.php/index.php/amtsblatt.html?file=files/Inhalt/Rathaus/Amtsblatt/2025/Amtsblatt_Welzow_Juni%202025.pdf",
+  "https://www.welzow.de/index.php/index.php/amtsblatt.html?file=files/Inhalt/Rathaus/Amtsblatt/2025/Amtsblatt_Welzow_Maerz%202025.pdf",
+  "https://www.welzow.de/index.php/index.php/amtsblatt.html?file=files/Inhalt/Rathaus/Amtsblatt/2025/Amtsblatt_Welzow_Mai%202025.pdf",
+  "https://www.welzow.de/index.php/index.php/amtsblatt.html?file=files/Inhalt/Rathaus/Amtsblatt/2025/Amtsblatt_Welzow_November_2025.pdf",
+  "https://www.welzow.de/index.php/index.php/amtsblatt.html?file=files/Inhalt/Rathaus/Amtsblatt/2025/Amtsblatt_Welzow_Oktober_2025.pdf",
+  "https://www.welzow.de/index.php/index.php/amtsblatt.html?file=files/Inhalt/Rathaus/Amtsblatt/2025/Amtsblatt_Welzow_September_2025.pdf",
+  "https://www.welzow.de/index.php/index.php/amtsblatt.html?file=files/Inhalt/Rathaus/Amtsblatt/2026/Amtsblatt_Welzow_April_2026.pdf",
+  "https://www.welzow.de/index.php/index.php/amtsblatt.html?file=files/Inhalt/Rathaus/Amtsblatt/2026/Amtsblatt_Welzow_August_September_2026.pdf",
+  "https://www.welzow.de/index.php/index.php/amtsblatt.html?file=files/Inhalt/Rathaus/Amtsblatt/2026/Amtsblatt_Welzow_Februar_2026.pdf",
+  "https://www.welzow.de/index.php/index.php/amtsblatt.html?file=files/Inhalt/Rathaus/Amtsblatt/2026/Amtsblatt_Welzow_Januar_2026.pdf",
+  "https://www.welzow.de/index.php/index.php/amtsblatt.html?file=files/Inhalt/Rathaus/Amtsblatt/2026/Amtsblatt_Welzow_Juni_2026.pdf",
+  "https://www.welzow.de/index.php/index.php/amtsblatt.html?file=files/Inhalt/Rathaus/Amtsblatt/2026/Amtsblatt_Welzow_Maerz_2026.pdf",
+  "https://www.welzow.de/index.php/index.php/amtsblatt.html?file=files/Inhalt/Rathaus/Amtsblatt/2026/Amtsblatt_Welzow_Oktober_November_2026.pdf",
+  "https://www.werder-havel.de/download/165/bekanntmachungen-4-2026/284049/oeffentliche-bekanntmachung-ueber-die-verkehrsfreigabe-des-bahnhofsvorplatzes-oestlicher-teilbereich-in-werder-havel.pdf",
+  "https://www.werder-havel.de/download/165/bekanntmachungen-4-2026/284050/oeffentliche-zustellung-des-ergebnisses-einer-grenzermittlung-und-abmarkung-glindow.pdf",
+  "https://www.wildau.de/wp-content/uploads/2024/07/Amtsblatt-2024-Ausgabe-2-pdf-1420700.pdf",
+  "https://www.wildau.de/wp-content/uploads/2024/07/Ausgabe-1-vom-6-3-2024-pdf-1352455.pdf",
+  "https://www.wildau.de/wp-content/uploads/2024/07/Ausgabe-3-vom-18-07-2024-1443084.pdf",
+  "https://www.wildau.de/wp-content/uploads/2024/10/Amtsblatt-2024-Ausgabe-04.pdf",
+  "https://www.wildau.de/wp-content/uploads/2025/02/Amtsblatt-2025-Ausgabe-1-1.pdf",
+  "https://www.wildau.de/wp-content/uploads/2025/03/Amtsblatt-25-Ausgabe-2.pdf",
+  "https://www.wildau.de/wp-content/uploads/2025/04/Amtsblatt-2025-vom-15.04.2025-1.pdf",
+  "https://www.wildau.de/wp-content/uploads/2025/06/Amtsblatt-2025-Ausgabe-5.pdf",
+  "https://www.wildau.de/wp-content/uploads/2025/06/Amtsblatt-2025_4_www.pdf",
+  "https://www.wildau.de/wp-content/uploads/2025/07/Amtsblatt-2025-Ausgabe-6.pdf",
+  "https://www.wildau.de/wp-content/uploads/2025/10/Amtsblatt-2025_7-Beileger_www.pdf",
+  "https://www.wildau.de/wp-content/uploads/2025/10/Amtsblatt-2025_7_www.pdf",
+  "https://www.wildau.de/wp-content/uploads/2025/11/Amtsblatt-2025_8-WWW.pdf",
+  "https://www.wildau.de/wp-content/uploads/2026/02/Amtsblatt-2026_1-www.pdf",
+  "https://www.wildau.de/wp-content/uploads/2026/05/Amtsblatt-2026_02.pdf",
+  "https://www.wildau.de/wp-content/uploads/2026/06/Amtsblatt-2026_03-www.pdf",
+  "https://www.wildau.de/wp-content/uploads/2026/10/Amtsblatt-2026_04-www.pdf",
+  "https://www.wildau.de/wp-content/uploads/pdf-archiv/Ausgabe-2-vom-03-05-2023-1115700.pdf",
+  "https://www.wildau.de/wp-content/uploads/pdf-archiv/Ausgabe-3-vom-21-06-2023-1125688.pdf",
+  "https://www.wildau.de/wp-content/uploads/pdf-archiv/Ausgabe-4-vom-10-10-2023-1222341.pdf",
+  "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/amtsblaetter/Amtsblaetter_2025/Amtsblatt_Zehdenick_2025_1.pdf",
+  "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/amtsblaetter/Amtsblaetter_2025/Amtsblatt_Zehdenick_2025_1a.pdf",
+  "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/amtsblaetter/Amtsblaetter_2025/Amtsblatt_Zehdenick_2025_2.pdf",
+  "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/amtsblaetter/Amtsblaetter_2025/Amtsblatt_Zehdenick_2025_3.pdf",
+  "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/amtsblaetter/Amtsblaetter_2025/Amtsblatt_Zehdenick_2025_4.pdf",
+  "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/amtsblaetter/Amtsblaetter_2025/Amtsblatt_Zehdenick_2025_5.pdf",
+  "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/amtsblaetter/Amtsblaetter_2025/Amtsblatt_Zehdenick_2025_6.pdf",
+  "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/amtsblaetter/Amtsblaetter_2026/Amtsblatt_Zehdenick_2026_1.pdf",
+  "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/amtsblaetter/Amtsblaetter_2026/Amtsblatt_Zehdenick_2026_10.pdf",
+  "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/amtsblaetter/Amtsblaetter_2026/Amtsblatt_Zehdenick_2026_11.pdf",
+  "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/amtsblaetter/Amtsblaetter_2026/Amtsblatt_Zehdenick_2026_2.pdf",
+  "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/amtsblaetter/Amtsblaetter_2026/Amtsblatt_Zehdenick_2026_2a.pdf",
+  "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/amtsblaetter/Amtsblaetter_2026/Amtsblatt_Zehdenick_2026_3.pdf",
+  "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/amtsblaetter/Amtsblaetter_2026/Amtsblatt_Zehdenick_2026_3a.pdf",
+  "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/amtsblaetter/Amtsblaetter_2026/Amtsblatt_Zehdenick_2026_4.pdf",
+  "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/amtsblaetter/Amtsblaetter_2026/Amtsblatt_Zehdenick_2026_5.pdf",
+  "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/amtsblaetter/Amtsblaetter_2026/Amtsblatt_Zehdenick_2026_6.pdf",
+  "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/amtsblaetter/Amtsblaetter_2026/Amtsblatt_Zehdenick_2026_7.pdf",
+  "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/amtsblaetter/Amtsblaetter_2026/Amtsblatt_Zehdenick_2026_8.pdf",
+  "https://www.zehdenick.de/fileadmin/ordner_redaktion/dokumente/amtsblaetter/Amtsblaetter_2026/Amtsblatt_Zehdenick_2026_9.pdf",
+  "https://www.zeuthen.de/Am-Zeuthener-See-2025-05-702739.pdf",
+  "https://www.zeuthen.de/Am-Zeuthener-See-2025-06-702779.pdf",
+  "https://www.zeuthen.de/Am-Zeuthener-See-2025-07-703701.pdf",
+  "https://www.zeuthen.de/Am-Zeuthener-See-2025-08-704803.pdf",
   "https://www.zeuthen.de/Am-Zeuthener-See-2026-01-705539.pdf",
   "https://www.zeuthen.de/Am-Zeuthener-See-2026-02-706425.pdf",
   "https://www.zeuthen.de/Am-Zeuthener-See-2026-03-707154.pdf",
   "https://www.zeuthen.de/Am-Zeuthener-See-2026-04-707800.pdf",
   "https://www.zeuthen.de/Am-Zeuthener-See-2026-05-708367.pdf",
   "https://www.zeuthen.de/Am-Zeuthener-See-2026-06-710283.pdf",
+  "https://www.zeuthen.de/Amtsblatt-2025-06-702778.pdf",
+  "https://www.zeuthen.de/Amtsblatt-2025-07-703702.pdf",
+  "https://www.zeuthen.de/Amtsblatt-2025-08-704804.pdf",
+  "https://www.zeuthen.de/Amtsblatt-2026-01-705540.pdf",
   "https://www.zeuthen.de/Amtsblatt-2026-02-706426.pdf",
   "https://www.zeuthen.de/Amtsblatt-2026-03-707155.pdf",
   "https://www.zeuthen.de/Amtsblatt-2026-04-707801.pdf",
   "https://www.zeuthen.de/Amtsblatt-2026-05-708368.pdf",
   "https://www.zeuthen.de/Amtsblatt-2026-06-710282.pdf",
-  "https://www.zeuthen.de/Erscheinungstermine-der-Zeitung-Am-Zeuthener-See-mit-Amtsblatt-2026-pdf-707918.pdf"
+  "https://www.zeuthen.de/Erscheinungstermine-der-Zeitung-Am-Zeuthener-See-mit-Amtsblatt-2026-pdf-707918.pdf",
+  "https://www.zossen.de/fileadmin/user_upload/Oeffentlichkeitsarbeit/Stadtblatt_2026/Stadtblatt_Zossen_2026-01.pdf",
+  "https://www.zossen.de/fileadmin/user_upload/Sitzungsdienst/Amtsblatt_2026/Amtsblatt_Nr._02_vom_02.02.2026_geschwaerzt.pdf",
+  "https://www.zossen.de/fileadmin/user_upload/Sitzungsdienst/Amtsblatt_2026/Amtsblatt_Nr._03_vom_23.02.2026_geschwaerzt.pdf",
+  "https://www.zossen.de/fileadmin/user_upload/Sitzungsdienst/Amtsblatt_2026/Amtsblatt_Nr._05_vom_31.03.2026_geschwaerzt.pdf",
+  "https://www.zossen.de/fileadmin/user_upload/Sitzungsdienst/Amtsblatt_2026/Amtsblatt_Nr._06._vom_13.04.2026.pdf_geschwaerzt.pdf",
+  "https://www.zossen.de/fileadmin/user_upload/Sitzungsdienst/Amtsblatt_2026/Amtsblatt_Nr._07_vom_16.04.2026_geschwaerzt.pdf",
+  "https://www.zossen.de/fileadmin/user_upload/Sitzungsdienst/Amtsblatt_2026/Amtsblatt_Nr._08_vom_22.04.2026.pdf",
+  "https://www.zossen.de/fileadmin/user_upload/Sitzungsdienst/Amtsblatt_2026/Amtsblatt_Nr._09_vom_26.05.2026_geschwaerzt.pdf",
+  "https://www.zossen.de/fileadmin/user_upload/Sitzungsdienst/Amtsblatt_2026/Amtsblatt_Nr._10_vom_08.06.2026_geschwaerzt.pdf",
+  "https://www.zossen.de/fileadmin/user_upload/Sitzungsdienst/Amtsblatt_2026/Amtsblatt_Nr._11_vom_29.06.2026_geschwaerzt.pdf",
+  "https://www.zossen.de/fileadmin/user_upload/Sitzungsdienst/Amtsblatt_2026/Amtsblatt_Nr._12_vom_13.07.2026_geschwaerzt.pdf",
+  "https://www.zossen.de/fileadmin/user_upload/Sitzungsdienst/Amtsblatt_2026/Amtsblatt_Nr._13_vom_14.07.2026_geschwaerzt.pdf",
+  "https://www.zossen.de/fileadmin/user_upload/Sitzungsdienst/Amtsblatt_2026/Amtsblatt_Nr._14_vom_29.07.2026_geschwaerzt.pdf",
+  "https://www.zossen.de/fileadmin/user_upload/Sitzungsdienst/Amtsblatt_2026/Amtsblatt_Nr._15_vom_31.08.2026.pdf",
+  "https://www.zossen.de/fileadmin/user_upload/Sitzungsdienst/Amtsblatt_2026/Amtsblatt_Nr._16_vom_28.09.2026_geschwaerzt.pdf",
+  "https://www.zossen.de/fileadmin/user_upload/Sitzungsdienst/Amtsblatt_2026/Amtsblatt_Nr._17_vom_15.10.2026_geschwaerzt.pdf",
+  "https://www.zossen.de/fileadmin/user_upload/Sitzungsdienst/Amtsblatt_2026/Amtsblatt_Nr._18_vom_26.10.2026_geschwaerzt.pdf",
+  "https://www.zossen.de/fileadmin/user_upload/Sitzungsdienst/Amtsblatt_2026/Amtsblatt_Nr._18_vom__26.10.2026_geschwaerzt.pdf",
+  "https://www.zossen.de/fileadmin/user_upload/Sitzungsdienst/Amtsblatt_2026/Amtsblatt_Nr._1_vom_26.01.2026_geschwaerzt.pdf",
+  "https://www.zossen.de/fileadmin/user_upload/Sitzungsdienst/Amtsblatt_2026/Amtsblatt_Nr._20_vom_23.11.2026_geschwaerzt.pdf"
  ]
 }
