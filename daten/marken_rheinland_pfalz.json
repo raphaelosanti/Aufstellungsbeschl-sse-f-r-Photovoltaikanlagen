@@ -450,6 +450,9 @@
  "Bennhausen": {
   "zuletzt": "2026-11-27"
  },
+ "Bennhausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Benzweiler": {
   "zuletzt": "2026-11-27"
  },
@@ -1337,6 +1340,9 @@
  },
  "Dommershausen": {
   "zuletzt": "2026-11-27"
+ },
+ "Donnersbergkreis|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Donnersbergkreis|verwaltung": {
   "zuletzt": "2026-11-29"
@@ -3002,7 +3008,7 @@
   "zuletzt": "2026-11-27"
  },
  "Kaiserslautern": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Kaiserslautern|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -3481,15 +3487,24 @@
   "zuletzt": "2026-11-27"
  },
  "Landau in der Pfalz": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Landkern": {
   "zuletzt": "2026-11-27"
  },
+ "Landkreis Ahrweiler|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Landkreis Ahrweiler|verwaltung": {
   "zuletzt": "2026-11-29"
  },
+ "Landkreis Altenkirchen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Landkreis Altenkirchen|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Alzey-Worms|amtsblatt": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Alzey-Worms|verwaltung": {
@@ -3498,25 +3513,49 @@
  "Landkreis Bad Dürkheim|verwaltung": {
   "zuletzt": "2026-11-29"
  },
+ "Landkreis Bad Kreuznach|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Landkreis Bad Kreuznach|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Bernkastel-Wittlich|amtsblatt": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Bernkastel-Wittlich|verwaltung": {
   "zuletzt": "2026-11-29"
  },
+ "Landkreis Birkenfeld|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Landkreis Birkenfeld|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Cochem-Zell|amtsblatt": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Cochem-Zell|verwaltung": {
   "zuletzt": "2026-11-29"
  },
+ "Landkreis Germersheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Landkreis Germersheim|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Kaiserslautern|amtsblatt": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Kaiserslautern|verwaltung": {
   "zuletzt": "2026-11-29"
  },
+ "Landkreis Kusel|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Landkreis Kusel|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Mainz-Bingen|amtsblatt": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Mainz-Bingen|verwaltung": {
@@ -3525,13 +3564,25 @@
  "Landkreis Mayen-Koblenz|verwaltung": {
   "zuletzt": "2026-11-29"
  },
+ "Landkreis Neuwied|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Landkreis Neuwied|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Südwestpfalz|amtsblatt": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Südwestpfalz|verwaltung": {
   "zuletzt": "2026-11-29"
  },
+ "Landkreis Trier-Saarburg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Landkreis Trier-Saarburg|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Vulkaneifel|amtsblatt": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Vulkaneifel|verwaltung": {
@@ -3775,7 +3826,7 @@
   "zuletzt": "2026-11-27"
  },
  "Ludwigshafen am Rhein": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Ludwigshöhe": {
   "zuletzt": "2026-11-27"
@@ -4346,7 +4397,7 @@
   "zuletzt": "2026-11-27"
  },
  "Neuwied": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Newel": {
   "zuletzt": "2026-11-27"
@@ -5122,7 +5173,13 @@
  "Rhaunen": {
   "zuletzt": "2026-11-27"
  },
+ "Rhein-Hunsrück-Kreis|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Rhein-Hunsrück-Kreis|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Rhein-Lahn-Kreis|amtsblatt": {
   "zuletzt": "2026-11-29"
  },
  "Rhein-Lahn-Kreis|verwaltung": {
@@ -5364,6 +5421,9 @@
  },
  "Sarmersbach": {
   "zuletzt": "2026-11-27"
+ },
+ "Sarmersbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Sassen": {
   "zuletzt": "2026-11-27"
@@ -5677,6 +5737,9 @@
  "Sinzig": {
   "zuletzt": "2026-11-27"
  },
+ "Sinzig|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Sitters": {
   "zuletzt": "2026-11-27"
  },
@@ -5924,7 +5987,7 @@
   "zuletzt": "2026-11-27"
  },
  "Trier": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Trierscheid": {
   "zuletzt": "2026-11-27"
@@ -6221,7 +6284,7 @@
   "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Lingenfeld": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Loreley": {
   "zuletzt": "2026-11-28"
@@ -6716,6 +6779,9 @@
  "Westernohe": {
   "zuletzt": "2026-11-27"
  },
+ "Westerwaldkreis|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Westerwaldkreis|verwaltung": {
   "zuletzt": "2026-11-29"
  },
@@ -6885,7 +6951,7 @@
   "zuletzt": "2026-11-27"
  },
  "Worms": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Wölferlingen": {
   "zuletzt": "2026-11-27"
@@ -7131,6 +7197,7 @@
   "https://westerburg.gremien.info/oparl/paper/20222709100409": "2026-11-27",
   "https://westerburg.gremien.info/oparl/paper/20222908100375": "2026-11-27",
   "https://westerburg.gremien.info/oparl/paper/20232710100525": "2026-11-27",
+  "https://www.bernkastel-wittlich.de/kreisnachrichten/kreisnachrichten-2023/kreisnachrichten-17-2023.pdf?cid=1rj": "2026-11-29",
   "https://www.bi-annweiler.de/bi/to0050.asp?__ktonr=38968&smcspf=4": "2026-11-27",
   "https://www.bi-annweiler.de/bi/to0050.asp?__ktonr=39250&smcspf=4": "2026-11-27",
   "https://www.bi-annweiler.de/bi/to0050.asp?__ktonr=39541&smcspf=4": "2026-11-27",
@@ -7155,6 +7222,8 @@
   "https://www.bi-annweiler.de/bi/vo0050.asp?__kvonr=4667&smcspf=4": "2026-11-27",
   "https://www.bi-annweiler.de/bi/vo0050.asp?__kvonr=4676&smcspf=4": "2026-11-27",
   "https://www.bitburgerland.de/buergerservice/bauleitplanung/uebersicht-zur-bauleitplanung/leitlinien-fuer-photovoltaik-stand-06-25.pdf?cid=p97": "2026-11-27",
+  "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_260814.pdf#0": "2026-11-29",
+  "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_261030.pdf#1": "2026-11-29",
   "https://www.rat-vgben.de/bi/to0050.php?__ktonr=20875": "2026-11-27",
   "https://www.rat-vgben.de/bi/to0050.php?__ktonr=23727": "2026-11-27",
   "https://www.rat-vgben.de/bi/to0050.php?__ktonr=24756": "2026-11-27",
@@ -7186,9 +7255,13 @@
   "https://www.rat-vgben.de/bi/to0050.php?__ktonr=50510": "2026-11-27",
   "https://www.ruelzheim.de/vg_ruelzheim/de/Bauen%20-%20Wirtschaft%20-%20Umwelt/Klima-%20und%20Hochwasserschutz/Solarpapier%20und%20Freifl%C3%A4chen-PV/2022-09_Solarnutzung%20in%20der%20Verbandsgemeinde%20R%C3%BClzheim.pdf": "2026-11-27",
   "https://www.stadt-bad-hoenningen.de/stadt-mensch/erneuerbare-energien/windkraft-praesentation-31-01-2025/25-01-30-buergerversammlung-hoenningen-final.pdf?cid=l47": "2026-11-27",
+  "https://www.trier.de/media/www.trier.de/org/med_4038/19354_amtsblatttrier_nr53_19112026.pdf#0": "2026-11-29",
   "https://www.vgka.de/de/aktuelles/planauslagen/lp-beurteilung-freiflaechen-pv-gesamtfortschreibung.pdf?cid=1oep": "2026-11-29",
   "https://www.vgv-kelberg.de/aktuelles/anhang-1-asp-bereborn.pdf?cid=ecm": "2026-11-27",
-  "https://www.vgv-kelberg.de/aktuelles/anhang-2-avifaunistische-untersuchung-bereborn.pdf?cid=ecv": "2026-11-27"
+  "https://www.vgv-kelberg.de/aktuelles/anhang-2-avifaunistische-untersuchung-bereborn.pdf?cid=ecv": "2026-11-27",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-08-22022024.pdf?cid=70s#1": "2026-11-29",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-08-22022024.pdf?cid=70s#2": "2026-11-29",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-09-29022024.pdf?cid=711#0": "2026-11-29"
  },
  "_regex": {
   "version": 2
@@ -7212,6 +7285,26 @@
   "http://www.hahnweiler.de/media/files/pdf-2024.pdf",
   "http://www.kirchen-sieg.de/fileadmin/user_upload/FAQs_Mitteilungsblatt_Aktuell_VG_Kirchen.pdf",
   "http://www.kirchen-sieg.de/fileadmin/user_upload/Redaktionelle_Richtlinien_Mitteilungsblatt_Aktuell_VG_Kirchen.pdf",
+  "http://www.mainz-bingen.de/default-wAssets/docs/Bauen-Energie-Umwelt/Umwelt/japankaefer-deutsch.pdf",
+  "http://www.mainz-bingen.de/default-wAssets/docs/Ordnung-Sicherheit-Tiere-Lebensmittel/Tierseuchen/Anordnung-ASP-Sperrzone-1-8.-Mai-26.pdf",
+  "http://www.mainz-bingen.de/default-wAssets/docs/Verwaltung/5249_Bekanntmachung_Internet_Grosse_Bruehl.pdf",
+  "http://www.mainz-bingen.de/default-wAssets/docs/Verwaltung/Bekanntmachungen/2025/Ausschreibungen/archiv/2025-01-09-Veroeffentlichungstext-Rahmenvertrag.pdf",
+  "http://www.mainz-bingen.de/default-wAssets/docs/Verwaltung/Bekanntmachungen/2025/Bekanntmachungen/archiv/Aufhebungsverfuegung-Allgemeinverfuegung-HPAI_Unterschrift-LR.pdf",
+  "http://www.mainz-bingen.de/default-wAssets/docs/Verwaltung/Bekanntmachungen/2025/Bekanntmachungen/archiv/Tiergesundheitsrechtliche-Allgemeinverfuegung-zum-Schutz-vor-der-Vogelgrippe.pdf",
+  "http://www.mainz-bingen.de/default-wAssets/docs/Verwaltung/Bekanntmachungen/2026/Ausschreibungen/archiv/Auftragsbekanntmachung-Betriebsaertliche-und-Sicherheitstechnische-Betreuung.pdf",
+  "http://www.mainz-bingen.de/default-wAssets/docs/Verwaltung/Bekanntmachungen/2026/Bekanntmachungen/Oeffentliche-Bekanntmachung-Entwurf-Haushalt-2026-17-11-2026.pdf",
+  "http://www.mainz-bingen.de/default-wAssets/docs/Verwaltung/Bekanntmachungen/2026/Bekanntmachungen/Oeffentliche-Bekanntmachung-Sitzung-AVLUN-03-12-2026.pdf",
+  "http://www.mainz-bingen.de/default-wAssets/docs/Verwaltung/Bekanntmachungen/2026/Bekanntmachungen/archiv/Bekanntmachung-oeffentl.Sitzung-KWA-Zulassung-WK-30.pdf",
+  "http://www.mainz-bingen.de/default-wAssets/docs/Verwaltung/Bekanntmachungen/2026/Bekanntmachungen/archiv/Bekanntmachung-oeffentl.Sitzung-KWA-Zulassung-WK-31.pdf",
+  "http://www.mainz-bingen.de/default-wAssets/docs/Verwaltung/Bekanntmachungen/2026/Bekanntmachungen/archiv/HH-Satzung-2026-Stand-27.02.2026.pdf",
+  "http://www.mainz-bingen.de/default-wAssets/docs/Verwaltung/Bekanntmachungen/2026/Bekanntmachungen/archiv/WK-30_Bekanntmachung-zugelassene-Bewerber_2026_16.01.26.pdf",
+  "http://www.mainz-bingen.de/default-wAssets/docs/Verwaltung/Bekanntmachungen/2026/Bekanntmachungen/archiv/WK-31_Bekanntmachung-zugelassene-Bewerber_2026_16.01.26.pdf",
+  "http://www.mainz-bingen.de/default-wAssets/docs/Verwaltung/Bekanntmachungen/2026/Bekanntmachungen/archiv/__WK30-und-31_Bekanntmachung-Ergebnis2026.pdf",
+  "http://www.mainz-bingen.de/default-wAssets/docs/Verwaltung/Bekanntmachungen/2026/Bekanntmachungen/archiv/raabu_260612-111941-872.pdf",
+  "http://www.mainz-bingen.de/default-wAssets/docs/Verwaltung/Bekanntmachungen/2026/Bekanntmachungen/oeffentliche-Bekanntmachung-Jugendhilfeausschuss-30-11-2026.pdf",
+  "http://www.mainz-bingen.de/default-wAssets/docs/Verwaltung/Bekanntmachungen/Oeffentliche-Bekanntmachung-1-NT-HHSatzung-2026-Stand-02-11-2026.pdf",
+  "http://www.mainz-bingen.de/default-wAssets/docs/Verwaltung/Finanzen/Haushalt-2025.pdf",
+  "http://www.mainz-bingen.de/default-wAssets/docs/Verwaltung/Finanzen/Haushalt-2026.pdf",
   "http://www.vg-altenkirchen.de/fileadmin/user_upload/Aktuell/Mitteilungsblatt/Anzeigen_aufgeben_bei_Linus_Wittich.pdf",
   "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Gemeinden/Feilbingert/Veranstaltungen/Calendula%20Weihnachtsbasar%2022.11.2026-mit%20Hinweis%20KI.pdf",
   "http://www.vg-badkreuznach.de/vg_bad_kreuznach/Gemeinden/Feilbingert/Veranstaltungen/Weihnachtsmarkt%20Feilbingert%202026.pdf",
@@ -7250,6 +7343,7 @@
   "https://buergerinfo.mendig.de/vo0050.asp?__kvonr=9316",
   "https://buergerinfo.vg-vallendar.de/to0050.php?__ktonr=40241",
   "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=20460",
+  "https://buergerinfo.vg-vallendar.de/vo0050.php?__kvonr=21864",
   "https://cdn.website-editor.net/s/a60facc5b3a94bcbb1c2d33233d549df/files/uploaded/2022-09-09-geltungsbereich-gestaltungssatzung-goecklingen.pdf?Expires=1798385077&Signature=Ft7bHWzYcXPd8F33d0LkWZ6jLQ-5rdbaJ-cjqSl3ux~SARK7XhwPI4uZ1o0xhtLnuoqx5tWLteczJfeKoad7L0DUpgHAoi7krF5U04ylbXvVnyxlUdfL6McPVFLuOq7Ja4LaYXtmWr1J-hcIZtm9LcKg61WpUcdqbBc3SVmdVcZVEuXH5mwAcg4xZNzpo3ZHd-D1Pd0C2ogVi4CrVfdMmorroWEsgvTAnnMPPVksOKtlVN4rINCGzwiMdxWqJ~~isubuEjZqg1v~DZ1GPsnJuzDFQrD0Tcn5zRULQsXPqch-Qa6lcoiOoWmk9XGnsgqhBQd-pTRL3g~wQbpbrHNuPQ__&Key-Pair-Id=K2NXBXLF010TJW",
   "https://cdn.website-editor.net/s/a60facc5b3a94bcbb1c2d33233d549df/files/uploaded/Antrag_elektrGaragentor_bis_2023-12-31.pdf?Expires=1798385077&Signature=kb-uhLmJaTnnw4igL4Nh4k~drqaUoCo5EE5Qgsw7tWDMousPlgGIANVtVcFldEhTmk0uZ5bnjc~sG9fDEGvdxyjzd9p81wv1vKMaET8js1xQL7StnaqJYjsqFdgqzSL4gbtSaXJJ4pj2LIOvHIwrp0DaSrK8Tsj5h6lOICTIU6H9CY0NbYsZ4pLIBMjrMFJF2ZgX3IBfEzisvf9JtRF~uCOvs5j41Sqi2qUMepd~6CkMm-bVAR-VNwGbAaQhLN3zDyzwm-1Q9ALg4uTixkJBJHKX70E3eskVgFbxQOu1KDHG2dMyF7Ey00rKghnFno-H1L39FSv~x-tEEWT3m4i1EQ__&Key-Pair-Id=K2NXBXLF010TJW",
   "https://cdn.website-editor.net/s/a60facc5b3a94bcbb1c2d33233d549df/files/uploaded/Friedhofsgebuehrensatzung_2023-03-01.pdf?Expires=1798385077&Signature=EmF6yfp7oYb6CH52DCmMsZyQ8J-n4dI4Q3~J1z4s1~6lgvaxfZxcrqYbWrPWC3X1iKpzOcly~Kn5tdX~FR6E3HdKDCzdCcgRqXcHxgcp0Nbiva56~5FvhZP5JXCAihEccGFHKJso~iHt4ug1yKaSNAjfSghwwHg60zE47QAZxanBJRLSRhAbJL6XRchm8gAdm2~LQG0ItSnitqEMgI1IjDWz6WI6PrBzWsYKmdPlbLzQfLAGxTAPvlqOgGnzd7MMlAYaGYDT54IhP7jnpmvkjOibn9A-shm2rpHXIYpAXXG36AD62KESVgqrLPhd16W8NiAFIos2JEvs7F12aDGNDA__&Key-Pair-Id=K2NXBXLF010TJW",
@@ -7258,6 +7352,7 @@
   "https://cdn.website-editor.net/s/a60facc5b3a94bcbb1c2d33233d549df/files/uploaded/gestaltungssatzung-stand-2022-09-09-goecklingen.pdf?Expires=1798385077&Signature=ifkIV7bGNF06Ub9FDhTJyDTP0VYcYrlOmViKOcSbxrnBoMdL9a7fLjhb3LXyKrM0fEbqQLHw0ycxwQy7fFZkU6DGs107gbdvt1qnoDvvkeqL~N74Ge9BTqsTPg5HO1It~kZcdhrVaX~IxBBwMIwlEXWT33EeUMR97CA~4iP4d2giOOhXEen7qqwiuuWN84CnP1SLsVC-QHhVDYKO-XS5BXGq7JinDbnZjpKS6Y-QpTHUfIYX~ymACu0Tx9Z7NeQof~qBN287ez3yggYpho76BvfdBW-JYV5Rrrti6uwtUGXFZZ1HQtxm08Im9Qmj8INP79FgRQTBoWKiEQ78tR7YUQ__&Key-Pair-Id=K2NXBXLF010TJW",
   "https://dachsenhausen.de/wp-content/uploads/2026/01/2026-Kalender-Dachsenhausen-Liste.pdf",
   "https://dockweiler.info/wp-content/uploads/2023/02/23-01-17-1.pdf",
+  "https://dockweiler.info/wp-content/uploads/2023/02/23-01-17-1.pdf#0",
   "https://dockweiler.info/wp-content/uploads/2023/06/2023-05-10.pdf",
   "https://dockweiler.info/wp-content/uploads/2023/12/2023-09-20.pdf",
   "https://dockweiler.info/wp-content/uploads/2024/01/2023-11-29.pdf",
@@ -7297,7 +7392,13 @@
   "https://gemeinde-seck.de/wp-content/uploads/2026/05/Gemeinde_Seck_Mitteilungsblatt_Ausgabe_MAI_2026_Buecherei.pdf",
   "https://hatzenport.de/wp-content/uploads/2018/12/Hatzenport_Ortsplan_Web.pdf",
   "https://hatzenport.de/wp-content/uploads/2026/11/2026-Plakat-Foerderung-Wegebau-Hatzenport.pdf",
+  "https://kreis-ahrweiler.de/wp-content/uploads/2021/03/Hauptsatzung.pdf",
+  "https://kreis-ahrweiler.de/wp-content/uploads/2026/08/ALT340_NM02_341-Information_Zuschlag.pdf",
+  "https://kreis-ahrweiler.de/wp-content/uploads/2026/10/113_Ankuendigung_ALT351_BA01.2.pdf",
+  "https://kreis-ahrweiler.de/wp-content/uploads/2026/10/113_Ankuendigung_ALT351_BA01.4.pdf",
+  "https://kreis-ahrweiler.de/wp-content/uploads/2026/10/johnson_2026-09-23_08-49-04.pdf",
   "https://lauterecken.gremien.info/oparl/paper/69241811100061",
+  "https://lua.rlp.de/fileadmin/lua/Downloads/Tierseuchen_und_Tiergesundheit/BHV1/2026-03_BHV-1-Erlass-UEberblick-homepage.pdf",
   "https://niersbach-greverath.de/wp-content/uploads/2024/10/BH-Bestellschein-Niersbach-4.pdf",
   "https://resc.deskline.net/documents/1/RPT/dcb2c14d-54b4-4053-ae65-3b425b66935e/UKV_2627.pdf",
   "https://tawern.de/dokumente-kategorie/bekanntmachungen/",
@@ -7308,6 +7409,20 @@
   "https://tawern.de/wp-content/uploads/2023/02/Tawern_VK2023_Web.pdf",
   "https://tawern.de/wp-content/uploads/2023/04/Stellenausschreibung-Gemeindearbeiter-Tawern.pdf",
   "https://tawern.de/wp-content/uploads/2023/12/strassenreinigungssatzung-tawern.pdf",
+  "https://trier-saarburg.de/wp-content/uploads/2023/04/Kreistagsprotokoll-Saarburg-20.04.1933.pdf",
+  "https://trier-saarburg.de/wp-content/uploads/2023/10/12_JbKTr-Sb_2024_Jullien_separat.pdf",
+  "https://trier-saarburg.de/wp-content/uploads/2025/02/Antrag-auf-Benutzung-des-Kreisarchivs-Trier_ausfuellbar1.pdf",
+  "https://trier-saarburg.de/wp-content/uploads/2025/06/KN-23-A4.pdf",
+  "https://trier-saarburg.de/wp-content/uploads/2026/07/Allgemeinverfuegung_final_OF_LW_JC.pdf",
+  "https://trier-saarburg.de/wp-content/uploads/2026/08/20260821_Bekanntmachung_UVPG-Vorpruefung_Geischbach.pdf",
+  "https://trier-saarburg.de/wp-content/uploads/2026/08/Anhang-I-Alternativenpruefung-Konz-Roscheid-2.Anbindung-2024-09.pdf",
+  "https://trier-saarburg.de/wp-content/uploads/2026/08/Anhang-II-FFH-Vorpruefung-Mattheiser-Wald-Konz-Roscheid-2024-08-30.pdf",
+  "https://trier-saarburg.de/wp-content/uploads/2026/08/Anhang-III-UVP-Vorpruefung-Konz-Roscheid-2.Anbindung-2024-08-26.pdf",
+  "https://trier-saarburg.de/wp-content/uploads/2026/08/Karte-1-vrP-Konz-Roscheid-naturschutzf-Belange-2024-09-02-1.pdf",
+  "https://trier-saarburg.de/wp-content/uploads/2026/08/Karte-2-vrP-Konz-Roscheid-raumord-Belange-2024-09-02-1.pdf",
+  "https://trier-saarburg.de/wp-content/uploads/2026/08/Karte-3-vrP-Konz-Roscheid-Uebersicht-Trassenvarianten-2024-09-02-1.pdf",
+  "https://trier-saarburg.de/wp-content/uploads/2026/08/vrP-Konz-Roscheid-2.Anbindung-2024-08-20.pdf",
+  "https://trier-saarburg.de/wp-content/uploads/2026/10/2026_11-12-Bekanntmachung-Genehmigung-1.pdf",
   "https://westrich-glantal.de/wp-content/uploads/2025/12/LAG-WG_LILE_-2024_3-Anderung_04_2025_entra-1-1.pdf",
   "https://winningen.de/wp-content/uploads/2026/11/TO02122026.pdf",
   "https://www.adenau.de/aktuelles/mitteilungsblatt/an-cmsweb-2.pdf?cid=227",
@@ -7364,7 +7479,47 @@
   "https://www.bad-marienberg.de/dateien/zukunftsinitiative-2030/flyer-ich-bin-dabei.pdf?cid=zgj",
   "https://www.bad-marienberg.de/dateien/zukunftsinitiative-2030/zukunftsinitiative-vg-2030-abschlusspraesentation.pdf?cid=zlp",
   "https://www.bad-marienberg.de/dateien/zukunftsinitiative-2030/zukunftsinitiative-vg-2030.pdf?cid=zlm",
+  "https://www.bernkastel-wittlich.de/kreisnachrichten/kreisnachrichten-2026/kreisnachrichten-35-2026.pdf?cid=6ai",
+  "https://www.bernkastel-wittlich.de/kreisnachrichten/kreisnachrichten-2026/kreisnachrichten-36-2026.pdf?cid=6al",
+  "https://www.bernkastel-wittlich.de/kreisnachrichten/kreisnachrichten-2026/kreisnachrichten-37-2026.pdf?cid=6av",
+  "https://www.bernkastel-wittlich.de/kreisnachrichten/kreisnachrichten-2026/kreisnachrichten-38-2026.pdf?cid=6b1",
+  "https://www.bernkastel-wittlich.de/kreisnachrichten/kreisnachrichten-2026/kreisnachrichten-39-2026.pdf?cid=6c2",
+  "https://www.bernkastel-wittlich.de/kreisnachrichten/kreisnachrichten-2026/kreisnachrichten-40-2026.pdf?cid=6c9",
+  "https://www.bernkastel-wittlich.de/kreisnachrichten/kreisnachrichten-2026/kreisnachrichten-41-2026.pdf?cid=6cl",
+  "https://www.bernkastel-wittlich.de/kreisnachrichten/kreisnachrichten-2026/kreisnachrichten-42-2026.pdf?cid=6cz",
+  "https://www.bernkastel-wittlich.de/kreisnachrichten/kreisnachrichten-2026/kreisnachrichten-43-2026.pdf?cid=6e5",
+  "https://www.bernkastel-wittlich.de/kreisnachrichten/kreisnachrichten-2026/kreisnachrichten-44-2026.pdf?cid=6ec",
+  "https://www.bernkastel-wittlich.de/kreisnachrichten/kreisnachrichten-2026/kreisnachrichten-45-2026.pdf?cid=6ef",
+  "https://www.bernkastel-wittlich.de/kreisnachrichten/kreisnachrichten-2026/kreisnachrichten-46-2026.pdf?cid=6ej",
+  "https://www.bernkastel-wittlich.de/kreisnachrichten/kreisnachrichten-2026/kreisnachrichten-47-2026.pdf?cid=6fg",
+  "https://www.bernkastel-wittlich.de/kreisnachrichten/kreisnachrichten-2026/kreisnachrichten-48-2026.pdf?cid=6fq",
+  "https://www.bernkastel-wittlich.de/kreisverwaltung/oeffentliche-bekanntmachungen/forst-nord-eckfeld-entwurf-rvo.pdf?cid=6e7",
+  "https://www.bernkastel-wittlich.de/kreisverwaltung/oeffentliche-bekanntmachungen/harzbacher-berg-eckfeld-entwurf-rvo.pdf?cid=6e8",
+  "https://www.bernkastel-wittlich.de/kreisverwaltung/oeffentliche-bekanntmachungen/jungest-weierbruch-laufeld-entwurf-rvo-grabungsschutzgebiet.pdf?cid=6cm",
+  "https://www.bernkastel-wittlich.de/kreisverwaltung/oeffentliche-bekanntmachungen/oberwald-niederoefflingen-entwurf-rvo-grabungsschutzgebiet.pdf?cid=6cn",
+  "https://www.bernkastel-wittlich.de/kreisverwaltung/oeffentliche-bekanntmachungen/weierbruch-laufeld-entwurf-rvo-grabungsschutzgebiet.pdf?cid=6co",
+  "https://www.bernkastel-wittlich.de/landkreis/gleichstellung/fachtagung-perspektiven-von-gewalt-2025/2025-09-16-kinder-interventionsstelle-koblenz-handout.pdf?cid=5va",
   "https://www.bpb.de/system/files/dokument_pdf/einfachPOLITIK_Bundestagswahl_2025_Das_Heft_20250110.pdf",
+  "https://www.cochem-zell.de/aktuelles/nachrichten-aus-der-verwaltung/2024/oktober/kommunale-spitzenverbaende-zum-landeshaushalt-2025-2026/08.10-kommunale-spitzenverbaende-zum-landeshaushalt-2025-2026.pdf?cid=1wl7",
+  "https://www.cochem-zell.de/aktuelles/nachrichten-aus-der-verwaltung/2026/august/engagierten-kommune-kostenfreie-online-seminare-fuer-vereine-ehrenamtliche-und-interessierte/2026-07-28-pm-online-seminare-aug-sep-medien-002.pdf?cid=1z7m",
+  "https://www.cochem-zell.de/aktuelles/nachrichten-aus-der-verwaltung/2026/august/familien-workshop-kreativ-am-mittwoch-02-09-2026-von-16-00-17-30-uhr/2026-08-20-flyer-familien-kreativ-workshop-09-26.pdf?cid=1zh1",
+  "https://www.cochem-zell.de/aktuelles/nachrichten-aus-der-verwaltung/2026/august/themenabend-medien-im-familienalltag-am-28-09-2026-von-19-00-21-00-uhr/2026-08-20-flyer-medienkompetenz-sep.26.pdf?cid=1zh7",
+  "https://www.cochem-zell.de/aktuelles/nachrichten-aus-der-verwaltung/2026/juli/gesundheitsversorgung-nach-der-reform-ist-vor-der-reform/2026-07-16-pm-lkt-gesundheitsversorgung-nach-der-reform-ist-vor-der-reform.pdf?cid=1yxp",
+  "https://www.cochem-zell.de/aktuelles/nachrichten-aus-der-verwaltung/2026/juli/landkreistag-setzt-auf-kooperation-zur-sicherung-der-gesundheitsversorgung-in-laendlichen-regionen/2026-07-17-pm-lkt-kooperation-zur-sicherung-der-gesundheitsversorgung.pdf?cid=1yyp",
+  "https://www.cochem-zell.de/aktuelles/nachrichten-aus-der-verwaltung/2026/juli/unsere-busse-einfach-fuer-jeden-tag-geeignet-am-11-juli-ist-weltbevoelkerungstag/2026-07-03-annonce-weltbevoelkerungstag.pdf?cid=1yps",
+  "https://www.cochem-zell.de/aktuelles/nachrichten-aus-der-verwaltung/2026/november/menschen-mit-behinderung-in-allgemeinen-arbeitsmarkt-vermitteln/2026-11-20-pm-berufliche-aktionstage-cw-coc.pdf?cid=20l1",
+  "https://www.cochem-zell.de/aktuelles/nachrichten-aus-der-verwaltung/2026/oktober/erste-hilfe-kurs-am-baby-und-kleinkind/2026-10-06-flyer-erste-hilfe-kurs-am-baby-und-kleinkind-famz-zell-mosel.pdf?cid=1zy7",
+  "https://www.cochem-zell.de/aktuelles/nachrichten-aus-der-verwaltung/2026/september/herbstferienprogramm-2026/2026-09-02-final-herbstferienprogramm-2026.pdf?cid=1zlg",
+  "https://www.cochem-zell.de/aktuelles/oeffentliche-bekanntmachungen/2026-07-01-betriebssatzung-des-landkreises-cochem-01.08.2026.pdf?cid=1z6y",
+  "https://www.cochem-zell.de/aktuelles/oeffentliche-bekanntmachungen/2026-07-22-abrundung-moselkern-2026.pdf?cid=1z4v",
+  "https://www.cochem-zell.de/aktuelles/oeffentliche-bekanntmachungen/2026-07-24-oeb-15.-aenderung-verbandsordnung-zv-wasserversorgung-eifel-mosel-wittlich-homepage.pdf?cid=1z3s",
+  "https://www.cochem-zell.de/aktuelles/oeffentliche-bekanntmachungen/2026-08-26-oeb-apollofalterprojekt-allgemeinverfuegung.pdf?cid=1zka",
+  "https://www.cochem-zell.de/aktuelles/oeffentliche-bekanntmachungen/2026-08-26-oeb-rvo-ueber-die-aufhebung-der-naturdenkmale-52-und-53-im-landkreis.pdf?cid=1zkg",
+  "https://www.cochem-zell.de/aktuelles/oeffentliche-bekanntmachungen/2026-08-27-oeb-absage-eroerterungstermin-bim-z-10392024.pdf?cid=1zks",
+  "https://www.cochem-zell.de/themen/abfallwirtschaft-wasserversorgung/Abfallwirtschaft/umweltmobiltour-2026-samstagstermine/2026-08-17-pm-samstagstermine-umweltmobil-im-landkreis-cochem.pdf?cid=1zed",
+  "https://www.cochem-zell.de/themen/abfallwirtschaft-wasserversorgung/Abfallwirtschaft/umweltmobiltour-2026/2026-09-15-pm-umweltmobil-termine-im-landkreis-cochem-1.pdf?cid=1zpp",
+  "https://www.cochem-zell.de/themen/verbraucherschutz/lebensmittelueberwachung/verstoesse/2026-11-09-veroeffentlichung-tabelle-nach-40-1a-lfgb.pdf?cid=20bj",
+  "https://www.cochem-zell.de/verwaltung/verwaltungsorganisation/2026-11-13-organigramm-2026.pdf?cid=20e4",
   "https://www.dahner-felsenland.net/vg_dahner_felsenland/Tourismus/AGB_2017Sep_Dahn_deutsch_Deskline_Vermittlung_Onlineshop_%C3%BCberarbeitet.pdf",
   "https://www.dahner-felsenland.net/vg_dahner_felsenland/Verwaltung/Amtsblatt/2026/KW%2030%20WAZ%20amtlich.pdf",
   "https://www.dahner-felsenland.net/vg_dahner_felsenland/Verwaltung/Amtsblatt/2026/KW%2033%20amtl.%20Teil.pdf",
@@ -7491,17 +7646,129 @@
   "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_261106.pdf",
   "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_261113.pdf",
   "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_261120.pdf",
+  "https://www.kirchheimbolanden.de/de/datei/anzeigen/id/102239,1171/nr._50_vom_19.12.2025_-amtlich-.pdf",
+  "https://www.kirchheimbolanden.de/de/datei/anzeigen/id/102240,1171/nr._49_vom_12.12.2025_-wochenblatt-.pdf",
+  "https://www.kirchheimbolanden.de/de/datei/anzeigen/id/102241,1171/nr._49_vom_12.12.2025_-amtlich-.pdf",
+  "https://www.kirchheimbolanden.de/de/datei/anzeigen/id/102242,1171/nr._48_vom_5.12.2025_-wochenblatt_1-.pdf",
+  "https://www.kirchheimbolanden.de/de/datei/anzeigen/id/102281,1171/nr._32_vom_15.08.2025_-amtlich-.pdf",
+  "https://www.kirchheimbolanden.de/de/datei/anzeigen/id/102282,1171/nr._31_vom_08.08.2025_-wochenblatt-.pdf",
+  "https://www.kirchheimbolanden.de/de/datei/anzeigen/id/102283,1171/nr._31_vom_08.08.2025_-amtlich-_.pdf",
+  "https://www.kirchheimbolanden.de/de/datei/anzeigen/id/102284,1171/nr._30_vom_01.08.2025_-amtsblatt-__2_.pdf",
+  "https://www.kirchheimbolanden.de/de/datei/anzeigen/id/102314,1171/nr._15_vom_17.04.2025_-wochenblatt-.pdf",
+  "https://www.kirchheimbolanden.de/de/datei/anzeigen/id/102315,1171/nr._15_vom_17.04.2025_-amtlich-.pdf",
+  "https://www.kirchheimbolanden.de/de/datei/anzeigen/id/102316,1171/nr._14_vom_11.04.2025_-amtlich-.pdf",
+  "https://www.kirchheimbolanden.de/de/datei/anzeigen/id/102317,1171/nr._14_vom_11.04.2025_-wochenblatt-.pdf",
+  "https://www.kirchheimbolanden.de/de/datei/anzeigen/id/110409,1171/nr._33_vom_28.08.2026_-amtlich-.pdf",
+  "https://www.kirchheimbolanden.de/de/datei/anzeigen/id/110410,1171/nr._33_vom_21.08.2026_-wochenblatt-.pdf",
+  "https://www.kirchheimbolanden.de/de/datei/anzeigen/id/110411,1171/nr._32_vom_21.08.2026_-amtlich-.pdf",
+  "https://www.kirchheimbolanden.de/de/datei/anzeigen/id/110412,1171/nr._32_vom_14.08.2026_-wochenblatt-.pdf",
+  "https://www.kirchheimbolanden.de/de/datei/anzeigen/id/110442,1171/nr._17_vom_30.04.2026_-wochenblatt-.pdf",
+  "https://www.kirchheimbolanden.de/de/datei/anzeigen/id/110443,1171/nr._16_vom_30.04.2026_-amtlich-.pdf",
+  "https://www.kirchheimbolanden.de/de/datei/anzeigen/id/110444,1171/nr._16_vom_24.04.2026_-wochenblatt-.pdf",
+  "https://www.kirchheimbolanden.de/de/datei/anzeigen/id/110445,1171/nr._15_vom_24.04.2026_-amtlich-.pdf",
   "https://www.kirn.de/fileadmin/Dateien/Aktuelles/Bekanntmachungen/14.11.2024/2026.04.08_Anschreiben_T%C3%96B_Offenlage.pdf",
   "https://www.kirn.de/fileadmin/Dateien/Aktuelles/Bekanntmachungen/14.11.2024/Begr%C3%BCndung.pdf",
   "https://www.kirn.de/fileadmin/Dateien/Aktuelles/Bekanntmachungen/14.11.2024/Planurkunde.pdf",
   "https://www.kirn.de/fileadmin/Dateien/Aktuelles/Bekanntmachungen/14.11.2024/Textliche_Festsetzungen.pdf",
   "https://www.kirn.de/fileadmin/Dateien/Aktuelles/Bekanntmachungen/14.11.2024/Umweltinformationen.pdf",
+  "https://www.kreis-altenkirchen.de/media/custom/2154_2066_1.PDF?1787904987",
+  "https://www.kreis-altenkirchen.de/media/custom/2154_2067_1.PDF?1787905026",
+  "https://www.kreis-altenkirchen.de/media/custom/2154_2068_1.PDF?1787905048",
+  "https://www.kreis-alzey-worms.de/fileadmin/Aktuelles/OEffentliche_Bekanntmachungen/2026_ABU_8.pdf",
+  "https://www.kreis-alzey-worms.de/fileadmin/Aktuelles/OEffentliche_Bekanntmachungen/261012-104429-4be.pdf",
+  "https://www.kreis-alzey-worms.de/fileadmin/Aktuelles/OEffentliche_Bekanntmachungen/3-Sitzung-Ausschuss-fuer-Soziales_-Gesundheit-und-Generationen.pdf",
+  "https://www.kreis-alzey-worms.de/fileadmin/Aktuelles/OEffentliche_Bekanntmachungen/Bek_15.10.26._26.10.2026.pdf",
+  "https://www.kreis-alzey-worms.de/fileadmin/Aktuelles/OEffentliche_Bekanntmachungen/Bekanntmachung_-_KreisA_01.12.2026-1.pdf",
+  "https://www.kreis-alzey-worms.de/fileadmin/Aktuelles/OEffentliche_Bekanntmachungen/Bekanntmachung_-_WVLW_22.10.2026.pdf",
+  "https://www.kreis-alzey-worms.de/fileadmin/Aktuelles/OEffentliche_Bekanntmachungen/Bekanntmachung_-_WerksA_16.11.2026.pdf",
+  "https://www.kreis-alzey-worms.de/fileadmin/Aktuelles/OEffentliche_Bekanntmachungen/Bekanntmachung_26.10.26.pdf",
+  "https://www.kreis-alzey-worms.de/fileadmin/Aktuelles/OEffentliche_Bekanntmachungen/Bekanntmachung_Landrat_Einreichung_von_Wahlvorschlaegen_Anlage_7.pdf",
+  "https://www.kreis-alzey-worms.de/fileadmin/Aktuelles/OEffentliche_Bekanntmachungen/BildungsA_26.10.2026.pdf",
+  "https://www.kreis-alzey-worms.de/fileadmin/Aktuelles/OEffentliche_Bekanntmachungen/Dokument-Vorschau__6_.pdf",
+  "https://www.kreis-alzey-worms.de/fileadmin/Aktuelles/OEffentliche_Bekanntmachungen/KW_24_Nachberufung_GRUENE_Weber_-_Larro_2026-01-08_Bekanntmachungstext.pdf",
+  "https://www.kreis-alzey-worms.de/fileadmin/Aktuelles/OEffentliche_Bekanntmachungen/KW_24_Nachberufung_SPD_Sippel_-_Niebuer_2024-08-12_Bekanntmachungstext.pdf",
+  "https://www.kreis-alzey-worms.de/fileadmin/Aktuelles/OEffentliche_Bekanntmachungen/LW_26_WA_WK_32_2._Sitzung_Bekanntmachung_oeffentlicher_Aushang_2026-03-25_Ausfertigung.pdf",
+  "https://www.kreis-alzey-worms.de/fileadmin/Aktuelles/OEffentliche_Bekanntmachungen/LW_26_WA_WK_34_2._Sitzung_Bekanntmachung_oeffentlicher_Aushang_2026-03-25_Ausfertigung.pdf",
+  "https://www.kreis-alzey-worms.de/fileadmin/Aktuelles/OEffentliche_Bekanntmachungen/Sitzung_Krankenhausausschuss.pdf",
+  "https://www.kreis-alzey-worms.de/fileadmin/Aktuelles/OEffentliche_Bekanntmachungen/oeffentl._Bekanntmachung_14._Regionaltag_Rhh._2026_10_30.pdf",
+  "https://www.kreis-alzey-worms.de/fileadmin/Mein_Anliegen/Downloads/Abteilung_7/Bekanntmachungen/Karte_AI-Aufstallungszone_20251029.pdf",
+  "https://www.kreis-alzey-worms.de/fileadmin/Mein_Anliegen/Downloads/LAG/20250513125009.pdf",
+  "https://www.kreis-alzey-worms.de/fileadmin/Mein_Anliegen/Downloads/OEffentliche_Bekannmachungen/KW_24_Nachberufung_SPD_Anklam-Trapp_-_Mayer_2026-05-18_Bekanntmachungstext.pdf",
+  "https://www.kreis-badkreuznach.de/fileadmin/media/downloads/01_Bekanntmachungen/Wahlen/2024/2._2024-Wahlvorschlaege_BMI.pdf",
+  "https://www.kreis-badkreuznach.de/fileadmin/media/downloads/01_Bekanntmachungen/Wahlen/2024/2026-BM-WahlvorschlWK17.pdf",
+  "https://www.kreis-badkreuznach.de/fileadmin/media/downloads/01_Bekanntmachungen/Wahlen/2024/2026-BM-WahlvorschlWK18.pdf",
+  "https://www.kreis-badkreuznach.de/fileadmin/media/downloads/01_Bekanntmachungen/Wahlen/2024/Einzelbewerber_mit_Waehlbarkeitsbescheinigung_.pdf",
+  "https://www.kreis-badkreuznach.de/fileadmin/media/downloads/01_Bekanntmachungen/Wahlen/2024/OEB-BMI-Einsicht-Waehlerverzeichnis.pdf",
+  "https://www.kreis-badkreuznach.de/fileadmin/media/downloads/01_Bekanntmachungen/Wahlen/2024/OEB-ErgWK17.pdf",
+  "https://www.kreis-badkreuznach.de/fileadmin/media/downloads/01_Bekanntmachungen/Wahlen/2024/OEB-ErgWK18.pdf",
+  "https://www.kreis-badkreuznach.de/fileadmin/media/downloads/01_Bekanntmachungen/Wahlen/2024/OEB-Ergebnis-BMI2024.pdf",
+  "https://www.kreis-badkreuznach.de/fileadmin/media/downloads/01_Bekanntmachungen/Wahlen/2024/OEB_BMI_Wahlvorschlaege-Waehlerverzeichnis.pdf",
+  "https://www.kreis-badkreuznach.de/fileadmin/media/downloads/01_Bekanntmachungen/Wahlen/2026/OEB_Einreichung_Wahlvorschlaege.pdf",
+  "https://www.kreis-badkreuznach.de/fileadmin/media/downloads/02_Aemter/Amt_3_Sicherheit_Ordnung_und_Verkehr/Migration_Integration/2024-Plakat_Kandidaten-BMI-Kreis.pdf",
+  "https://www.kreis-badkreuznach.de/fileadmin/media/downloads/02_Aemter/Amt_3_Sicherheit_Ordnung_und_Verkehr/Migration_Integration/2024-Plakat_Kandidaten-BMI-Stadt.pdf",
+  "https://www.kreis-badkreuznach.de/fileadmin/media/downloads/02_Aemter/Amt_3_Sicherheit_Ordnung_und_Verkehr/Migration_Integration/BMI-Musterwahlschein-Stadt.pdf",
+  "https://www.kreis-badkreuznach.de/fileadmin/media/downloads/02_Aemter/Amt_3_Sicherheit_Ordnung_und_Verkehr/Migration_Integration/Merkblatt-BMI-Wahl.pdf",
+  "https://www.kreis-badkreuznach.de/fileadmin/media/downloads/02_Aemter/Amt_3_Sicherheit_Ordnung_und_Verkehr/Migration_Integration/Muster-Stimmzettel-BMI-Wahl.pdf",
+  "https://www.kreis-badkreuznach.de/fileadmin/media/downloads/02_Aemter/Amt_3_Sicherheit_Ordnung_und_Verkehr/Migration_Integration/Stimmzettel_Muster_Stadt.pdf",
+  "https://www.kreis-badkreuznach.de/fileadmin/media/downloads/02_Aemter/Amt_3_Sicherheit_Ordnung_und_Verkehr/Migration_Integration/Wegweiser-BMI-Briefwahl.pdf",
+  "https://www.kreis-badkreuznach.de/fileadmin/media/downloads/02_Aemter/Amt_3_Sicherheit_Ordnung_und_Verkehr/Verkehr/SEPA-Lastschriftmandat.pdf",
+  "https://www.kreis-badkreuznach.de/fileadmin/media/downloads/02_Aemter/Amt_9_Kaemmerei/Haushalt_2027_-_Entwurf_mit_Anlagen__Stand_16.11.2026_.pdf",
+  "https://www.kreis-badkreuznach.de/fileadmin/media/downloads/02_Aemter/Amt_9_Kaemmerei/Praesentationen/Praesentation_HH_2027_-_Eckdaten_KA_16.11.2026_Stand_15.11.2026_V7.pdf",
+  "https://www.kreis-germersheim.de/aktuelles/bekanntmachungen/amtsblaetter/amtsblaetter-2026/260612-amtsblatt-23-2026-sitzung-des-ausschusses-fuer-abfallwirtschaft-und-taxi-tarifordnung-vom-03.06.2026.pdf?cid=dnd",
+  "https://www.kreis-germersheim.de/aktuelles/bekanntmachungen/amtsblaetter/amtsblaetter-2026/260805-amtsblatt-24-2026-zweckverband-paul-moor-schule-4.-sitzung-und-sitzung-rechnungspruefungsausschuss.pdf?cid=dz7",
+  "https://www.kreis-germersheim.de/aktuelles/bekanntmachungen/amtsblaetter/amtsblaetter-2026/260810-amtsblatt-25-2026-sitzung-des-beirates-fuer-migration-und-integration.pdf?cid=e24",
+  "https://www.kreis-germersheim.de/aktuelles/bekanntmachungen/amtsblaetter/amtsblaetter-2026/260814-amtsblatt-26-2026-sitzung-des-kreisausschusses.pdf?cid=e3g",
+  "https://www.kreis-germersheim.de/aktuelles/bekanntmachungen/amtsblaetter/amtsblaetter-2026/260828-amtsblatt-27-2026-sitzung-ausschuss-fuer-abfallwirtschaft.pdf?cid=e5v",
+  "https://www.kreis-germersheim.de/aktuelles/bekanntmachungen/amtsblaetter/amtsblaetter-2026/260907-amtsblatt-28-2026-sitzung-ausschuss-bauen-und-klimaschutz-und-jugendhilfeausschuss.pdf?cid=e8s",
+  "https://www.kreis-germersheim.de/aktuelles/bekanntmachungen/amtsblaetter/amtsblaetter-2026/260914-amtsblatt-29-2026-sitzung-kreisausschuss.pdf?cid=e9p",
+  "https://www.kreis-germersheim.de/aktuelles/bekanntmachungen/amtsblaetter/amtsblaetter-2026/260917-amtsblatt-30-2026-sitzung-kreistag-und-zweckverband-paul-moor-schule-1.-sitzung-rechnungspruefungsausschuss.pdf?cid=edd",
+  "https://www.kreis-germersheim.de/aktuelles/bekanntmachungen/amtsblaetter/amtsblaetter-2026/261006-amtsblatt-31-2026-sitzung-beirat-migration-und-integration.pdf?cid=ehj",
+  "https://www.kreis-germersheim.de/aktuelles/bekanntmachungen/amtsblaetter/amtsblaetter-2026/261008-amtsblatt-32-2026-sitzung-der-verbandsversammlung-sparkassenzweckverband-spk-suedpfalz.pdf?cid=eig",
+  "https://www.kreis-germersheim.de/aktuelles/bekanntmachungen/amtsblaetter/amtsblaetter-2026/261019-amtsblatt-33-2026-sitzung-ausschuss-umweltschutz-und-landwirtschaft.pdf?cid=emm",
+  "https://www.kreis-germersheim.de/aktuelles/bekanntmachungen/amtsblaetter/amtsblaetter-2026/261026-amtsblatt-34-2026-sitzung-sozialausschuss.doc.pdf?cid=eos",
+  "https://www.kreis-germersheim.de/aktuelles/bekanntmachungen/amtsblaetter/amtsblaetter-2026/261102-amtsblatt-35-2026-sitzung-kreisausschuss.pdf?cid=etd",
+  "https://www.kreis-germersheim.de/aktuelles/bekanntmachungen/amtsblaetter/amtsblaetter-2026/261109-amtsblatt-36-2026-sitzung-schultraegerausschuss-und-sitzung-bauen-und-klimaschutz.pdf?cid=ex1",
+  "https://www.kreis-germersheim.de/aktuelles/bekanntmachungen/amtsblaetter/amtsblaetter-2026/261110-amtsblatt-37-2026-sitzung-zweckverband-paul-moor-schule.pdf?cid=exv",
+  "https://www.kreis-germersheim.de/aktuelles/bekanntmachungen/amtsblaetter/amtsblaetter-2026/261116-amtsblatt-38-2026-sitzung-ausschuss-abfallwirtschaft-und-sitzung-ausschuss-jugendhilfe-und-ausschuss-wirtschaft-und-ve.pdf?cid=f01",
+  "https://www.kreis-germersheim.de/aktuelles/bekanntmachungen/amtsblaetter/amtsblaetter-2026/261118-amtsblatt-39-2026-aenderung-der-sitzungsbekanntmachung-ausschuss-abfallwirtschaft.pdf?cid=f17",
+  "https://www.kreis-germersheim.de/aktuelles/bekanntmachungen/amtsblaetter/amtsblaetter-2026/261126-amtsblatt-40-2026-entwurf-haushaltssatzung-des-landkreises-germersheim-und-sitzung-werkausschuss-und-verbandsversammlu.pdf?cid=f2z",
+  "https://www.kreis-germersheim.de/buergerservice/jugend-soziales-gesundheit/schulen-und-bildung/schulentwicklungsplanung/schulentwicklungsplan-lk-ger-2015.pdf?cid=28v",
+  "https://www.kreis-germersheim.de/landkreis/verwaltungsspitze/hauptsatzung/2025-12-hauptsatzung.pdf?cid=cws",
+  "https://www.kreis-neuwied.de/aktuelles/bekanntmachungen/aenderung-der-taxitarifordnung-zum-01-04-2026/12-03-2026-pi-aenderung-taxitarifordnung-mit-wirkung-zum-01-04-2026.pdf",
+  "https://www.kreis-neuwied.de/aktuelles/bekanntmachungen/allgemeinverfuegung-tierseuchenrechtliche-anordnung-des-landesuntersuchungsamtes-rheinland-pfalz-zum-schutz-gegen-die-blauzungenkrankheit/251120-anordnung-150-km-sperrzone-lua-teil-rp.pdf",
+  "https://www.kreis-neuwied.de/aktuelles/bekanntmachungen/aufhebung-allgemeinverfuegung-afb/aufhebung-allgemeinverfuegung-afb-1.pdf",
+  "https://www.kreis-neuwied.de/aktuelles/bekanntmachungen/bekanntmachung-der-kreiswahlleitung-fuer-die-wahlkreise-3-linz-am-rhein-rengsdorf-und-4-neuwied/2-lw2026-bekanntmachung-kwl-einreichung-wahlvorschlaegen-hp.pdf",
+  "https://www.kreis-neuwied.de/aktuelles/bekanntmachungen/bekanntmachung-des-kreiswahlleiters-des-wahlkreises-3-linz-am-rhein-rengsdorf-fuer-die-landtagswahl-am-22-maerz-2026/bekanntmachung-ergebnis-landtagswahl-wk-3.pdf",
+  "https://www.kreis-neuwied.de/aktuelles/bekanntmachungen/bekanntmachung-des-kreiswahlleiters-des-wahlkreises-3-neuwied-fuer-die-landtagswahl-am-22-maerz-2026/bekanntmachung-zugelassene-bewerber-wk-3-unterschrieben.pdf",
+  "https://www.kreis-neuwied.de/aktuelles/bekanntmachungen/bekanntmachung-des-kreiswahlleiters-des-wahlkreises-4-neuwied-fuer-die-landtagswahl-am-22-maerz-2026-1/bekanntmachung-zugelassene-bewerber-wk-4-unterschrieben.pdf",
+  "https://www.kreis-neuwied.de/aktuelles/bekanntmachungen/bekanntmachung-des-kreiswahlleiters-des-wahlkreises-4-neuwied-fuer-die-landtagswahl-am-22-maerz-2026/bekanntmachung-ergebnis-landtagswahl-wk-4.pdf",
+  "https://www.kreis-neuwied.de/aktuelles/bekanntmachungen/bekanntmachung-einsichtnahme-wahlverzeichnis/bekanntmachung-einsichtnahme-waehlerverzeichnis-hp.pdf",
+  "https://www.kreis-neuwied.de/aktuelles/bekanntmachungen/erste-aenderungssatzung-vom-17-11-2025-zur-hauptsatzung-des-landkreises-neuwied-vom-08-07-2024/25-11-19-oeffentliche-bekanntmachung.pdf",
+  "https://www.kreis-neuwied.de/aktuelles/bekanntmachungen/oeffentliche-bekanntmachung-allgemeinverfuegung-wasserentnahme/allgemeinverfuegung-wasserentnahme-2026.pdf",
+  "https://www.kreis-neuwied.de/aktuelles/bekanntmachungen/oeffentliche-bekanntmachung-der-zugelassenen-wahlvorschlaege-fuer-die-direktwahl-des-landrates-des-landkreises-neuwied-am-06-april-2025-gemaess-62-abs-5-kwg/bekanntmachung-der-zugelassenen-wahlvorschlaege-hp.pdf",
+  "https://www.kreis-neuwied.de/aktuelles/bekanntmachungen/oeffentliche-bekanntmachung-des-kreiswahlleiters-des-wahlkreises-196-neuwied-der-zugelassenen-kreiswahlvorschlaege-fuer-die-wahl-zum-21-deutschen-bundestag-am-23-februar-2025/2025-01-28-bekanntmachung-kwl-zugelassene-kreiswahlvorschlaege-gez.pdf",
+  "https://www.kreis-neuwied.de/aktuelles/bekanntmachungen/oeffentliche-bekanntmachung-gem-12-abs-1-der-neunten-verordnung-zur-durchfuehrung-des-bundes-immissionsschutzgesetzes-9-bimschv/20250804141404667.pdf",
   "https://www.landau-land.de/politik-verwaltung/buergerservice/steuerhebesaetze-2026/steuerhebesaetze-2026-4.pdf?cid=1pxj",
+  "https://www.landkreis-kusel.de/landkreis/kreisentwicklung/denkmalschutz/denkmalschutz-sonderprogramm-2025/foerdergrundsaetze-denkmalschutz-sonderprogramm.pdf?cid=hk7",
+  "https://www.landkreis-kusel.de/landkreis/tourismus-kultur/europaeischer-bauernmarkt/europaeischer-bauernmarkt-2025/flyer-bauernmarkt-2025.pdf?cid=h9v",
+  "https://www.landkreis-kusel.de/landkreis/tourismus-kultur/europaeischer-bauernmarkt/europaeischer-bauernmarkt-2025/linienfuehrung-haltestellen-bauernmarkt-konken.pdf?cid=h91",
+  "https://www.landkreis-kusel.de/landkreis/tourismus-kultur/europaeischer-bauernmarkt/europaeischer-bauernmarkt-2025/marktuebersicht-konken-2025.pdf?cid=h57",
+  "https://www.landkreis-kusel.de/landkreis/tourismus-kultur/europaeischer-bauernmarkt/europaeischer-bauernmarkt-2025/oepnv-bauernmarkt-linie-280.pdf?cid=h8a",
+  "https://www.landkreis-kusel.de/landkreis/tourismus-kultur/europaeischer-bauernmarkt/europaeischer-bauernmarkt-2025/oepnv-bauernmarkt-linie-297.pdf?cid=h8g",
+  "https://www.landkreis-kusel.de/landkreis/tourismus-kultur/europaeischer-bauernmarkt/europaeischer-bauernmarkt-2025/parkplaetze-bauernmarkt-konken-2025.pdf?cid=h84",
+  "https://www.landkreis-kusel.de/landkreis/tourismus-kultur/europaeischer-bauernmarkt/europaeischer-bauernmarkt-2025/plakat-bauernmarkt-2025-a1.pdf?cid=h7y",
+  "https://www.landkreis-kusel.de/landkreis/tourismus-kultur/europaeischer-bauernmarkt/europaeischer-bauernmarkt-2025/programm-buehne-festzelt-2025.pdf?cid=h5a",
+  "https://www.landkreis-kusel.de/landkreis/tourismus-kultur/europaeischer-bauernmarkt/europaeischer-bauernmarkt-2025/programm-buehne-lk-2025.pdf?cid=h5d",
+  "https://www.landkreis-kusel.de/landkreis/tourismus-kultur/europaeischer-bauernmarkt/europaeischer-bauernmarkt-2025/programm-final-stand-61-adipositasnetzwerk.pdf?cid=h6s",
+  "https://www.landkreis-kusel.de/landkreis/tourismus-kultur/europaeischer-bauernmarkt/europaeischer-bauernmarkt-2025/standeinteilung-bauma2025.pdf?cid=h5j",
+  "https://www.landkreis-kusel.de/landkreis/tourismus-kultur/europaeischer-bauernmarkt/europaeischer-bauernmarkt-2025/teilnehmer-2025-oeff.pdf?cid=h5m",
+  "https://www.landkreis-kusel.de/landkreis/tourismus-kultur/europaeischer-bauernmarkt/europaeischer-bauernmarkt-2025/vz-plan-umleitung.pdf?cid=d3p",
   "https://www.langenlonsheim-stromberg.de/verbandsgemeinde-langenlonsheim-stromberg/verwaltung-politik/verwaltung/telefonliste-und-erreichbarkeit/telefonliste-vgv-2026.10.pdf?cid=118v",
   "https://www.limburgerhof.de/aktuelle-informationen/nachrichten/2020/nachrichten-2020-als-pdf.pdf?cid=ead",
   "https://www.limburgerhof.de/aktuelle-informationen/nachrichten/2025/dokumentation-und-deeskalation-bei-gefahr/",
   "https://www.limburgerhof.de/aktuelle-informationen/nachrichten/2025/rechtzeitig-reisedokumente-auf-gueltigkeit-ueberpruefen/",
   "https://www.moerstadt.de/userfiles/downloads/Kalender%20alles 2026 Veranstaltungen -Stand 11.11.2026.pdf",
+  "https://www.neuwied.de/fileadmin/4_Dokumente/004_Konzepte/Klimaschutz/W%C3%A4rmeplanung_Endbericht.pdf",
   "https://www.offenbach-queich.de/freizeit-kultur/einrichtungen/mehrgenerationenhaus/unser-programm-kw-48-2026/mgh-amtsblatt-kw-48.pdf?cid=14yd",
   "https://www.offenbach-queich.de/rathaus/aktuelles/aktuelles/2024/dezember/oeffentliche-bekanntmachung-des-wahlleiters-zur-eintragung-der-von-der-meldepflicht-befreiten-wahlberechtigten-staatsangehoerigen-anderer-mitgliedstaaten-der-europaeischen-union-in-das-waehlerverzeichnis/nr.-77-vom-17.12.2024.pdf",
   "https://www.offenbach-queich.de/rathaus/aktuelles/aktuelles/2025/dezember/niederschrift-der-einwohnerversammlung-der-ortsgemeinde-hochstadt-und-verbandsgemeinde-offenbach-vom-24-11-2025/einwohnerversammlung-hochstadt-2025.pdf",
@@ -7510,6 +7777,7 @@
   "https://www.pirmasens-land.de/gemeinden/kroeppen/weitere-dateien/2024-08-27-dek-og-kroeppen-nach-toeb.pdf",
   "https://www.pirmasens-land.de/gemeinden/kroeppen/weitere-dateien/2024-08-27-dek-og-kroeppen-nach-toeb.pdf?cid=18a4",
   "https://www.pirmasens-land.de/gemeinden/obersimten/weitere-dateien/2024-08-27-dek-ortsgemeinde-obersimten-nach-toeb.pdf",
+  "https://www.pirmasens-land.de/gemeinden/obersimten/weitere-dateien/2024-08-27-dek-ortsgemeinde-obersimten-nach-toeb.pdf#0",
   "https://www.pirmasens-land.de/gemeinden/obersimten/weitere-dateien/2024-08-27-dek-ortsgemeinde-obersimten-nach-toeb.pdf?cid=18a1",
   "https://www.pirmasens-land.de/rathaus/buergerservice/amtsblatt/anmeldeformular-cms.pdf?cid=9c",
   "https://www.ramstein-miesenbach.de/de/stadt/bauernmarkt-ramstein/gebuehrensatzung/bauernmarkt-2018-gebuehrensatzung.pdf?cid=vw",
@@ -7549,6 +7817,7 @@
   "https://www.schifferstadt.de/bilder/pdf/stadtkurier/stadtkurier15-etokt24.pdf?cid=i1j",
   "https://www.schifferstadt.de/bilder/pdf/stadtkurier/stadtkurier16-et125.pdf?cid=iuz",
   "https://www.schifferstadt.de/bilder/pdf/stadtkurier/stadtkurier17-16s-etjuni2025.pdf?cid=ll4",
+  "https://www.schifferstadt.de/bilder/pdf/stadtkurier/stadtkurier17-16s-etjuni2025.pdf?cid=ll4#0",
   "https://www.schifferstadt.de/bilder/pdf/stadtkurier/stadtkurier18-3.25-final.pdf?cid=mgm",
   "https://www.schifferstadt.de/bilder/pdf/stadtkurier/stadtkurier19-16s-feb2026.pdf?cid=n5y",
   "https://www.schifferstadt.de/bilder/pdf/stadtkurier/stadtkurier20-et6.26.pdf?cid=nwy",
@@ -7559,6 +7828,27 @@
   "https://www.schifferstadt.de/bilder/stadtkurier-amtsblatt/2023-07-stadtkurier11-finals-fuers-web.pdf?cid=f84",
   "https://www.schneppenbach.eu/images/aktuelles/oepnv/Fahrplan.pdf",
   "https://www.sim-rhb.de/rathaus/verwaltung/mitteilungsblatt/cmsweb-anleitung-linus-wittich-verlag.pdf?cid=7m",
+  "https://www.sinzig.de/pdf-dokumente/bekanntmachungen/2026/april/hua-15.4.-07.04.2026.pdf?cid=3ey&sds=1",
+  "https://www.sinzig.de/pdf-dokumente/bekanntmachungen/2026/august/ba-24.8.-12.8.2026.pdf?cid=4gv&sds=1",
+  "https://www.sinzig.de/pdf-dokumente/bekanntmachungen/2026/februar/sr-26.02.2026-12.02.2026.pdf?cid=34p&sds=1",
+  "https://www.sinzig.de/pdf-dokumente/bekanntmachungen/2026/januar/festsetzung-der-steuern-und-abgaben-fuer-2026-07.01.2026.pdf?cid=2v1&sds=1",
+  "https://www.sinzig.de/pdf-dokumente/bekanntmachungen/2026/januar/hua-13.01.2026-08.01.2026.pdf?cid=2vy&sds=1",
+  "https://www.sinzig.de/pdf-dokumente/bekanntmachungen/2026/juni/askss-17.06.2026-09.06.2026.pdf?cid=3w1&sds=1",
+  "https://www.sinzig.de/pdf-dokumente/bekanntmachungen/2026/juni/ba-15.06.2026-08.06.2026.pdf?cid=3vd&sds=1",
+  "https://www.sinzig.de/pdf-dokumente/bekanntmachungen/2026/juni/bekanntmachung-haushaltsplan-2026-27-2026.06.02.pdf?cid=3uy&sds=1",
+  "https://www.sinzig.de/pdf-dokumente/bekanntmachungen/2026/juni/einladung-obr-15.06.2026.pdf?cid=3vp&sds=1",
+  "https://www.sinzig.de/pdf-dokumente/bekanntmachungen/2026/juni/hua-16.06.2026-09.06.2026.pdf?cid=3vv&sds=1",
+  "https://www.sinzig.de/pdf-dokumente/bekanntmachungen/2026/juni/sr-18.06.2026-09.06.2026.pdf?cid=3w7&sds=1",
+  "https://www.sinzig.de/pdf-dokumente/bekanntmachungen/2026/maerz/jagdgenossenschaft-westum.pdf?cid=3a1&sds=1",
+  "https://www.sinzig.de/pdf-dokumente/bekanntmachungen/2026/november/2026-10-28-einladung-zur-9.-obr-sitzung.pdf?cid=4v1&sds=1",
+  "https://www.sinzig.de/pdf-dokumente/bekanntmachungen/2026/november/20261111-bekanntmachung-ulas-sinzig-10-12-2026.pdf?cid=4xg&sds=1",
+  "https://www.sinzig.de/pdf-dokumente/bekanntmachungen/2026/november/einladung-ortsbeiratssitzung-bad-bodendorf.-23.11.26.pdf?cid=4x7&sds=1",
+  "https://www.sinzig.de/pdf-dokumente/bekanntmachungen/2026/oktober/ba-19.10.2026-1.pdf?cid=4p7&sds=1",
+  "https://www.sinzig.de/pdf-dokumente/bekanntmachungen/2026/oktober/sr-22.10.2026.pdf?cid=4pd&sds=1",
+  "https://www.sinzig.de/pdf-dokumente/bekanntmachungen/2026/september/2026-09-10-vorlage-oeffentliche-bekanntmachung-stand-09-2026.pdf?cid=4ms&sds=1",
+  "https://www.sinzig.de/pdf-dokumente/bekanntmachungen/2026/september/einladung-obr-am-22.09.2026.pdf?cid=4l4&sds=1",
+  "https://www.sinzig.de/pdf-dokumente/bekanntmachungen/2026/september/hua-21.09.2026.pdf?cid=4m1&sds=1",
+  "https://www.stadt-bad-hoenningen.de/stadt-mensch/erneuerbare-energien/windkraft-praesentation-31-01-2025/25-01-30-buergerversammlung-hoenningen-final.pdf?cid=l47",
   "https://www.trier.de/media/www.trier.de/org/med_4038/18657_amtsblatttrier_nr46_13102026.pdf",
   "https://www.trier.de/media/www.trier.de/org/med_4038/18667_amtsblatttrier_nr47_140102026.pdf",
   "https://www.trier.de/media/www.trier.de/org/med_4038/18804_amtsblatttrier_nr48_20102026.pdf",
@@ -7575,8 +7865,10 @@
   "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-16-1-2026/16-amtsblatt.pdf",
   "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-16-2026/16-amtsblatt.pdf",
   "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-17-2026/17-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-17-2026/17-amtsblatt.pdf#0",
   "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-18-2026/18-amtsblatt.pdf",
   "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-19-2026/19-amtsblatt.pdf",
+  "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-19-2026/19-amtsblatt.pdf#0",
   "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-20-2026/20-amtsblatt.pdf",
   "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-21-2026/21-amtsblatt.pdf",
   "https://www.verbandsgemeindeweissenthurm.de/aktuelles/amtsblatt/2026/amtsblatt-22-2026/22-amtsblatt.pdf",
@@ -7640,23 +7932,30 @@
   "https://www.vg-bg.de/buergernah/aktuelles/mitteilungsblatt/cms-registrierung.pdf?cid=1h4",
   "https://www.vg-bg.de/buergernah/aktuelles/mitteilungsblatt/faq-mitteilungsblatt-betzdorf-gebhardshain.pdf?cid=s0g",
   "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw29-2026.pdf?cid=95y",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw29-2026.pdf?cid=95y#0",
   "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw30-2026-2.pdf?cid=974",
   "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw31-2026.pdf?cid=97y",
   "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw32-2026.pdf?cid=99p",
   "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw33-2026.pdf?cid=9av",
   "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw34-2026.pdf?cid=9bg",
   "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw35-2026.pdf?cid=9es",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw35-2026.pdf?cid=9es#0",
   "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw36-2026.pdf?cid=9i7",
   "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw37-2026.pdf?cid=9j4",
   "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw38-2026.pdf?cid=9ls",
   "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw39-2026.pdf?cid=9o4",
   "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw40-2026.pdf?cid=9oy",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw40-2026.pdf?cid=9oy#0",
   "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw41-2026.pdf?cid=9qp",
   "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw42-2026.pdf?cid=9rd",
   "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw43-2026.pdf?cid=9t7",
   "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw44-2026.pdf?cid=9vg",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw44-2026.pdf?cid=9vg#0",
   "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw45-2026.pdf?cid=9wg",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw45-2026.pdf?cid=9wg#0",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw45-2026.pdf?cid=9wg#1",
   "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw46-2026.pdf?cid=9xg",
+  "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw46-2026.pdf?cid=9xg#0",
   "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw47-2026.pdf?cid=9z1",
   "https://www.vg-dannstadt-schauernheim.de/rathaus/amtsblatt-dannstadter-hoehe/aktuelles-amtsblatt-archiv/ab-dakw48-2026.pdf?cid=a0y",
   "https://www.vg-edenkoben.de/feuerwehr/flyer-stromausfall-und-dann-januar-2023.pdf?cid=1krs",
@@ -7666,6 +7965,7 @@
   "https://www.vg-eisenberg.de/rathaus/amtsblatt/rueckmeldung-zur-zustellung-ausfuellbar.pdf?cid=hm7",
   "https://www.vg-freinsheim.de/wohnen-leben/amtsblatt/amtsblaetter/2023-08-11-amtsblatt-vg-freinsheim.pdf?cid=14qj",
   "https://www.vg-freinsheim.de/wohnen-leben/amtsblatt/amtsblaetter/2023-08-25-amtsblatt-vg-freinsheim.pdf?cid=14r7",
+  "https://www.vg-freinsheim.de/wohnen-leben/amtsblatt/amtsblaetter/2023-08-25-amtsblatt-vg-freinsheim.pdf?cid=14r7#0",
   "https://www.vg-freinsheim.de/wohnen-leben/amtsblatt/amtsblaetter/2023-09-29-amtsblatt-vg-freinsheim.pdf?cid=14tp",
   "https://www.vg-freinsheim.de/wohnen-leben/amtsblatt/amtsblaetter/2023-10-20-amtsblatt-vg-freinsheim.pdf?cid=14uy",
   "https://www.vg-freinsheim.de/wohnen-leben/amtsblatt/amtsblaetter/2026-02-06-amtsblatt-vg-freinsheim.pdf?cid=1a67",
@@ -7782,6 +8082,7 @@
   "https://www.vgwaldfischbach-burgalben.de/aktuelles/wahlen/kommunalwahlen-am-09-06-2024/wahlvorschlaege/41-bekanntmachung-wahlvorschlaege-steinalben.pdf?cid=vb4",
   "https://www.vgwaldfischbach-burgalben.de/aktuelles/wahlen/kommunalwahlen-am-09-06-2024/wahlvorschlaege/41-bekanntmachung-wahlvorschlaege-verbandsgemeinderat.pdf?cid=vb7",
   "https://www.vgwaldfischbach-burgalben.de/aktuelles/wahlen/kommunalwahlen-am-09-06-2024/wahlvorschlaege/41-bekanntmachung-wahlvorschlaege-waldfischbach-burgalben.pdf?cid=vba",
+  "https://www.wahlen.rlp.de/fileadmin/wahlen.rlp.de/dokumente-wahlen/ltw/LW2026_Wahlsystem.pdf",
   "https://www.wahlen.rlp.de/fileadmin/wahlen.rlp.de/dokumente-wahlen/ltw/PDF/026_25_Flyer_RepWahlstatistik_Web.pdf",
   "https://www.wallhausen.de/bekanntmachungen/article/gemeinde/downloads.html",
   "https://www.wattenheim.de/wp-content/uploads/2018/07/Präsentation-Abschluss-Wattenheim.pdf",
@@ -7796,16 +8097,19 @@
   "https://www.woellstein.de/buergerservice/nachrichtenblatt/2023/2023-08-23022023.pdf?cid=5g4",
   "https://www.woellstein.de/buergerservice/nachrichtenblatt/2023/2023-09-02032023.pdf?cid=5os",
   "https://www.woellstein.de/buergerservice/nachrichtenblatt/2023/2023-10-09032023.pdf?cid=5x1",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2023/2023-10-09032023.pdf?cid=5x1#0",
   "https://www.woellstein.de/buergerservice/nachrichtenblatt/2023/2023-11-16032023.pdf?cid=5x4",
   "https://www.woellstein.de/buergerservice/nachrichtenblatt/2023/2023-12-23032023.pdf?cid=5xd",
   "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-01-04012024.pdf?cid=6wj",
   "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-02-11012024.pdf?cid=6vj",
   "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-03-18012024.pdf?cid=6w1",
   "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-04-25012024.pdf?cid=6xj",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-04-25012024.pdf?cid=6xj#0",
   "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-05-01022024.pdf?cid=6xp",
   "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-06-08022024.pdf?cid=6xy",
   "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-07-15022024.pdf?cid=6zm",
   "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-08-22022024.pdf?cid=70s",
+  "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-08-22022024.pdf?cid=70s#0",
   "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-09-29022024.pdf?cid=711",
   "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-10-07032024.pdf?cid=72d",
   "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-11-14032024.pdf?cid=72s",
@@ -7816,6 +8120,7 @@
   "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/2023-in-kraft-getretener-bebauungsplan-planurkunde.pdf?cid=hly",
   "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/2023-in-kraft-getretener-bebauungsplan-textliche-festsetzungen.pdf?cid=hhy",
   "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/2023-in-kraft-getretener-bebauungsplan-umweltbericht.pdf?cid=hhv",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/2023-in-kraft-getretener-bebauungsplan-umweltbericht.pdf?cid=hhv#0",
   "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/alsenz-sammelmappe-umweltbezogene-stellungnahmen.pdf?cid=171y",
   "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/bebauungsplanentwurf-1.pdf?cid=171m",
   "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/bebauungsplanvorentwurf.pdf?cid=17gd",
@@ -7830,6 +8135,7 @@
   "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/umweltbericht-1.pdf?cid=1724",
   "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/vorentwurf-textteil-bplgerbersrech-alsenz.pdf?cid=17gj",
   "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/zusammenstellung-fruehzeitige-oeffentlichkeits-behoerdenbeteiligung-und-abwaegung-gemeinderat-alsenz.pdf?cid=1727",
+  "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/zusammenstellung-fruehzeitige-oeffentlichkeits-behoerdenbeteiligung-und-abwaegung-gemeinderat-alsenz.pdf?cid=1727#2",
   "https://www.xn--nordpflzerland-bib.de/rathaus/wahl-der-ortsbuergermeisterin-der-ortsgemeinde-winterborn-am-25-10-2026/1.-bekanntmachung-wahltag-und-einreichung-von-wahlvorschlaegen.pdf?cid=18as",
   "https://www.xn--nordpflzerland-bib.de/rathaus/wahl-der-ortsbuergermeisterin-der-ortsgemeinde-winterborn-am-25-10-2026/2.-bekanntmachung-zur-eintragung-der-von-der-meldepflicht-befreiten-p000145649.pdf?cid=18ay",
   "https://www.xn--nordpflzerland-bib.de/rathaus/wahl-der-ortsbuergermeisterin-der-ortsgemeinde-winterborn-am-25-10-2026/3.-bekanntmachung-einsichtnahme-waehlerverzeichnis.pdf?cid=18av",
