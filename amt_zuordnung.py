@@ -116,12 +116,26 @@ def finde(http: pv.Http, start: str) -> tuple[str | None, str]:
     return None, "nichts_gefunden|" + fingerabdruck(html) + f"|menuepunkte={len(unter)}"
 
 
+def ris_suche(http: pv.Http, start: str):
+    """RIS (SessionNet, OParl, ALLRIS ...) auf der Seite eines Amts/einer Verbandsgemeinde: Links der Seite, danach typische Adressen.
+    Viele kleine Gemeinden haben kein eigenes RIS, ihre Beschlüsse stehen im RIS des Amts (z. B. sitzung-mv.de)."""
+    try:
+        kandidaten = qe.kandidaten(http, start)
+        gefunden = next((x for x in (qe.pruefe(http, u) for u in kandidaten) if x), None)
+        if not gefunden:
+            gefunden = next((x for x in (qe.pruefe(http, u) for u in qe.raten(urlparse(start).netloc)) if x), None)
+        return gefunden
+    except Exception:  # noqa: BLE001
+        return None
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--gemeinden", default=os.path.join("daten", "gemeinden.csv"))
     ap.add_argument("--luecken", default=os.path.join("entdeckung", "mastr_luecken.csv"))
     ap.add_argument("--zuordnung", default=os.path.join("daten", "gemeinde_amt.csv"))
     ap.add_argument("--out", default="quellen_amtsblatt.csv")
+    ap.add_argument("--alle", default="quellen_alle.csv")
     ap.add_argument("--parallel", type=int, default=8)
     ap.add_argument("--diagnose", default=os.path.join("entdeckung", "luecken_diagnose"))
     ap.add_argument("--max-minuten", type=float, default=80)
@@ -183,13 +197,15 @@ def main() -> int:
         finally:
             http.frist_setzen(None)
 
-    ende = time.time() + a.max_minuten * 60
+    start_zeit = time.time()
+    ende = start_zeit + a.max_minuten * 60            # Gesamtbudget
+    ende_gem = start_zeit + a.max_minuten * 60 * 0.6  # die Gemeinde-Suche darf nur 60 %, Rest für Amt-RIS und Landkreise
     neu = erg = 0
     diagnosen: list[dict] = []
     with ThreadPoolExecutor(max_workers=a.parallel) as pool:
         for von in range(0, len(luecken), a.parallel * 4):
-            if time.time() > ende:
-                print("Zeitbudget erreicht – Rest beim nächsten Lauf.")
+            if time.time() > ende_gem:
+                print("Zeitbudget für die Gemeinde-Suche erreicht – Rest beim nächsten Lauf.")
                 break
             for r, url, diag in pool.map(suche, luecken[von:von + a.parallel * 4]):
                 erg += 1
@@ -207,6 +223,64 @@ def main() -> int:
                                  "bundesland": r["land"], "hinweis": "Amtsblatt/Bekanntmachungen als PDF; Lücken-Suche; " + zusatz}
                     neu += 1
                 print(f"{r['land']} / {r['gemeinde']} → {url}", flush=True)
+    # --- Amt-/VG-RIS: für jedes Amt, zu dem Lücken-Gemeinden gehören, nach einem RIS suchen --------------------
+    amt_gemeinden: dict[str, dict] = {}
+    for r in luecken:
+        x = z.get(r["ags"].zfill(8), {})
+        if x.get("amt_web"):
+            e = amt_gemeinden.setdefault(x["amt_web"], {"amt": x["amt"], "land": r["land"], "landkreis": r["landkreis"], "gem": []})
+            e["gem"].append(r["gemeinde"])
+    alle = {r["url"]: r for r in qe.lade_csv(a.alle)}
+    bekannt = {qe.norm_basis(u) for u in alle}
+    amt_ris = 0
+    if time.time() < ende:
+        def amt_pruefen(item):
+            http.frist_setzen(a.frist)
+            try:
+                return item, ris_suche(http, item[0])
+            except TimeoutError:
+                return item, None
+            finally:
+                http.frist_setzen(None)
+        with ThreadPoolExecutor(max_workers=a.parallel) as pool:
+            for (web, info), ris in pool.map(amt_pruefen, list(amt_gemeinden.items())):
+                if not ris:
+                    continue
+                typ, url = ris
+                if qe.norm_basis(url) in bekannt:
+                    continue
+                bekannt.add(qe.norm_basis(url))
+                alle[url] = {"name": info["amt"], "landkreis": info["landkreis"], "typ": typ, "url": url,
+                             "bundesland": info["land"],
+                             "hinweis": "Amt-RIS (Lücken-Suche); " + "; ".join(info["gem"][:40])}
+                amt_ris += 1
+                print(f"Amt-RIS: {info['amt']} → {typ} {url}", flush=True)
+        qe.schreibe_csv(a.alle, qe.QUELLEN_FELDER, sorted(alle.values(), key=lambda x: (x["bundesland"], x["name"])))
+    print(f"{amt_ris} neue RIS bei Ämtern/Verbandsgemeinden → {a.alle}")
+
+    # --- Amtsblätter der Landkreise, in denen Lücken liegen (z. B. Baugenehmigungen im Kreisamtsblatt) ---------------
+    lk_namen = {(norm_(r["landkreis"]), r["land"]) for r in luecken if r["landkreis"]}
+    kreise = [v for v in qe.lade_csv("quellen_verwaltung.csv") if v["hinweis"].startswith("Landkreis")
+              and any(k[1] == v["bundesland"] and k[0] and k[0] in norm_(v["name"]) for k in lk_namen)]
+    lk_neu = 0
+    if kreise and time.time() < ende:
+        def kreis_pruefen(v):
+            http.frist_setzen(a.frist)
+            try:
+                return v, finde(http, v["url"])[0]
+            except TimeoutError:
+                return v, None
+            finally:
+                http.frist_setzen(None)
+        with ThreadPoolExecutor(max_workers=a.parallel) as pool:
+            for v, url in pool.map(kreis_pruefen, kreise):
+                if url and url not in rows:
+                    rows[url] = {"name": v["name"], "landkreis": v["name"], "typ": "amtsblatt", "url": url,
+                                 "bundesland": v["bundesland"], "hinweis": "Landkreis-Amtsblatt (Lücken-Suche); " + v["name"]}
+                    lk_neu += 1
+                    print(f"Landkreis-Amtsblatt: {v['name']} → {url}", flush=True)
+    print(f"{lk_neu} neue Landkreis-Amtsblätter")
+
     qe.schreibe_csv(a.out, qe.QUELLEN_FELDER, sorted(rows.values(), key=lambda x: (x["bundesland"], x["name"])))
     print(f"\n{erg} Gemeinden geprüft, {neu} neue Amtsblatt-Quellen → {a.out}")
     diagnose_schreiben(diagnosen, a.diagnose)
@@ -246,6 +320,11 @@ def diagnose_schreiben(d: list[dict], stamm: str) -> None:
                       f"{nach_land[(land, 'nicht_erreichbar')]} | {sum(1 for x in d if x['land'] == land and not x['amt'])} |")
     with open(stamm + ".md", "w", encoding="utf-8") as f:
         f.write("\n".join(zeilen) + "\n")
+
+
+def norm_(s: str) -> str:
+    from mastr_abgleich import norm
+    return norm(s)
 
 
 def pv_norm(s: str) -> str:
