@@ -6,19 +6,31 @@
   "zuletzt": "2026-11-26"
  },
  "Ahrenshagen-Daskow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Alt Bukow": {
   "zuletzt": "2026-11-26"
  },
+ "Alt Bukow|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Alt Krenzlin": {
   "zuletzt": "2026-11-26"
+ },
+ "Alt Krenzlin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Alt Meteln": {
   "zuletzt": "2026-11-26"
  },
+ "Alt Meteln|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Alt Schwerin": {
   "zuletzt": "2026-11-26"
+ },
+ "Alt Schwerin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Alt Sührkow": {
   "zuletzt": "2026-11-26"
@@ -26,14 +38,23 @@
  "Alt Tellin": {
   "zuletzt": "2026-11-26"
  },
+ "Alt Tellin|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Alt Zachun": {
   "zuletzt": "2026-11-26"
+ },
+ "Alt Zachun|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Altefähr": {
   "zuletzt": "2026-11-26"
  },
  "Altenhagen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Altenhagen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Altenhof": {
   "zuletzt": "2026-11-26"
@@ -44,11 +65,17 @@
  "Altenpleen": {
   "zuletzt": "2026-11-26"
  },
+ "Altenpleen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Altentreptow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Altkalen": {
   "zuletzt": "2026-11-26"
+ },
+ "Altkalen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Altwarp": {
   "zuletzt": "2026-11-26"
@@ -61,31 +88,52 @@
  },
  "Amt Am Peenestrom": {
   "si_max": 2536,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
+ },
+ "Amt Am Peenestrom|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Amt Barth|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Amt Darß/Fischland": {
   "si_max": 200451,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
+ },
+ "Amt Darß/Fischland|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Amt Goldberg-Mildenitz|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Amt Lützow-Lübstorf": {
   "si_max": 108984,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
+ },
+ "Amt Mecklenburgische Schweiz|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Amt Parchimer Umland": {
   "si_max": 2728,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Ankershagen": {
   "zuletzt": "2026-11-26"
  },
  "Anklam": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Anklam|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Baabe": {
   "zuletzt": "2026-11-26"
  },
  "Bad Doberan": {
   "zuletzt": "2026-11-26"
+ },
+ "Bad Doberan|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Bad Kleinen": {
   "zuletzt": "2026-11-26"
@@ -105,8 +153,14 @@
  "Banzkow": {
   "zuletzt": "2026-11-26"
  },
+ "Banzkow|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Bargischow": {
   "zuletzt": "2026-11-26"
+ },
+ "Bargischow|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Barkhagen": {
   "zuletzt": "2026-11-26"
@@ -114,21 +168,30 @@
  "Barnekow": {
   "zuletzt": "2026-11-26"
  },
+ "Barnekow|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Barnin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Bartelshagen II b. Barth": {
   "si_max": 10116,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Bartenshagen-Parkentin": {
   "zuletzt": "2026-11-26"
  },
+ "Bartenshagen-Parkentin|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Bartow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Basedow": {
   "zuletzt": "2026-11-26"
+ },
+ "Basedow|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Bastorf": {
   "zuletzt": "2026-11-26"
@@ -137,7 +200,10 @@
   "zuletzt": "2026-11-26"
  },
  "Beggerow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Beggerow|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Behren-Lübchin": {
   "zuletzt": "2026-11-26"
@@ -151,29 +217,47 @@
  "Bengerstorf": {
   "zuletzt": "2026-11-26"
  },
+ "Bengerstorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Benitz": {
   "zuletzt": "2026-11-26"
+ },
+ "Benitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Bentwisch": {
   "zuletzt": "2026-11-26"
  },
  "Bentzin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Benz": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Benz|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Bergen auf Rügen": {
   "zuletzt": "2026-11-26"
  },
+ "Bergen auf Rügen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Bergholz": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Bergholz|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Bernitt": {
   "zuletzt": "2026-11-26"
  },
  "Bernstorf": {
   "zuletzt": "2026-11-26"
+ },
+ "Bernstorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Beseritz": {
   "zuletzt": "2026-11-26"
@@ -184,20 +268,29 @@
  "Bibow": {
   "zuletzt": "2026-11-26"
  },
+ "Bibow|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Biendorf": {
   "zuletzt": "2026-11-26"
  },
  "Binz": {
   "zuletzt": "2026-11-26"
  },
+ "Binz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Blankenberg": {
   "zuletzt": "2026-11-26"
+ },
+ "Blankenberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Blankenhagen": {
   "zuletzt": "2026-11-26"
  },
  "Blankenhof": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Blankensee": {
   "zuletzt": "2026-11-26"
@@ -208,14 +301,20 @@
  "Blievenstorf": {
   "zuletzt": "2026-11-26"
  },
+ "Blievenstorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Blowatz": {
   "zuletzt": "2026-11-26"
  },
  "Blumenholz": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Bobitz": {
   "zuletzt": "2026-11-26"
+ },
+ "Bobitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Bobzin": {
   "zuletzt": "2026-11-26"
@@ -223,11 +322,14 @@
  "Boddin": {
   "zuletzt": "2026-11-26"
  },
+ "Boddin|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Boiensdorf": {
   "zuletzt": "2026-11-26"
  },
  "Boldekow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Bollewick": {
   "zuletzt": "2026-11-26"
@@ -242,10 +344,10 @@
   "zuletzt": "2026-11-26"
  },
  "Borrentin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Brahlstorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Bredenfelde": {
   "zuletzt": "2026-11-26"
@@ -256,8 +358,11 @@
  "Breesen": {
   "zuletzt": "2026-11-26"
  },
+ "Breesen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Brenz": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Bresegard bei Eldena": {
   "zuletzt": "2026-11-26"
@@ -268,23 +373,38 @@
  "Brietzig": {
   "zuletzt": "2026-11-26"
  },
+ "Brietzig|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Briggow": {
   "zuletzt": "2026-11-26"
  },
  "Broderstorf": {
   "zuletzt": "2026-11-26"
  },
+ "Broderstorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Brunn": {
   "zuletzt": "2026-11-26"
  },
+ "Brunn|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Brunow": {
   "zuletzt": "2026-11-26"
+ },
+ "Brunow|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Bröbberow": {
   "zuletzt": "2026-11-26"
  },
  "Brüel": {
   "zuletzt": "2026-11-26"
+ },
+ "Brüel|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Brünzow": {
   "zuletzt": "2026-11-26"
@@ -301,14 +421,23 @@
  "Buggenhagen": {
   "zuletzt": "2026-11-26"
  },
+ "Buggenhagen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Burg Stargard": {
   "zuletzt": "2026-11-26"
+ },
+ "Burg Stargard|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Burow": {
   "zuletzt": "2026-11-26"
  },
  "Buschvitz": {
   "zuletzt": "2026-11-26"
+ },
+ "Buschvitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Butzow": {
   "zuletzt": "2026-11-26"
@@ -328,6 +457,9 @@
  "Bützow": {
   "zuletzt": "2026-11-26"
  },
+ "Bützow|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Cambs": {
   "zuletzt": "2026-11-26"
  },
@@ -342,6 +474,9 @@
  },
  "Carpin": {
   "zuletzt": "2026-11-26"
+ },
+ "Carpin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Cramonshagen": {
   "zuletzt": "2026-11-26"
@@ -358,6 +493,9 @@
  "Daberkow": {
   "zuletzt": "2026-11-26"
  },
+ "Daberkow|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Dahmen": {
   "zuletzt": "2026-11-26"
  },
@@ -373,11 +511,17 @@
  "Damm": {
   "zuletzt": "2026-11-26"
  },
+ "Damm|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Damshagen": {
   "zuletzt": "2026-11-26"
  },
  "Dargelin": {
   "zuletzt": "2026-11-26"
+ },
+ "Dargelin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Dargen": {
   "zuletzt": "2026-11-26"
@@ -385,11 +529,20 @@
  "Dargun": {
   "zuletzt": "2026-11-26"
  },
+ "Dargun|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Dassow": {
   "zuletzt": "2026-11-26"
  },
+ "Dassow|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Datzetal": {
   "zuletzt": "2026-11-26"
+ },
+ "Datzetal|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Dechow": {
   "zuletzt": "2026-11-26"
@@ -398,7 +551,10 @@
   "zuletzt": "2026-11-26"
  },
  "Demmin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Demmin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Dersekow": {
   "zuletzt": "2026-11-26"
@@ -409,50 +565,83 @@
  "Deyelsdorf": {
   "zuletzt": "2026-11-26"
  },
+ "Deyelsdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Diedrichshagen": {
   "zuletzt": "2026-11-26"
  },
  "Dobbertin": {
   "zuletzt": "2026-11-26"
  },
+ "Dobbertin|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Dobbin-Linstow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Dobbin-Linstow|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Dobin am See": {
   "zuletzt": "2026-11-26"
  },
  "Dolgen am See": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Dolgen am See|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Domsühl": {
   "zuletzt": "2026-11-26"
  },
+ "Domsühl|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Dorf Mecklenburg": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Dragun": {
   "zuletzt": "2026-11-26"
  },
+ "Dragun|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Dranske": {
   "zuletzt": "2026-11-26"
  },
+ "Dranske|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Drechow": {
   "zuletzt": "2026-11-26"
+ },
+ "Drechow|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Dreetz": {
   "zuletzt": "2026-11-26"
  },
  "Dreschvitz": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Dreschvitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Ducherow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Duckow": {
   "zuletzt": "2026-11-26"
  },
  "Dummerstorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Dummerstorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
+ "Dänemark|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Dömitz": {
   "zuletzt": "2026-11-26"
@@ -460,8 +649,14 @@
  "Dümmer": {
   "zuletzt": "2026-11-26"
  },
+ "Dümmer|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Eggesin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Eggesin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Eixen": {
   "zuletzt": "2026-11-26"
@@ -470,10 +665,13 @@
   "zuletzt": "2026-11-26"
  },
  "Elmenhorst": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Elmenhorst/Lichtenhagen": {
   "zuletzt": "2026-11-26"
+ },
+ "Elmenhorst/Lichtenhagen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Fahrenwalde": {
   "zuletzt": "2026-11-26"
@@ -481,23 +679,32 @@
  "Faulenrost": {
   "zuletzt": "2026-11-26"
  },
+ "Faulenrost|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Feldberger Seenlandschaft": {
   "zuletzt": "2026-11-26"
  },
+ "Feldberger Seenlandschaft|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Ferdinandshof": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Fincken": {
   "zuletzt": "2026-11-26"
  },
  "Finkenthal": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Franzburg": {
   "zuletzt": "2026-11-26"
  },
+ "Franzburg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Friedland": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Friedrichsruhe": {
   "zuletzt": "2026-11-26"
@@ -506,7 +713,10 @@
   "zuletzt": "2026-11-26"
  },
  "Fünfseen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Fünfseen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Gadebusch": {
   "zuletzt": "2026-11-26"
@@ -518,13 +728,22 @@
   "zuletzt": "2026-11-26"
  },
  "Gallin-Kuppentin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Gallin-Kuppentin|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
+ "Gallin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Gammelin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Ganzlin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Ganzlin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Garz": {
   "zuletzt": "2026-11-26"
@@ -535,6 +754,9 @@
  "Gehlsbach": {
   "zuletzt": "2026-11-26"
  },
+ "Gehlsbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Gelbensande": {
   "zuletzt": "2026-11-26"
  },
@@ -542,10 +764,16 @@
   "zuletzt": "2026-11-26"
  },
  "Gingst": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Gingst|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Glasewitz": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Glasewitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Glasin": {
   "zuletzt": "2026-11-26"
@@ -558,6 +786,9 @@
  },
  "Glienke": {
   "zuletzt": "2026-11-26"
+ },
+ "Glienke|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Glowe": {
   "zuletzt": "2026-11-26"
@@ -581,7 +812,7 @@
   "zuletzt": "2026-11-26"
  },
  "Goldberg": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Gorlosen": {
   "zuletzt": "2026-11-26"
@@ -595,14 +826,20 @@
  "Graal-Müritz": {
   "zuletzt": "2026-11-26"
  },
+ "Graal-Müritz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Grabow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Grabow-Below": {
   "zuletzt": "2026-11-26"
  },
  "Grabowhöfe": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Grabowhöfe|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Grambin": {
   "zuletzt": "2026-11-26"
@@ -615,6 +852,9 @@
  },
  "Grammentin": {
   "zuletzt": "2026-11-26"
+ },
+ "Grammentin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Grammow": {
   "zuletzt": "2026-11-26"
@@ -634,8 +874,14 @@
  "Grebs-Niendorf": {
   "zuletzt": "2026-11-26"
  },
+ "Grebs-Niendorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Greifswald": {
   "zuletzt": "2026-11-26"
+ },
+ "Greifswald|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Gremersdorf-Buchholz": {
   "zuletzt": "2026-11-26"
@@ -650,19 +896,28 @@
   "zuletzt": "2026-11-26"
  },
  "Gribow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Grieben": {
   "zuletzt": "2026-11-26"
  },
+ "Grieben|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Grimmen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Grimmen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Grischow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Groß Dratow": {
   "zuletzt": "2026-11-26"
+ },
+ "Groß Dratow|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Groß Gievitz": {
   "zuletzt": "2026-11-26"
@@ -679,11 +934,14 @@
  "Groß Kordshagen": {
   "zuletzt": "2026-11-26"
  },
+ "Groß Kordshagen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Groß Krams": {
   "zuletzt": "2026-11-26"
  },
  "Groß Laasch": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Groß Luckow": {
   "zuletzt": "2026-11-26"
@@ -691,11 +949,17 @@
  "Groß Miltzow": {
   "zuletzt": "2026-11-26"
  },
+ "Groß Miltzow|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Groß Mohrdorf": {
   "zuletzt": "2026-11-26"
  },
  "Groß Molzahn": {
   "zuletzt": "2026-11-26"
+ },
+ "Groß Molzahn|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Groß Nemerow": {
   "zuletzt": "2026-11-26"
@@ -711,6 +975,9 @@
  },
  "Groß Schwiesow": {
   "zuletzt": "2026-11-26"
+ },
+ "Groß Schwiesow|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Groß Stieten": {
   "zuletzt": "2026-11-26"
@@ -737,7 +1004,7 @@
   "zuletzt": "2026-11-26"
  },
  "Göhlen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Göhren": {
   "zuletzt": "2026-11-26"
@@ -745,8 +1012,14 @@
  "Göhren-Lebbin": {
   "zuletzt": "2026-11-26"
  },
+ "Göhren-Lebbin|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Görmin": {
   "zuletzt": "2026-11-26"
+ },
+ "Görmin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Gültz": {
   "zuletzt": "2026-11-26"
@@ -760,11 +1033,17 @@
  "Güstrow": {
   "zuletzt": "2026-11-26"
  },
+ "Güstrow|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Gützkow": {
   "zuletzt": "2026-11-26"
  },
  "Hagenow": {
   "zuletzt": "2026-11-26"
+ },
+ "Hagenow|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Hammer a. d. Uecker": {
   "zuletzt": "2026-11-26"
@@ -775,17 +1054,29 @@
  "Heinrichswalde": {
   "zuletzt": "2026-11-26"
  },
+ "Heinrichswalde|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Helpt": {
   "zuletzt": "2026-11-26"
  },
+ "Helpt|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Heringsdorf": {
   "zuletzt": "2026-11-26"
+ },
+ "Heringsdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Hinrichshagen": {
   "zuletzt": "2026-11-26"
  },
  "Hintersee": {
   "zuletzt": "2026-11-26"
+ },
+ "Hintersee|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Hohen Demzin": {
   "zuletzt": "2026-11-26"
@@ -802,6 +1093,9 @@
  "Hohen Wangelin": {
   "zuletzt": "2026-11-26"
  },
+ "Hohen Wangelin|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Hohenbollentin": {
   "zuletzt": "2026-11-26"
  },
@@ -810,6 +1104,9 @@
  },
  "Hohenkirchen": {
   "zuletzt": "2026-11-26"
+ },
+ "Hohenkirchen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Hohenmocker": {
   "zuletzt": "2026-11-26"
@@ -826,6 +1123,9 @@
  "Holthusen": {
   "zuletzt": "2026-11-26"
  },
+ "Holthusen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Hoort": {
   "zuletzt": "2026-11-26"
  },
@@ -833,10 +1133,13 @@
   "zuletzt": "2026-11-26"
  },
  "Hornstorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Hugoldsdorf": {
   "zuletzt": "2026-11-26"
+ },
+ "Hugoldsdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Hülseburg": {
   "zuletzt": "2026-11-26"
@@ -844,8 +1147,14 @@
  "IHK Schwerin": {
   "zuletzt": "2026-11-28"
  },
+ "IHK Schwerin|ihk": {
+  "zuletzt": "2026-11-29"
+ },
  "Insel Hiddensee": {
   "zuletzt": "2026-11-26"
+ },
+ "Insel Hiddensee|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Iven": {
   "zuletzt": "2026-11-26"
@@ -859,11 +1168,14 @@
  "Jakobsdorf": {
   "zuletzt": "2026-11-26"
  },
+ "Jakobsdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Jarmen": {
   "zuletzt": "2026-11-26"
  },
  "Jatznick": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Jesendorf": {
   "zuletzt": "2026-11-26"
@@ -887,7 +1199,7 @@
   "zuletzt": "2026-11-26"
  },
  "Kargow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Karlsburg": {
   "zuletzt": "2026-11-26"
@@ -902,16 +1214,19 @@
   "zuletzt": "2026-11-26"
  },
  "Kassow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Katzow": {
   "zuletzt": "2026-11-26"
  },
  "Kemnitz": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Kemnitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Kentzlin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Kenz-Küstrow": {
   "zuletzt": "2026-11-26"
@@ -963,6 +1278,9 @@
  },
  "Kloster Tempzin": {
   "zuletzt": "2026-11-26"
+ },
+ "Kloster Tempzin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Kluis": {
   "zuletzt": "2026-11-26"
@@ -1021,6 +1339,9 @@
  "Kritzmow": {
   "zuletzt": "2026-11-26"
  },
+ "Kritzmow|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Kritzow": {
   "zuletzt": "2026-11-26"
  },
@@ -1043,7 +1364,10 @@
   "zuletzt": "2026-11-26"
  },
  "Kröpelin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Kröpelin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Kröslin": {
   "zuletzt": "2026-11-26"
@@ -1067,7 +1391,7 @@
   "zuletzt": "2026-11-26"
  },
  "Kummerow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Kölzin": {
   "zuletzt": "2026-11-26"
@@ -1078,20 +1402,50 @@
  "Körchow": {
   "zuletzt": "2026-11-26"
  },
+ "Körchow|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Kühlungsborn": {
   "zuletzt": "2026-11-26"
  },
+ "Kühlungsborn|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Laage": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Laage|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Lalendorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Lambrechtshagen": {
   "zuletzt": "2026-11-26"
  },
  "Lancken-Granitz": {
   "zuletzt": "2026-11-26"
+ },
+ "Landkreis Ludwigslust-Parchim|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Mecklenburgische Seenplatte|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Nordvorpommern|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Nordwestmecklenburg|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Rostock|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Vorpommern-Greifswald|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Vorpommern-Rügen|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Langen Brütz": {
   "zuletzt": "2026-11-26"
@@ -1118,7 +1472,7 @@
   "zuletzt": "2026-11-26"
  },
  "Leizen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Lelkendorf": {
   "zuletzt": "2026-11-26"
@@ -1148,7 +1502,7 @@
   "zuletzt": "2026-11-26"
  },
  "Lindetal": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Lindholz": {
   "zuletzt": "2026-11-26"
@@ -1183,6 +1537,9 @@
  "Ludwigslust": {
   "zuletzt": "2026-11-26"
  },
+ "Ludwigslust|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Lärz": {
   "zuletzt": "2026-11-26"
  },
@@ -1190,13 +1547,13 @@
   "zuletzt": "2026-11-26"
  },
  "Löcknitz": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Lübberstorf": {
   "zuletzt": "2026-11-26"
  },
  "Lübesse": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Lüblow": {
   "zuletzt": "2026-11-26"
@@ -1213,8 +1570,14 @@
  "Lübtheen": {
   "zuletzt": "2026-11-26"
  },
+ "Lübtheen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Lübz": {
   "zuletzt": "2026-11-26"
+ },
+ "Lübz|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Lüdersdorf": {
   "zuletzt": "2026-11-26"
@@ -1235,16 +1598,16 @@
   "zuletzt": "2026-11-26"
  },
  "Lüttow-Valluhn": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Lützow": {
   "zuletzt": "2026-11-26"
  },
  "Malchin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Malchow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Malk Göhren": {
   "zuletzt": "2026-11-26"
@@ -1261,11 +1624,20 @@
  "Marlow": {
   "zuletzt": "2026-11-26"
  },
+ "Marlow|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Marnitz": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Marnitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Massow": {
   "zuletzt": "2026-11-26"
+ },
+ "Mecklenburg-Vorpommern|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Medow": {
   "zuletzt": "2026-11-26"
@@ -1306,8 +1678,11 @@
  "Miltzow": {
   "zuletzt": "2026-11-26"
  },
+ "Miltzow|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Mirow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Mistorf": {
   "zuletzt": "2026-11-26"
@@ -1348,6 +1723,9 @@
  "Mönkebude": {
   "zuletzt": "2026-11-26"
  },
+ "Mönkebude|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Mühl Rosin": {
   "zuletzt": "2026-11-26"
  },
@@ -1358,7 +1736,7 @@
   "zuletzt": "2026-11-26"
  },
  "Neddemin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Neetzka": {
   "zuletzt": "2026-11-26"
@@ -1394,16 +1772,25 @@
   "zuletzt": "2026-11-26"
  },
  "Neubrandenburg": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Neubrandenburg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Neubukow": {
   "zuletzt": "2026-11-26"
  },
+ "Neubukow|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Neuburg": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Neuenkirchen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Neuenkirchen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Neukalen": {
   "zuletzt": "2026-11-26"
@@ -1412,13 +1799,19 @@
   "zuletzt": "2026-11-26"
  },
  "Neustadt-Glewe": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Neustadt-Glewe|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Neustrelitz": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Neustrelitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Neverin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Nieden": {
   "zuletzt": "2026-11-26"
@@ -1439,7 +1832,7 @@
   "zuletzt": "2026-11-26"
  },
  "Nustrow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Obere Warnow": {
   "zuletzt": "2026-11-26"
@@ -1450,8 +1843,11 @@
  "Pantelitz": {
   "zuletzt": "2026-11-26"
  },
+ "Pantelitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Papendorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Papenhagen": {
   "zuletzt": "2026-11-26"
@@ -1459,17 +1855,20 @@
  "Papenhusen": {
   "zuletzt": "2026-11-26"
  },
+ "Papenhusen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Parchtitz": {
   "zuletzt": "2026-11-26"
  },
  "Pasewalk": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Passee": {
   "zuletzt": "2026-11-26"
  },
  "Passow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Patzig": {
   "zuletzt": "2026-11-26"
@@ -1478,19 +1877,28 @@
   "zuletzt": "2026-11-26"
  },
  "Peenemünde": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Peenemünde|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Penkow": {
   "zuletzt": "2026-11-26"
  },
  "Penkun": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Penkun|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Penzin": {
   "zuletzt": "2026-11-26"
  },
  "Penzlin": {
   "zuletzt": "2026-11-26"
+ },
+ "Penzlin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Perlin": {
   "zuletzt": "2026-11-26"
@@ -1505,16 +1913,19 @@
   "zuletzt": "2026-11-26"
  },
  "Pinnow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Plaaz": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Plate": {
   "zuletzt": "2026-11-26"
  },
  "Plau am See": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Plau am See|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Plöwen": {
   "zuletzt": "2026-11-26"
@@ -1525,11 +1936,14 @@
  "Poel": {
   "zuletzt": "2026-11-26"
  },
+ "Poel|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Pokrent": {
   "zuletzt": "2026-11-26"
  },
  "Polzow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Poppendorf": {
   "zuletzt": "2026-11-26"
@@ -1573,6 +1987,9 @@
  "Putbus": {
   "zuletzt": "2026-11-26"
  },
+ "Putbus|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Pätow-Steegen": {
   "zuletzt": "2026-11-26"
  },
@@ -1586,10 +2003,13 @@
   "zuletzt": "2026-11-26"
  },
  "Rambin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Ramin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Ramin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Rankwitz": {
   "zuletzt": "2026-11-26"
@@ -1601,7 +2021,10 @@
   "zuletzt": "2026-11-26"
  },
  "Rechlin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Rechlin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Redefin": {
   "zuletzt": "2026-11-26"
@@ -1619,7 +2042,7 @@
   "zuletzt": "2026-11-26"
  },
  "Ribnitz-Damgarten": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Richtenberg": {
   "zuletzt": "2026-11-26"
@@ -1658,7 +2081,7 @@
   "zuletzt": "2026-11-26"
  },
  "Rostock": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Rothemühl": {
   "zuletzt": "2026-11-26"
@@ -1673,16 +2096,16 @@
   "zuletzt": "2026-11-26"
  },
  "Ruhner Berge": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Rukieten": {
   "zuletzt": "2026-11-26"
  },
  "Röbel/Müritz": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Röckwitz": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Rögnitz": {
   "zuletzt": "2026-11-26"
@@ -1696,14 +2119,20 @@
  "Rüting": {
   "zuletzt": "2026-11-26"
  },
+ "Rüting|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Sagard": {
   "zuletzt": "2026-11-26"
  },
  "Samtens": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Sanitz": {
   "zuletzt": "2026-11-26"
+ },
+ "Sanitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Sarmstorf": {
   "zuletzt": "2026-11-26"
@@ -1717,6 +2146,9 @@
  "Sassnitz": {
   "zuletzt": "2026-11-26"
  },
+ "Sassnitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Sauzin": {
   "zuletzt": "2026-11-26"
  },
@@ -1729,6 +2161,9 @@
  "Schimm": {
   "zuletzt": "2026-11-26"
  },
+ "Schimm|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Schlagsdorf": {
   "zuletzt": "2026-11-26"
  },
@@ -1739,7 +2174,7 @@
   "zuletzt": "2026-11-26"
  },
  "Schloen-Dratow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Schmatzin": {
   "zuletzt": "2026-11-26"
@@ -1751,7 +2186,7 @@
   "zuletzt": "2026-11-26"
  },
  "Schwaan": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Schwanheide": {
   "zuletzt": "2026-11-26"
@@ -1763,7 +2198,7 @@
   "zuletzt": "2026-11-26"
  },
  "Schwerin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Schwinkendorf": {
   "zuletzt": "2026-11-26"
@@ -1808,13 +2243,13 @@
   "zuletzt": "2026-11-26"
  },
  "Siedenbollentin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Siedenbrünzow": {
   "zuletzt": "2026-11-26"
  },
  "Siemz-Niendorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Sietow": {
   "zuletzt": "2026-11-26"
@@ -1829,10 +2264,10 @@
   "zuletzt": "2026-11-26"
  },
  "Spantekow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Splietsdorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Sponholz": {
   "zuletzt": "2026-11-26"
@@ -1844,7 +2279,7 @@
   "zuletzt": "2026-11-26"
  },
  "Stavenhagen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Steesow": {
   "zuletzt": "2026-11-26"
@@ -1861,6 +2296,9 @@
  "Sternberg": {
   "zuletzt": "2026-11-26"
  },
+ "Sternberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Stolpe": {
   "zuletzt": "2026-11-26"
  },
@@ -1875,10 +2313,13 @@
  },
  "Stralsund": {
   "si_max": 8627,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Strasburg": {
   "zuletzt": "2026-11-26"
+ },
+ "Strasburg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Strohkirchen": {
   "zuletzt": "2026-11-26"
@@ -1887,7 +2328,7 @@
   "zuletzt": "2026-11-26"
  },
  "Stuer": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Stäbelow": {
   "zuletzt": "2026-11-26"
@@ -1904,14 +2345,20 @@
  "Sundhagen": {
   "zuletzt": "2026-11-26"
  },
+ "Sundhagen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Süderholz": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Süderholz|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Südmüritz": {
   "zuletzt": "2026-11-26"
  },
  "Sülstorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Tarnow": {
   "zuletzt": "2026-11-26"
@@ -1931,11 +2378,17 @@
  "Tessin b. Boizenburg": {
   "zuletzt": "2026-11-26"
  },
+ "Tessin|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Testorf-Steinfort": {
   "zuletzt": "2026-11-26"
  },
  "Teterow": {
   "zuletzt": "2026-11-26"
+ },
+ "Teterow|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Thandorf": {
   "zuletzt": "2026-11-26"
@@ -1961,6 +2414,9 @@
  "Torgelow am See": {
   "zuletzt": "2026-11-26"
  },
+ "Torgelow|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Tramm": {
   "zuletzt": "2026-11-26"
  },
@@ -1974,16 +2430,19 @@
   "zuletzt": "2026-11-26"
  },
  "Trollenhagen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Tutow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Tützpatz": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Ueckermünde": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Ueckermünde|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Uelitz": {
   "zuletzt": "2026-11-26"
@@ -1997,6 +2456,9 @@
  "Usedom": {
   "zuletzt": "2026-11-26"
  },
+ "Usedom|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Userin": {
   "zuletzt": "2026-11-26"
  },
@@ -2004,7 +2466,7 @@
   "zuletzt": "2026-11-26"
  },
  "Utzedel": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Varchentin": {
   "zuletzt": "2026-11-26"
@@ -2023,6 +2485,9 @@
  },
  "Verchen": {
   "zuletzt": "2026-11-26"
+ },
+ "Verchen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Vielank": {
   "zuletzt": "2026-11-26"
@@ -2052,7 +2517,7 @@
   "zuletzt": "2026-11-26"
  },
  "Wackerow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Wahlstorf": {
   "zuletzt": "2026-11-26"
@@ -2067,10 +2532,13 @@
   "zuletzt": "2026-11-26"
  },
  "Waren": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Warin": {
   "zuletzt": "2026-11-26"
+ },
+ "Warin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Warlitz": {
   "zuletzt": "2026-11-26"
@@ -2097,10 +2565,13 @@
   "zuletzt": "2026-11-26"
  },
  "Weitenhagen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Weitenhagen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Wendisch Baggendorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Wendisch Priborn": {
   "zuletzt": "2026-11-26"
@@ -2112,10 +2583,16 @@
   "zuletzt": "2026-11-26"
  },
  "Wesenberg": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Wesenberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Wiek": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Wiek|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Wiendorf": {
   "zuletzt": "2026-11-26"
@@ -2130,13 +2607,19 @@
   "zuletzt": "2026-11-26"
  },
  "Wismar": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Wismar|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Wittenbeck": {
   "zuletzt": "2026-11-26"
  },
  "Wittenburg": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Wittenburg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Wittendörp": {
   "zuletzt": "2026-11-26"
@@ -2145,13 +2628,16 @@
   "zuletzt": "2026-11-26"
  },
  "Wittenhagen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Wittenhagen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Witzin": {
   "zuletzt": "2026-11-26"
  },
  "Woggersin": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Wokuhl-Dabelow": {
   "zuletzt": "2026-11-26"
@@ -2170,6 +2656,9 @@
  },
  "Wulkenzin": {
   "zuletzt": "2026-11-26"
+ },
+ "Wulkenzin|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Wusterhusen": {
   "zuletzt": "2026-11-26"
@@ -2225,6 +2714,9 @@
  "Zingst": {
   "zuletzt": "2026-11-27"
  },
+ "Zingst|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Zinnowitz": {
   "zuletzt": "2026-11-27"
  },
@@ -2236,6 +2728,9 @@
  },
  "Zislow": {
   "zuletzt": "2026-11-27"
+ },
+ "Zislow|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Zurow": {
   "zuletzt": "2026-11-27"
@@ -2285,23 +2780,1046 @@
   "https://www.ihk.de/schwerin/standort-westmecklenburg/raumordnung-und-bauleitplanung/bauleitplanung-und-verfahren/bauleitplanverfahren-aktuell-3454382#ae6ee347f62d": "2026-11-27",
   "https://www.strasburg.de/wp-content/uploads/Ausgrenzung-FNP-September-2018-1.pdf": "2026-11-27"
  },
+ "_regex": {
+  "version": 2
+ },
  "_verworfen": [
-  "https://bis.amt-parchimer-umland.de/vo0050.asp?__kvonr=2522&smcspf=4",
-  "https://bis.amt-parchimer-umland.de/vo0050.asp?__kvonr=4624&smcspf=4",
-  "https://bis.amt-parchimer-umland.de/vo0050.asp?__kvonr=4719&smcspf=4",
+  "http://s506634976.online.de/Dokumente/Besseres Licht in Rosenhagen.pdf",
+  "http://s506634976.online.de/Dokumente/Jugendarbeit_Bruesewitz_Luebstorf.pdf",
+  "http://s506634976.online.de/Dokumente/KLK-17-0080.pdf",
+  "http://s506634976.online.de/Dokumente/KLK-18-0047.pdf",
+  "http://s506634976.online.de/Dokumente/KLK-18-0060.pdf",
+  "http://s506634976.online.de/Dokumente/LED Umruestung Klein Trebbow.pdf",
+  "http://s506634976.online.de/Dokumente/Neue Beleuchtung in Grambow und Wodenhof.pdf",
+  "http://s506634976.online.de/Dokumente/Projektinfo Klima Website Amtt LL 7_2018.pdf",
+  "http://s506634976.online.de/Dokumente/RADK-16-0007.pdf",
+  "http://stadt-kroepelin.de/wp-content/uploads/2016/12/BA_220615.pdf",
+  "http://stadt-kroepelin.de/wp-content/uploads/2016/12/Bericht_des_Stadtvertretervorstehers.pdf",
+  "http://stadt-kroepelin.de/wp-content/uploads/2016/12/FA20141180_PRO.pdf",
+  "http://stadt-kroepelin.de/wp-content/uploads/2016/12/KA_04.08.2014_Protokoll.pdf",
+  "http://stadt-kroepelin.de/wp-content/uploads/2016/12/NSFINA100516.pdf",
+  "http://stadt-kroepelin.de/wp-content/uploads/2016/12/Niederschrift02.03.2015Bau.pdf",
+  "http://stadt-kroepelin.de/wp-content/uploads/2016/12/NiederschriftHAOEffentlicherTeil13.04.2016.pdf",
+  "http://stadt-kroepelin.de/wp-content/uploads/2016/12/OR-Sitzung02.03.2015.pdf",
+  "http://stadt-kroepelin.de/wp-content/uploads/2016/12/OR_Schmadebeck_12.11.2014.pdf",
+  "http://stadt-kroepelin.de/wp-content/uploads/2016/12/Ortsrat_Altenhagen_24.11.2014.pdf",
+  "http://stadt-kroepelin.de/wp-content/uploads/2016/12/SVS_11.04.2013.pdf",
+  "http://stadt-kroepelin.de/wp-content/uploads/2016/12/SVS_15.05.2014.pdf",
+  "http://stadt-kroepelin.de/wp-content/uploads/2016/12/SVS_20.02.2014.pdf",
+  "http://stadt-kroepelin.de/wp-content/uploads/2016/12/SVS_20.03.2014.pdf",
+  "http://stadt-kroepelin.de/wp-content/uploads/2016/12/SVS_21.02.2013.pdf",
+  "http://stadt-kroepelin.de/wp-content/uploads/2016/12/SVS_30.04.2013.pdf",
+  "http://stadt-kroepelin.de/wp-content/uploads/2016/12/SVS_30.05.2013.pdf",
+  "http://www.amt-bergen-auf-ruegen.de/media/custom/3331_2019_1.PDF?1704706541",
+  "http://www.amt-bergen-auf-ruegen.de/media/custom/3331_2020_1.PDF?1704706584",
+  "http://www.amt-bergen-auf-ruegen.de/media/custom/3331_2021_1.PDF?1704706679",
+  "http://www.amt-bergen-auf-ruegen.de/media/custom/3331_2022_1.PDF?1704707059",
+  "http://www.amt-bergen-auf-ruegen.de/media/custom/3331_2023_1.PDF?1704707200",
+  "http://www.amt-bergen-auf-ruegen.de/media/custom/3331_2024_1.PDF?1704707303",
+  "http://www.amt-bergen-auf-ruegen.de/media/custom/3331_2025_1.PDF?1704707422",
+  "http://www.amt-bergen-auf-ruegen.de/media/custom/3331_2026_1.PDF?1704707504",
+  "http://www.amt-bergen-auf-ruegen.de/media/custom/3331_2027_1.PDF?1704707628",
+  "http://www.amt-bergen-auf-ruegen.de/media/custom/3331_2049_1.PDF?1706868201",
+  "http://www.amt-gnoien.de/fckresources/File/Bekanntmachungen/Gnoien/5._nderung_FNP/2026.04.14_Aufstellungsbeschluss.pdf",
+  "http://www.amt-gnoien.de/fckresources/File/Bekanntmachungen/Gnoien/5._nderung_FNP/2026.05.04_Begr_ndung_M_rz_26.pdf",
+  "http://www.amt-gnoien.de/fckresources/File/Bekanntmachungen/Gnoien/5._nderung_FNP/2026.05.04_Fl_chennutzungsplan_M_rz_26.pdf",
+  "http://www.amt-gnoien.de/fckresources/File/Satzungen/Altkalen/2026.03.20_Lesefassung_Hebesatzsatzung_1._nderung.pdf",
+  "http://www.amt-gnoien.de/fckresources/File/Satzungen/Altkalen/20260317_Erste_nderung_Hebesatzsatzung_Ver_ffentlichungsvermerk.pdf",
+  "http://www.amt-gnoien.de/fckresources/File/Satzungen/Altkalen/Haushalt/2026.06.22_Haushaltssatzung_2026.pdf",
+  "http://www.amt-gnoien.de/fckresources/File/Satzungen/Altkalen/Sporthalle/2026.06.04_Entgeltordnung.pdf",
+  "http://www.amt-gnoien.de/fckresources/File/Satzungen/Altkalen/WBV/neu_ab_2020/2026.05.21_Wasser-_und_Bodenverbandssatzung_4._nderung.pdf",
+  "http://www.amt-gnoien.de/fckresources/File/Satzungen/Behren-L_bchin/WBV/2026.07.03_Wasser-_und_Bodenverbandssatzung_5._nderung.pdf",
+  "http://www.amt-gnoien.de/fckresources/File/Satzungen/Finkenthal/WBV/2026.05.21_Wasser-_und_Bodenverbandssatzung_2._nderung.pdf",
+  "http://www.amt-gnoien.de/fckresources/File/Satzungen/Walkendorf/2026.03.24_2_Lesefassung_HS_2._nderung.pdf",
+  "http://www.amt-gnoien.de/fckresources/File/Satzungen/Walkendorf/2026.03.24_Hauptsatzung_2._nderung.pdf",
+  "http://www.amt-gnoien.de/fckresources/File/Satzungen/Walkendorf/Haushalt/2026.06.26_Haushaltssatzung_2026.pdf",
+  "http://www.amt-gnoien.de/fckresources/File/Satzungen/Walkendorf/WBV/ab_2020/2026.05.21_Wasser-_und_Bodenverbandssatzung_4._nderung.pdf",
+  "http://www.amt-gnoien.de/fckresources/File/StALU_satzungsgleiche_Bekanntmachungen/Behren-L_bchin/2026.03.13_BK_Feststellung_Ergebnisse_Wertermittlung_Grammow.pdf",
+  "http://www.amt-gnoien.de/fckresources/File/StALU_satzungsgleiche_Bekanntmachungen/Behren-L_bchin/2026.04.02_AAO_FLT_MoellnV.pdf",
+  "http://www.amt-gnoien.de/fckresources/File/StALU_satzungsgleiche_Bekanntmachungen/Walkendorf/2026.09.01_Ladung_zur_Erl_uterung.pdf",
+  "http://www.amt-gnoien.de/fckresources/File/StALU_satzungsgleiche_Bekanntmachungen/Walkendorf/2026.11.09_BK_Grenzanerkennung_Kowalz.pdf",
+  "http://www.amt-gnoien.de/fckresources/File/StALU_satzungsgleiche_Bekanntmachungen/mehrere_Gemeinden/2026.07.30_Ladung_FNV_Gro_W_stenfelde.pdf",
+  "http://www.amt-gnoien.de/fckresources/File/StALU_satzungsgleiche_Bekanntmachungen/mehrere_Gemeinden/2026.08.05_Rastvogelkartierung_StALU.pdf",
+  "http://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2025/04-25.pdf",
+  "http://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2025/05-25.pdf",
+  "http://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2025/06-25.pdf",
+  "http://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2025/07-25.pdf",
+  "http://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2025/08-25.pdf",
+  "http://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2025/09-25.pdf",
+  "http://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2025/10-25.pdf",
+  "http://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2025/11-25.pdf",
+  "http://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2025/12-25.pdf",
+  "http://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/01-26.pdf",
+  "http://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/02-26.pdf",
+  "http://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/03-26.pdf",
+  "http://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/04-26.pdf",
+  "http://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/05-26.pdf",
+  "http://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/06-26.pdf",
+  "http://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/07-26.pdf",
+  "http://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/08-26.pdf",
+  "http://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/09-26.pdf",
+  "http://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/10-26.pdf",
+  "http://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/11-26.pdf",
+  "http://www.amt-jarmen-tutow.de/gemeinden/voelschow/dokumente/oeffentliche-bekanntmachungen-gemeinde-voelschow.html",
+  "http://www.amt-krakow-am-see.de/de/aktuelles/meldungen/bekanntmachung_rreprostockaenderungenjuni26.pdf",
+  "http://www.amt-krakow-am-see.de/de/einladung-jagdgenossenschaftsversammlung-klaber-2026.pdf",
+  "http://www.amt-krakow-am-see.de/de/oeffentliche-bekanntmachungen/amt-krakow-am-see/4.-runde-laermaktionsplan-amt-krakow-am-see.pdf",
+  "http://www.amt-krakow-am-see.de/de/oeffentliche-bekanntmachungen/gemeinde-lalendorf/beschluesse-jg-wattmannshagen-04.11.2025.pdf",
+  "http://www.amt-krakow-am-see.de/de/oeffentliche-bekanntmachungen/stadt-krakow-am-see/de2339-402_bekanntmachung_krakow.pdf",
+  "http://www.amt-krakow-am-see.de/default-wAssets/docs/oeffentliche-bekanntmachungen/amt-krakow-am-see/laermaktionsplan/laermaktionsplan202018.pdf",
+  "http://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2025/Ausgabe%2002.pdf",
+  "http://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2025/Ausgabe%2003.pdf",
+  "http://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2025/Ausgabe%2004.pdf",
+  "http://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2025/Ausgabe%2005.pdf",
+  "http://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2025/Ausgabe%2006.pdf",
+  "http://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2025/Ausgabe%2007.pdf",
+  "http://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2025/Nieparser%20Amtskurier%20Jahrgang%2033%20-%2031.01.2025.pdf",
+  "http://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2026/Ausgabe%2001-2026.pdf",
+  "http://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2026/Ausgabe%2002-2026.pdf",
+  "http://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2026/Ausgabe%2003-2026.pdf",
+  "http://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2026/Ausgabe%2004-2026.pdf",
+  "http://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2026/Ausgabe%2005-2026.pdf",
+  "http://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2026/Ausgabe%2007-2026.pdf",
+  "http://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2026/Ausgabe%2008-2026.pdf",
+  "http://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2026/Ausgabe%2009-2026.pdf",
+  "http://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2026/Ausgabe%2010-2026.pdf",
+  "http://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2026/Ausgabe%2011-2026.pdf",
+  "http://www.amt-niepars.de/files/daten/01-amtsverwaltung/Bekanntmachung/Ausgabe%2006-2026.pdf",
+  "http://www.amt-niepars.de/files/daten/01-amtsverwaltung/Bekanntmachung/Wahlen/2021%20-%20Bundes-%20und%20Landtagswahl/Berufung%20des%20Briefwahlvorstandes%20f%C3%BCr%20die%20Bundes-%20und%20Landtagswahl%20am%2026.09.2021.pdf",
+  "http://www.amt-niepars.de/files/daten/01-amtsverwaltung/Bekanntmachung/Wahlen/2021%20-%20Bundes-%20und%20Landtagswahl/Freiwillige%20Wahlhelfer%20gesucht%20f%C3%BCr%20die%20Bundes-%20und%20Landtagswahlen%20am%2026.09.2021.pdf",
+  "http://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1006.1.PDF",
+  "http://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1029.1.PDF",
+  "http://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1058.1.PDF",
+  "http://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1075.1.PDF",
+  "http://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1123.1.PDF",
+  "http://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1161.1.PDF",
+  "http://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1186.1.PDF",
+  "http://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1198.1.PDF",
+  "http://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1233.1.PDF",
+  "http://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1283.1.PDF",
+  "http://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1284.1.PDF",
+  "http://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.736.1.PDF",
+  "http://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.815.1.PDF",
+  "http://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.816.1.PDF",
+  "http://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.853.1.PDF",
+  "http://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.865.1.PDF",
+  "http://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.906.1.PDF",
+  "http://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.922.1.PDF",
+  "http://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.945.1.PDF",
+  "http://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.982.1.PDF",
+  "http://www.amt-woldegk.de/assets/97041/SchoenbeckSatzung-Entwurf2023-09-28.pdf",
+  "http://www.amt-woldegk.de/assets/97379/2023-05-11_Begr%C3%BCndung_Vorentwurf.pdf",
+  "http://www.amt-woldegk.de/assets/97380/2023-05-11_Vorentwurf_11_5_23-Plan_M1_3000.pdf",
+  "http://www.amt-woldegk.de/assets/97381/2023-02-01_VE-Plan.pdf",
+  "http://www.amt-woldegk.de/assets/97928/2024_06_06_Ausfuehrungs_AO.pdf",
+  "http://www.amt-woldegk.de/assets/99566/2026-04-09_PVA_Rattey_Ausgliederungskarte.pdf",
+  "http://www.amt-woldegk.de/assets/99567/2026-04-15_Entwurf_%C3%84VO_LSG_Brohmer_Berge_PVA_Weingut_Rattey.pdf",
+  "http://www.amt-woldegk.de/assets/99568/2026-04-22_Bekanntmachung_PDF_.pdf",
+  "http://www.amt-woldegk.de/assets/99850/2026_09_17_Bek_Genehmigung_1.%C3%84nd._sTFNP.pdf",
+  "http://www.amt-woldegk.de/assets/99894/2026-10-22_Bekanntmachung.pdf",
+  "http://www.amt-woldegk.de/assets/99895/2026-09-18_Satzung.pdf",
+  "http://www.amt-woldegk.de/assets/99896/2026-09-04_Begr%C3%BCndung.pdf",
+  "http://www.amt-woldegk.de/assets/99897/2026-08-06_Zusammenfassende_Erkl%C3%A4rung.pdf",
+  "http://www.amt-woldegk.de/assets/99917/2026-11-02_Bekanntmachung_Aufstellung__Entwurf_(PDF).pdf",
+  "http://www.amt-woldegk.de/assets/99918/2026-06-30_Begr%C3%BCndung.pdf",
+  "http://www.amt-woldegk.de/assets/99919/2026-06-30_Planzeichnung.pdf",
+  "http://www.amt-woldegk.de/assets/99928/22_JAB_2024.pdf",
+  "http://www.amt-woldegk.de/assets/99929/22_JAB_2025.pdf",
+  "http://www.amt-woldegk.de/assets/99931/2026_11_Sechste_AendSatz_Benutzung_Einrichtung.pdf",
+  "http://www.amt-woldegk.de/assets/99948/24_JAB_2025.pdf",
+  "http://www.friedland-mecklenburg.de/images/0_Termine/Bekanntmachung_Wahlergebnisse.pdf",
+  "http://www.grevesmuehlen.de/files/bilder/Gemeinden/Grevesm%C3%BChlen/Resolution%20%281%29.pdf",
+  "http://www.grevesmuehlen.de/files/bilder/Neuigkeiten/Gesundheit%20und%20Soziales/Demenzfreundliche%20Stadt/Gesundheitskonferenz%20-%20%C3%9Cbersicht%20Themenst%C3%A4nde.pdf",
+  "http://www.grimmen.de/buergerservice/download-angebote/",
+  "http://www.schoenberg-land.de/media/custom/2618_3775_1.PDF?1743519012",
+  "http://www.schoenberg-land.de/media/custom/2618_3803_1.PDF?1745574107",
+  "http://www.schoenberg-land.de/media/custom/2618_3840_1.PDF?1749013154",
+  "http://www.schoenberg-land.de/media/custom/2618_3861_1.PDF?1750740820",
+  "http://www.schoenberg-land.de/media/custom/2618_3929_1.PDF?1756705372",
+  "http://www.schoenberg-land.de/media/custom/2618_3930_1.PDF?1756705517",
+  "http://www.schoenberg-land.de/media/custom/2618_3937_1.PDF?1758531911",
+  "http://www.schoenberg-land.de/media/custom/2618_3954_1.PDF?1760943884",
+  "http://www.schoenberg-land.de/media/custom/2618_3989_1.PDF?1763708602",
+  "http://www.schoenberg-land.de/media/custom/2618_4001_1.PDF?1765516404",
+  "http://www.schoenberg-land.de/media/custom/2618_4080_1.PDF?1772128606",
+  "http://www.schoenberg-land.de/media/custom/2618_4122_1.PDF?1774335508",
+  "http://www.schoenberg-land.de/media/custom/2618_4147_1.PDF?1776666117",
+  "http://www.schoenberg-land.de/media/custom/2618_4193_1.PDF?1779777649",
+  "http://www.schoenberg-land.de/media/custom/2618_4237_1.PDF?1782109010",
+  "http://www.schoenberg-land.de/media/custom/2618_4275_1.PDF?1784279363",
+  "http://www.schoenberg-land.de/media/custom/2618_4320_1.PDF?1787812272",
+  "http://www.schoenberg-land.de/media/custom/2618_4341_1.PDF?1789972258",
+  "http://www.schoenberg-land.de/media/custom/2618_4390_1.PDF?1792515289",
+  "http://www.schoenberg-land.de/media/custom/2618_4440_1.PDF?1795505721",
+  "http://www.schoenberger-land.de/media/custom/2618_3803_1.PDF?1745574107",
+  "http://www.schoenberger-land.de/media/custom/2618_3840_1.PDF?1749013154",
+  "http://www.schoenberger-land.de/media/custom/2618_3861_1.PDF?1750740820",
+  "http://www.schoenberger-land.de/media/custom/2618_3929_1.PDF?1756705372",
+  "http://www.schoenberger-land.de/media/custom/2618_3930_1.PDF?1756705517",
+  "http://www.schoenberger-land.de/media/custom/2618_3937_1.PDF?1758531911",
+  "http://www.schoenberger-land.de/media/custom/2618_3954_1.PDF?1760943884",
+  "http://www.schoenberger-land.de/media/custom/2618_3989_1.PDF?1763708602",
+  "http://www.schoenberger-land.de/media/custom/2618_4001_1.PDF?1765516404",
+  "http://www.schoenberger-land.de/media/custom/2618_4049_1.PDF?1769586467",
+  "http://www.schoenberger-land.de/media/custom/2618_4080_1.PDF?1772128606",
+  "http://www.schoenberger-land.de/media/custom/2618_4122_1.PDF?1774335508",
+  "http://www.schoenberger-land.de/media/custom/2618_4147_1.PDF?1776666117",
+  "http://www.schoenberger-land.de/media/custom/2618_4193_1.PDF?1779777649",
+  "http://www.schoenberger-land.de/media/custom/2618_4237_1.PDF?1782109010",
+  "http://www.schoenberger-land.de/media/custom/2618_4275_1.PDF?1784279363",
+  "http://www.schoenberger-land.de/media/custom/2618_4320_1.PDF?1787812272",
+  "http://www.schoenberger-land.de/media/custom/2618_4341_1.PDF?1789972258",
+  "http://www.schoenberger-land.de/media/custom/2618_4390_1.PDF?1792515289",
+  "http://www.schoenberger-land.de/media/custom/2618_4440_1.PDF?1795505721",
+  "http://www.stadt-bergen-auf-ruegen.de/media/custom/3331_2357_1.PDF?1725512920",
+  "http://www.stadt-bergen-auf-ruegen.de/media/custom/3331_2410_1.PDF?1728553785",
+  "http://www.stadt-bergen-auf-ruegen.de/media/custom/3331_2459_1.PDF?1731574451",
+  "http://www.stadt-bergen-auf-ruegen.de/media/custom/3331_2461_1.PDF?1733232656",
+  "http://www.stadt-bergen-auf-ruegen.de/media/custom/3331_2464_1.PDF?1733403119",
+  "http://www.stadt-bergen-auf-ruegen.de/media/custom/3331_2470_1.PDF?1734614463",
+  "http://www.stadt-bergen-auf-ruegen.de/media/custom/3331_2495_1.PDF?1737622879",
+  "http://www.stadt-bergen-auf-ruegen.de/media/custom/3331_2544_1.PDF?1740662975",
+  "http://www.stadt-bergen-auf-ruegen.de/media/custom/3331_2549_1.PDF?1741254127",
+  "http://www.stadt-bergen-auf-ruegen.de/media/custom/3331_2620_1.PDF?1744880879",
+  "http://www.stadt-bergen-auf-ruegen.de/media/custom/3331_2653_1.PDF?1746706406",
+  "http://www.stadt-bergen-auf-ruegen.de/media/custom/3331_2665_1.PDF?1747296895",
+  "http://www.stadt-bergen-auf-ruegen.de/media/custom/3331_2671_1.PDF?1747900647",
+  "http://www.stadt-bergen-auf-ruegen.de/media/custom/3331_2682_1.PDF?1749735158",
+  "http://www.stadt-bergen-auf-ruegen.de/media/custom/3331_2750_1.PDF?1753367833",
+  "http://www.stadt-bergen-auf-ruegen.de/media/custom/3331_2781_1.PDF?1755842827",
+  "http://www.stadt-bergen-auf-ruegen.de/media/custom/3331_2837_1.PDF?1758202108",
+  "http://www.stadt-bergen-auf-ruegen.de/media/custom/3331_2958_1.PDF?1766392050",
+  "http://www.stadt-bergen-auf-ruegen.de/media/custom/3331_3092_1.PDF?1778485223",
+  "http://www.stadt-bergen-auf-ruegen.de/media/custom/3331_3143_1.PDF?1780893641",
+  "http://www.stadt-sternberg.de/bekanntmachungen/2022_14.pdf",
+  "http://www.stadt-sternberg.de/bekanntmachungen/2022_15.pdf",
+  "http://www.stadt-sternberg.de/bekanntmachungen/2022_16.pdf",
+  "http://www.stadt-sternberg.de/bekanntmachungen/2022_17.pdf",
+  "http://www.stadt-sternberg.de/bekanntmachungen/2022_18.pdf",
+  "http://www.stadt-sternberg.de/bekanntmachungen/2022_19.pdf",
+  "http://www.stadt-sternberg.de/bekanntmachungen/2022_20.pdf",
+  "http://www.stadt-sternberg.de/bekanntmachungen/Sternberg_Jahresrechnung_2019.pdf",
+  "https://2025.amt-dorf-mecklenburg.de/wp-content/uploads/BK_SN-1.pdf",
+  "https://2025.amt-dorf-mecklenburg.de/wp-content/uploads/BK_Wallen-1.pdf",
+  "https://2025.amt-dorf-mecklenburg.de/wp-content/uploads/Bar_Wallen-1.pdf",
+  "https://2025.amt-dorf-mecklenburg.de/wp-content/uploads/Bar_step-1.pdf",
+  "https://amt-anklam-land.de/wp-content/uploads/2024/07/Bekanntmachung-Boldekow-II.pdf",
+  "https://amt-anklam-land.de/wp-content/uploads/2024/07/Bekanntmachung-Bugewitz-II.pdf",
+  "https://amt-anklam-land.de/wp-content/uploads/2025/02/Mandat103843920250228110531.pdf",
+  "https://amt-anklam-land.de/wp-content/uploads/2025/12/Bekanntmachung-des-Gemeindewahlleiters-fuer-die-Gemeinde-Blesewitz.pdf",
+  "https://amt-anklam-land.de/wp-content/uploads/2025/12/Bekanntmachung-des-Gemeindewahlleiters-fuer-die-Gemeinde-Boldekow.pdf",
+  "https://amt-anklam-land.de/wp-content/uploads/2025/12/Bekanntmachung-des-Gemeindewahlleiters-fuer-die-Gemeinde-Medow.pdf",
+  "https://amt-anklam-land.de/wp-content/uploads/2025/12/Bekanntmachung-des-Gemeindewahlleiters-fuer-die-Gemeinde-Neetzow-Liepen.pdf",
+  "https://amt-anklam-land.de/wp-content/uploads/2025/12/Bekanntmachung-des-Gemeindewahlleiters-fuer-die-Gemeinde-Postlow.pdf",
+  "https://amt-anklam-land.de/wp-content/uploads/2025/12/Jahresplan-20260.pdf",
+  "https://amt-anklam-land.de/wp-content/uploads/2026/01/Bekanntmachung-des-Gemeindewahlleiters-fuer-die-Gemeinde-Bugewitz.pdf",
+  "https://amt-anklam-land.de/wp-content/uploads/2026/04/Bekanntmachung-des-Gemeindewahlleiters-fuer-die-Gemeinde-Neetzow-Liepen-1.pdf",
+  "https://amt-anklam-land.de/wp-content/uploads/2026/05/Allgemeinverfuegung-des-Amt-Anklam-Land-zur-Regelung-der-Wahlwerbung-zur-Lantagswahl-am-20.-September-2026-1.pdf",
+  "https://amt-anklam-land.de/wp-content/uploads/2026/07/Bekanntmachung-des-Gemeindewahlleiters-fuer-die-Gemeinde-Stolpe-an-der-Peene.pdf",
+  "https://amt-anklam-land.de/wp-content/uploads/2026/09/Wahlbekanntmachung-20.September2026.pdf",
+  "https://amt-anklam-land.de/wp-content/uploads/2026/10/Bekanntmachung-des-Gemeindewahlleiters-fuer-die-Gemeinde-Bugewitz.pdf",
+  "https://amt-anklam-land.info/wp-content/uploads/2021/03/Datenschutzerklaerung.pdf",
+  "https://amt-goldberg-mildenitz.de/wp-content/uploads/2024/07/07-Heimatbote-Juli-2024-Druck.pdf",
+  "https://amt-goldberg-mildenitz.de/wp-content/uploads/2025/05/01-Januar-2025-Heimatbote_amtl.-Teil.pdf",
+  "https://amt-goldberg-mildenitz.de/wp-content/uploads/2025/05/03-Maerz-2025-Heimatbote_amtl.-Teil.pdf",
+  "https://amt-goldberg-mildenitz.de/wp-content/uploads/2025/05/04-April-2025-Heimatbote_amtl.-Teil-.pdf",
+  "https://amt-goldberg-mildenitz.de/wp-content/uploads/2025/05/05-Mai-2025-Heimatbote_amtl.-Teil-Neu.pdf",
+  "https://amt-goldberg-mildenitz.de/wp-content/uploads/2025/06/06-Juni-2025-Heimatbote-amtlicher-Teil.pdf",
+  "https://amt-goldberg-mildenitz.de/wp-content/uploads/2025/07/17-Juli-2025-Heimatbote-amtl.-Teil.pdf",
+  "https://amt-goldberg-mildenitz.de/wp-content/uploads/2025/08/08-August-2025-Heimatbote-amtl.-Teil.pdf",
+  "https://amt-goldberg-mildenitz.de/wp-content/uploads/2025/09/09-September-2025-Heimatbote-amtl.-Teil.pdf",
+  "https://amt-goldberg-mildenitz.de/wp-content/uploads/2025/10/10-Oktober-2025-Heimatbote-amtl.-Teil-neu.pdf",
+  "https://amt-goldberg-mildenitz.de/wp-content/uploads/2025/11/11-November-Heimatbote-amtlicher-Teil-1.pdf",
+  "https://amt-goldberg-mildenitz.de/wp-content/uploads/2025/12/12-Dezember-Heimatbote-amtlicher-Teil.pdf",
+  "https://amt-goldberg-mildenitz.de/wp-content/uploads/2026/01/01-Heimatbote-Januar-2026-amtl.-Teil.pdf",
+  "https://amt-goldberg-mildenitz.de/wp-content/uploads/2026/03/03-Heimatbote-Maerz-2026.pdf",
+  "https://amt-goldberg-mildenitz.de/wp-content/uploads/2026/05/05-Heimatbote-Mai-2026-amtl.-Teil.pdf",
+  "https://amt-goldberg-mildenitz.de/wp-content/uploads/2026/06/06-Heimatbote-Juni-2026-amtl.-Teil-neu.pdf",
+  "https://amt-goldberg-mildenitz.de/wp-content/uploads/2026/07/07-Heimatbote-Juni-2026-amtl.-Teil.pdf",
+  "https://amt-goldberg-mildenitz.de/wp-content/uploads/2026/09/09-Heimatbote-September-2026-amtl.-Teil.pdf",
+  "https://amt-goldberg-mildenitz.de/wp-content/uploads/2026/10/10-Heimatbote-Oktober-2026-amtl.-Teil.pdf",
+  "https://amt-goldberg-mildenitz.de/wp-content/uploads/2026/11/11-Heimatbote-November-2026-amtl.-Teil.pdf",
+  "https://amt-ssl.de/bekanntmachungen/Schlussfeststellung_FNV_Borkow.pdf",
+  "https://amt-warnow-west.de/wp-content/uploads/3433_WarnowWest_09_25.pdf",
+  "https://amt-warnow-west.de/wp-content/uploads/3433_WarnowWest_10_26_oW.pdf",
+  "https://amt-warnow-west.de/wp-content/uploads/3433_WarnowWest_22_24.pdf",
+  "https://amt-warnow-west.de/wp-content/uploads/3433_WarnowWest_35_24.pdf",
+  "https://amt-warnow-west.de/wp-content/uploads/3433_WarnowWest_48_24.pdf",
+  "https://amt-warnow-west.de/wp-content/uploads/3433_WarnowWest_49_25_oW.pdf",
+  "https://amt-warnow-west.de/wp-content/uploads/Bekanntmachung-ueber-das-Recht-auf-Einsichtnahme-in-das-Waehlerverzeichnis-und-die-Erteilung-von-Wahlscheinen.-gez.-pdf.pdf",
+  "https://amt-warnow-west.de/wp-content/uploads/Mitteilungsblatt-09-2026.pdf",
+  "https://amt-warnow-west.de/wp-content/uploads/Mitteilungsblatt-Juni-2026.pdf",
+  "https://amt-warnow-west.de/wp-content/uploads/Wahlbekanntmachung-Landtagswahl-2026-Veroeffentlichung-10.09.2026-Korrektur.pdf",
+  "https://amtneverin.de/wp-content/uploads/2025/11/2023-01.pdf",
+  "https://amtneverin.de/wp-content/uploads/2025/11/2023-02.pdf",
+  "https://amtneverin.de/wp-content/uploads/2025/11/2023-03.pdf",
+  "https://amtneverin.de/wp-content/uploads/2025/11/2023-04.pdf",
+  "https://amtneverin.de/wp-content/uploads/2025/11/2024-01.pdf",
+  "https://amtneverin.de/wp-content/uploads/2025/11/2024-02.pdf",
+  "https://amtneverin.de/wp-content/uploads/2025/11/2024-03.pdf",
+  "https://amtneverin.de/wp-content/uploads/2025/11/2024-04.pdf",
+  "https://amtneverin.de/wp-content/uploads/2025/11/2024-05.pdf",
+  "https://amtneverin.de/wp-content/uploads/2025/11/2024-06.pdf",
+  "https://amtneverin.de/wp-content/uploads/2025/11/2024-07.pdf",
+  "https://amtneverin.de/wp-content/uploads/2025/11/2024-08.pdf",
+  "https://amtneverin.de/wp-content/uploads/2025/11/2024-09.pdf",
+  "https://amtneverin.de/wp-content/uploads/2025/11/2024-10.pdf",
+  "https://amtneverin.de/wp-content/uploads/2025/11/2024-11.pdf",
+  "https://amtneverin.de/wp-content/uploads/2025/11/2024-12.pdf",
+  "https://amtneverin.de/wp-content/uploads/2025/11/2025-01.pdf",
+  "https://amtneverin.de/wp-content/uploads/2025/11/2025-02.pdf",
+  "https://amtneverin.de/wp-content/uploads/2025/11/2025-03.pdf",
+  "https://amtneverin.de/wp-content/uploads/2025/11/2025-04-2.pdf",
+  "https://amtusedomnord.de/wp-content/uploads/2026/02/2402.pdf",
+  "https://amtusedomnord.de/wp-content/uploads/2026/02/2418.pdf",
+  "https://amtusedomnord.de/wp-content/uploads/2026/02/2456.pdf",
+  "https://amtusedomnord.de/wp-content/uploads/2026/02/2477.pdf",
+  "https://amtusedomnord.de/wp-content/uploads/2026/02/250.pdf",
+  "https://amtusedomnord.de/wp-content/uploads/2026/02/255.pdf",
+  "https://amtusedomnord.de/wp-content/uploads/2026/02/256.pdf",
+  "https://amtusedomnord.de/wp-content/uploads/2026/02/257.pdf",
+  "https://amtusedomnord.de/wp-content/uploads/2026/02/258.pdf",
+  "https://amtusedomnord.de/wp-content/uploads/2026/02/2580.pdf",
+  "https://amtusedomnord.de/wp-content/uploads/2026/02/259.pdf",
+  "https://amtusedomnord.de/wp-content/uploads/2026/02/260.pdf",
+  "https://amtusedomnord.de/wp-content/uploads/2026/02/2607.pdf",
+  "https://amtusedomnord.de/wp-content/uploads/2026/02/261.pdf",
+  "https://amtusedomnord.de/wp-content/uploads/2026/02/2642.pdf",
+  "https://amtusedomnord.de/wp-content/uploads/2026/02/2676.pdf",
+  "https://amtusedomnord.de/wp-content/uploads/2026/02/2725.pdf",
+  "https://amtusedomnord.de/wp-content/uploads/2026/02/2757.pdf",
+  "https://amtusedomnord.de/wp-content/uploads/2026/02/2770.pdf",
+  "https://amtusedomnord.de/wp-content/uploads/2026/02/291.pdf",
   "https://bis.amt-parchimer-umland.de/vo0050.asp?__kvonr=5472&smcspf=4",
   "https://bis.amt-parchimer-umland.de/vo0050.asp?__kvonr=5532&smcspf=4",
   "https://bis.amt-parchimer-umland.de/vo0050.asp?__kvonr=5564&smcspf=4",
+  "https://dargun.de/files/downloads/Wirtschaft_und_Bauen/TouristischeErschließungdeutsch.pdf",
+  "https://dargun.de/files/downloads/Wirtschaft_und_Bauen/TouristischeErschließungenglisch.pdf",
+  "https://dargun.de/files/downloads/Wirtschaft_und_Bauen/TouristischeErschließungpolnisch.pdf",
+  "https://gemeinde-binz.de/wp-content/uploads/2019/09/Binzer-Bucht-Entgeltordnung-Strandnutzung-ab-1.10.2023.pdf",
+  "https://gemeinde-binz.de/wp-content/uploads/2022/08/2021_Binzer_Bucht_Seebrueckensatzung_German_Final_ohne.pdf",
+  "https://gemeinde-binz.de/wp-content/uploads/2022/08/2021_Binzer_Bucht_Strandsatzung_German_Final_ohne.pdf",
+  "https://gemeinde-binz.de/wp-content/uploads/2022/08/Binzer-Bucht-Entgeltordnung-Seebruecke-ab-1.1.24.pdf",
+  "https://gemeinde-binz.de/wp-content/uploads/2026/04/Mitteilung-ueber-Aenderungen-des-Bodenordnungsplanes.pdf",
+  "https://gemeinde-binz.de/wp-content/uploads/2026/07/Bekanntmachung-Rastvogelkartierung.pdf",
+  "https://gemeinde.feldberger-seenlandschaft.de/downloads/datei/NTZjMDBhZGRlZTlkYWY0OFBtZUd5b2YvSkpiT0JyZFFtM3VwV0djamdqRFpma3JWNTRjUmZnMmpFM2RjdDV4YW92NTY3QnQybWROWmxrdDROZjhrelB0d1o0NjJwbjNwWTNxcHFJTHB4Slk2TlcwS2dmSFd0ZWxoV1B3OTBSRlZ3WWxqR0pYREZpalJERWFDc1AwZGlOb25TU0pHSFZKVWNpZVpQMWx3NExRVVhqQlUrWU9jc1ZuRWhhTzg0czZHQ01KRjNYNkFUOWFiSUVRNQ",
+  "https://gemeinde.feldberger-seenlandschaft.de/downloads/datei/NmI0MWQ5OGI0MTRjMjcwNERWb0ZPVTgwTFNMU0YrdmNKZHZwWXJXSVRIYUlSQlZSZUFQWFdPWDlxMlFmNFV2OWQxZUMxWHB5MG5oZjhBcnF1eWZZb0RxWkMvOGd6SmJ3cTJ0UDVWQTFWS3N5bko1M21BNWZSOTRuY01JMGVJYmxiVVphT1dyNEJmMUlZT1RSKzc2bFU5M3FyS2VJRzZNeXJPT0RuWHl4cVBObW5IRzkybXBob1FWTTV3az0",
+  "https://gemeinde.feldberger-seenlandschaft.de/downloads/datei/ZTIxYTIwNzRhNTQ0OWFjYzNabzNGUW9GVWxyb2F6bUEydzlHOEY2K2dHQ1hxUUNSdTBVVTRteGZ6MW1YNzdrZngwckVjQWFSelpiaGU5aW54ZlVmRVE4MTZreTBJdThPVDdBVTNGOG9OT2ptT1Fsc2ltYm44aEh1NkpMdkZ0NVozVldsRmxjd2hEOWkzQnpG",
+  "https://gemeindesanitz.de/wp-content/uploads/2025/10/Scandoku-251016-083025-22cc-2025-10-16_08-30-25.pdf",
+  "https://gemeindesanitz.de/wp-content/uploads/2025/11/2025-11-10-StALU-Vorpommern-Freiwilliger-Landtausch-Marlow-Sanitz-Broderstorf_.pdf",
+  "https://gemeindesanitz.de/wp-content/uploads/2025/11/2025-Bekanntmachung-WDVS-Erweiterungsbau-Regionale-Schule.pdf",
+  "https://gemeindesanitz.de/wp-content/uploads/2025/12/01_Bebauungsplan_Jul25.pdf",
+  "https://gemeindesanitz.de/wp-content/uploads/2025/12/02-1_SolPEG_Blendgutachten_Vietow.pdf",
+  "https://gemeindesanitz.de/wp-content/uploads/2025/12/02_Begruendung_Jul25.pdf",
+  "https://gemeindesanitz.de/wp-content/uploads/2025/12/02_FNP_Begruendung_Juli_25.pdf",
+  "https://gemeindesanitz.de/wp-content/uploads/2025/12/03-1_AFB_Jul25_.pdf",
+  "https://gemeindesanitz.de/wp-content/uploads/2025/12/03-2_FFH-Vorpruefung_Jul25.pdf",
+  "https://gemeindesanitz.de/wp-content/uploads/2025/12/03-3_Bodenschutzkonzept.pdf",
+  "https://gemeindesanitz.de/wp-content/uploads/2025/12/03_Umweltbericht_FNP_Juli_25.pdf",
+  "https://gemeindesanitz.de/wp-content/uploads/2025/12/03_Umweltbericht_Jul25_.pdf",
+  "https://gemeindesanitz.de/wp-content/uploads/2025/12/2025-12-08-516274_12238_Vergabebekanntmachung.pdf",
+  "https://gemeindesanitz.de/wp-content/uploads/2026/02/012_Schuettung-Estrich_Druck.pdf",
+  "https://gemeindesanitz.de/wp-content/uploads/2026/02/121_Bekanntmachung_E98137133.pdf",
+  "https://gemeindesanitz.de/wp-content/uploads/2026/06/113_Bekanntmachung.pdf",
+  "https://gemeindesanitz.de/wp-content/uploads/2026/07/Umweltbericht-B-Plan_niekrenz_2025_10_26x.pdf",
+  "https://gemeindesanitz.de/wp-content/uploads/2026/10/11.-Beteiligungsbericht-2025.pdf",
+  "https://gemeindesanitz.de/wp-content/uploads/2026/10/341_2026-10-21_Auftragsbekanntmachung.pdf",
+  "https://gemeindesanitz.de/wp-content/uploads/2026/11/2024-11-15-Begruendung-B17.pdf",
+  "https://hagenow.de/service-fuer-buerger/downloadcenter/bekanntmachungen-und-sonstiges.html",
+  "https://hagenow.de/service-fuer-buerger/downloadcenter/bekanntmachungen-und-sonstiges.html?tx_tgmdownloads_main%5Baction%5D=download&tx_tgmdownloads_main%5Bcontroller%5D=Download&tx_tgmdownloads_main%5Bdownload%5D=919&cHash=247a074693e7f5b592be1f41a8d02550",
+  "https://hagenow.de/service-fuer-buerger/downloadcenter/bekanntmachungen-und-sonstiges.html?tx_tgmdownloads_main%5Baction%5D=download&tx_tgmdownloads_main%5Bcontroller%5D=Download&tx_tgmdownloads_main%5Bdownload%5D=964&cHash=6612ca680f9f2a1ac0abe740ba2b8f5e",
+  "https://hagenow.de/service-fuer-buerger/downloadcenter/bekanntmachungen-und-sonstiges.html?tx_tgmdownloads_main%5Baction%5D=download&tx_tgmdownloads_main%5Bcontroller%5D=Download&tx_tgmdownloads_main%5Bdownload%5D=968&cHash=fabc83ccc12a46fe369da7fc846e070c",
+  "https://hagenow.de/service-fuer-buerger/downloadcenter/bekanntmachungen-und-sonstiges.html?tx_tgmdownloads_main%5Baction%5D=download&tx_tgmdownloads_main%5Bcontroller%5D=Download&tx_tgmdownloads_main%5Bdownload%5D=969&cHash=8ed25c154ade1e60f732b99411f34a7b",
+  "https://hagenow.de/service-fuer-buerger/downloadcenter/bekanntmachungen-und-sonstiges.html?tx_tgmdownloads_main%5Baction%5D=download&tx_tgmdownloads_main%5Bcontroller%5D=Download&tx_tgmdownloads_main%5Bdownload%5D=970&cHash=ce22de0d19792bc156b7c695e28b958d",
+  "https://hagenow.de/service-fuer-buerger/downloadcenter/bekanntmachungen-und-sonstiges.html?tx_tgmdownloads_main%5Baction%5D=download&tx_tgmdownloads_main%5Bcontroller%5D=Download&tx_tgmdownloads_main%5Bdownload%5D=971&cHash=d4150d1c8e500f88c17cb457c77f6c8e",
+  "https://hagenow.de/service-fuer-buerger/downloadcenter/bekanntmachungen-und-sonstiges.html?tx_tgmdownloads_main%5Baction%5D=download&tx_tgmdownloads_main%5Bcontroller%5D=Download&tx_tgmdownloads_main%5Bdownload%5D=977&cHash=89cc3cf783c592b20c6850203bf0f4ee",
+  "https://hagenow.de/service-fuer-buerger/downloadcenter/bekanntmachungen-und-sonstiges.html?tx_tgmdownloads_main%5Baction%5D=download&tx_tgmdownloads_main%5Bcontroller%5D=Download&tx_tgmdownloads_main%5Bdownload%5D=981&cHash=3e8cec1d518103726eaccc57b1418e2b",
+  "https://hagenow.de/service-fuer-buerger/downloadcenter/bekanntmachungen-und-sonstiges.html?tx_tgmdownloads_main%5Baction%5D=download&tx_tgmdownloads_main%5Bcontroller%5D=Download&tx_tgmdownloads_main%5Bdownload%5D=984&cHash=2b31f81daac95c2702dbb26e2014f4cb",
+  "https://hagenow.de/service-fuer-buerger/downloadcenter/bekanntmachungen-und-sonstiges.html?tx_tgmdownloads_main%5Baction%5D=download&tx_tgmdownloads_main%5Bcontroller%5D=Download&tx_tgmdownloads_main%5Bdownload%5D=986&cHash=8bdb8df4c96bf1d70f76cb62d95d2c8c",
+  "https://hagenow.de/service-fuer-buerger/downloadcenter/bekanntmachungen-und-sonstiges.html?tx_tgmdownloads_main%5Baction%5D=download&tx_tgmdownloads_main%5Bcontroller%5D=Download&tx_tgmdownloads_main%5Bdownload%5D=987&cHash=ed08a146ae128d8509472c8080d9333b",
+  "https://hagenow.de/service-fuer-buerger/downloadcenter/bekanntmachungen-und-sonstiges.html?tx_tgmdownloads_main%5Baction%5D=download&tx_tgmdownloads_main%5Bcontroller%5D=Download&tx_tgmdownloads_main%5Bdownload%5D=992&cHash=6b223d3f60619d0c2bc21d69591f3dca",
+  "https://hagenow.de/service-fuer-buerger/downloadcenter/bekanntmachungen-und-sonstiges.html?tx_tgmdownloads_main%5Baction%5D=download&tx_tgmdownloads_main%5Bcontroller%5D=Download&tx_tgmdownloads_main%5Bdownload%5D=993&cHash=390c2c7fccc0cb2f47773702dc28d131",
+  "https://hagenow.de/service-fuer-buerger/downloadcenter/bekanntmachungen-und-sonstiges.html?tx_tgmdownloads_main%5Baction%5D=download&tx_tgmdownloads_main%5Bcontroller%5D=Download&tx_tgmdownloads_main%5Bdownload%5D=994&cHash=80ba8082bde5af232fd2f1b59c089cb3",
+  "https://hagenow.de/service-fuer-buerger/downloadcenter/bekanntmachungen-und-sonstiges.html?tx_tgmdownloads_main%5Baction%5D=download&tx_tgmdownloads_main%5Bcontroller%5D=Download&tx_tgmdownloads_main%5Bdownload%5D=995&cHash=c3f06e642f3e203d3301e812347c593e",
+  "https://hagenow.de/service-fuer-buerger/downloadcenter/bekanntmachungen-und-sonstiges.html?tx_tgmdownloads_main%5Baction%5D=download&tx_tgmdownloads_main%5Bcontroller%5D=Download&tx_tgmdownloads_main%5Bdownload%5D=997&cHash=0c9215e41787ccf8e60f0ccc1eed2c8d",
+  "https://hagenow.de/service-fuer-buerger/downloadcenter/bekanntmachungen-und-sonstiges.html?tx_tgmdownloads_main%5Baction%5D=download&tx_tgmdownloads_main%5Bcontroller%5D=Download&tx_tgmdownloads_main%5Bdownload%5D=998&cHash=6798ed9a27bab7ecd1fa8eb721d23f38",
+  "https://hagenow.de/service-fuer-buerger/downloadcenter/stadtanzeiger.html",
+  "https://putbus.de/stadt-putbus/wp-content/uploads/sites/3/2026/11/Selbstverteigung-GMN_BGN-2026.pdf",
   "https://session.amt-barth.de/bi/vo0050.asp?__kvonr=17405",
-  "https://sessionnet.wolgast.de/sessionnet/buergerinfo/to0050.php?__ktonr=63474",
-  "https://sessionnet.wolgast.de/sessionnet/buergerinfo/to0050.php?__ktonr=63536",
-  "https://sessionnet.wolgast.de/sessionnet/buergerinfo/to0050.php?__ktonr=64439",
-  "https://webris.stralsund.de/buergerinfo/to0050.asp?__ktonr=58523",
-  "https://webris.stralsund.de/buergerinfo/to0050.asp?__ktonr=72302",
-  "https://webris.stralsund.de/buergerinfo/to0050.asp?__ktonr=74800",
-  "https://webris.stralsund.de/buergerinfo/vo0050.asp?__kvonr=10914",
-  "https://webris.stralsund.de/buergerinfo/vo0050.asp?__kvonr=9510",
-  "https://webris.stralsund.de/buergerinfo/vo0050.asp?__kvonr=9584"
+  "https://tourismus.stadt-sternberg.de/newsletter/2022_Stadtvertretung_Sternberg_30.11.2022.pdf",
+  "https://wolgast.de/fileadmin/Dateien/Buergerservice/Bekanntmachungen/2026/Bek01BA%C3%84nd20261029n.pdf",
+  "https://wolgast.de/fileadmin/Dateien/Buergerservice/Bekanntmachungen/2026/Bek01BA20260827.pdf",
+  "https://wolgast.de/fileadmin/Dateien/Buergerservice/Bekanntmachungen/2026/Bek01BA20261029.pdf",
+  "https://wolgast.de/fileadmin/Dateien/Buergerservice/Bekanntmachungen/2026/Bek01BAAend20260827.pdf",
+  "https://wolgast.de/fileadmin/Dateien/Buergerservice/Bekanntmachungen/2026/Bek01HA20260812.pdf",
+  "https://wolgast.de/fileadmin/Dateien/Buergerservice/Bekanntmachungen/2026/Bek01HA20260902.pdf",
+  "https://wolgast.de/fileadmin/Dateien/Buergerservice/Bekanntmachungen/2026/Bek01HAAend20261104.pdf",
+  "https://wolgast.de/fileadmin/Dateien/Buergerservice/Bekanntmachungen/2026/Bek01SB20260908.pdf",
+  "https://wolgast.de/fileadmin/Dateien/Buergerservice/Bekanntmachungen/2026/Bek01SKA20260901.pdf",
+  "https://wolgast.de/fileadmin/Dateien/Buergerservice/Bekanntmachungen/2026/Bek01SKA20260929.pdf",
+  "https://wolgast.de/fileadmin/Dateien/Buergerservice/Bekanntmachungen/2026/Bek01SKA20261103n.pdf",
+  "https://wolgast.de/fileadmin/Dateien/Buergerservice/Bekanntmachungen/2026/Bek01StV20260907.pdf",
+  "https://wolgast.de/fileadmin/Dateien/Buergerservice/Bekanntmachungen/2026/Bek01StV20261013.pdf",
+  "https://wolgast.de/fileadmin/Dateien/Buergerservice/Bekanntmachungen/2026/Bek01StV20261027.pdf",
+  "https://wolgast.de/fileadmin/Dateien/Buergerservice/Bekanntmachungen/2026/Bek01StV20261109.pdf",
+  "https://wolgast.de/fileadmin/Dateien/Buergerservice/Bekanntmachungen/2026/Bek07GV20260723.pdf",
+  "https://wolgast.de/fileadmin/Dateien/Buergerservice/Bekanntmachungen/2026/Bek09KSA20260707.pdf",
+  "https://wolgast.de/fileadmin/Dateien/Buergerservice/Bekanntmachungen/2026/Bek09StV20260714.pdf",
+  "https://wolgast.de/fileadmin/Dateien/Buergerservice/Bekanntmachungen/2026/BekHA20261104.pdf",
+  "https://wolgast.de/fileadmin/Dateien/Buergerservice/Bekanntmachungen/2026/NEU_scan_2026-07-27_14-05-56.pdf",
+  "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/aktuelles/FUER_UNS/fuer_uns_11_2026_k.pdf",
+  "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/aktuelles/Schiesswarnungen/Schiesswarnung_11-2026.pdf",
+  "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/aktuelles/amtsblatt/2025/Ausgabe-01-2025.pdf",
+  "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/aktuelles/amtsblatt/2025/Ausgabe-02-2025t.pdf",
+  "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/aktuelles/amtsblatt/2025/Ausgabe-03-2025.pdf",
+  "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/aktuelles/amtsblatt/2025/Ausgabe-04-2025.pdf",
+  "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/aktuelles/amtsblatt/2025/Ausgabe-05-2025.pdf",
+  "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/aktuelles/amtsblatt/2026/Ausgabe_01-2026.pdf",
+  "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/aktuelles/amtsblatt/2026/Ausgabe_02-2026.pdf",
+  "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/aktuelles/amtsblatt/2026/Ausgabe_03-2026.pdf",
+  "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/aktuelles/amtsblatt/2026/Ausgabe_04-2026.pdf",
+  "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/aktuelles/amtsblatt/2026/Ausgabe_05-2026.pdf",
+  "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/aktuelles/amtsblatt/2026/Ausgabe_06-2026.pdf",
+  "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/aktuelles/amtsblatt/2026/Ausgabe_07-2026.pdf",
+  "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/aktuelles/amtsblatt/2026/Ausgabe_08-2026.pdf",
+  "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/aktuelles/amtsblatt/2026/Ausgabe_09-2026.pdf",
+  "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/aktuelles/amtsblatt/2026/Ausgabe_10-2026.pdf",
+  "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/aktuelles/amtsblatt/2026/Ausgabe_11-2026.pdf",
+  "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/buergerinfo/formulare/Abo_Mitteilungsblatt__Antrag.pdf",
+  "https://www.amt-doberan-land.de/wp-content/uploads/2025/06/Bekanntmachung-ueber-die-beabsichtigte-Vergabe-MTW-fuer-FFW-Reddelich.pdf",
+  "https://www.amt-doberan-land.de/wp-content/uploads/2025/08/Bekanntmachung-ueber-beabsichtige-Vergabe.pdf",
+  "https://www.amt-doberan-land.de/wp-content/uploads/2025/08/Bekanntmachung_E38358661-1.pdf",
+  "https://www.amt-doberan-land.de/wp-content/uploads/2025/09/Bekanntmachung-ueber-die-beabsichtigte-Vergabe_Lieferung-von-Erdgas.pdf",
+  "https://www.amt-doberan-land.de/wp-content/uploads/2025/09/Bekanntmachung-ueber-die-beabsichtigte-Vergabe_Lieferung-von-Oekostrom.pdf",
+  "https://www.amt-doberan-land.de/wp-content/uploads/2025/10/Bekanntmachung-ueber-die-beabsichtigte-Vergabe-Oberflaechensanierung.pdf",
+  "https://www.amt-doberan-land.de/wp-content/uploads/2025/11/Bekanntmachung-ueber-die-beabsichtigte-Vergabe-WAZ.pdf",
+  "https://www.amt-doberan-land.de/wp-content/uploads/2025/12/Bekanntmachung-Retschow-Loeschwasserzisterne-1.pdf",
+  "https://www.amt-doberan-land.de/wp-content/uploads/2025/12/Bekanntmachung-ueber-die-beabsichtigte-Vergabe-schiebetore.pdf",
+  "https://www.amt-doberan-land.de/wp-content/uploads/2026/02/Bekanntmachung-ueber-die-beabsichtigte-Vergabe-1.pdf",
+  "https://www.amt-doberan-land.de/wp-content/uploads/2026/02/Bekanntmachung-ueber-die-beabsichtigte-Vergabe.pdf",
+  "https://www.amt-doberan-land.de/wp-content/uploads/2026/03/Bekanntmachung-ueber-die-beabsichtigte-Vergabe-1.pdf",
+  "https://www.amt-doberan-land.de/wp-content/uploads/2026/03/Bekanntmachung-ueber-die-beabsichtigte-Vergabe.pdf",
+  "https://www.amt-doberan-land.de/wp-content/uploads/2026/03/Bekanntmachung_E54479252.pdf",
+  "https://www.amt-doberan-land.de/wp-content/uploads/2026/03/Bekanntmachung_E62767629.pdf",
+  "https://www.amt-doberan-land.de/wp-content/uploads/2026/08/Bekanntmachung-ueber-die-beabsichtigte-Vergabe.pdf",
+  "https://www.amt-doberan-land.de/wp-content/uploads/2026/09/Bekanntmachung-ueber-die-beabsichtigte-Vergabe-1.pdf",
+  "https://www.amt-doberan-land.de/wp-content/uploads/2026/09/Bekanntmachung-ueber-die-beabsichtigte-Vergabe.pdf",
+  "https://www.amt-doberan-land.de/wp-content/uploads/2026/10/Bekanntmachung-ueber-die-beabsichtigte-Vergabe-1.pdf",
+  "https://www.amt-doberan-land.de/wp-content/uploads/2026/10/Bekanntmachung-ueber-die-beabsichtigte-Vergabe.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Bekanntmachung-Gewaesserunterhaltung-2026-2.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Obere-Warnow-1.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Obere-Warnow-2.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Obere-Warnow-3.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Obere-Warnow.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Schweriner-See-Obere-Sude-1.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Schweriner-See-Obere-Sude-2.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Schweriner-See-Obere-Sude-3.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Schweriner-See-Obere-Sude-4.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Schweriner-See-Obere-Sude-5.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Schweriner-See-Obere-Sude.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Schweriner-SeeObere-Sude-1.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Schweriner-SeeObere-Sude-2.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Schweriner-SeeObere-Sude-3.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Schweriner-SeeObere-Sude.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Stepenitz-Maurine-1.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Stepenitz-Maurine.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Stepnitz-Maurine-1.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Stepnitz-Maurine.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Wallsteingrabe-Kueste-1.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Wallsteingrabe-Kueste-2.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Wallsteingrabe-Kueste.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Wallsteingraben-Kueste-1.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Wallsteingraben-Kueste-10.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Wallsteingraben-Kueste-11.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Wallsteingraben-Kueste-12.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Wallsteingraben-Kueste-13.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Wallsteingraben-Kueste-14.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Wallsteingraben-Kueste-2.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Wallsteingraben-Kueste-3.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Wallsteingraben-Kueste-4.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Wallsteingraben-Kueste-5.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Wallsteingraben-Kueste-6.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Wallsteingraben-Kueste-8.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Wallsteingraben-Kueste-9.pdf",
+  "https://www.amt-dorfmecklenburg-badkleinen.de/wp-content/uploads/Wasser-und-Bodenverband-Wallsteingraben-Kueste.pdf",
+  "https://www.amt-gnoien.de/fckresources/File/Bekanntmachungen/Gnoien/5._nderung_FNP/2026.04.14_Aufstellungsbeschluss.pdf",
+  "https://www.amt-gnoien.de/fckresources/File/Bekanntmachungen/Gnoien/5._nderung_FNP/2026.05.04_Begr_ndung_M_rz_26.pdf",
+  "https://www.amt-gnoien.de/fckresources/File/Bekanntmachungen/Gnoien/5._nderung_FNP/2026.05.04_Fl_chennutzungsplan_M_rz_26.pdf",
+  "https://www.amt-gnoien.de/fckresources/File/Satzungen/Altkalen/2026.03.20_Lesefassung_Hebesatzsatzung_1._nderung.pdf",
+  "https://www.amt-gnoien.de/fckresources/File/Satzungen/Altkalen/20260317_Erste_nderung_Hebesatzsatzung_Ver_ffentlichungsvermerk.pdf",
+  "https://www.amt-gnoien.de/fckresources/File/Satzungen/Altkalen/Haushalt/2026.06.22_Haushaltssatzung_2026.pdf",
+  "https://www.amt-gnoien.de/fckresources/File/Satzungen/Altkalen/Sporthalle/2026.06.04_Entgeltordnung.pdf",
+  "https://www.amt-gnoien.de/fckresources/File/Satzungen/Altkalen/WBV/neu_ab_2020/2026.05.21_Wasser-_und_Bodenverbandssatzung_4._nderung.pdf",
+  "https://www.amt-gnoien.de/fckresources/File/Satzungen/Behren-L_bchin/WBV/2026.07.03_Wasser-_und_Bodenverbandssatzung_5._nderung.pdf",
+  "https://www.amt-gnoien.de/fckresources/File/Satzungen/Finkenthal/WBV/2026.05.21_Wasser-_und_Bodenverbandssatzung_2._nderung.pdf",
+  "https://www.amt-gnoien.de/fckresources/File/Satzungen/Walkendorf/2026.03.24_2_Lesefassung_HS_2._nderung.pdf",
+  "https://www.amt-gnoien.de/fckresources/File/Satzungen/Walkendorf/2026.03.24_Hauptsatzung_2._nderung.pdf",
+  "https://www.amt-gnoien.de/fckresources/File/Satzungen/Walkendorf/Haushalt/2026.06.26_Haushaltssatzung_2026.pdf",
+  "https://www.amt-gnoien.de/fckresources/File/Satzungen/Walkendorf/WBV/ab_2020/2026.05.21_Wasser-_und_Bodenverbandssatzung_4._nderung.pdf",
+  "https://www.amt-gnoien.de/fckresources/File/StALU_satzungsgleiche_Bekanntmachungen/Behren-L_bchin/2026.03.13_BK_Feststellung_Ergebnisse_Wertermittlung_Grammow.pdf",
+  "https://www.amt-gnoien.de/fckresources/File/StALU_satzungsgleiche_Bekanntmachungen/Behren-L_bchin/2026.04.02_AAO_FLT_MoellnV.pdf",
+  "https://www.amt-gnoien.de/fckresources/File/StALU_satzungsgleiche_Bekanntmachungen/Walkendorf/2026.09.01_Ladung_zur_Erl_uterung.pdf",
+  "https://www.amt-gnoien.de/fckresources/File/StALU_satzungsgleiche_Bekanntmachungen/Walkendorf/2026.11.09_BK_Grenzanerkennung_Kowalz.pdf",
+  "https://www.amt-gnoien.de/fckresources/File/StALU_satzungsgleiche_Bekanntmachungen/mehrere_Gemeinden/2026.07.30_Ladung_FNV_Gro_W_stenfelde.pdf",
+  "https://www.amt-gnoien.de/fckresources/File/StALU_satzungsgleiche_Bekanntmachungen/mehrere_Gemeinden/2026.08.05_Rastvogelkartierung_StALU.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2025/04-25.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2025/05-25.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2025/06-25.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2025/07-25.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2025/08-25.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2025/09-25.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2025/10-25.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2025/11-25.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2025/12-25.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/01-26.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/02-26.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/03-26.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/04-26.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/05-26.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/06-26.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/07-26.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/08-26.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/09-26.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/10-26.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/11-26.pdf",
+  "https://www.amt-hagenow-land.de/medien/dokumente/20261217_naka_hagenower_kommunalanzeiger.pdf?20251222132350",
+  "https://www.amt-hagenow-land.de/medien/dokumente/26053_ortsuebliche_bekanntmachung_seite_1_08_07_26_vbh_neu.pdf?20260714155102",
+  "https://www.amt-hagenow-land.de/medien/dokumente/260818_bgu3_54_hagenower_kommunalanzeiger.pdf?20260907133109",
+  "https://www.amt-hagenow-land.de/medien/dokumente/50hertz_sol_amtsblatt185x275_hagenow_rz.pdf?20261002091030",
+  "https://www.amt-hagenow-land.de/medien/dokumente/amtliche_bekanntmachung_1._nachtragssatzung_2026_amt_hagenow_land.pdf?20260911095301",
+  "https://www.amt-hagenow-land.de/medien/dokumente/amtliche_bekanntmachung_1._nachtragssatzung_2026_gemeinde_bandenitz.pdf?20260831145124",
+  "https://www.amt-hagenow-land.de/medien/dokumente/amtliche_bekanntmachung_2._nachtragssatzung_2026_gemeinde_moraas.pdf?20261102134834",
+  "https://www.amt-hagenow-land.de/medien/dokumente/ausfertigung_aenderungsbeschluss_16.11.2026.pdf?20261120104144",
+  "https://www.amt-hagenow-land.de/medien/dokumente/bekanntmachung_zur_einsichtnahme_waehlerverzeichnis_landtagswahl_2026.pdf?20260804170623",
+  "https://www.amt-hagenow-land.de/medien/dokumente/dokument__150__.pdf?20260811084843",
+  "https://www.amt-hagenow-land.de/medien/dokumente/dokument__151__.pdf?20260811085154",
+  "https://www.amt-hagenow-land.de/medien/dokumente/oeffentliche_bekanntmachung_au2.pdf?20261009084427",
+  "https://www.amt-hagenow-land.de/medien/dokumente/oeffentliche_bekanntmachung_auslegung_entwurf_2._aend._fnp_huelseburg__1__.pdf?20261113084440",
+  "https://www.amt-hagenow-land.de/medien/dokumente/oeffentliche_bekanntmachung_auslegung_geaenderter_entwurf_bp5_picher__1__.pdf?20261009083439",
+  "https://www.amt-hagenow-land.de/medien/dokumente/oeffentliche_bekanntmachung_genehmigung_3fnp_tf2_pritzier.pdf?20260710074849",
+  "https://www.amt-hagenow-land.de/medien/dokumente/oeffentliche_bekanntmachung_genehmigung_tfnp_wind_warlitz.pdf?20260710075608",
+  "https://www.amt-hagenow-land.de/medien/dokumente/oeffentliche_bekanntmachung_vorhabenbezogener_bebauungsplan_nr._3_batteriespeicheranlage_noerdlich_von_gammelin_der_gemeinde_gammelin.pdf?20261009084829",
+  "https://www.amt-hagenow-land.de/medien/dokumente/p223_44_anzeige_amtsblatt_kartierungen_abschnitt_2.pdf?20261014132956",
+  "https://www.amt-hagenow-land.de/medien/dokumente/wahlbekanntmachung_landtagswahl_2026.pdf?20260907134437",
+  "https://www.amt-hagenow-land.de/medien/dokumente/zusammenlegungsbeschluss_gross_krams.pdf?20260803101430",
+  "https://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2025/Ausgabe%2002.pdf",
+  "https://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2025/Ausgabe%2003.pdf",
+  "https://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2025/Ausgabe%2004.pdf",
+  "https://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2025/Ausgabe%2005.pdf",
+  "https://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2025/Ausgabe%2006.pdf",
+  "https://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2025/Ausgabe%2007.pdf",
+  "https://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2025/Nieparser%20Amtskurier%20Jahrgang%2033%20-%2031.01.2025.pdf",
+  "https://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2026/Ausgabe%2001-2026.pdf",
+  "https://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2026/Ausgabe%2002-2026.pdf",
+  "https://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2026/Ausgabe%2003-2026.pdf",
+  "https://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2026/Ausgabe%2004-2026.pdf",
+  "https://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2026/Ausgabe%2005-2026.pdf",
+  "https://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2026/Ausgabe%2007-2026.pdf",
+  "https://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2026/Ausgabe%2008-2026.pdf",
+  "https://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2026/Ausgabe%2009-2026.pdf",
+  "https://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2026/Ausgabe%2010-2026.pdf",
+  "https://www.amt-niepars.de/files/daten/01-amtsverwaltung/Amtsblatt/2026/Ausgabe%2011-2026.pdf",
+  "https://www.amt-niepars.de/files/daten/01-amtsverwaltung/Bekanntmachung/Ausgabe%2006-2026.pdf",
+  "https://www.amt-niepars.de/files/daten/01-amtsverwaltung/Bekanntmachung/Wahlen/2021%20-%20Bundes-%20und%20Landtagswahl/Berufung%20des%20Briefwahlvorstandes%20f%C3%BCr%20die%20Bundes-%20und%20Landtagswahl%20am%2026.09.2021.pdf",
+  "https://www.amt-niepars.de/files/daten/01-amtsverwaltung/Bekanntmachung/Wahlen/2021%20-%20Bundes-%20und%20Landtagswahl/Freiwillige%20Wahlhelfer%20gesucht%20f%C3%BCr%20die%20Bundes-%20und%20Landtagswahlen%20am%2026.09.2021.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2024_01.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2024_02.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2024_03.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2024_04.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2024_05.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2024_06.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2024_07.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2024_08.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2024_09.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2024_10.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2024_11.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2024_12.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2025_01.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2025_02.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2025_03.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2025_04.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2025_05.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2025_06.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2025_07.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2025_08.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2025_09.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2025_10.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2025_11.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2025_12.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2026_01.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2026_02.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2026_03.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2026_04.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2026_05.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2026_06.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2026_07.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2026_08.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2026_09.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2026_10.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2026_11.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2026_12.pdf",
+  "https://www.amt-ssl.de/bekanntmachungen/Anordnungsbeschluss_Gaegelow-Sternberg.pdf",
+  "https://www.amt-ssl.de/bekanntmachungen/Einsichtnahme_Jahresberichte_Spenden.pdf",
+  "https://www.amt-ssl.de/downloads/Jahreskalender_Linus_2027.pdf",
+  "https://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1006.1.PDF",
+  "https://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1029.1.PDF",
+  "https://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1058.1.PDF",
+  "https://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1075.1.PDF",
+  "https://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1123.1.PDF",
+  "https://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1161.1.PDF",
+  "https://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1186.1.PDF",
+  "https://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1198.1.PDF",
+  "https://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1233.1.PDF",
+  "https://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1283.1.PDF",
+  "https://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.1284.1.PDF",
+  "https://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.736.1.PDF",
+  "https://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.815.1.PDF",
+  "https://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.816.1.PDF",
+  "https://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.853.1.PDF",
+  "https://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.865.1.PDF",
+  "https://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.906.1.PDF",
+  "https://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.922.1.PDF",
+  "https://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.945.1.PDF",
+  "https://www.amt-stralendorf.de/index.php?La=1&NavID=3499.20&object=med,3499.982.1.PDF",
+  "https://www.amt-torgelow-ferdinandshof.de/de/altwigshagen/bekanntmachungen/ausschreibungen/2022/veroeffentlichung-ueber-beauftragung.pdf?cid=8ka",
+  "https://www.amt-torgelow-ferdinandshof.de/de/altwigshagen/bekanntmachungen/ausschreibungen/2025/auftragsbekanntmachung.pdf?cid=j8p",
+  "https://www.amt-torgelow-ferdinandshof.de/de/altwigshagen/bekanntmachungen/buergerinformationen/2024/05.612601.004-solarfeld-milchstrasse-satzung-vorentwurf.pdf?cid=c8v",
+  "https://www.amt-torgelow-ferdinandshof.de/de/altwigshagen/bekanntmachungen/buergerinformationen/2024/bekanntmachung-einwohnerversammlung-ot-wietstock-am-20.09.2024.pdf?cid=dob",
+  "https://www.amt-torgelow-ferdinandshof.de/de/altwigshagen/bekanntmachungen/buergerinformationen/2024/mandatsverlust-hagenow.pdf?cid=ceg",
+  "https://www.amt-torgelow-ferdinandshof.de/de/altwigshagen/bekanntmachungen/buergerinformationen/2024/oeffentliche-bekanntmachung-27-3-grstg-fuer-2024-altwigshagen.pdf?cid=c5v",
+  "https://www.amt-torgelow-ferdinandshof.de/de/altwigshagen/bekanntmachungen/buergerinformationen/2025/information-ueber-die-aufkommensneutralitaet-und-festsetzung-der-hebesaetze-in-der-gemeinde-altwigshagen.pdf?cid=iwa",
+  "https://www.amt-torgelow-ferdinandshof.de/de/altwigshagen/bekanntmachungen/buergerinformationen/2025/oeffentliche-bekanntmachung-einwohnerversammlung-am-28.02.2025.pdf?cid=eij",
+  "https://www.amt-torgelow-ferdinandshof.de/de/altwigshagen/bekanntmachungen/buergerinformationen/2026/bekanntmachung-internet.pdf?cid=jzd",
+  "https://www.amt-torgelow-ferdinandshof.de/de/altwigshagen/bekanntmachungen/buergerinformationen/2026/einladung-gewaesserschau-2026.pdf?cid=jz7",
+  "https://www.amt-torgelow-ferdinandshof.de/de/altwigshagen/bekanntmachungen/buergerinformationen/2026/oeffentliche-bekanntmachung-aenderung-kehrbezirksstruktur-amt-torgelow-ferdinandshof.pdf?cid=kig",
+  "https://www.amt-zarrentin.de/downloads/datei/Y2RkNjI5MTZlYWM3NzFlZHpUdHFod0kwamJmNmEybU9wTVdFY1pjMDJDeE5zSXJyRHVRZ2ZBSk5uRnJuZDM1V2l1RExxZmZ5T2VBbjBYam4vRHQzSjNwaHBIZ1hqbSt6SDE5aG84NVFKWEZaajRZazcxMWNSelUwQ211bDNzZ293dkthazd3U2FENDRTUDAvRElhUENPN1RzVnd2bjhaVHAzdEJMWEkzMUVZVXVQeGdrMXFyMUN3dDdJOD0",
+  "https://www.amt-zarrentin.de/downloads/datei/YmU0NzM3YTFmYjAxMDRjMEdNYTQvbkU3R2R3SCtxWE1qZmRCeVlyYnp1ZXRSaEtZRmw5bUh6MDczejJzNTVDOWdJejJOTmw0YkR6VmovQlhIWnRXNnBQRUtib3RmdkRIRjRLUHY4a1RkWlE2SDlCRzNDRkgyTEpPcGVib1hmNGtxS0NSODczSk9ucndTYUtoMXVpZmNJMFZyYlZuUEsrSFJuUG5maVMxUVFnSzhSWmZIVThhMjZSTnJNcz0",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/97041/SchoenbeckSatzung-Entwurf2023-09-28.pdf",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/97379/2023-05-11_Begr%C3%BCndung_Vorentwurf.pdf",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/97380/2023-05-11_Vorentwurf_11_5_23-Plan_M1_3000.pdf",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/97381/2023-02-01_VE-Plan.pdf",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/97928/2024_06_06_Ausfuehrungs_AO.pdf",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/99566/2026-04-09_PVA_Rattey_Ausgliederungskarte.pdf",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/99567/2026-04-15_Entwurf_%C3%84VO_LSG_Brohmer_Berge_PVA_Weingut_Rattey.pdf",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/99568/2026-04-22_Bekanntmachung_PDF_.pdf",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/99850/2026_09_17_Bek_Genehmigung_1.%C3%84nd._sTFNP.pdf",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/99894/2026-10-22_Bekanntmachung.pdf",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/99895/2026-09-18_Satzung.pdf",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/99896/2026-09-04_Begr%C3%BCndung.pdf",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/99897/2026-08-06_Zusammenfassende_Erkl%C3%A4rung.pdf",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/99917/2026-11-02_Bekanntmachung_Aufstellung__Entwurf_(PDF).pdf",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/99918/2026-06-30_Begr%C3%BCndung.pdf",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/99919/2026-06-30_Planzeichnung.pdf",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/99928/22_JAB_2024.pdf",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/99929/22_JAB_2025.pdf",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/99931/2026_11_Sechste_AendSatz_Benutzung_Einrichtung.pdf",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/99948/24_JAB_2025.pdf",
+  "https://www.amtboizenburgland.de/downloads/datei/MDM2NGQyMzA0NDA1ODAwM0VCVEFqd0NNSlZnNkx2ZENPUk1aTnBtblRUNlNXbDJwdW5XeDNhU0VUU3prbThJcDdpZjVZTS9BNlFsT0tpNy9PZTJPbnRvMk1iRDNPaE1uOUl0bE01a0dXZCtaSzJHV3ZBN0twZEhDeHczb3ZaMks4L3JLT3Q0UFk2WnNVaVgvUzZKZ05VR3FEQTd5WEN1VVNTdVh2aktOSy9iOUtKTUVWV0NRY1BwZkw3QT0",
+  "https://www.amtboizenburgland.de/medien/dokumente/2026_07_27_stellenausschreibung_sb_feuerwehr__1__.pdf?20260727104252",
+  "https://www.amtboizenburgland.de/medien/dokumente/2026_10_16_strabag_schwerin_luettenmark_1.ba.pdf?20261016093838",
+  "https://www.amtboizenburgland.de/medien/dokumente/2202_06_23_wahlbekanntmachung_schwanheide.pdf?20220623143521",
+  "https://www.amtboizenburgland.de/medien/dokumente/bekanntmachung_ueber_das_recht_auf_einsichtnahme_in_das_waehlerverzeichnis_und_die_erteilung_von_wahlscheinen_fuer_die_wahl_des_landtages_am_20._september_2026.pdf?20260810110430",
+  "https://www.amtboizenburgland.de/medien/dokumente/bericht_ueber_die_zuwendungen_im_kalenderjahr_2025.pdf?20260604093450",
+  "https://www.amtboizenburgland.de/medien/dokumente/sitzung_amtsausschuss_boizenburg_land_am_08.12.2026.pdf?20261125100236",
+  "https://www.amtboizenburgland.de/medien/dokumente/sitzung_amtsausschuss_boizenburg_land_am_30.06.2026.pdf?20260617122928",
+  "https://www.amtboizenburgland.de/medien/dokumente/sitzung_des_amtsausschusses_am_21.04.2026.pdf?20260409092602",
+  "https://www.amtboizenburgland.de/medien/dokumente/sitzung_des_amtsausschusses_boizenburg_land_am_06.10.2026.pdf?20260925120232",
+  "https://www.amtboizenburgland.de/medien/dokumente/sitzung_des_amtsausschusses_boizenburg_land_am_10.11.2026.pdf?20261028115614",
+  "https://www.amtboizenburgland.de/medien/dokumente/stellenausschreibung_azubi_2027.pdf?20261020133053",
+  "https://www.amtboizenburgland.de/medien/dokumente/stellenausschreibung_fuer_vergabe_und_haushalt.pdf?20260224134305",
+  "https://www.amtboizenburgland.de/medien/dokumente/stellenausschreibung_hoch_und_tiefbau_ing..pdf?20261016083754",
+  "https://www.amtboizenburgland.de/medien/dokumente/stellenausschreibung_sachbearbeitung_baumkontrollen_und_wildschaeden.pdf?20260813102554",
+  "https://www.amtboizenburgland.de/medien/dokumente/stellenausschreibung_sachbearbeitung_strassenverkehr_und_ordnungsangelegenheiten.pdf?20261111093657",
+  "https://www.amtboizenburgland.de/medien/dokumente/wahlbekanntmachung_landtagswahl__1__.pdf?20260910143110",
+  "https://www.amtboizenburgland.de/medien/dokumente/widerspruch_gegen_die_weitergabe_der_meldedaten.pdf?20260212102626",
+  "https://www.burg-stargard.de/wp-content/uploads/2026/07/Haushaltssatzung-2026-Amt-Stargarder-Land.pdf",
+  "https://www.burg-stargard.de/wp-content/uploads/2026/07/Haushaltssatzung-2026-Coelpin-fuer-Bekanntmachung.pdf",
+  "https://www.burg-stargard.de/wp-content/uploads/2026/07/Haushaltssatzung-2026-Gross-Nemerow-fuer-Bekanntmachung.pdf",
+  "https://www.burg-stargard.de/wp-content/uploads/2026/07/Haushaltssatzung-2026-Holldorf.pdf",
+  "https://www.burg-stargard.de/wp-content/uploads/2026/07/Haushaltssatzung-2026-Lindetal-fuer-Bekanntmachung.pdf",
+  "https://www.burg-stargard.de/wp-content/uploads/2026/09/2025-11-04-Bekanntmachung-zum-Nachruecken-einer-Ersatzperson-in-der-Gemeindevertretung-Burg-Stargard.pdf",
+  "https://www.burg-stargard.de/wp-content/uploads/2026/09/2026-01-06-oeff.-Bekanntmachung-Nachruecker-Ludwig-1.pdf",
+  "https://www.burg-stargard.de/wp-content/uploads/2026/09/2026-07-08-Bekanntmachung-§-3-Abs.-2-VB-B-Plan-Nr.-25-Solarpark-Kiesgrube-Cammin.pdf",
+  "https://www.burg-stargard.de/wp-content/uploads/2026/09/Bekanntmachung-zum-Mandatsverzicht-in-der-Gemeindevertretung-Gross-Nemerow.pdf",
+  "https://www.burg-stargard.de/wp-content/uploads/2026/10/1.-Nachtragshaushaltssatzung-2026-Coelpin-fuer-Bekanntmachung.pdf",
+  "https://www.burg-stargard.de/wp-content/uploads/2026/10/2-1.-Nachtragshaushaltssatzung-2026-Holldorf.pdf",
+  "https://www.burg-stargard.de/wp-content/uploads/2026/11/1.-Nachtragshaushaltssatzung-2026-Lindetal-1.pdf",
+  "https://www.burg-stargard.de/wp-content/uploads/2026/11/Bekanntmachung-JA-2025-Coelpin.pdf",
+  "https://www.burg-stargard.de/wp-content/uploads/2026/11/Bekanntmachung-JA-2025-Gross-Nemerow-Bekanntmachung.pdf",
+  "https://www.burg-stargard.de/wp-content/uploads/2026/11/Bekanntmachung-Jahresabschluss-Gemeinde-Holldorf-2025.pdf",
+  "https://www.burg-stargard.de/wp-content/uploads/2026/11/Bekanntmachung-Jahresabschluss-Gemeinde-Lindetal-2025.pdf",
+  "https://www.burg-stargard.de/wp-content/uploads/2026/11/Haushaltssatzung-2027-Gemeinde-Coelpin.pdf",
+  "https://www.burg-stargard.de/wp-content/uploads/2026/11/Haushaltssatzung-2027-Gross-Nemerow-fuer-Bekanntmachung.pdf",
+  "https://www.burg-stargard.de/wp-content/uploads/2026/11/Haushaltssatzzung-2027-Gemeinde-Holldorf.pdf",
+  "https://www.burg-stargard.de/wp-content/uploads/2026/11/Ortsuebliche-Bekanntmachung-Grenztermin.pdf",
+  "https://www.dargun.de/files/bilder/aktuelles/veranstaltungen/260420%20WBV%20UTMP%20-%20Ver%C3%B6ffentlichungstext%20GWU%202026.pdf",
+  "https://www.dargun.de/files/bilder/aktuelles/veranstaltungen/260826%20WBV%20UTMP%20-%20Terminplan%20der%20Gew%C3%A4sserschau%202026.pdf",
+  "https://www.dargun.de/files/bilder/aktuelles/veranstaltungen/Anzeige_Ver%C3%B6ffentlichung%20Gew%C3%A4sserschau.pdf",
+  "https://www.dargun.de/files/bilder/aktuelles/veranstaltungen/Bekanntmachung%20%20Gew%C3%A4ssermahd%202026.pdf",
+  "https://www.dargun.de/files/bilder/aktuelles/veranstaltungen/Bekanntmachung%20Fischereischeinpr%C3%BCfung%20Aushang%20Oktober%202026.pdf",
+  "https://www.dargun.de/files/bilder/aktuelles/veranstaltungen/Bekanntmachung%20Fischereischeinpr%C3%BCfung%20Februar%2026.pdf",
+  "https://www.dargun.de/files/bilder/aktuelles/veranstaltungen/Bekanntmachung%20Fischereischeinpr%C3%BCfung%20November%202025doc.pdf",
+  "https://www.dargun.de/files/bilder/aktuelles/veranstaltungen/Bekanntmachung%20Fischereischeinpr%C3%BCfung%20November%202026%20A.pdf",
+  "https://www.dargun.de/files/bilder/aktuelles/veranstaltungen/Bekanntmachung%20Fischereischeinpr%C3%BCfung%20November%202026%20Formular.pdf",
+  "https://www.dargun.de/files/bilder/aktuelles/veranstaltungen/Bekanntmachung%20GWU%202026.pdf",
+  "https://www.dargun.de/files/bilder/aktuelles/veranstaltungen/FBV%20Neukalen-Warsow%20-%20Ladung%20zum%20Anh%C3%B6rungstermin%20mit%20Bekanntmachung.pdf",
+  "https://www.dargun.de/files/bilder/aktuelles/veranstaltungen/FBV%20Neukalen-Warsow%20Bekanntgabe%20Flurbereinigungsplan.pdf",
+  "https://www.dargun.de/files/bilder/aktuelles/veranstaltungen/Gew%C3%A4sserschau%202026%202.11..pdf",
+  "https://www.dargun.de/files/bilder/veranstaltungen/Bekanntmachung%20GWU%202025a.pdf",
+  "https://www.dargun.de/files/downloads/2%20Politik/Endg%C3%BCltiges%20Ergebnis%20der%20Stichwahl%20zum%20B%C3%BCrgermeister%20am%2023.06.2024.pdf",
+  "https://www.dargun.de/files/downloads/3%20Bekanntmachungen%20und%20Ortsrecht/2025_04_08_Bekanntmachung_Bericht%20%C3%BCber%20die%20am%2008.04.25%20durchgef%C3%BChrte%20%C3%BCber%C3%B6rtliche%20unvermutete%20Kassenpr%C3%BCfung%20der%20Stadt%20Dargun.pdf",
+  "https://www.dargun.de/files/downloads/3%20Bekanntmachungen%20und%20Ortsrecht/Beh%C3%B6rden_Verb%C3%A4nde_Unternehmen/2023_06_14_Bekanntmachung%20%28003%29.pdf",
+  "https://www.dummerstorf.de/downloads/datei/YTg0MzI0NDFjMmNiZTkyMm9wNHZHWllncnF1aTlzNlVDbnZXOFJkMWx5K3NqRHBqb2NSS2NIOU9FN0NsLzQ3T3pVTzYyVkw2TUIxeFpZckFiOUpUN0ltWTZscDV6NVIrcDRJUzBsalNzQkNPMDRCK0xNa083WlN5L3htSEpmMk5TK3hJdnl4emJGSnd4cTFPRlFxdWpDM2JYWkFIM2xrMElwZDB1QT09",
+  "https://www.dummerstorf.de/downloads/datei/ZjAzMDM1OWEyNDM3OWE1ODlaTVoxU1NTU25WejlsbERDUjZlaEZOTUk3ejd2bnlZbjZkZkw4eG1PaEdvalkzN25uN0E3dDhiRGhUWlZ1RVF6VStPWnNmbmdwN1k5bmNYcndiaWVscC9YdzhkaVNuRWRZaXNqVkpMOWlLbnA0UXUwU1YvcEl4ZlJLU0NFM2JFbk5FaXRSVm1ESzU0NWVibGZ1Qk1Idz09",
+  "https://www.friedland-mecklenburg.de/images/0_Termine/Bekanntmachung_Wahlergebnisse.pdf",
+  "https://www.friedland-mecklenburg.de/images/2026/08/wahlbekanntmachung2026.pdf",
+  "https://www.gadebusch.de/medien/dokumente/akteursbeteiligung_mbsk_2026.pdf?20260728101356",
+  "https://www.gadebusch.de/medien/dokumente/oeffentl._zustellung__1__.pdf?20261110113528",
+  "https://www.gadebusch.de/medien/dokumente/oeffentl._zustellung__2__.pdf?20261110113947",
+  "https://www.gadebusch.de/medien/dokumente/oeffentl._zustellung__3__.pdf?20261110114251",
+  "https://www.gadebusch.de/medien/dokumente/oeffentliche_bekanntmachung__310__.pdf?20260911115743",
+  "https://www.gadebusch.de/medien/dokumente/oeffentliche_bekanntmachung__325__.pdf?20261126160759",
+  "https://www.gadebusch.de/medien/dokumente/oeffentliche_bekanntmachung_des_endgueltigen_wahlergebnisses_zur_wahl_des_buergermeisters_in_der_gemeinde_muehlen_eichsen_am_18._januar_2026.pdf?20260120093938",
+  "https://www.gadebusch.de/medien/dokumente/oeffentliche_bekanntmachung_jahresabschluss_amt_gadebusch_2022_2023.pdf?20251219100852",
+  "https://www.gadebusch.de/medien/dokumente/oeffentliche_zustellung__17__.pdf?20260109120511",
+  "https://www.gadebusch.de/medien/dokumente/oeffentliche_zustellung__77__.pdf?20261029093947",
+  "https://www.gadebusch.de/medien/dokumente/oeffentliche_zustellung__78__.pdf?20261127114450",
+  "https://www.gadebusch.de/medien/dokumente/oeffentliche_zustellung_adoris_gmbh.pdf?20261103165328",
+  "https://www.gadebusch.de/medien/dokumente/oeffentliche_zustellung_rhh_wielandstrasse_gmbh.pdf?20261103165907",
+  "https://www.gadebusch.de/medien/dokumente/oeffentliche_zustellung_tirendo_gmbh_fuer_toroleo_tyres_tt_gmbh_co._kg.pdf?20261103165103",
+  "https://www.gemeinde-graalmueritz.de/fileadmin/media/Gemeindekurier/Gemeindekurier-Redaktionsstatut_2020.pdf",
+  "https://www.gemeinde-graalmueritz.de/fileadmin/media/Gemeindekurier/Gemeindekurier_April_2026.pdf",
+  "https://www.gemeinde-graalmueritz.de/fileadmin/media/Gemeindekurier/Gemeindekurier_August_2025.pdf",
+  "https://www.gemeinde-graalmueritz.de/fileadmin/media/Gemeindekurier/Gemeindekurier_August_2026.pdf",
+  "https://www.gemeinde-graalmueritz.de/fileadmin/media/Gemeindekurier/Gemeindekurier_Dezember_2025.pdf",
+  "https://www.gemeinde-graalmueritz.de/fileadmin/media/Gemeindekurier/Gemeindekurier_Dezember_2026.pdf",
+  "https://www.gemeinde-graalmueritz.de/fileadmin/media/Gemeindekurier/Gemeindekurier_Februar_2026.pdf",
+  "https://www.gemeinde-graalmueritz.de/fileadmin/media/Gemeindekurier/Gemeindekurier_Januar_2026.pdf",
+  "https://www.gemeinde-graalmueritz.de/fileadmin/media/Gemeindekurier/Gemeindekurier_Juli_2025.pdf",
+  "https://www.gemeinde-graalmueritz.de/fileadmin/media/Gemeindekurier/Gemeindekurier_Juli_2026.pdf",
+  "https://www.gemeinde-graalmueritz.de/fileadmin/media/Gemeindekurier/Gemeindekurier_Juni_2025.pdf",
+  "https://www.gemeinde-graalmueritz.de/fileadmin/media/Gemeindekurier/Gemeindekurier_Juni_2026.pdf",
+  "https://www.gemeinde-graalmueritz.de/fileadmin/media/Gemeindekurier/Gemeindekurier_Maerz_2026.pdf",
+  "https://www.gemeinde-graalmueritz.de/fileadmin/media/Gemeindekurier/Gemeindekurier_Mai_2026.pdf",
+  "https://www.gemeinde-graalmueritz.de/fileadmin/media/Gemeindekurier/Gemeindekurier_November_2025.pdf",
+  "https://www.gemeinde-graalmueritz.de/fileadmin/media/Gemeindekurier/Gemeindekurier_November_2026.pdf",
+  "https://www.gemeinde-graalmueritz.de/fileadmin/media/Gemeindekurier/Gemeindekurier_Oktober_2025.pdf",
+  "https://www.gemeinde-graalmueritz.de/fileadmin/media/Gemeindekurier/Gemeindekurier_Oktober_2026.pdf",
+  "https://www.gemeinde-graalmueritz.de/fileadmin/media/Gemeindekurier/Gemeindekurier_September_2025.pdf",
+  "https://www.gemeinde-graalmueritz.de/fileadmin/media/Gemeindekurier/Gemeindekurier_September_2026.pdf",
+  "https://www.gemeinde-ostseebad-heringsdorf.de/index.php?La=1&NavID=3557.24&object=med,3557.1087.1.PDF",
+  "https://www.gemeinde-zingst.de/fileadmin/Ablage/Dokumente/Bekanntmachungen/Buerger-_und_Ordnungsamt/2026/Information_Laubannahme.pdf",
+  "https://www.gemeinde-zingst.de/fileadmin/Ablage/Dokumente/Bekanntmachungen/Buerger-_und_Ordnungsamt/Fischereischein_Umtausch.pdf",
+  "https://www.gemeinde-zingst.de/fileadmin/Ablage/Dokumente/Bekanntmachungen/Buerger-_und_Ordnungsamt/Flyer_Onlinbeantragung_Fuehrungszeugnis.pdf",
+  "https://www.gemeinde-zingst.de/fileadmin/Ablage/Dokumente/Bekanntmachungen/Buerger-_und_Ordnungsamt/Fuehrungszeugnis_online_beantragen.pdf",
+  "https://www.gemeinde-zingst.de/fileadmin/Ablage/Dokumente/Bekanntmachungen/Buerger-_und_Ordnungsamt/UEbermittlungssperre_Bundeswehr.pdf",
+  "https://www.gemeinde-zingst.de/fileadmin/Ablage/Dokumente/Bekanntmachungen/Finanz-_und_Sozialverwaltungsamt/2020/BK_JA_2020_u._Anlagen.pdf",
+  "https://www.gemeinde-zingst.de/fileadmin/Ablage/Dokumente/Bekanntmachungen/Finanz-_und_Sozialverwaltungsamt/2020/Beteiligungsbericht_2019.pdf",
+  "https://www.gemeinde-zingst.de/fileadmin/Ablage/Dokumente/Bekanntmachungen/Finanz-_und_Sozialverwaltungsamt/2021/BK_JA_2021_u._Anlagen.pdf",
+  "https://www.gemeinde-zingst.de/fileadmin/Ablage/Dokumente/Bekanntmachungen/Finanz-_und_Sozialverwaltungsamt/2021/Beteiligungsbericht_2020.pdf",
+  "https://www.gemeinde-zingst.de/fileadmin/Ablage/Dokumente/Bekanntmachungen/Finanz-_und_Sozialverwaltungsamt/2022/BK_JA_2022_u._Anlagen.pdf",
+  "https://www.gemeinde-zingst.de/fileadmin/Ablage/Dokumente/Bekanntmachungen/Finanz-_und_Sozialverwaltungsamt/2022/Beteiligungsbericht_2021.pdf",
+  "https://www.gemeinde-zingst.de/fileadmin/Ablage/Dokumente/Bekanntmachungen/Finanz-_und_Sozialverwaltungsamt/2023/BK_JA_2023_u._Anlagen.pdf",
+  "https://www.gemeinde-zingst.de/fileadmin/Ablage/Dokumente/Bekanntmachungen/Finanz-_und_Sozialverwaltungsamt/2023/Bekanntmachung_xRechnung.pdf",
+  "https://www.gemeinde-zingst.de/fileadmin/Ablage/Dokumente/Bekanntmachungen/Finanz-_und_Sozialverwaltungsamt/2023/Beteiligungsbericht_2022.pdf",
+  "https://www.gemeinde-zingst.de/fileadmin/Ablage/Dokumente/Bekanntmachungen/Finanz-_und_Sozialverwaltungsamt/2024/Beteiligungsbericht_2023.pdf",
+  "https://www.gemeinde-zingst.de/fileadmin/Ablage/Dokumente/Bekanntmachungen/Finanz-_und_Sozialverwaltungsamt/2025/Beteiligungsbericht_2024.pdf",
+  "https://www.gemeinde-zingst.de/fileadmin/Ablage/Dokumente/Bekanntmachungen/Finanz-_und_Sozialverwaltungsamt/2026/4._AEnder._Kita-Satzung_Gemeinde_Zingst.pdf",
+  "https://www.gemeinde-zingst.de/fileadmin/Ablage/Dokumente/Bekanntmachungen/Finanz-_und_Sozialverwaltungsamt/2026/BK_JA_2024_Anlagen.pdf",
+  "https://www.gemeinde-zingst.de/fileadmin/Ablage/Dokumente/Bekanntmachungen/Finanz-_und_Sozialverwaltungsamt/2026/Beteiligungsbericht_2025-Endfassung.pdf",
+  "https://www.gemeinde-zingst.de/fileadmin/Ablage/Dokumente/Satzungen/Sozialverwaltung/Kita-Satzung_2026.pdf",
+  "https://www.grabow.de/wp-content/uploads/2024/04/Amtsanzeiger_2025_02.pdf",
+  "https://www.grabow.de/wp-content/uploads/2024/11/Amtsanzeiger_2025_04.pdf",
+  "https://www.grabow.de/wp-content/uploads/2024/12/Ausgabe-Januar-2025.pdf",
+  "https://www.grabow.de/wp-content/uploads/2025/01/Amtsanzeiger_2025_05.pdf",
+  "https://www.grabow.de/wp-content/uploads/2025/01/Amtsanzeiger_2025_06.pdf",
+  "https://www.grabow.de/wp-content/uploads/2025/01/Amtsanzeiger_2025_07.pdf",
+  "https://www.grabow.de/wp-content/uploads/2025/01/Amtsanzeiger_2025_08.pdf",
+  "https://www.grabow.de/wp-content/uploads/2025/03/Ausgaben-2025.pdf",
+  "https://www.grabow.de/wp-content/uploads/2026/01/Amtsanzeiger_2026-1.pdf",
+  "https://www.grabow.de/wp-content/uploads/2026/01/Amtsanzeiger_2026_01.pdf",
+  "https://www.grabow.de/wp-content/uploads/2026/02/Amtsanzeiger_2026_02.pdf",
+  "https://www.grabow.de/wp-content/uploads/2026/03/Amtsanzeiger_2026_04.pdf",
+  "https://www.grabow.de/wp-content/uploads/2026/03/Amtsanzeiger_Grabow_03_26_korr.pdf",
+  "https://www.grabow.de/wp-content/uploads/2026/05/Amtsanzeiger_2026_05.pdf",
+  "https://www.grabow.de/wp-content/uploads/2026/06/Amtsanzeiger_2026_06.pdf",
+  "https://www.grabow.de/wp-content/uploads/2026/06/Amtsanzeiger_2026_07.pdf",
+  "https://www.grabow.de/wp-content/uploads/2026/08/Amtsanzeiger_2026_08-1.pdf",
+  "https://www.grabow.de/wp-content/uploads/2026/09/Amtsanzeiger_2026_09.pdf",
+  "https://www.grabow.de/wp-content/uploads/2026/10/Amtsanzeiger_2026_10.pdf",
+  "https://www.grabow.de/wp-content/uploads/2026/11/Amtsanzeiger_2026_11.pdf",
+  "https://www.greifswald.de/assets/12___nderungssatzung_zur__nderung_der_stra_enreinigungssatzung_nr__b_1079_43_93_vom_25_11_1993_der_universit_ts__und_hansestadt_greifswald.pdf",
+  "https://www.greifswald.de/assets/16___nderungssatzung_zur__nderung_der_stra_enreinigungsgeb_hrensatzung_nr__b_1029_51_99_vom_09_03_1999_der_universit_ts__und_hansestadt_greifswald.pdf",
+  "https://www.grevesmuehlen.de/files/bilder/Gemeinden/Grevesm%C3%BChlen/Resolution%20%281%29.pdf",
+  "https://www.grevesmuehlen.de/files/bilder/Neuigkeiten/Gesundheit%20und%20Soziales/Demenzfreundliche%20Stadt/Gesundheitskonferenz%20-%20%C3%9Cbersicht%20Themenst%C3%A4nde.pdf",
+  "https://www.grimmen.de/buergerservice/download-angebote/",
+  "https://www.guestrow.de/fileadmin/downloads/DSGVO/Archiv_Informationen_DS-GVO.pdf",
+  "https://www.guestrow.de/fileadmin/downloads/DSGVO/DSGVO-Gewerbesteuer__PDF_.pdf",
+  "https://www.guestrow.de/fileadmin/downloads/DSGVO/DSGVO-Grundsteuer__PDF_.pdf",
+  "https://www.guestrow.de/fileadmin/downloads/DSGVO/DSGVO-Hundesteuer__PDF_.pdf",
+  "https://www.guestrow.de/fileadmin/downloads/DSGVO/DSGVO-Info-bei-Stellenausschreibungen.pdf",
+  "https://www.guestrow.de/fileadmin/downloads/DSGVO/DSGVO-Stra%C3%9Fenreinigung__PDF_.pdf",
+  "https://www.guestrow.de/fileadmin/downloads/DSGVO/DSGVO-Vergn%C3%BCgungssteuer__PDF_.pdf",
+  "https://www.guestrow.de/fileadmin/downloads/DSGVO/DSGVO-WBV_Nebel__PDF_.pdf",
+  "https://www.guestrow.de/fileadmin/downloads/DSGVO/Infoblatt_Fischerei.pdf",
+  "https://www.guestrow.de/fileadmin/downloads/DSGVO/Infoblatt_Gebuehrenkasse.pdf",
+  "https://www.guestrow.de/fileadmin/downloads/DSGVO/Infoblatt_Melde-_Pass_Ausweis.pdf",
+  "https://www.guestrow.de/fileadmin/downloads/DSGVO/Informationsblatt_Erschlie%C3%9Fungsbeitr%C3%A4ge.pdf",
+  "https://www.guestrow.de/fileadmin/downloads/DSGVO/Informationsblatt_Jagdgenossenschaft.pdf",
+  "https://www.guestrow.de/fileadmin/downloads/DSGVO/Informationsblatt_Stra%C3%9Fenbaubeitr%C3%A4ge.pdf",
+  "https://www.guestrow.de/fileadmin/downloads/DSGVO/Informationsblatt_Videokonferenzen_Veranstaltungen_und_Desk-Sharing__PDF_.pdf",
+  "https://www.guestrow.de/fileadmin/downloads/Kultur/Archiv/2022-03-14_Satzung_Stadtarchiv_vom_07.03.2022.pdf",
+  "https://www.guestrow.de/fileadmin/downloads/Kultur/Archiv/2022-03-14_Stadtarchiv_Benutzungsordnung_vom_07.03.2022.pdf",
+  "https://www.guestrow.de/fileadmin/downloads/Ortsrecht___oeffentliche_Bekanntmachungen/Jahresabschluesse/2026-03-26_Bekanntmachung_JA_2022__PDF_.pdf",
+  "https://www.guestrow.de/fileadmin/downloads/satzungen/1.AenderungBetriebssatzung_Abwasserbetrieb_vom_13.12.2019.pdf",
+  "https://www.guestrow.de/fileadmin/downloads/satzungen/Betriebssatzung_SAB_vom_18.12.2018.pdf",
+  "https://www.hagenow.de/service-fuer-buerger/downloadcenter/bekanntmachungen-und-sonstiges.html",
+  "https://www.jarmen.de/gemeinden/voelschow/dokumente/oeffentliche-bekanntmachungen-gemeinde-voelschow.html",
+  "https://www.lallf.de/fileadmin/media/PDF/fischer/1_Formulare/190125_F_Antrag_FSaL_2019.pdf",
+  "https://www.lallf.de/fileadmin/media/PDF/fischer/1_Formulare/F_Antrag_zbFS_2016.pdf",
+  "https://www.landhagen.de/wp-content/uploads/2026/08/100-Hauptsatzung-des-Amtes-Landhagen-vom-25.06.2026.pdf",
+  "https://www.landhagen.de/wp-content/uploads/2026/09/100-Hauptsatzung-der-Gemeinde-Dargelin-vom-30.03.2026.pdf",
+  "https://www.landhagen.de/wp-content/uploads/2026/09/100-Lesefassung-der-Hauptsatzung-der-Gemeinde-Dersekow.pdf",
+  "https://www.landhagen.de/wp-content/uploads/2026/09/100-Lesefassung-der-Hauptsatzung-der-Gemeinde-Hinrichshagen.pdf",
+  "https://www.landhagen.de/wp-content/uploads/2026/09/100-Lesefassung-der-Hauptsatzung-der-Gemeinde-Mesekenhagen.pdf",
+  "https://www.landhagen.de/wp-content/uploads/2026/09/100-Lesefassungen-der-Hauptsatzung-der-Gemeinde-Behrenhoff.pdf",
+  "https://www.landhagen.de/wp-content/uploads/2026/09/100-Lesefassungen-der-Hauptsatzung-der-Gemeinde-Dargelin.pdf",
+  "https://www.landhagen.de/wp-content/uploads/2026/09/100-Lesefassungen-der-Hauptsatzung-der-Gemeinde-Levenhagen.pdf",
+  "https://www.landhagen.de/wp-content/uploads/2026/09/100-Lesefassungen-der-Hauptsatzung-der-Gemeinde-Neuenkirchen.pdf",
+  "https://www.landhagen.de/wp-content/uploads/2026/09/100-Lesefassungen-der-Hauptsatzung-der-Gemeinde-Wackerow.pdf",
+  "https://www.landhagen.de/wp-content/uploads/2026/09/100-Lesefassungen-der-Hauptsatzung-der-Gemeinde-Weitenhagen.pdf",
+  "https://www.landhagen.de/wp-content/uploads/2026/09/101-Lesefassung-Geschaeftsordnung-der-Gemeinde-Behrenhoff.pdf",
+  "https://www.landhagen.de/wp-content/uploads/2026/09/101-Lesefassung-Geschaeftsordnung-der-Gemeinde-Dersekow.pdf",
+  "https://www.landhagen.de/wp-content/uploads/2026/09/101-Lesefassung-Geschaeftsordnung-der-Gemeindevertretung-Neuenkirchen.pdf",
+  "https://www.landhagen.de/wp-content/uploads/2026/10/02edb8e020a24352bc0698f0c879f8eb.pdf",
+  "https://www.landhagen.de/wp-content/uploads/2026/10/2026-10-28-3.-Satzung-zur-Aenderung-der-Gebuehrensatzung-Veroeffentlichung-PDF.pdf",
+  "https://www.landhagen.de/wp-content/uploads/2026/10/2026-10.pdf",
+  "https://www.landhagen.de/wp-content/uploads/2026/11/08.-Bekanntmachung-im-Internet_Widmungsverfuegung-Strasse-_Am-Jaegerstieg_mit-Lageplan-Stand-12.11.2026.pdf",
+  "https://www.landhagen.de/wp-content/uploads/2026/11/11925_Aushang_OrtsueblBekanntmachung_OffenlNiederschrift.pdf",
+  "https://www.landhagen.de/wp-content/uploads/2026/11/220-Lesefassung-Satzung-ueber-die-Erhebung-einer-Hundesteuer.pdf",
+  "https://www.luebtheen.de/downloads/datei/Nzg1ZGFkNTFlNjNhNDE4MzkzaXdtVlpORG04R1VNYXNLWUZKZjdXYVlWWVpsU0JBUUpnL0duSVBPckJNaE1RQWFZY3l3ejZ0eXVFYVd5cGw2YTlxd0JydTZUOEdlSERhdUh0SHlqekhETE5obU5JZGxBSDJlUUZPcTFUZUpGOGlGNWp2ekd0OS9YRFhvSUdxYUFQbjZVMDZwZmFDVGV2TDA5LzcwRnVHVFA0cmorK3N2VHhXdXA0Ym90UU9LNkxrTjBFTHdwc25GdW53MzZLTDQwa1Q0amdGSXNKOWdsazhMS3hUNUVSV0haait0RXNkaWdQMk5HbGJiVzA9",
+  "https://www.luebtheen.de/downloads/datei/OWU0ODU3NWIxZThhNWUwMHFIcVh0a3RkVkx5T0JSZ2V4emp4Q05HVnN5cGdpcC9tYll3RTRlc2FoZEpXK1gxek5kZ1hyck5Sc24vS0pTMWZwWUc5MjZ2Z2ZsOHBUUHFyMEZ6Qy9JVkVOWFUzNkQxRXIwa3dabnFmNTNsSjdXZ1pnN0oyUEdCQy9kWHZITk95aG5IcXhuSGpFbmwzK2NuRzVFb0JyZzhtWmJWcHFHS3VMcnIyeHppYVFkSlU3bEUxSVVyazF1TjhSa3lOcEFoeDBPMVZWNG9xTzcxMmoyQlB1WFhUREpmUzJUeVRTNFRKRnJERmlhWGJ4RHE2VHRhZ3BQcUJGdHplY3FtdHViK2Q",
+  "https://www.luebtheen.de/medien/dokumente/2026_08_18_bekanntmachung_einsicht_ins_waehlerverzeichnis_und_die_erteilung_von_wahlscheinen.pdf?20260907143706",
+  "https://www.luebtheen.de/medien/dokumente/2026_08_18_muster_stimmzettel_wahl_der_buergermeisterin_oder_des_buergermeisters.pdf?20260907143706",
+  "https://www.luebtheen.de/medien/dokumente/2026_08_18_wahlbekanntmachung_wahl_zum_landtag_von_mv_und_wahl_zur_buergermeisterin_oder_buergermeister_stadt_luebtheen.pdf?20260907143706",
+  "https://www.luebtheen.de/medien/dokumente/2026_09_08_bekanntmachung_oa.pdf?20261125162346",
+  "https://www.luebtheen.de/medien/dokumente/2026_09_08_bekanntmachung_sitzung_ob_jessenitz_08_09_2026.pdf?20261125162346",
+  "https://www.luebtheen.de/medien/dokumente/2026_09_10_bekanntmachung_ba_10.09.2026.pdf?20261125162346",
+  "https://www.luebtheen.de/medien/dokumente/2026_09_17_oeffentliche_bekanntmachung_sitzung_ortsbeirat_goesslow_am_17.09.2026.pdf?20261125162346",
+  "https://www.luebtheen.de/medien/dokumente/2026_09_24_bekanntmachung_1._aenderung_des_vorhabenbezogenen_bebauungsplans_nr._13_einkaufsmarkt.pdf?20261013104948",
+  "https://www.luebtheen.de/medien/dokumente/2026_09_25_bekanntmachung_wahl_des_jagdvorstandes_der_jagdgenossenschaft_garlitz_gudow.pdf?20261104140107",
+  "https://www.luebtheen.de/medien/dokumente/2026_09_25_oeffentliche_bekanntmachung_des_entgueltigen_wahlergebnis_zur_wahl_des_buergermeisters_am_20.09.2026.pdf?20260925111152",
+  "https://www.luebtheen.de/medien/dokumente/2026_10_13_bekanntmachung_sa.pdf?20261125162346",
+  "https://www.luebtheen.de/medien/dokumente/2026_10_15_oeffentliche_bekanntmachung_sitzung_ortsbeirat_garlitz_am_15.10.2026.pdf?20261125162346",
+  "https://www.luebtheen.de/medien/dokumente/2026_11_16_oeffentliche_bekanntmachung_sitzung_ortsbeirat_jessenitz_am_16.11.2026.pdf?20261125162346",
+  "https://www.luebtheen.de/medien/dokumente/2026_11_19_oeffentliche_bekanntmachung_sitzung_ortsbeirat_goesslow_am_19.11.2026.pdf?20261125162346",
+  "https://www.luebtheen.de/medien/dokumente/2026_11_24_oeffentliche_bekanntmachung_ausschusses_fuer_ordnung_sicherheit_umwelt_und_naturschutz_24.11.2026.pdf?20261125162346",
+  "https://www.luebtheen.de/medien/dokumente/2026_11_26_oeffentliche_bekanntmachung_des_bau_und_wirtschaftsausschusses_26.11.2026.pdf?20261125162346",
+  "https://www.luebtheen.de/medien/dokumente/2026_12_10_oeffentliche_bekanntmachung_sitzung_der_stadtvertretung_luebtheen_am_10.12.2026.pdf?20261125162346",
+  "https://www.luebtheen.de/medien/dokumente/stelle_bauhof.pdf?20261015160717",
+  "https://www.moenkebude.de/wp-content/uploads/2024/11/StettinerHaff_UK_2024_2025_e.pdf",
+  "https://www.neubrandenburg.de/media/custom/2751_5663_1.PDF?1565005362",
+  "https://www.neubrandenburg.de/media/custom/3330_2243_1.PDF?1622717511",
+  "https://www.neubrandenburg.de/media/custom/3330_8027_1.PDF?1782976961",
+  "https://www.neubrandenburg.de/media/custom/3330_9366_1.PDF?1791543697",
+  "https://www.neubrandenburg.de/media/custom/3330_9471_1.PDF?1793960022",
+  "https://www.neubukow-salzhaff.de/downloads/datei/NDg1ZmIzYzdmMmYyNjFlMVhpeXdzb2xIWlByQW82ejFKeTIyZUhSQldJaU9vRjJudjlNdUFicU5Wd3pJbHNKTGp0dnZRQkVPdzVIb2xNVEM0Qkw4cnludm10ZkxRWUVra2ZoWUVFK1ZGeWt2UnJtSVN2YWZ3bFY2MTJ5WTU5NFUxREQ1QkRkRHpFVGV3SnBSVGN1VEZkVDZJTlUvaGYrampjVElVajhxMkNobXlhV29ya1F5aUVyUmxIbz0",
+  "https://www.neubukow-salzhaff.de/downloads/datei/ZmExNTI5ZDhmZTUyNTdiNXJTcElONGxyR3haMjcvaDNGS0s4SlpXdVFjckRHeDdYVFlyZnY1Tk51d2tIYWwwQUZpaUI1enlTVWJXakZSeE5RYWNhYytCQlBLWGxYUW8rOW5oM1Bxb1NSTUcyR0JSNC9NWk55S2QvN2tlWHZEOWNjKy9wZk1XeStIN2hVbU5UMlhReEIyZnFZcVlhdXhpWEdGWDdOOXZoR281cWNnK1pLUUdyMXNJK2JxZitXNDJaZ295dUNueitQb2d2WmVPZA",
+  "https://www.neubukow-salzhaff.de/portal/dokumenteplus-900000072-25940.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000031&brotID=900000031",
+  "https://www.neubukow-salzhaff.de/portal/dokumenteplus-900000073-25940.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000031&brotID=900000031",
+  "https://www.neubukow-salzhaff.de/portal/dokumenteplus-900000074-25940.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000031&brotID=900000031",
+  "https://www.neubukow-salzhaff.de/portal/dokumenteplus-900000075-25940.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000031&brotID=900000031",
+  "https://www.neubukow-salzhaff.de/portal/dokumenteplus-900000076-25940.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000031&brotID=900000031",
+  "https://www.neubukow-salzhaff.de/portal/dokumenteplus-900000077-25940.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000031&brotID=900000031",
+  "https://www.neubukow-salzhaff.de/portal/dokumenteplus-900000078-25940.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000031&brotID=900000031",
+  "https://www.neubukow-salzhaff.de/portal/dokumenteplus-900000079-25940.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000031&brotID=900000031",
+  "https://www.neubukow.de/wp-content/uploads/2026/02/Februar.pdf",
+  "https://www.neubukow.de/wp-content/uploads/2026/02/Januar.pdf",
+  "https://www.neubukow.de/wp-content/uploads/2026/03/Maerz-2026.pdf",
+  "https://www.neubukow.de/wp-content/uploads/2026/04/April-2026.pdf",
+  "https://www.neubukow.de/wp-content/uploads/2026/05/Mai-Sonderausgabe.pdf",
+  "https://www.neubukow.de/wp-content/uploads/2026/07/Juli-2026.pdf",
+  "https://www.neubukow.de/wp-content/uploads/2026/07/Juni-2026-1.pdf",
+  "https://www.neubukow.de/wp-content/uploads/2026/08/August-2026.pdf",
+  "https://www.neubukow.de/wp-content/uploads/2026/09/September-2026.pdf",
+  "https://www.neubukow.de/wp-content/uploads/2026/11/November-2026-2.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2024/06/24-06-13-Widmung-An-der-Heckenbahn-Teil-1-Verfuegung.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2024/07/2024-06-26-Bekanntmachung-Pasewalk.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2024/11/2024-10-30-Bekanntmachung-Eroerterung-Pasewalk.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2025/02/25-02-24-Teil-2-Uebersichtsplan-Widmung-Am-Industriepark.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2025/02/25-02-24-Teil-3-Lageplan-Widmung-Am-Industriepark.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2025/02/25-02-27-Teil-1-Verfuegung-Widmung-Am-Industriepark.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2025/12/25-12-01-Lageplan-Widmung-Vallentinscher-Kamp.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2025/12/25-12-01-Uebersichtsplan-Widmung-Vallentinscher-Kamp.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2025/12/25-12-02-Verfuegung-Widmung-Vallentinscher-Kamp.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2026/04/01_Planzeichnung-.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2026/04/01_Planzeichnung-vom-20.01.2026.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2026/04/02_Begruendung-vom-20.01.2026.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2026/04/02_Begruendung.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2026/04/03_Umweltbericht-vom-20.01.2026.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2026/04/04_Anlage-zur-Begruendung_A1_Abwaegungsprotokoll-vom-20.01.2026.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2026/04/26-04-10-Bekanntmachung-Eroerterungstermin-Stadt-Pasewalk.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2026/09/2026-09-15-BAS.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2026/09/2026-09-16-FAS.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2026/09/2026-09-23-HAS.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2026/09/2026-10-01-STVS.pdf",
+  "https://www.rehna.de/downloads/datei/M2M5NDJkN2QwOWY2MTE0OGxvSStxYjUxcGhPRnlscXJxVGxkYUdKejd5eS85WGtqb0RoNHJxMS9vZHBORmQrMGdjMUJxS05JdVkyc3hkODk5WVZNNHpWbSs2UGRzQ3F3M0c5SEhQUVF6d1JzOEVuVTFTU3RoRXpYenZma0tZU3B4Wno5Z2pYQUlmVkdacFI3UUJpam1vZHk3UVd4L2pudUVpazN4blArL2pZNGtGRHlRRSt6c2tMNzhTOVJYRjM1U2hVRzdQQ1dmSEdBNjZjeA",
+  "https://www.rehna.de/downloads/datei/MGFkYTQ5M2M4OGFlZmY1YWZ4dW9EaDIxSmtvTDcxSEp0Tm5INU9HOWtsTHFPY0pYbEtaQS96UnRYMFlPa2xFM3RIeHJkZWZudm91S2QzTDdRUGNPdVd5UkRtR1daTS8zV0g1UXlZYkJETzNQQjdyTzVjMjRyZDhhZ012dnlQRkRjYlY0bVB1cCtkT0tmc0I5bkpKaHI0TXZuZHRvemhibUZLTmVXVWNLb2ZMNXdBb2ZFcys0N2Ezanc0aVRDcFNjT3Y1REtMSm1rdi9rTFBlMXV3bzNseFFmd05vYkpwcExlVUhBN3c9PQ",
+  "https://www.rehna.de/downloads/datei/Mjg1ZjI4OThiY2Y1NmY4ZURtL241bi9yYzFBVTlseGpYNTVpdUdORTIzQWtWVjlqb29ZRndBYkNsUmIvOVJtSHdYNWxWMEFvVTEvNEZibDM3OHh1Q2RCNk11bVlzRzRJcUQ5NGk2ZnFWVE1NRTNoRzl2L3RkSm9kSllkczZFRWllbWtCQlMxWWdRaTA4SExJZFdISDRwRlR5ZFVuQlUzR1diNEVnQT09",
+  "https://www.rehna.de/downloads/datei/MjhlYzQyYTczOWI4ZDRkZGZwZnZqWHRDRXVqM0JNbzRmN1orUGZKUjlIVFEyekg3bjA3MkR5L0hLdTFOMExQL1FXVGtkcXpCV080WmYycSs1bXJjU2ZLWkNHK1YzeWZUOW1XdXVZMmpqaTRXbVo0bS84dndaWks5dDR2Z3BvQWpHRlo4SW5VVDgvWkpqWU0wdGJWQ0hGa0VTSFRwWXlOTlJaRzFIZy9FUnIwRy94WnFxcjJmSi9CL244SUgyVXN5UlZoYi9BNlVIeTVFbUNZVg",
+  "https://www.rehna.de/downloads/datei/N2U4MWQzMjE2NmVhMjY4YVprMHMzSGZwTDFtOWptSExVYWxYUnR5c0ZYODNreEkzMFVEeEM5U0NOUS9mdXcvT1ZRQzBsMTVPS0lLanRUMUF3VkVEdFNzRmNRcURiaDlqR1FLei9YZHNCMmhkVXpHcndlUVF0OUxmV0tyV2d4YVNWQ0pvSjNZZHNOREw1TTRSckRKVmlOOVVCcFB2ekljNmNKenBiQT09",
+  "https://www.rehna.de/downloads/datei/NGJlYjRiNWRiODU2NGE0ZFR0Wm5QdG00eE1sekVTQVJQMXdwelJEbzR3VFdQZ0M3T1E0TlV0MkliZ2hQUnBhZ3pmUW1Qd2l2aTF6SG44ZEZRS0x0d28za2xXajB1SEhjdTZLbUw5ZDdMN0V6dHIzTGdXYWo4YktrMGlkTXdqY1R0ZGVEanhuUVQwdUhvS2tXRUJpK0ZCcFFXTnpwQWcraVoyVUVUbjl1VVFGUTNvaFgzMkRTSWU1ZlZSbXI4OWFrc1VsQ1YxQVoyRXJjZ2JxUg",
+  "https://www.rehna.de/downloads/datei/NjljNTE1NzMxYThkYzdmZnRKL1ZnbEZjYnlHK2svY2NWL1ZTTlNRR2svNjBnbllYbnVSc0U1UzlQR1VjVE1nWGlGUWEyZGx5RlJXRWRyd0hlT2dsTjFyL0g0TnVQQzlNRFkxVHNpdE16MUd3ZlprekQ3dGZOZDdBM0cvbE1GbXBxNGVMczRvUGdTaXRVMmg2YVlHejJJdXZVTWRpcjlZOUlxMXF1Zz09",
+  "https://www.rehna.de/downloads/datei/NzE3ZmEyYTFiYzdmOGZiN0FKN1ByMDVVOHpndzAxaTdsWXJJUzZuS2VlSDU1TjJaSDBXR0RHQUVnYTcvaFJPK1liT1dVZGdLZUdVKzhVK3oycDVzK3pYeU5ERkw0RkNGNC9aMmljb1k2STlJTFRXdWN1MjY0UWdvc296cjc4VFpMV3hsL282YmY1T0hRMXJDY0FTcklMOG45TnkyN3dLT09CdXRIUVJmeVNiNFVuL0hoWFFBODFUdG8yckVMTXpoc3JzSHRqbUtidktVcVY2Yg",
+  "https://www.rehna.de/downloads/datei/OGQ4YzkyOWM2ZjVlZTQxOW9WREtNZU9xWTAyVWk5R0t3OFYrY21uYWE0TnpYanMrWHorcCtxR29rMTVKY0FQM0NrSU9Gdmgrc1dxQmRGWmRzbXZBeUdMRGUxUHU1VjFDeVlDVFU4Vi9Ccm5FRG9BWWdnZkZDNEpNUENvaEtsTXpXODQ5TlNVREhSbm1Wc3ZkRXpBS3FxQWQ1d2IyWGhvZTJ1dVlUYXk1NGtMUzRKeWhhNWp5aXdkTTluNWVaRHJTeUhWLzdMMWcyVlB4VDhuWA",
+  "https://www.rehna.de/downloads/datei/OTE1M2UxNzcyM2ZiODA3ZGtqNkhzbFdoS1J1U29wamNVOU1lamRoVGl5aHlOY0dXQkQraGtIbnk1NkYxR3FJQUN6bW1zY1RiZ3pSK1pVbUJwbktIY2FhcGpQcU0zbzlib1U5V1U0Yk9vbWxFcGZGK1RjRzYrU3VucWVndnBlYkxGMkZTKzQrbUF2TERDZHdYRjlETTVvalhJT1NYemFvd1M0dUxhNWtGN3VRTlpIT0dncHpuOENOeU5LYVdBeHdldFBKb0hNNXhBNlFidDNjRzMvMEFSdjIzNFNGeFlWakVJWHRMaUE9PQ",
+  "https://www.rehna.de/downloads/datei/ZDEzZDUxNTBhYmQyNDI4Y0RKYmFHSFdlc0VTWldpYXJ1NkR2a0hBcVdWUW11eVBIaEhWeGs3eGp4eVY4TGZZM3RFOVF2b1F1QkNCZmROaXFNOFBNZjN6M2hRU1Y1aTJoaW9nR1JoMDBOYi83R0hYOElEV2lHSm05ckpDVkJwdmhVUDErSWljWHRoNklUcmd3amlUbzNkZWREMHhUVHUzUWtOeXFrb3Z3Sm50VzhRNllYc2t3cFFDdnR1UT0",
+  "https://www.rehna.de/downloads/datei/ZGVlMDc2OWMwODMxOTcxMmQ2bmJYZlpiSmpDdkpobjRjb2YrdzVOZmZXU3dYNU11WjhKUkVXQ2JRZFNaWDBrb1Y3UzhxNzNaNkxsR21jcFBUVllpWmV6VFhYanRuRE43YjZOK0pXb1Zkc1lOZnA4NWhicjZPMWhLMTlOSzdlZWFqYmlkNU5sYXlzUHpTNHBzSG53SGxEWDRkTk5KRTdhZWRlMWZqdHJJNGlPdzVaLzhrSTQxNVJQbFNYdz0",
+  "https://www.rehna.de/downloads/datei/ZWQyOGY1ZDQ5NWJiZTRkZmxwU2tNdHIwdXJsalN4ZGJqc0t6ckNJdWM3QTd6c05lRkhZaE5VODlEZm5PWDhORWpLQjI0SEgzUE9ickFZRnJPY25OR1BxV09nTFJ0YmdZcUovdlZTZFBOVlRhcFRHbmFiTWdIR3JKRW0xeWRyNFd3dmgySDViUVZxNG1TWkZXaHhmUTZtRUxXRGVzT1JRcC9aZnFUZz09",
+  "https://www.rehna.de/downloads/datei/ZjI1MjU0MDJjNWEwYmYwYXRITHZYUlFNNmRJTlpabHhtNDhuY0ZSdTYzaGhodDlRU2ZMQ2xGR3hVbmdpQWlXbEt4aXhpUlAwTU1BYXc2czNYbE9sUlMwejhEV1dVMW9La1ZGWGE5SDZqTXViUlgrbTZ1TlI1RjJSRksyeEVMWUhlTUVqUXpCVXF3d21nNFZmcGF6cjRKaWhEdStqaGlPYlFZdXlDWXBjN3phdUpQaC9Cb0NFNWkweDdDZz0",
+  "https://www.rehna.de/medien/dokumente/widmung_bruetzkow.pdf?20241113145436",
+  "https://www.schoenberger-land.de/media/custom/2618_3803_1.PDF?1745574107",
+  "https://www.schoenberger-land.de/media/custom/2618_3840_1.PDF?1749013154",
+  "https://www.schoenberger-land.de/media/custom/2618_3861_1.PDF?1750740820",
+  "https://www.schoenberger-land.de/media/custom/2618_3929_1.PDF?1756705372",
+  "https://www.schoenberger-land.de/media/custom/2618_3930_1.PDF?1756705517",
+  "https://www.schoenberger-land.de/media/custom/2618_3937_1.PDF?1758531911",
+  "https://www.schoenberger-land.de/media/custom/2618_3954_1.PDF?1760943884",
+  "https://www.schoenberger-land.de/media/custom/2618_3989_1.PDF?1763708602",
+  "https://www.schoenberger-land.de/media/custom/2618_4001_1.PDF?1765516404",
+  "https://www.schoenberger-land.de/media/custom/2618_4049_1.PDF?1769586467",
+  "https://www.schoenberger-land.de/media/custom/2618_4080_1.PDF?1772128606",
+  "https://www.schoenberger-land.de/media/custom/2618_4122_1.PDF?1774335508",
+  "https://www.schoenberger-land.de/media/custom/2618_4147_1.PDF?1776666117",
+  "https://www.schoenberger-land.de/media/custom/2618_4193_1.PDF?1779777649",
+  "https://www.schoenberger-land.de/media/custom/2618_4237_1.PDF?1782109010",
+  "https://www.schoenberger-land.de/media/custom/2618_4275_1.PDF?1784279363",
+  "https://www.schoenberger-land.de/media/custom/2618_4320_1.PDF?1787812272",
+  "https://www.schoenberger-land.de/media/custom/2618_4341_1.PDF?1789972258",
+  "https://www.schoenberger-land.de/media/custom/2618_4390_1.PDF?1792515289",
+  "https://www.schoenberger-land.de/media/custom/2618_4440_1.PDF?1795505721",
+  "https://www.schwaan.de/wp-content/uploads/0_Bekanntmachung-Auslegung_2026-07-20.pdf",
+  "https://www.schwaan.de/wp-content/uploads/1_B-Plan-Planzeichnung-Entwurf-A0+_2026-06-08.pdf",
+  "https://www.schwaan.de/wp-content/uploads/2_B-Plan-Begruendung-Entwurf_ 2026-06-08.pdf",
+  "https://www.schwaan.de/wp-content/uploads/3_B-Plan-Umweltbericht-inkl.Anlagen_ 2026-06-08.pdf",
+  "https://www.schwaan.de/wp-content/uploads/4_FFH-Vertraeglichkeitsvorpruefung-inkl.Anlagen_2026-04-27.pdf",
+  "https://www.schwaan.de/wp-content/uploads/5_B-Plan-AFB-inkl.Anlagen_2026-06-08.pdf",
+  "https://www.schwaan.de/wp-content/uploads/6.2_03-Aeußerung-Lk-ROS_2025-06-03.pdf",
+  "https://www.schwaan.de/wp-content/uploads/6.3_04-Aeußerung-LAKD_2025-06-06.pdf",
+  "https://www.schwaan.de/wp-content/uploads/6.4_07-Aeußerung-WBV-Warnow-Beke_2025-05-23.pdf",
+  "https://www.schwaan.de/wp-content/uploads/6.5_14-Aeußerung-Forstamt_2025-05-19.pdf",
+  "https://www.schwaan.de/wp-content/uploads/Auslegung_F-Plan_2026-06-04.pdf",
+  "https://www.schwaan.de/wp-content/uploads/Beteiligungsbericht_Stadt-Schwaan-2025.pdf",
+  "https://www.schwaan.de/wp-content/uploads/F-Plan_Begruendung-Entwurf_2026-04-27.pdf",
+  "https://www.schwaan.de/wp-content/uploads/F-Plan_Entwurf A3+_2026-04-27.pdf",
+  "https://www.schwaan.de/wp-content/uploads/FFH-Vertraeglichkeitsvorpruefung_inkl.-Anlagen_2026-04-27.pdf",
+  "https://www.schwaan.de/wp-content/uploads/Stellungnahme_Forstamt_2025-05-19.pdf",
+  "https://www.schwaan.de/wp-content/uploads/Stellungnahme_LAKD_2025-06-06.pdf",
+  "https://www.schwaan.de/wp-content/uploads/Stellungnahme_Lk-ROS_2025-06-03.pdf",
+  "https://www.schwaan.de/wp-content/uploads/Umweltbericht_inkl.-Anlagen_2026-04-27.pdf",
+  "https://www.schwaan.de/wp-content/uploads/Wahlbekanntmachung_LTW-2026.pdf",
+  "https://www.stadt-bad-doberan.de/images/rathaus/Klima/2025-11-22%20Anmeldebogen%20Messe%20Energie%20und%20Warme%20Nov%202025.pdf",
+  "https://www.stadt-bad-doberan.de/images/rathaus/Klima/Anschreiben%20Aussteller%20Messe%20Energie%20und%20Warme%202025%20DBR.pdf",
+  "https://www.stadt-bad-doberan.de/images/rathaus/Ortsrecht/Hauptsatzung.pdf",
+  "https://www.stadt-bad-doberan.de/images/stadtarchiv/BNO-Anlage%201A.pdf",
+  "https://www.stadt-bad-doberan.de/images/stadtarchiv/Verwaltungsgebuhrensatzung.pdf",
+  "https://www.stadt-brueel.de/bekanntmachungen/Info_zu_Kanalspuelung_2022.pdf",
+  "https://www.stadt-kroepelin.de/wp-content/uploads/2019/03/%C3%96T.pdf",
+  "https://www.stadt-kroepelin.de/wp-content/uploads/2019/11/NiederschriftORJennewitz.pdf",
+  "https://www.stadt-kroepelin.de/wp-content/uploads/2026/11/Amtl.-Bekanntmachung-BP-Nr.-19.pdf",
+  "https://www.stadt-kuehlungsborn.de/amtsblatt?_hash=3uGJ-wgm5HEHQEb5v_qRshmQF4_1APLiVmzeqxBK-D8&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1226%3B%7D&d=attachment&f=Amtliches+Bekanntmachungsblatt+2026-02+vom+19.02.2026.pdf&p=content%2Faktuelles%2Famtsblatt%2F2026%2FAmtliches+Bekanntmachungsblatt+2026-02+vom+19.02.2026.pdf",
+  "https://www.stadt-kuehlungsborn.de/amtsblatt?_hash=5r2vG-cCFgOhp8B7wXJuVErh8XGYa3OwouLAyxpQnWw&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A964%3B%7D&p=content%2Faktuelles%2Famtsblatt%2F2025%2FAmtliches+Bekanntmachungsblatt+2025-10+vom+18.09.2025.pdf",
+  "https://www.stadt-kuehlungsborn.de/amtsblatt?_hash=6gKjIBfh8vbNQQvzN1ehx627u3aaQs3eNyosCo5Cq6M&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A964%3B%7D&p=content%2Faktuelles%2Famtsblatt%2F2025%2FAmtliches+Bekanntmachungsblatt+2025-11+vom+23.10.2025.pdf",
+  "https://www.stadt-kuehlungsborn.de/amtsblatt?_hash=CGqH_Otk7eoAaxFWexUdg3dht4uWBXKzV7IXqYfIk-0&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1226%3B%7D&d=attachment&f=Amtliches+Bekanntmachungsblatt+2026-06+vom+21.05.2026.pdf&p=content%2Faktuelles%2Famtsblatt%2F2026%2FAmtliches+Bekanntmachungsblatt+2026-06+vom+21.05.2026.pdf",
+  "https://www.stadt-kuehlungsborn.de/amtsblatt?_hash=CaDYyC_RSMRWsi3STlQKacJmqgubrU1spaomDnSpGPQ&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A964%3B%7D&p=content%2Faktuelles%2Famtsblatt%2F2025%2FAmtliches+Bekanntmachungsblatt+2025-13+vom+11.12.2025.pdf",
+  "https://www.stadt-kuehlungsborn.de/amtsblatt?_hash=ONhbAQGYOetmB2sdtAPnY69kw_3WHgRzGYnbSyLCZ6o&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1226%3B%7D&d=attachment&f=Amtliches+Bekanntmachungsblatt+2026-07+vom+11.06.2026.pdf&p=content%2Faktuelles%2Famtsblatt%2F2026%2FAmtliches+Bekanntmachungsblatt+2026-07+vom+11.06.2026.pdf",
+  "https://www.stadt-kuehlungsborn.de/amtsblatt?_hash=OmzknVMP6mUzi3FTEBiDhDmCG_P0TQoJBw9-EEqbwRo&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1226%3B%7D&d=attachment&f=Amtliches+Bekanntmachungsblatt+2026-01+vom+22.01.2026.pdf&p=content%2Faktuelles%2Famtsblatt%2F2026%2FAmtliches+Bekanntmachungsblatt+2026-01+vom+22.01.2026.pdf",
+  "https://www.stadt-kuehlungsborn.de/amtsblatt?_hash=aNGvgl0VMwylnQtJN4sM-WHWcB6IBlnBzZp-B6rXw34&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1226%3B%7D&d=attachment&f=Amtliches+Bekanntmachungsblatt+2026-12+vom+19.11.2026.pdf&p=content%2Faktuelles%2Famtsblatt%2F2026%2FAmtliches+Bekanntmachungsblatt+2026-12+vom+19.11.2026.pdf",
+  "https://www.stadt-kuehlungsborn.de/amtsblatt?_hash=gdSFqk6Y1AxtLdOujJCxPHd3myI_n3ZlbIBnu7ISgnw&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1226%3B%7D&d=attachment&f=Amtliches+Bekanntmachungsblatt+2026-08+vom+16.07.2026.pdf&p=content%2Faktuelles%2Famtsblatt%2F2026%2FAmtliches+Bekanntmachungsblatt+2026-08+vom+16.07.2026.pdf",
+  "https://www.stadt-kuehlungsborn.de/amtsblatt?_hash=keGujoSUvN80HGwtdROWQoiJoE0PkYJEiMajCYlK7TY&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1226%3B%7D&d=attachment&f=Amtliches+Bekanntmachungsblatt+2026-11+vom+15.10.2026.pdf&p=content%2Faktuelles%2Famtsblatt%2F2026%2FAmtliches+Bekanntmachungsblatt+2026-11+vom+15.10.2026.pdf",
+  "https://www.stadt-kuehlungsborn.de/amtsblatt?_hash=q7EzYtfN-3yqPSY3lrNYt0FlHbuaBun9hFXGBsDFG_c&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A964%3B%7D&p=content%2Faktuelles%2Famtsblatt%2F2025%2FAmtliches+Bekanntmachungsblatt+2025-12+vom+20.11.2025.pdf",
+  "https://www.stadt-kuehlungsborn.de/amtsblatt?_hash=qIF_8bULiZnCzQwG5q8WwYkWmYq21wXq28SCdnfbt9o&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1226%3B%7D&d=attachment&f=Amtliches+Bekanntmachungsblatt+2026-09+vom+20.08.2026.pdf&p=content%2Faktuelles%2Famtsblatt%2F2026%2FAmtliches+Bekanntmachungsblatt+2026-09+vom+20.08.2026.pdf",
+  "https://www.stadt-kuehlungsborn.de/amtsblatt?_hash=qP6-Mgfz_fRxZbMrQu6WMEXRdESMesuV6vzzPh1WyKs&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1226%3B%7D&d=attachment&f=Amtliches+Bekanntmachungsblatt+2026-05+vom+23.04.2026.pdf&p=content%2Faktuelles%2Famtsblatt%2F2026%2FAmtliches+Bekanntmachungsblatt+2026-05+vom+23.04.2026.pdf",
+  "https://www.stadt-kuehlungsborn.de/amtsblatt?_hash=tQHni5N6P28yroiTFPedgV8RAUq6JrhPV-zotBhUljQ&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1226%3B%7D&d=attachment&f=Amtliches+Bekanntmachungsblatt+2026-04+vom+19.03.2026.pdf&p=content%2Faktuelles%2Famtsblatt%2F2026%2FAmtliches+Bekanntmachungsblatt+2026-04+vom+19.03.2026.pdf",
+  "https://www.stadt-kuehlungsborn.de/amtsblatt?_hash=u5ghNwy5pe5WodpnHHDGKPVmbTOkawE890UNmvr6Jbs&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1226%3B%7D&d=attachment&f=Amtliches+Bekanntmachungsblatt+2026-10+vom+17.09.2026.pdf&p=content%2Faktuelles%2Famtsblatt%2F2026%2FAmtliches+Bekanntmachungsblatt+2026-10+vom+17.09.2026.pdf",
+  "https://www.stadt-kuehlungsborn.de/amtsblatt?_hash=yuRsatO9ZTPPJLWL5ZgdmKssGKX3ssxzZ_Uf_XtZ7Os&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1226%3B%7D&d=attachment&f=Amtliches+Bekanntmachungsblatt+2026-03+vom+05.03.2026.pdf&p=content%2Faktuelles%2Famtsblatt%2F2026%2FAmtliches+Bekanntmachungsblatt+2026-03+vom+05.03.2026.pdf",
+  "https://www.stadt-kuehlungsborn.de/wahlen?_hash=JLKP0hFk7hRz1ln3vElo5vtK7kNpu0MgGwhNIQql32I&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A398%3B%7D&p=content%2Fpolitik%2Fwahlen%2F2024%2FSchnellmeldung_BM_2024_10062024_02-50.pdf",
+  "https://www.stadt-kuehlungsborn.de/wahlen?_hash=_3dWaispEZNXmWMJ1XsCcV_bcyvGbQ-JZLDFEnbvo1M&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A398%3B%7D&p=content%2Fpolitik%2Fwahlen%2F2024%2FSchnellmeldung_Kreistagswahl_2024_10062024_01-05.pdf",
+  "https://www.stadt-kuehlungsborn.de/wahlen?_hash=aeF0qwkGDpXakVVaF8GVGYSuDQN6WZjrcwe7VhMaBHg&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A398%3B%7D&p=content%2Fpolitik%2Fwahlen%2F2024%2FSchnellmeldung_EU_2024_09062024_20-55.pdf",
+  "https://www.stadt-kuehlungsborn.de/wahlen?_hash=g9JGphxcqPC7UWrkPDPTOBXtfWexx9h0h1byR4HRkII&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A398%3B%7D&p=content%2Fpolitik%2Fwahlen%2F2024%2FSchnellmeldung_Stadtvertreterwahl_2024_10062024_04-10.pdf",
+  "https://www.stadt-sternberg.de/bekanntmachungen/224530_Gross_Goernow_Oeffentl_Bekanntm.pdf",
+  "https://www.stadt-sternberg.de/bekanntmachungen/Amtliche_Bekanntmachung_Stadt_Sternberg_2024.pdf",
+  "https://www.stadt-sternberg.de/bekanntmachungen/Anmeldung_Landtausch_Sternberg_GrossRaden.pdf",
+  "https://www.stadt-sternberg.de/bekanntmachungen/Anordnungsbeschluss_Juni_2025.pdf",
+  "https://www.stadt-sternberg.de/bekanntmachungen/Bekanntmachung_JAB2022.pdf",
+  "https://www.stadt-sternberg.de/bekanntmachungen/Bekanntmachung_JAB_2023.pdf",
+  "https://www.stadt-sternberg.de/bekanntmachungen/Bekanntmachung_Jahresrechnung_22_23_24.pdf",
+  "https://www.stadt-sternberg.de/bekanntmachungen/Landtausch_Sternberg_Dabel_2025.pdf",
+  "https://www.stavenhagen.de/downloads/datei/MmRhYTcwMzhkNzIwOTJmM2M1YTlQaSt2NTFJcTdrWGhuMXRrVHo2R3p0eWVQZHRvbTNGWFJicW9rbUdsSGpXTHpUcVpGNjJBQUVmVzF0WFVBQTE2YXdRSUwvcnZrRnloWjV6UGRtTmtQZm1HOHpsV0FPZEZOUXZHeXdQN3pCd1J4blhXZExPdG0zaXI1UnJkKzdTY0VZNGhjTXJUdmNkZXR1L20zdz09",
+  "https://www.stavenhagen.de/downloads/datei/NDVkMzQwMDA4OTlhMWJlM3I4dE1GRy9Xa05saUdicmYxNUtiZHI3ZmliMGswVG9Senl3d3dwQ0Z2MXVrL1lOMzhYRjBOdElha1JsdklDWGlUQmlKM2ZWa1ZEWVJUTmFnSkZoZWk3UzN0cGg1RmlXUVFMZDVwVnQvRFhSL1VRQ2VrWmxwV3RQejVZeksyUnhCUEd1SXozOG1iTzhXS21aODQ4clBuZz09",
+  "https://www.strasburg.de/wp-content/uploads/Anmeldeformular-1.pdf",
+  "https://www.suederholz.de/downloads/datei/MDc2NTEyM2MzMGRmNDM4ZW9BUGFKQ0dNS3RhSlMzdnozYVpuMEdHcS9yYUQzOXhydk9pS1R1d2hJZUJUckdRcGtsVitKMEc4ZTlFZ1JLQk1xazZabGRQS2JrMDZTZmkwWmxJQTdMOGxLVkV1YnNVaGIvdmdvdjJxOE5VVmd3b1pTVHgwZGpqQXhqNEpRcSszajdySWJnTHo3VVBXT1FKK0ZQUE81dz09",
+  "https://www.suederholz.de/downloads/datei/MWJkNDViMmMxNzhmYmU5YnI5ZkhPeW00YUttZ3daeDZDd2pacnp1TlNHdkVaSm9EbXZXbEtqK1k5OE9rVUxGSHlYSVpMRmQ4SHRVYXRsVDAvNW1hYldsOG8yRENGVFp3aE5EVjVISUMyU0VIM2ZkUkFwem1oUjRRaFNnUWJUZzA3OEdoclVnZjgxbEp6bkFiK1FncStHSHNFSjFRbTYzbS9XMDZrZz09",
+  "https://www.suederholz.de/downloads/datei/ZTQ0NDVhYTBmOWFlYTkzMHlUNnUxcGVsOEN2aVpsRlpQQTYra1RWQ2ZwNWVSYmlGS1NCSGQwSmNSOWhBN0dSN3BNOWFQMzF0UjBOZEY1ZGVTbTRHdjVDZmJzekFrMFJLRWVMU2RhRkVYRklmYzdOeHVxREpBakpETjJTbjNvZGRQZm01RTduNzlxa1dsWTZ4K0REckN5Qm5EMFM2SmwxSGRiRTlvYm5oSkhKUHIzUUg3YTFvMldBRU5ORW9tbm84bVB0eitXbnR6UEIremMxNA",
+  "https://www.suederholz.de/portal/dokumenteplus-900000069-29280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000050&brotID=900000050",
+  "https://www.suederholz.de/portal/dokumenteplus-900000071-29280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000050&brotID=900000050",
+  "https://www.suederholz.de/portal/dokumenteplus-900000072-29280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000050&brotID=900000050",
+  "https://www.suederholz.de/portal/dokumenteplus-900000073-29280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000050&brotID=900000050",
+  "https://www.suederholz.de/portal/dokumenteplus-900000074-29280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000050&brotID=900000050",
+  "https://www.suederholz.de/portal/dokumenteplus-900000077-29280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000050&brotID=900000050",
+  "https://www.suederholz.de/portal/dokumenteplus-900000085-29280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000050&brotID=900000050",
+  "https://www.suederholz.de/portal/dokumenteplus-900000086-29280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000050&brotID=900000050",
+  "https://www.suederholz.de/portal/dokumenteplus-900000098-29280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000050&brotID=900000050",
+  "https://www.suederholz.de/portal/dokumenteplus-900000110-29280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000050&brotID=900000050",
+  "https://www.suederholz.de/portal/dokumenteplus-900000117-29280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000050&brotID=900000050",
+  "https://www.suederholz.de/portal/dokumenteplus-900000122-29280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000050&brotID=900000050",
+  "https://www.suederholz.de/portal/dokumenteplus-900000131-29280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000050&brotID=900000050",
+  "https://www.suederholz.de/portal/dokumenteplus-900000142-29280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000050&brotID=900000050",
+  "https://www.suederholz.de/portal/dokumenteplus-900000144-29280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000050&brotID=900000050",
+  "https://www.suederholz.de/portal/dokumenteplus-900000160-29280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000050&brotID=900000050",
+  "https://www.suederholz.de/portal/dokumenteplus-900000161-29280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000050&brotID=900000050",
+  "https://www.teterow.de/fileadmin/Bauamt/B-Plan_17.2/Satzung_Teterow_BPL-17.2_Gesamtplan_2024-04-04.pdf",
+  "https://www.teterow.de/fileadmin/Dateien/Dokumente_Ortsrecht___Buergerservice/2024-01-01_Feuerwehrgebuehrensatzung_Bergringstadt_Teterow.pdf",
+  "https://www.teterow.de/fileadmin/Dateien/Dokumente_Ortsrecht___Buergerservice/2024-04-29_Strand-_und_Badeordnung_.pdf",
+  "https://www.teterow.de/fileadmin/Dateien/Dokumente_Ortsrecht___Buergerservice/2024-06-03_Satzungsaenderung_ueber_die_Entschaedigung_ehrenamtliche_Funktionstraeger_FFw.pdf",
+  "https://www.teterow.de/fileadmin/Dateien/Dokumente_Ortsrecht___Buergerservice/2024_01_26_Teterower_Hundeverordnung.pdf",
+  "https://www.teterow.de/fileadmin/Dateien/Dokumente_Ortsrecht___Buergerservice/2024_11_29_Hebesatzsatzung_zum_01.01.2025.pdf",
+  "https://www.teterow.de/fileadmin/Dateien/Dokumente_Ortsrecht___Buergerservice/2025-07-17_Beteiligungsbericht_2023_fertig_mit_Unterschrift_BGM__PDF___1_.pdf",
+  "https://www.teterow.de/fileadmin/Dateien/Dokumente_Ortsrecht___Buergerservice/2025-11-21_Hauptsatzung_der_Bergringstadt_Teterow.pdf",
+  "https://www.teterow.de/fileadmin/Dateien/Dokumente_Ortsrecht___Buergerservice/2025_03_10_Erste_Fortschreibung_der_Richtlinie_zur_kommunalen_Foerderung_kleinteiliger_Massnahmen_Belebung_in_Teterow_ausfuellbar.pdf",
+  "https://www.teterow.de/fileadmin/Dateien/Dokumente_Ortsrecht___Buergerservice/2025_10_30_Satzung_ueber_die_Erhebung_von_Kostenbeitraegen_bei_der_Beschaf-fung_von_Unterrichts-_und_Lernmitteln_an_Schulen_in_Traegerschaft_der_Bergringstadt_Teterow.pdf",
+  "https://www.teterow.de/fileadmin/Dateien/Dokumente_Ortsrecht___Buergerservice/2025_11_03_Entgeltordnung_fuer_die_ausserschulische_Nutzung_von_Schulgebaeu-den__Sportstaetten_und_deren_Freiflaechen.pdf",
+  "https://www.teterow.de/fileadmin/Dateien/Dokumente_Ortsrecht___Buergerservice/2026-01-06_Allgemeinverfuegung_zur_Regelung_der_Plakatwerbung_fuer_alle_Wahlen_in_der_Bergringstadt_Teterow.pdf",
+  "https://www.teterow.de/fileadmin/Dateien/Dokumente_Ortsrecht___Buergerservice/2026-06-05_Gruenflaechensatzung.pdf",
+  "https://www.teterow.de/fileadmin/Dateien/Dokumente_Ortsrecht___Buergerservice/2026-06-29_Satzung_ueber_Ehrungen_verdienstvoller_Persoenlichkeiten_durch_die_Bergringstadt_Teterow_gesiegelt.pdf",
+  "https://www.teterow.de/fileadmin/Dateien/Dokumente_Ortsrecht___Buergerservice/2026-11-27_Satzung_ueber_die_Bildung_des_Kinder-_und_Jugendbeirates_der_Bergingstadt_Teterow_gesiegelt.pdf",
+  "https://www.teterow.de/fileadmin/Dateien/Dokumente_Ortsrecht___Buergerservice/2026_01_30_Richtlinie_der_Bergringstadt_Teterow_zur_Vergabe_von_Zuschuessen_an_Vereine__Verbaende__fuer_die_allgemeine_Sportfoerderung_und_Initiativen_mit_jugendpflegerischen_Aufgaben.pdf",
+  "https://www.teterow.de/fileadmin/Dateien/Dokumente_Ortsrecht___Buergerservice/Haushalt_2025/2025-06-27_2025-06-05_Haushalt_2025_-_kurz_-_final_unterschrieben.pdf",
+  "https://www.teterow.de/fileadmin/Dateien/Dokumente_Ortsrecht___Buergerservice/Haushalt_2025/2025-06-27_2025-06-05_Haushalt_2025_-_lang_-_final_unterschrieben_kom3.pdf",
+  "https://www.teterow.de/fileadmin/Dateien/Dokumente_Ortsrecht___Buergerservice/Haushalt_2026/2026-03-26_B_VIII___0078_-_64_Beschluss_Haushalt_2026_-_Bergringstadt_Teterow___PDF__final.pdf",
+  "https://www.teterow.de/fileadmin/Dateien/Dokumente_Ortsrecht___Buergerservice/Haushalt_2026/2026-03-26_B_VIII___0078_-_65_Beschluss_Haushalt_2026_SSV_-_Bergringstadt_Teterow__PDF__final.pdf",
+  "https://www.torgelow.de/de/bekanntmachung-07-07-20.pdf?cid=ei8",
+  "https://www.ueckermuende.de/downloads/datei/MDllYTQxNDRkNTg3MTUwYU8zQ2pqTnNMdkNQcGNTSzhSVHpRa0dGb0ljZjF5NGFEUUM2dFRkLzNUQUpPT0ovVytjcFR2MUVkSUE3TkwvMksrVFoydVRKWGZ0U2tkdGpCWmJRQWhqSS9CRU1ZTmFla2hQUFYzOGpiQXM0ZzI1S3NMN2JIcTM3alpWL1VQd05uS0FyYnhhUFJVY2czdXl6Zlk3bjVOZkVBM3JUNVVTb0ovNVBheSsyUWpHNzFGMEhkcyttRzJGMWlWUEdrUVZUVA",
+  "https://www.ueckermuende.de/downloads/datei/MTEyM2E3ZmZiNWE3MTdjZnBSTTFHbzE1WDRHU0RXdTVFN3JFUnFkSW52c1lTcG9CK1I4NWRIMFdJL1grT1Z1NlVHdmtIWlJNTGtFU0pLSXYydXFWSmVnYVQxT2hQVkRNZzJ0Y1V3aGV5eUYyMzNDWXJsays0UkJvak1rRG9mYTFMcHRxMWtVYWpQYVRKeUMvaHVOZUh3UHZ4akUyV1d3aW1yUXZ1Zz09",
+  "https://www.ueckermuende.de/downloads/datei/MTRmZTMzYzliMDFiYTRhOXVzZXpFc2o0a0dTL2FGOUdaZlc2bS9mWHZkd1BPS29KbzhrWGJTZEVFL2l1M1FrbHNVZ1diL0ZFVVFXT2xUVFRCMFpob0ZxdzA5QUxNVisxWFpmNkh6TkFXK2ZNMzNvT2o4T3hrM3J2T3g0a0hiTXVpRmpyeGk2Q1JaMGJWV2lPMVlMVFdMQW9nTkNUZEpMcnpjSnZpdStZSEJXTjUvV1pvclJWRnk4bzBNaEV0YTBadFNaMXN2dW52ZS9QVUFaRjBmTExvWGlxVFBGaXpNNURzclhkbWc9PQ",
+  "https://www.ueckermuende.de/downloads/datei/MTZhZjBhZTNjODBhOTIwMnd5SVFaMUlGYzhObWlXNE4wOFJDM1I1S0ttZlhEbEdtVURVcDJFV1JGcmdiMzE1NXFsMlBRRy9nOWRCQjIrcmpUdnZKMk5UNHB5M1ZURlBPTE9ram5zcUUzbnd5NWtkM0xxYmErMk5xL3RJTGVHL1hGSE5zUS9zemk2TmlPdmVKV0lFR0ZyMHpEcTRLU1U4TFdzWWJGM1VVaVF6VjNRQ0pBWnZiclN2RXpGNzVZeUJrOUNtRTBxSjh0cGtFdVY4Vg",
+  "https://www.ueckermuende.de/downloads/datei/MWIzYmRkYTY2MTE3ZmIwNkwzS3hIRjFJcVdhTDg5WXlkT2ZpZUdONGdwVXZkekFHTXFRNTRSeDFScktVS2phRWdtUis5b3RCdW1ETytQeVpGdnJwaGo4OHUyczZ3dUg4R3dWY2M3YlBsd3k4cE01aFVNYkUwWnU4R29WVzYrMzdtaHBOR1Y3U0YzUG5WZlYxTTNQTitDbDF1V0ZNOFhLeDFYVnQ0dz09",
+  "https://www.ueckermuende.de/downloads/datei/NDI4NmQ4NDlhOGJlYjAyN0RZbEgwc1JNVllPdWo1VmFtZ1hjZVRTellPRS9nazFTVmJGaUMyMEVlUzRFRnYzZTU4SjdrYWE4OWZsMUZod01ObWQ1cXo0WkVIdFdSR0NGY0xabDNOU2hBa0xPa0N1aWtDQllOVnF2Wmg0YjdWeGQ3Z09qbW1KdXdhakJpbUxwRDFmY09OdU9yUmppYmVLWEJKZmRiU3hrVFJlb0VPYzV5c0FNblV1aHpIWldaZG5sZEhaL08zdG5jeTc2bFBtODJiSTZPTjl6QUlCSnFJUWVkWUpVT3c9PQ",
+  "https://www.ueckermuende.de/downloads/datei/NDlhYThmYTliNDJjMmI3N3FJUWRYMVlUUnFKaUVVa3RoT0VZdnV6UnlSb3U1VmVKc0VRbUZGaWNvT3RCbUIrclNKaGtVMHd2VXdDS3JyZk85UkEwdzViK280OS9SZ3VqTFhFamlWZTFYYU5TQ2I4QW1VQjI0RXI1c1ZuRlh1RytXamdwbVBPODVLNVk4VkxJVnFsTUhtV1FhYjEvQjFETlRvZUI0UT09",
+  "https://www.ueckermuende.de/downloads/datei/NWMzOTcyMDlhY2I1OTljNTBSS3hxNzZYN3JzVlJ2Wk1MdGR1SVlJTzNaNFFidmRqekFWOSswTUJGaEIzKzlkdHA4WjVId0J6NDgyemUwM2dWYXR4anB2YldEK2wzVHBQR2x5WjV4Y1IwMTdDZm1TV3o2Mk1udFgwS2xLbEVmTG5DbDVqVXNSWVBjVnprdzVRMGx1bURiM2w4ajZjWktrenBLV0hnRkIvUmRrcW9obXlDZHMzbEZpZEJGaStHcGVkYk1FYkpBa0NVTzJDRDVKRQ",
+  "https://www.ueckermuende.de/downloads/datei/NWNhZTY1MDViMzA1NDg3NFZmVklJQTh3dkpHVmFndWxuU3Yrc0xQbGJLdmYrbFVwMVlwNGRiaXcyWnQra2dXa09aRWswall0OEFVNG5vRENBb2NFaUpjTGdMNVllenlIU2FjWGs4T1R6WmpLUHBpaFREWU1QcDQ4bU4zQU5hT3VHcmN3bG5aM0E5NVYrVndMWW5kZlZEaldueUgrSFA1TWFwbm9xZ3Q4cW82dnVyc2NWL2MyWmpWSHdGMVFzcnJ6bWpLdllqdmZlQkZmalk3bGxyc1pKQVBYL0hCMnJUK1FMeFFuOW5jME1mMzI4VWU0L0psOEk4aFhyTXA5Z240MWkwZGdsVkpVK2Z2RUhaUHVKZjhrRTlEa1Q2TlcxU3VlRENOaDJEZlpVMFJlNWhLMXB5VW14cFo2eVB2R2hxVG82UVYvbVFxS3RpempWQ21JVnZyOS9uTDI5WXBQL1IzdHpuSmJmUT09",
+  "https://www.ueckermuende.de/downloads/datei/NmY4Y2NhYjRkYzVlYmI4N216ai85RHNhNksyZUFCOU9XMmkvYk16ampBVDVxeGtjVEJvQ1BoTGZueE9KV0I2bHlmWXNlZHFyRlVZZlhIK0thRDZIUDlUS2ZjKzdYQWNjb1ZlRk1YUERETGE4b1lUakpOcTV4dldBdXltSDBRZTZwdlpHVjkyT3E0bmpNalROLzlQRjJLbFd4K2NsTTV1NDQzWThqU1NQSXlpNkM2Y1YyRWsrRGU4Umg2TW9ZblBWTEExYkdQU0d0YXdMZDZvcEMxeVBEelcwLzdxSWxYR1RqRWVWWHc9PQ",
+  "https://www.ueckermuende.de/downloads/datei/NzhlYmJjNDlmNzcwMDY2N1k1RUV4QW94dWwzYS8vSE9UNjRTNDk5VmI3d25ndFBaeFh0V204S1YxVTJGaUZ6Q1NUMzNDbklWZ1pWWVdpd3ZLY0pabGdvanhnSkhKY0pTZldvY2k4RkJWUjlkNXpOcmZNRUJudnM1TXhaeW95WFdGOWF6RzQzT1lPSFM1dGVmQTlpTUJMd1NqY3ltTU5pbWNKNGs2TkJGM1h0U2d3cncwekxTMTJnb0lxdG9Ubm4rY1ZOTFFMaWp3K0RmMW15bg",
+  "https://www.ueckermuende.de/downloads/datei/ODE4NWVlOTk5MjQ4NzllMFR5dXpGWVF6dzkrcjBGNUxxemdKL1dtaHBjWnl0QWxZbjRVNkFvOVcwaWtXSUpBUmg1dStQYTJMcGxJY3pTaDlXVFN5K1pXYmRkamZhWVFxT1lTTVZqUTBSQnh1bTB3SGt4WVQ2SUQ4eFBXcjVZbm45ektGc0NQZjR2V3M3RnUzUWNUUGE5YkFhaW1QSkNweXVMRXBZUT09",
+  "https://www.ueckermuende.de/downloads/datei/YTMwMjhmM2RhNWQ4N2U3NHF4bUhZeEpUaTFCQXRyOTFLYS9RbHVsZXpmYjY0Wk9TNnhSTmw3ZW9yY28zei9WajJMQk9uSGpLbEYzUyszZGphNDZvMXJSUE1RTFZnT1pMTDJxT255SE9BZW95VFR4eFU4L2puTFloTTJoWENGTW1mUlNEWEJENjVVV29NZFljVTFMSHV4TFIxSUEwOHBFVmtYTUdrRXdFTmE3aFkvNnhsZ2djR2lxL2R3cktJeCtXM3dEMGFxbnNCdlc0MmNnWGlLQVR3aytxTlRFMlZjT2k2SEJuQXZ2eVVEblV5Vkp2eDBndXNJcHdOZnU2eld3VEt6R1VoY0NIMEZpQjRnZGZEVW9IT3JVbnhTS0lJZlNQUEZDVDZvVDVUU2FiSTdicS9acW1jWG0xUVJSeG9pRHlyR09EMzBWdFlNc1U2RG9h",
+  "https://www.ueckermuende.de/downloads/datei/YmI4NDRiNDI4OTdlZDgwOVJZb21zcnQ0VlZ5TFVIR2Ivc0V1VzRuUkZnaHBYOEczL3UzTmxsTE5QQ2VVOHdYL0RBU3YrUnlETWhldFJjNEdTWmxobkdWbXVxMjNOU3JnTGEzbWRVWUxkNEpqVU5sUXhOYm1BUS9BRUN5NnZ0REJVbEJxVFQ4U1hXanZ6YkgzZ2M0c2tVS2lXWGNRejBkWkxRdm9XcC9aTUV5SmJqZjBRVm1aR01xSGp0K09yUDY2MHNhSVVISGsrTUJkRHVxMg",
+  "https://www.ueckermuende.de/downloads/datei/YmJkY2Y0NmJhMWYwNTZhZGc4cDFSRkQ4Z2hZemlTTTErclAwU2FGbUtyVzkvc2xaY0MxRjhKMStXSEZhNHQ2QVNHbmEybi9wQnU5OVJrMGpid0QrT0czMW1FeDVZc3dBU3NscjdCQzNSTzh4MkNzditZRXgzelIrRHcwNzRJVGh2U1Z0aHR3SXBXbXViZisxYllqMTIwcm9SMlBHY2pDQ1JjODgyTmdWSGlPUkpYditEcHVPbW5ubnNSNDVSRlA3ZFpxclk0bkNxZzBFUHJBREczS1M4Sk40N1hkTGZBcGVYRm5ockxjQVhyL0hRSDA5Z0YrTEhFTS95ZVozbmgvQnY1MlRhbXdlMkVZTEJWVHZUblZXSUNLTVhTYmFUYlZwRUpXTTQvOGw5Z2JqVmY5RGNET3pXengzeE45eFpPbDZTTjJYajhDallmdlZLQzJh",
+  "https://www.ueckermuende.de/downloads/datei/YmYwYWYwZjU2OGY3YzFkYXQ5ZHh4TjZsWDFxLzNRWUdCRCt5NW1qS3E2YXp5cXZ3UlRFRGFjaTFZTkhhZVVUTXJ1bmI4bjRsQ0Y1ZUpuUGZHSUFpdC9hOFh5bWttS3RIWitiVEtkQTdVeW1uZkhJK21VcE1Ta0ZyWTNJa3Rhc0VFZ1lCMmpkZXJIaFB0WDdLQzhmdVA5ek84YzJjV05zSmdlMUZlVHJCdjEvbWY4Zi9ucy9VamhzVHlkMGpBZ1k0TWhuazczMnBjcW03c2ltNURCSVhrVlNjTHNFaWZCMTcrY2w3U252L0orWDFpZDREVUpLUlI5ZC9iRVpyMVZub1BZdGNUY1p4OW0zTjNidDNNb3JteGZyd2l3QUlNd2pDOGM3bXN3PT0",
+  "https://www.ueckermuende.de/downloads/datei/YzRmYzE0M2JhMWRlMmE5NXkvcEx3eFVzUU1xQnlhWkE5NFQvb2l6ZHVsN0NTN1ZramFQQXhPem9XUFBjQWJ2SXMzMVpiYUJrVVREVGdueXBQUENlelJQRXdLd3E4SStsTUhjYmtycTc3d3p1cDhUQ0F6ZUljYU5tSHFnT3hIdm8zZ3lJZUtiVjVrVm9lY0JQY0s0b2xsVnFuMVRaUFU4SGczT0V3UHphVW95SlZCRzV1S3FwOHk4VnZENThvNlcxcU5pbTJ3OUZieHBreWJVVzMzWmpmSGNJa09wcm95bHNkc05lc0JyRDUzamdGMmJxWTkxZENVZWYxaEU5ZTlja2dPVzQra2xXZDUrNEJiOXFacElSczNHaVdBalVOTWNkQU9KS3UvKzkxNDZmSFhaZjZCOSt6NXV0L1NlQzVPb2RmeW94QTMxcnY2UXBZMFhPeTJhRXR2UVJjakkreUErU3FoZVZZZz09",
+  "https://www.ueckermuende.de/downloads/datei/ZDQ5ZDI3OWQ5OWQ0ODRlMVJabW1LVXJyQlpzamozakxZcXk1aFhmQ0JldzdaVXNoN2tOMHdaTUhuYlNtcDJuYmwzaE1tdEYrOVl2RG5QUlMzSkhHV0M4aFovS1NXb0ZNMWJJZ1RzcUVCSVdBSnNzRGgrY3pLeWdEUnhSbGZsR3dkM2pKdlpDUzdUTFZwZzFVNEdRL3ZwdkV5SVdOQTRHWmd2MjJjLzNPZmJCZ21zK2tpRTY5UHNXWkJReWNkTWRVbmw4TlpwRjRaMFlOUzY5SjdVbUUrV3dZRkVkakZQMHRzVTVPOUsxbUJ4MUMwRGladGhiL3hJS1VLLzVnV2p0UXAwQlAyTU4zRlI5d1FoVjZkbm5nNi94cVpBSUxVanczZnIzWTY0TDVtWXZrRTRxRVFOekd6QXZyK0ZYR3VYU2YySkNIS3NFQzF0SlcwdVN2dkphN2p3cXN5dW5wQUhCQ2pyU1FUUT09",
+  "https://www.ueckermuende.de/downloads/datei/ZTUyZjdmNTcxMWFmMTJkNkFvREhrOGUvUFA0VjA3YkJZZHRGaUpWN3d0M3A0TWxGUUFUUE1xUzZlS3AzZ0h2YnRsSFNQOXk3am5uK1M0WnNQWTd6STJKUlJ5RzRRT0ZSMVp4VVUwbTJ2cEtoVEovcGRGTVV1cEtmOUNnQ1J3SVQrTDc2blk0Y1NGV3pHdzdDeGFvMlUzRUd5TTRmN3hJRE41d0JoTnoxYVhWR3JwRU1pOXgvZWt0WXhRUG0zd0lrRVo3N2RZTm5CTzFHSi9ocA",
+  "https://www.ueckermuende.de/downloads/datei/ZjZhYzU5NzNiNTBhZjcxY0R4NktKb0RjdjJKa2FTK1VTK3JpRHRia0lNZFlSeG8rZUlRc0IwL2VQYUxvS3JNOU9KbzJ4RFNocTMya0NKTHFMV3lFTlExbWUyN1lIcWU3REQ3VVJLU2EzQlJZNStnSGVlcmJteE5CR0VSMkdMQS81aktleTJZSFA1b1ZuYUEvOVlqSUdXd1VsTVRlRXNyU1llWW9JWlE2WU0zQzBUVXVOMWtQcENnZy9YK1dhdWxudGFCcnZXS1BCcWZORENxZDRRUkt0TWVIM0FZUUZIL1d5MytGdHVwZUdGeEFLakZRbVV5Sk1sdWlIdzJMZDdmVE5PRy81a2JNUlc0MXVFbFU",
+  "https://www.vevg-karlsburg.de/uecker-randow-uer.html?file=files/vevg_pdf/Abfallkalender_UER_Nord_2026_ocr.pdf"
  ],
  "Ückeritz": {
   "zuletzt": "2026-11-27"
