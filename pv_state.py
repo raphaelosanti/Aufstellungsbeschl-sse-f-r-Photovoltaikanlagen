@@ -46,6 +46,9 @@ def repariere_text(t):
     return _MOJI.sub(_moji_teil, t) if isinstance(t, str) else t
 
 
+REGEX_VERSION = 2   # erhöhen, wenn PV_RE/PLANUNG_RE geändert werden: verworfene Seiten werden dann erneut geprüft
+
+
 class Zustand:
     def __init__(self, verzeichnis: str, land: str):
         os.makedirs(verzeichnis, exist_ok=True)
@@ -67,6 +70,10 @@ class Zustand:
             with open(self.marken_pfad, encoding="utf-8") as f:
                 self.marken = json.load(f)
         self.verworfen = set(self.marken.pop("_verworfen", []))
+        if self.marken.get("_regex", {}).get("version") != REGEX_VERSION:
+            # Der PV-Suchausdruck hat sich geändert (z. B. "Fotovoltaik"): früher verworfene Seiten neu prüfen lassen
+            self.verworfen = set()
+            self.marken["_regex"] = {"version": REGEX_VERSION}
 
     @staticmethod
     def key(d: dict) -> str:

@@ -137,7 +137,7 @@ def portal_vorlagen(http, q, seit: str | None, zustand=None,
                 continue
             karten_gesehen.add(kurl)
             # PV-Bezug nur im Titel prüfen: im Kartentext steht auch der Absender (z. B. "BgA Photovoltaik")
-            if not (pv.PV_RE.search(ktitel or ktext) and pv.PLANUNG_RE.search(ktext)):
+            if not pv.PV_RE.search(ktitel or ktext):   # jede Karte ist ein Bauleitplan-Verfahren, PLANUNG_RE nicht nötig
                 continue
             if zustand and zustand.hat(kurl):
                 continue

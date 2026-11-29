@@ -97,7 +97,7 @@ def eintraege(soup: BeautifulSoup) -> list[tuple[str, str, str]]:
         text = (kopf + " " + rest).strip()
         if len(text) > 12:
             # Ist die Überschrift selbst das Verfahren (PV-Bezug), dient sie als Titel; sonst ist sie die Gemeinde
-            ist_verfahren = bool(re.search(r"photovoltaik|solar|\bpv\b|bebauungsplan|b-plan|flächennutzungsplan", kopf, re.I))
+            ist_verfahren = bool(re.search(r"photovoltaik|fotovoltaik|solar|\bpv\b|bebauungsplan|b-plan|flächennutzungsplan", kopf, re.I))
             titel = kopf if ist_verfahren else (rest[:200] or kopf)
             out.append((titel, _gemeinde_bereinigen(kopf if not ist_verfahren else ""), text[:1800]))
 
