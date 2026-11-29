@@ -152,6 +152,17 @@ def portal_vorlagen(http, q, seit: str | None, zustand=None,
                 if g:
                     detail = pv.html_text(g)[:12000]
                     kdatum = kdatum or pv.erstes_datum(detail)
+                    # Die Begründungen (PDF) nennen den Aufstellungsbeschluss mit Datum ("hat am ... beschlossen, den
+                    # Bebauungsplan aufzustellen"); die Verfahrenskarte tut das nicht. Wenige Dateien je Verfahren lesen.
+                    pdfs = list(dict.fromkeys(urljoin(kurl, x["href"]) for x in
+                                              BeautifulSoup(g, "html.parser").find_all("a", href=re.compile(r"/file/"))))[:3]
+                    for pdf in pdfs:
+                        try:
+                            detail += "\n" + pv.dokument_text(http, pdf)[:15000]
+                        except Exception:  # noqa: BLE001
+                            continue
+                    if pdfs:
+                        http.zaehle("Portal: Begründungen gelesen")
             ktext = ktext + ("\n" + detail if detail else "")
             yield {"titel": ktitel, "datum": kdatum, "text": f"{q.name}\n{ktext}",
                    "link": kurl, "dokument_link": "", "body_name": q.name, "schluessel": kurl}
