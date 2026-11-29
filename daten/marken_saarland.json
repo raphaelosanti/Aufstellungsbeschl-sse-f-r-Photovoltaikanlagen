@@ -2,20 +2,38 @@
  "Bexbach": {
   "zuletzt": "2026-11-27"
  },
+ "Bexbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Blieskastel": {
   "zuletzt": "2026-11-27"
+ },
+ "Blieskastel|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Bous": {
   "zuletzt": "2026-11-27"
  },
+ "Bous|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Dillingen/Saar": {
   "zuletzt": "2026-11-27"
+ },
+ "Dillingen/Saar|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Ensdorf": {
   "zuletzt": "2026-11-27"
  },
+ "Ensdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Eppelborn": {
   "zuletzt": "2026-11-27"
+ },
+ "Eppelborn|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Freisen": {
   "zuletzt": "2026-11-27"
@@ -23,15 +41,36 @@
  "Friedrichsthal": {
   "zuletzt": "2026-11-27"
  },
+ "Friedrichsthal|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Gersheim": {
   "zuletzt": "2026-11-27"
  },
+ "Gersheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Heusweiler": {
   "si_max": 3221,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
+ },
+ "Homburg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Kirkel": {
   "zuletzt": "2026-11-27"
+ },
+ "Landkreis Merzig-Wadern|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Neunkirchen|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Saarlouis|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis St. Wendel|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Lebach": {
   "zuletzt": "2026-11-27"
@@ -42,23 +81,38 @@
  "Mandelbachtal": {
   "zuletzt": "2026-11-27"
  },
+ "Mandelbachtal|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Marpingen": {
   "zuletzt": "2026-11-27"
  },
  "Merchweiler": {
   "zuletzt": "2026-11-27"
  },
+ "Merchweiler|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Merzig": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Mettlach": {
   "zuletzt": "2026-11-27"
  },
+ "Mettlach|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Nalbach": {
   "zuletzt": "2026-11-27"
  },
+ "Nalbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Namborn": {
   "zuletzt": "2026-11-27"
+ },
+ "Namborn|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Neunkirchen": {
   "zuletzt": "2026-11-27"
@@ -69,35 +123,74 @@
  "Nonnweiler": {
   "zuletzt": "2026-11-27"
  },
+ "Nonnweiler|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Oberthal": {
   "zuletzt": "2026-11-27"
+ },
+ "Oberthal|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Ottweiler": {
   "zuletzt": "2026-11-27"
  },
+ "Ottweiler|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Perl": {
   "zuletzt": "2026-11-27"
+ },
+ "Perl|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Püttlingen": {
   "zuletzt": "2026-11-27"
  },
+ "Püttlingen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Quierschied": {
   "zuletzt": "2026-11-27"
+ },
+ "Quierschied|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
+ "Regionalverband Saarbrücken|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Rehlingen-Siersburg": {
   "zuletzt": "2026-11-27"
  },
+ "Rehlingen-Siersburg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Riegelsberg": {
   "zuletzt": "2026-11-27"
+ },
+ "Riegelsberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Saarlouis": {
   "zuletzt": "2026-11-27"
  },
+ "Saarlouis|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
+ "Saarpfalz-Kreis|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Saarwellingen": {
   "zuletzt": "2026-11-27"
  },
+ "Saarwellingen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Schiffweiler": {
   "zuletzt": "2026-11-27"
+ },
+ "Schiffweiler|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Schmelz": {
   "zuletzt": "2026-11-27"
@@ -105,26 +198,50 @@
  "Schwalbach": {
   "zuletzt": "2026-11-27"
  },
+ "Schwalbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Spiesen-Elversberg": {
   "zuletzt": "2026-11-27"
+ },
+ "Spiesen-Elversberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "St. Ingbert": {
   "zuletzt": "2026-11-27"
  },
+ "St. Ingbert|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "St. Wendel": {
   "zuletzt": "2026-11-27"
+ },
+ "St. Wendel|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Sulzbach/Saar": {
   "zuletzt": "2026-11-27"
  },
+ "Sulzbach/Saar|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Tholey": {
   "zuletzt": "2026-11-27"
+ },
+ "Tholey|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Völklingen": {
   "zuletzt": "2026-11-27"
  },
+ "Völklingen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Wadern": {
   "zuletzt": "2026-11-27"
+ },
+ "Wadern|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Wadgassen": {
   "zuletzt": "2026-11-27"
@@ -132,15 +249,40 @@
  "Wallerfangen": {
   "zuletzt": "2026-11-27"
  },
+ "Wallerfangen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Weiskirchen": {
   "zuletzt": "2026-11-27"
+ },
+ "Weiskirchen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "_nachklaeren": {
   "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-07-01_Hauptausschuss_BM.pdf#0": "2026-11-27",
   "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-07-03_BM.pdf#0": "2026-11-27"
  },
+ "_regex": {
+  "version": 2
+ },
  "_verworfen": [
   "http://www.bous.de/bous/uploads/2021/12/Str.u.Kanalsanierung-Burgstrasse_EFB-121.pdf",
+  "https://bekanntmachung.sankt-wendel.de/wp-content/uploads/2026/11/Ablauf-Grabnutzungsrecht-2026-1.pdf",
+  "https://gersheim.de/bekanntmachungen/oeffentliche-bekannt-machung-ueber-die-oeffentliche-zustellung-eines-dokumentes-an-isabelle-rebmann/",
+  "https://gersheim.de/bekanntmachungen/oeffentliche-bekannt-machung-ueber-die-oeffentliche-zustellung-eines-dokumentes-an-juergen-rebmann/",
+  "https://gersheim.de/wp-content/uploads/2022/10/Schutz_der_Bundestagswahl.pdf",
+  "https://gersheim.de/wp-content/uploads/2022/10/Veroeffentlichung_HH-Satz_Gen-2026_Web_2026-09-30.pdf",
+  "https://gersheim.de/wp-content/uploads/2022/10/Zusammen_gegen_Falschinformationen.pdf",
+  "https://gersheim.de/wp-content/uploads/2022/10/Zusammen_gegen_Manipulation.pdf",
+  "https://gersheim.de/wp-content/uploads/Bekanntmachungssatzung-2018.pdf",
+  "https://perl.saarland/mitteilungsblatt-mosella.html?file=files/Rathaus/mosella/2026/Mosella%202026%20KW27.pdf",
+  "https://perl.saarland/mitteilungsblatt-mosella.html?file=files/Rathaus/mosella/2026/Mosella%202026%20KW28.pdf",
+  "https://perl.saarland/mitteilungsblatt-mosella.html?file=files/Rathaus/mosella/2026/Mosella%202026%20KW29.pdf",
+  "https://perl.saarland/mitteilungsblatt-mosella.html?file=files/Rathaus/mosella/2026/Mosella%202026%20KW30.pdf",
+  "https://perl.saarland/mitteilungsblatt-mosella.html?file=files/Rathaus/mosella/2026/Mosella%202026%20KW31.pdf",
+  "https://perl.saarland/mitteilungsblatt-mosella.html?file=files/Rathaus/mosella/2026/Mosella%202026%20KW32.pdf",
+  "https://perl.saarland/mitteilungsblatt-mosella.html?file=files/Rathaus/mosella/2026/Mosella%202026%20KW33.pdf",
+  "https://perl.saarland/mitteilungsblatt-mosella.html?file=files/Rathaus/mosella/2026/Mosella%202026%20KW34.pdf",
   "https://perl.saarland/mitteilungsblatt-mosella.html?file=files/Rathaus/mosella/2026/Mosella%202026%20KW35.pdf",
   "https://perl.saarland/mitteilungsblatt-mosella.html?file=files/Rathaus/mosella/2026/Mosella%202026%20KW36.pdf",
   "https://perl.saarland/mitteilungsblatt-mosella.html?file=files/Rathaus/mosella/2026/Mosella%202026%20KW37.pdf",
@@ -153,6 +295,16 @@
   "https://perl.saarland/mitteilungsblatt-mosella.html?file=files/Rathaus/mosella/2026/Mosella%202026%20KW44.pdf",
   "https://perl.saarland/mitteilungsblatt-mosella.html?file=files/Rathaus/mosella/2026/Mosella%202026%20KW45.pdf",
   "https://perl.saarland/mitteilungsblatt-mosella.html?file=files/Rathaus/mosella/2026/Mosella%202026%20KW46.pdf",
+  "https://ssl.wadern.de/fileadmin/STADT_WADERN/Rathaus/Satzungen/Bekanntmachungssatzung_2026.pdf",
+  "https://ueberherrn.de/wp-content/uploads/2024/02/Bekanntmachungssatzung-Ueberherrn-2024.pdf",
+  "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-02-06_OR_Kleinottweiler_BM.pdf",
+  "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-02-11_OR_Frankenholz_BM.pdf",
+  "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-02-12_OR_Oberbexbach_BM.pdf",
+  "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-02-17_OR_Bexbach_BM.pdf",
+  "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-02-17_OR_Niederbexbach_BM.pdf",
+  "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-03-12_OR_Oberbexbach_BM.pdf",
+  "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-03-20_BST_BM.pdf",
+  "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-03-20__BM.pdf",
   "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-04-02_OR_Bexbach_BM.pdf",
   "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-04-02_OR_Frankenholz_BM.pdf",
   "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-04-02_OR_Oberbexbach_BM.pdf",
@@ -165,17 +317,145 @@
   "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-07-03_BM.pdf",
   "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-11-18_Hauptausschuss_BM.pdf",
   "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2026/Juni/2026_06_10_Bek_StR_18.06.2026.pdf",
+  "https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Amtliche_Bekanntmachungen/2026/2026-09-16_Bek_OR_Brenschelbach.pdf",
+  "https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Amtliche_Bekanntmachungen/2026/2026-09-17_Bek_SR_17_2026-09-04.pdf",
+  "https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Amtliche_Bekanntmachungen/2026/2026-09-28_Bek_UPB_2026-09-18.pdf",
+  "https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Amtliche_Bekanntmachungen/2026/2026-10-01_Bek_WA_2026-09-18.pdf",
+  "https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Amtliche_Bekanntmachungen/2026/2026-10-19_Bek_OR_Boeckweiler_.pdf",
+  "https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Amtliche_Bekanntmachungen/2026/2026-10-20_Bek_OR_Biesingen_14.pdf",
+  "https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Amtliche_Bekanntmachungen/2026/2026-11-16_Bek_OR_Assweiler.pdf",
+  "https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Amtliche_Bekanntmachungen/2026/2026-11-16_Bek_OR_Mimbach.pdf",
+  "https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Amtliche_Bekanntmachungen/2026/2026-11-17_Bek_OR_Webenheim.pdf",
+  "https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Amtliche_Bekanntmachungen/2026/2026-11-18_Bek_OR_Niederwuerzbach_16.pdf",
+  "https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Amtliche_Bekanntmachungen/2026/2026-11-25_Bek_OR_Blickweiler.pdf",
+  "https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Amtliche_Bekanntmachungen/2026/2026-11-25_Bek_OR_Pinningen.pdf",
+  "https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Amtliche_Bekanntmachungen/2026/2026-11-26_Bek_WA_2026-11-13.pdf",
+  "https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Amtliche_Bekanntmachungen/2026/2026-11-30_Bek_OR_Mimbach.pdf",
+  "https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Amtliche_Bekanntmachungen/2026/2026-11-30_Bek_UPB_2026-11-23.pdf",
+  "https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Amtliche_Bekanntmachungen/2026/2026-12-01_Bek_OR_Ballweiler.pdf",
+  "https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Amtliche_Bekanntmachungen/2026/2026-12-01_Bek_VA_2026-11-23.pdf",
+  "https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Amtliche_Bekanntmachungen/2026/2026-12-02_Bek_BD_2026-11-23.pdf",
+  "https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Amtliche_Bekanntmachungen/2026/2026-12-07_Bek_OR_Boeckweiler_.pdf",
+  "https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Amtliche_Bekanntmachungen/2026/2026-12-10_Bek_SR_19_2026-12-10.pdf",
   "https://www.dillingen-saar.de/wp-content/uploads/2020/06/Dillinger_Radverkehrskonzept_2025_Bericht.pdf",
   "https://www.dillingen-saar.de/wp-content/uploads/2025/01/Einsichtnahme-WVZ.pdf",
   "https://www.dillingen-saar.de/wp-content/uploads/2025/01/Wahlinformation.pdf",
   "https://www.dillingen-saar.de/wp-content/uploads/2025/02/Aenderung-Wahllokal-Roemerhalle.pdf",
   "https://www.dillingen-saar.de/wp-content/uploads/2025/02/Anlage-27-BWO-Wahlbekannt.-2025-002.pdf",
   "https://www.dillingen-saar.de/wp-content/uploads/2025/06/Bekanntmachungssatzung.pdf",
-  "https://www.dillingen-saar.de/wp-content/uploads/2026/11/Sitzung-des-Finanz-und-Personalausschusses-am-25.11.2026.pdf",
+  "https://www.dillingen-saar.de/wp-content/uploads/2026/11/Sitzung-des-Bauausschusses-am-02.12.2026.pdf",
+  "https://www.friedrichsthal.de/fileadmin/user_upload/friedrichsthal/Amtliche_Bekanntmachungen/2025/Archiv_2025/Bek_GNBR_20251204.pdf",
+  "https://www.friedrichsthal.de/fileadmin/user_upload/friedrichsthal/Amtliche_Bekanntmachungen/2025/Archiv_2025/Bekanntmachung_20251216_ZV_Itzenplitz.pdf",
+  "https://www.friedrichsthal.de/fileadmin/user_upload/friedrichsthal/Amtliche_Bekanntmachungen/2026/Bekanntmachungen_2026/2026-10-23_Veroeffentliche_Version_Auskuenfte_an_Parteien_2026.pdf",
+  "https://www.friedrichsthal.de/fileadmin/user_upload/friedrichsthal/Amtliche_Bekanntmachungen/2026/Bekanntmachungen_2026/Bek_Satzungsbeschluss_Wiesenstrasse.pdf",
+  "https://www.friedrichsthal.de/fileadmin/user_upload/friedrichsthal/Amtliche_Bekanntmachungen/2026/Bekanntmachungen_2026/Bekanntmachung_-_Einsicht_ins_Waehlerverzeichnis.pdf",
+  "https://www.friedrichsthal.de/fileadmin/user_upload/friedrichsthal/Amtliche_Bekanntmachungen/2026/Bekanntmachungen_2026/Bekanntmachung_Haushalt_2026_gez..pdf",
+  "https://www.friedrichsthal.de/fileadmin/user_upload/friedrichsthal/Amtliche_Bekanntmachungen/2026/Bekanntmachungen_2026/Bekanntmachung_Jahresabschluss_2025_EZF.pdf",
+  "https://www.friedrichsthal.de/fileadmin/user_upload/friedrichsthal/Amtliche_Bekanntmachungen/2026/Bekanntmachungen_2026/Haus-_und_Badeordnung.pdf",
+  "https://www.friedrichsthal.de/fileadmin/user_upload/friedrichsthal/Amtliche_Bekanntmachungen/2026/Bekanntmachungen_2026/Richtlinien_ueber_die_Gewaehrung_von_Zuschuessen_des_Vereinslebens.pdf",
+  "https://www.friedrichsthal.de/fileadmin/user_upload/friedrichsthal/Amtliche_Bekanntmachungen/2026/Bekanntmachungen_2026/Satzung_des_Generationenbeirates.pdf",
+  "https://www.friedrichsthal.de/fileadmin/user_upload/friedrichsthal/Amtliche_Bekanntmachungen/2026/Bekanntmachungen_2026/Veroeffentlichung_Jahresabschluss_2025_ZV_Itzenplitz.pdf",
+  "https://www.friedrichsthal.de/fileadmin/user_upload/friedrichsthal/Amtliche_Bekanntmachungen/2026/Bekanntmachungen_2026/Wahlbekanntmachung_Regionalversammlung_2026.pdf",
+  "https://www.friedrichsthal.de/fileadmin/user_upload/friedrichsthal/Amtliche_Bekanntmachungen/2026/Einladungen_2026/20260126_Sitzung_ZV_Ruhbachtal.pdf",
+  "https://www.friedrichsthal.de/fileadmin/user_upload/friedrichsthal/Amtliche_Bekanntmachungen/2026/Einladungen_2026/Bek_Einl_ZVRuhbachtal_20260330.pdf",
+  "https://www.friedrichsthal.de/fileadmin/user_upload/friedrichsthal/Amtliche_Bekanntmachungen/2026/Einladungen_2026/Bek_GNBR_20260218.pdf",
+  "https://www.friedrichsthal.de/fileadmin/user_upload/friedrichsthal/Amtliche_Bekanntmachungen/2026/Einladungen_2026/Bek_GNBR_20260326.pdf",
+  "https://www.friedrichsthal.de/fileadmin/user_upload/friedrichsthal/Amtliche_Bekanntmachungen/2026/Einladungen_2026/Bek_GNBR_20260428.pdf",
+  "https://www.friedrichsthal.de/fileadmin/user_upload/friedrichsthal/Amtliche_Bekanntmachungen/2026/Einladungen_2026/Bek_GNBR_20260610.pdf",
+  "https://www.friedrichsthal.de/fileadmin/user_upload/friedrichsthal/Amtliche_Bekanntmachungen/2026/Einladungen_2026/Bek_LIK_20260324.pdf",
+  "https://www.friedrichsthal.de/fileadmin/user_upload/friedrichsthal/Amtliche_Bekanntmachungen/2026/Einladungen_2026/Bek_ZV_Ruhbachtal_20260309.pdf",
+  "https://www.gemeinde-ensdorf.de/media/custom/3159_100_1.PDF?1561973136",
+  "https://www.gemeinde-ensdorf.de/media/custom/3159_101_1.PDF?1561974587",
+  "https://www.gemeinde-ensdorf.de/media/custom/3159_102_1.PDF?1561974667",
+  "https://www.gemeinde-ensdorf.de/media/custom/3159_4126_1.PDF?1719394271",
+  "https://www.gemeinde-ensdorf.de/media/custom/3159_4189_1.PDF?1721134177",
+  "https://www.gemeinde-ensdorf.de/media/custom/3159_4690_1.PDF?1738305326",
+  "https://www.gemeinde-ensdorf.de/media/custom/3159_6234_1.PDF?1795678086",
+  "https://www.gemeinde-ensdorf.de/media/custom/3159_98_1.PDF?1561973007",
+  "https://www.gemeinde-ensdorf.de/media/custom/3159_99_1.PDF?1561973082",
+  "https://www.homburg.de/media/03zd3jud/auswahl_theatersaison_2027_2028.pdf",
+  "https://www.homburg.de/media/nazlhlkq/archivsatzung-2023.pdf",
+  "https://www.homburg.de/media/t0dpwvwq/flyer_eutb_08_2025.pdf",
+  "https://www.homburg.de/media/yaapijwa/abstimmungszettel_ausfuellbar-1.pdf",
   "https://www.mettlach.de/rathaus-online/dokumentenausgabebox/",
   "https://www.mettlach.de/wp-content/uploads/2025/01/notfallschutz-cattenom.pdf",
   "https://www.mettlach.de/wp-content/uploads/NEU-Telefonverzeichnis-Gemeinde-Mettlach-1.pdf",
   "https://www.mettlach.de/wp-content/uploads/Organigramm_Mettlach_04_2025.pdf",
+  "https://www.nalbach.de/fileadmin/gemeinde-nalbach/data/Steuern/Grundsteuer/VOE_Grundsteuer_001_Erbfall-Datenberichtigung.pdf",
+  "https://www.nalbach.de/fileadmin/gemeinde-nalbach/data/Steuern/Grundsteuer/VOE_Grundsteuer_001_Grundsteuerreform.pdf",
+  "https://www.nalbach.de/fileadmin/gemeinde-nalbach/data/Steuern/Grundsteuer/VOE_Grundsteuer_Bescheiderklaerung.pdf",
+  "https://www.namborn.de/media/custom/3018_1039_1.PDF?1739796140",
+  "https://www.namborn.de/media/custom/3018_206_1.PDF?1547820421",
+  "https://www.namborn.de/media/custom/3018_208_1.PDF?1547820819",
+  "https://www.namborn.de/media/custom/3018_209_1.PDF?1547820845",
+  "https://www.namborn.de/media/custom/3018_246_1.PDF?1552566052",
+  "https://www.namborn.de/media/custom/3018_253_1.PDF?1552916111",
+  "https://www.namborn.de/media/custom/3018_283_1.PDF?1556871914",
+  "https://www.namborn.de/media/custom/3018_457_1.PDF?1602345944",
+  "https://www.namborn.de/media/custom/3018_458_1.PDF?1602353959",
+  "https://www.namborn.de/media/custom/3018_557_1.PDF?1632217879",
+  "https://www.namborn.de/media/custom/3018_561_1.PDF?1632745897",
+  "https://www.namborn.de/media/custom/3018_605_1.PDF?1645104972",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/09-26/2026-09-21_Bekanntmachung_OR_Otzenhausen.pdf",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/09-26/2026-09-23_Bekanntmachung_OR_Braunshausen.pdf",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/10-26/2026-10-20_Bekanntmachung_OR_Nonnweiler.pdf",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/10-26/2026-10-20_Bekanntmachung_OR_Schwarzenbach.pdf",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/10-26/2026-10-21_BA_Bekanntmachung.pdf",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/10-26/2026-10-21_Bekanntmachung_HA.pdf",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/10-26/2026-10-21_WA_Bekanntmachung.pdf",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/10-26/2026-10-22_Bekanntmachung_GR.pdf",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/11-26/2026-11-09_Bekanntmachung_OR_Kastel.pdf",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/11-26/2026-11-17_Bekanntmachung_OR_Nonnweiler.pdf",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/11-26/2026-11-17_Bekanntmachung_OR_Schwarzenbach.pdf",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/11-26/2026-11-17_OR_Primstal_Bekanntmachung.pdf",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/11-26/2026-11-18_BA_Bekanntmachung.pdf",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/11-26/2026-11-18_Bekanntmachung_HA.pdf",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/11-26/2026-11-18_Bekanntmachung_OR_Braunshausen.pdf",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/11-26/2026-11-18_KA_Bekanntmachung.pdf",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/11-26/2026-11-18_WA_Bekanntmachung.pdf",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/11-26/2026-11-19_Bekanntmachung_GR.pdf",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/Oktober/2026-10-26_Bekanntmachung_OR_Sitzerath.pdf",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/Oktober/2026-10-29_OR_Primstal_Bekanntmachung_oeffentlich.pdf",
+  "https://www.rehlingen-siersburg.de/fileadmin/user_upload/Fotos/Wahlen/Bundestagswahl_2025/%C3%96ffnungszeiten_des_Wahlamtes.pdf",
+  "https://www.rehlingen-siersburg.de/fileadmin/user_upload/Fotos/Wahlen/Bundestagswahl_2025/Beantragung_Briefwahlunterlagen.pdf",
+  "https://www.rehlingen-siersburg.de/fileadmin/user_upload/Fotos/Wahlen/Bundestagswahl_2025/Hinweise_zur_Wahlbenachrichtigung.pdf",
+  "https://www.rehlingen-siersburg.de/fileadmin/user_upload/Fotos/Wahlen/Bundestagswahl_2025/Sehhilfen.pdf",
+  "https://www.rehlingen-siersburg.de/fileadmin/user_upload/Fotos/Wahlen/Bundestagswahl_2025/Wichtige_Hinweise_zur_Aus%C3%BCbung_des_Wahlrechts.pdf",
+  "https://www.rehlingen-siersburg.de/fileadmin/user_upload/Fotos/Wahlen/Bundestagswahl_2025/Zustellung_W%C3%A4hlerkarten.pdf",
+  "https://www.rehlingen-siersburg.de/fileadmin/user_upload/Fotos/Wahlen/Landtagswahl/Ergebnis_Nachrichtenblatt.pdf",
+  "https://www.rehlingen-siersburg.de/fileadmin/user_upload/PDFs/Allgemein/24010-01_LAP.pdf",
+  "https://www.rehlingen-siersburg.de/fileadmin/user_upload/PDFs/Wahlen/Bundestagswahl_2025/Erststimme_Ergebnis.pdf",
+  "https://www.rehlingen-siersburg.de/fileadmin/user_upload/PDFs/Wahlen/Bundestagswahl_2025/Hinweis_an_die_W%C3%A4hlerinnen_und_W%C3%A4hler_zur_Bundestagswahl_2025__Wahlbezirke_.pdf",
+  "https://www.rehlingen-siersburg.de/fileadmin/user_upload/PDFs/Wahlen/Bundestagswahl_2025/Wahlbezirke.pdf",
+  "https://www.rehlingen-siersburg.de/fileadmin/user_upload/PDFs/Wahlen/Bundestagswahl_2025/Zweitstimme_Ergebnis.pdf",
+  "https://www.rehlingen-siersburg.de/fileadmin/user_upload/PDFs/Wahlen/Europa-_und_Kommunalwahl_2024/Benennung_Beisitzer_Gemeindewahlausschuss.pdf",
+  "https://www.rehlingen-siersburg.de/fileadmin/user_upload/PDFs/Wahlen/Europa-_und_Kommunalwahl_2024/Benennung_Beisitzer_Wahlvorst%C3%A4nde.pdf",
+  "https://www.rehlingen-siersburg.de/fileadmin/user_upload/PDFs/Wahlen/Europa-_und_Kommunalwahl_2024/Merkblatt_Mehrheitswahl.docx.pdf",
+  "https://www.rehlingen-siersburg.de/fileadmin/user_upload/PDFs/Wahlen/Europa-_und_Kommunalwahl_2024/Wahlbezirke.pdf",
+  "https://www.rehlingen-siersburg.de/fileadmin/user_upload/PDFs/Wahlen/Europa-_und_Kommunalwahl_2024/Wahlvorschl%C3%A4ge_Gemeinderat.pdf",
+  "https://www.rehlingen-siersburg.de/fileadmin/user_upload/PDFs/Wahlen/Europa-_und_Kommunalwahl_2024/Wahlvorschl%C3%A4ge_Ortsr%C3%A4te.pdf",
+  "https://www.rehlingen-siersburg.de/fileadmin/user_upload/PDFs/Wahlen/Europa-_und_Kommunalwahl_2024/Zulassung_GR.pdf",
+  "https://www.rehlingen-siersburg.de/fileadmin/user_upload/PDFs/Wahlen/Europa-_und_Kommunalwahl_2024/Zulassung_OR.pdf",
+  "https://www.saarlouis.de/media/1hnazo2w/4_anlagen_tabelle-2_altlasten-bzw-altlastenverdächtige-flächen.pdf",
+  "https://www.saarlouis.de/media/3pwpjkgv/5_beiplan_altlasten_nord.pdf",
+  "https://www.saarlouis.de/media/bzbldylf/14_fnp-2023_umweltbericht.pdf",
+  "https://www.saarlouis.de/media/cuqpv3vg/6_beiplan_altlasten_süd.pdf",
+  "https://www.saarlouis.de/media/dnff0dvu/12_beiplan_richtfunk_nord.pdf",
+  "https://www.saarlouis.de/media/dzzey3fn/ortsrecht-a-5-3.pdf",
+  "https://www.saarlouis.de/media/hcsnuqbt/11_beiplan_klima_süd.pdf",
+  "https://www.saarlouis.de/media/id5hovp2/1-fnp-2023-planzeichnung-250dpi.pdf",
+  "https://www.saarlouis.de/media/ihbbddh1/13_beiplan_richtfunk_süd.pdf",
+  "https://www.saarlouis.de/media/js1ec3x5/8_beiplan_hauptversorgungsleitungen_nord.pdf",
+  "https://www.saarlouis.de/media/mezbmz5e/a-5-4-gebührensatzung-stadtarchiv-saarlouis.pdf",
+  "https://www.saarlouis.de/media/mxfhwyqg/3_anlagen_tabelle-1_teildenkmalliste.pdf",
+  "https://www.saarlouis.de/media/qorhlttx/9_beiplan_hauptversorgungsleitungen_süd.pdf",
+  "https://www.saarlouis.de/media/tqhbkqxb/bekanntmachung-versteigerung.pdf",
+  "https://www.saarlouis.de/media/ucrd5n1w/10_beiplan_klima_nord.pdf",
+  "https://www.saarlouis.de/media/umfpwsgn/2_fnp-2023_begründung.pdf",
+  "https://www.saarlouis.de/media/uuiedsgt/findbuch-bürgermeisterei-fraulautern-1817-1936.pdf",
+  "https://www.saarlouis.de/media/wxudlpuf/7_beiplan_denkmal.pdf",
+  "https://www.saarlouis.de/media/xwpjea34/findbuch-saarlouis-1815-1941.pdf",
+  "https://www.saarlouis.de/media/xytm4mly/15_fnp-2023_zusammenfassende-erklärung.pdf",
   "https://www.saarwellingen.de/fileadmin/user_upload/1_Rathaus_und_Buergerdienste/Service_und_Info/Online-_und_Buergerdienste/Gemeindearchiv/Abtretungserklaerung_2020_NEU.pdf",
   "https://www.saarwellingen.de/fileadmin/user_upload/1_Rathaus_und_Buergerdienste/Service_und_Info/Online-_und_Buergerdienste/Gemeindearchiv/Datenschutz_Digitalarchiv.pdf",
   "https://www.saarwellingen.de/fileadmin/user_upload/1_Rathaus_und_Buergerdienste/Service_und_Info/Online-_und_Buergerdienste/Gemeindearchiv/Nutzungsbedingungen_Digitalarchiv.pdf",
@@ -183,6 +463,34 @@
   "https://www.saarwellingen.de/fileadmin/user_upload/1_Rathaus_und_Buergerdienste/Service_und_Info/Ortsrechtsammlung/Gemeindearchiv/Archivsatzung.pdf",
   "https://www.saarwellingen.de/fileadmin/user_upload/1_Rathaus_und_Buergerdienste/Service_und_Info/Ortsrechtsammlung/Gemeindearchiv/Verwaltungsgebuehrensatzung.pdf",
   "https://www.saarwellingen.de/fileadmin/user_upload/1_Rathaus_und_Buergerdienste/Service_und_Info/Ortsrechtsammlung/Gemeindearchiv/Verwaltungsgebuehrenverzeichnis_2020.pdf",
+  "https://www.spiesen-elversberg.de/fileadmin/user_upload/Spiesen-Elversberg/Mitteilingsblatt/854.pdf",
+  "https://www.spiesen-elversberg.de/fileadmin/user_upload/Spiesen-Elversberg/Mitteilingsblatt/Bl_ttche_850.pdf",
+  "https://www.spiesen-elversberg.de/fileadmin/user_upload/Spiesen-Elversberg/Mitteilingsblatt/Bl_ttche_851.pdf",
+  "https://www.spiesen-elversberg.de/fileadmin/user_upload/Spiesen-Elversberg/Mitteilingsblatt/Bl_ttche_852.pdf",
+  "https://www.spiesen-elversberg.de/fileadmin/user_upload/Spiesen-Elversberg/Mitteilingsblatt/Bl_ttche_853.pdf",
+  "https://www.spiesen-elversberg.de/fileadmin/user_upload/Spiesen-Elversberg/Mitteilingsblatt/Blaettche_847_geschwaerzt.pdf",
+  "https://www.spiesen-elversberg.de/fileadmin/user_upload/Spiesen-Elversberg/Mitteilingsblatt/Blaettche_848.pdf",
+  "https://www.spiesen-elversberg.de/fileadmin/user_upload/Spiesen-Elversberg/Mitteilingsblatt/Blaettche_849.pdf",
+  "https://www.spiesen-elversberg.de/fileadmin/user_upload/Spiesen-Elversberg/Mitteilingsblatt/Blaettche_855.pdf",
+  "https://www.spiesen-elversberg.de/fileadmin/user_upload/Spiesen-Elversberg/Mitteilingsblatt/Blaettche_856.pdf",
+  "https://www.spiesen-elversberg.de/fileadmin/user_upload/Spiesen-Elversberg/Mitteilingsblatt/Blaettche_857.pdf",
+  "https://www.spiesen-elversberg.de/fileadmin/user_upload/Spiesen-Elversberg/Mitteilingsblatt/Blaettche_858.pdf",
+  "https://www.spiesen-elversberg.de/fileadmin/user_upload/Spiesen-Elversberg/Mitteilingsblatt/Blaettche_859.pdf",
+  "https://www.spiesen-elversberg.de/fileadmin/user_upload/Spiesen-Elversberg/Mitteilingsblatt/Blaettche_860.pdf",
+  "https://www.spiesen-elversberg.de/fileadmin/user_upload/Spiesen-Elversberg/Mitteilingsblatt/Blaettche_861.pdf",
+  "https://www.spiesen-elversberg.de/fileadmin/user_upload/Spiesen-Elversberg/Mitteilingsblatt/Blaettche_862.pdf",
+  "https://www.spiesen-elversberg.de/fileadmin/user_upload/Spiesen-Elversberg/Mitteilingsblatt/Blaettche_863.pdf",
+  "https://www.spiesen-elversberg.de/fileadmin/user_upload/Spiesen-Elversberg/Mitteilingsblatt/Blaettche_864.pdf",
+  "https://www.spiesen-elversberg.de/fileadmin/user_upload/Spiesen-Elversberg/Mitteilingsblatt/Blaettche_865.pdf",
+  "https://www.spiesen-elversberg.de/fileadmin/user_upload/Spiesen-Elversberg/Mitteilingsblatt/Blaettche_866.pdf",
+  "https://www.st-ingbert.de/wp-content/uploads/2025/01/SSGT_Flyer_St.-Ingbert.pdf",
+  "https://www.st-ingbert.de/wp-content/uploads/2025/05/2025-05-12-OR-RE-BM.pdf",
+  "https://www.st-ingbert.de/wp-content/uploads/2025/05/Bekanntmachung-KBSTA-2025_05_22.pdf",
+  "https://www.st-ingbert.de/wp-content/uploads/2025/08/Bekanntmachung-Sitzung-HPFA-2025-08-12.pdf",
+  "https://www.st-ingbert.de/wp-content/uploads/2025/09/Bekanntmachung_2025-09-16-SBUDA.pdf",
+  "https://www.st-ingbert.de/wp-content/uploads/2025/09/Bekanntmachung_2025-09-17-HPFA.pdf",
+  "https://www.st-ingbert.de/wp-content/uploads/2026/01/20260105_BekanntmachgAufstOffenlage.pdf",
+  "https://www.st-ingbert.de/wp-content/uploads/2026/01/20260112_Bekanntmachung-Offenlage-Alte-Schmelz-1008.03.pdf",
   "https://www.st-ingbert.de/wp-content/uploads/2026/01/Bekanntmachung-2026-01-26-OR-RO.pdf",
   "https://www.st-ingbert.de/wp-content/uploads/2026/02/20260119_Bekanntmachung-BP-Scoping.pdf",
   "https://www.st-ingbert.de/wp-content/uploads/2026/02/20260119_Bekanntmachung-FNP-Scoping.pdf",
@@ -194,9 +502,35 @@
   "https://www.st-ingbert.de/wp-content/uploads/2026/09/20260825_VOe_VKR-ZW-WollbachstrAlte-Messstr.pdf",
   "https://www.st-ingbert.de/wp-content/uploads/2026/09/20260916_Veroeffentlichung-Satzungsbeschluss.pdf",
   "https://www.st-ingbert.de/wp-content/uploads/2026/10/Bekanntmachung-Sondersitzung-2026-10-27-OR-Hassel.pdf",
-  "https://www.st-ingbert.de/wp-content/uploads/2026/11/06011-2026000888-OW-9.01-Am-Feuerwehrgeraetehaus-An-der-Ommersheimer-Strasse-30.10.2026-Allgem.pdf"
+  "https://www.st-ingbert.de/wp-content/uploads/2026/11/06011-2026000888-OW-9.01-Am-Feuerwehrgeraetehaus-An-der-Ommersheimer-Strasse-30.10.2026-Allgem.pdf",
+  "https://www.stadt-sulzbach.de/PDF/Digitaler_Jahresrückblick_2025.PDF?ObjSvrID=3703&ObjID=1426&ObjLa=1&Ext=PDF&WTR=1&_ts=1767770900",
+  "https://www.stadt-sulzbach.de/PDF/Sulzbacher_Musiksommer_2026.PDF?ObjSvrID=3703&ObjID=1511&ObjLa=1&Ext=PDF&WTR=1&_ts=1782735876",
+  "https://www.voelklingen.de/fileadmin/user_upload/Buergerservice/Amtliche_Bekanntmachungen/2026_34.pdf",
+  "https://www.voelklingen.de/fileadmin/user_upload/Buergerservice/Amtliche_Bekanntmachungen/2026_35.pdf",
+  "https://www.voelklingen.de/fileadmin/user_upload/Buergerservice/Amtliche_Bekanntmachungen/2026_35a.pdf",
+  "https://www.voelklingen.de/fileadmin/user_upload/Buergerservice/Amtliche_Bekanntmachungen/2026_36.pdf",
+  "https://www.voelklingen.de/fileadmin/user_upload/Buergerservice/Amtliche_Bekanntmachungen/2026_37.pdf",
+  "https://www.voelklingen.de/fileadmin/user_upload/Buergerservice/Amtliche_Bekanntmachungen/2026_38.pdf",
+  "https://www.voelklingen.de/fileadmin/user_upload/Buergerservice/Amtliche_Bekanntmachungen/2026_39.pdf",
+  "https://www.voelklingen.de/fileadmin/user_upload/Buergerservice/Amtliche_Bekanntmachungen/2026_39a.pdf",
+  "https://www.voelklingen.de/fileadmin/user_upload/Buergerservice/Amtliche_Bekanntmachungen/2026_40.pdf",
+  "https://www.voelklingen.de/fileadmin/user_upload/Buergerservice/Amtliche_Bekanntmachungen/2026_40a.pdf",
+  "https://www.voelklingen.de/fileadmin/user_upload/Buergerservice/Amtliche_Bekanntmachungen/2026_41.pdf",
+  "https://www.voelklingen.de/fileadmin/user_upload/Buergerservice/Amtliche_Bekanntmachungen/2026_42.pdf",
+  "https://www.voelklingen.de/fileadmin/user_upload/Buergerservice/Amtliche_Bekanntmachungen/2026_43.pdf",
+  "https://www.voelklingen.de/fileadmin/user_upload/Buergerservice/Amtliche_Bekanntmachungen/2026_44.pdf",
+  "https://www.voelklingen.de/fileadmin/user_upload/Buergerservice/Amtliche_Bekanntmachungen/2026_45.pdf",
+  "https://www.voelklingen.de/fileadmin/user_upload/Buergerservice/Amtliche_Bekanntmachungen/2026_46.pdf",
+  "https://www.voelklingen.de/fileadmin/user_upload/Buergerservice/Amtliche_Bekanntmachungen/2026_46a.pdf",
+  "https://www.voelklingen.de/fileadmin/user_upload/Buergerservice/Amtliche_Bekanntmachungen/2026_49.pdf",
+  "https://www.voelklingen.de/fileadmin/user_upload/Buergerservice/Amtliche_Bekanntmachungen/47_2026__2_.pdf",
+  "https://www.voelklingen.de/fileadmin/user_upload/Buergerservice/Amtliche_Bekanntmachungen/48_2026_.pdf",
+  "https://www.weiskirchen.de/fileadmin/user_upload/Gemeinde_Weiskirchen/1_Rathaus_Service/PDF/Telefonverzeichnis_Funtionsemails_Stand_22.02.2026_.pdf"
  ],
  "Überherrn": {
   "zuletzt": "2026-11-27"
+ },
+ "Überherrn|amtsblatt": {
+  "zuletzt": "2026-11-29"
  }
 }
