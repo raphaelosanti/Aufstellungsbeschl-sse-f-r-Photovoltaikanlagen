@@ -1,7 +1,7 @@
 {
  "Ahlsdorf": {
   "si_max": 8430,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Aken": {
   "zuletzt": "2026-11-27"
@@ -15,14 +15,23 @@
  "Allstedt": {
   "zuletzt": "2026-11-27"
  },
+ "Allstedt|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Alsleben": {
   "zuletzt": "2026-11-27"
  },
  "Altenhausen": {
   "zuletzt": "2026-11-27"
  },
+ "Altmarkkreis Salzwedel|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Altmärkische Höhe": {
   "zuletzt": "2026-11-27"
+ },
+ "Altmärkische Höhe|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Altmärkische Wische": {
   "zuletzt": "2026-11-27"
@@ -36,24 +45,36 @@
  "Angern": {
   "zuletzt": "2026-11-27"
  },
+ "Angern|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Annaburg": {
   "zuletzt": "2026-11-27"
  },
+ "Annaburg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Apenburg-Winterfeld": {
   "zuletzt": "2026-11-27"
+ },
+ "Apenburg-Winterfeld|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Arendsee": {
   "zuletzt": "2026-11-27"
  },
  "Arneburg": {
   "si_max": 6603,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Arnstein": {
   "zuletzt": "2026-11-27"
  },
  "Aschersleben": {
   "zuletzt": "2026-11-27"
+ },
+ "Aschersleben|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Ausleben": {
   "zuletzt": "2026-11-27"
@@ -81,6 +102,9 @@
  },
  "Barleben": {
   "zuletzt": "2026-11-27"
+ },
+ "Barleben|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Barnstädt": {
   "zuletzt": "2026-11-27"
@@ -121,6 +145,9 @@
  "Burg": {
   "zuletzt": "2026-11-27"
  },
+ "Burgenlandkreis|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Börde-Hakel": {
   "zuletzt": "2026-11-27"
  },
@@ -136,8 +163,14 @@
  "Calbe": {
   "zuletzt": "2026-11-27"
  },
+ "Calbe (Saale)|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Calvörde": {
   "zuletzt": "2026-11-27"
+ },
+ "Calvörde|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Colbitz": {
   "zuletzt": "2026-11-27"
@@ -147,13 +180,19 @@
  },
  "Dessau-Roßlau": {
   "si_max": 10241,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Diesdorf": {
   "zuletzt": "2026-11-27"
  },
+ "Diesdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Ditfurt": {
   "zuletzt": "2026-11-27"
+ },
+ "Ditfurt|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Droyßig": {
   "zuletzt": "2026-11-27"
@@ -173,8 +212,14 @@
  "Eilsleben": {
   "zuletzt": "2026-11-27"
  },
+ "Eilsleben|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Eisleben": {
   "zuletzt": "2026-11-27"
+ },
+ "Eisleben|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Elsteraue": {
   "zuletzt": "2026-11-27"
@@ -187,6 +232,9 @@
  },
  "Falkenstein/Harz": {
   "zuletzt": "2026-11-27"
+ },
+ "Falkenstein/Harz|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Farnstädt": {
   "zuletzt": "2026-11-27"
@@ -206,11 +254,17 @@
  "Gardelegen": {
   "zuletzt": "2026-11-27"
  },
+ "Gardelegen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Genthin": {
   "zuletzt": "2026-11-27"
  },
  "Gerbstedt": {
   "zuletzt": "2026-11-27"
+ },
+ "Gerbstedt|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Gernrode": {
   "zuletzt": "2026-11-27"
@@ -247,10 +301,13 @@
  },
  "Halle (Saale)": {
   "si_max": 22030,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Harbke": {
   "zuletzt": "2026-11-27"
+ },
+ "Harbke|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Harsleben": {
   "zuletzt": "2026-11-27"
@@ -273,11 +330,17 @@
  "Hohe Börde": {
   "zuletzt": "2026-11-27"
  },
+ "Hohe Börde|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Hohenmölsen": {
   "zuletzt": "2026-11-27"
  },
  "Huy": {
   "zuletzt": "2026-11-27"
+ },
+ "Huy|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Hötensleben": {
   "zuletzt": "2026-11-27"
@@ -287,10 +350,13 @@
  },
  "Ilsenburg": {
   "si_max": 2823,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Ingersleben": {
   "zuletzt": "2026-11-27"
+ },
+ "Ingersleben|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Jessen": {
   "zuletzt": "2026-11-27"
@@ -306,6 +372,9 @@
  },
  "Kalbe (Milde)": {
   "zuletzt": "2026-11-27"
+ },
+ "Kalbe (Milde)|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Kamern": {
   "zuletzt": "2026-11-27"
@@ -325,6 +394,9 @@
  "Klötze": {
   "zuletzt": "2026-11-27"
  },
+ "Klötze|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Kretzschau": {
   "zuletzt": "2026-11-27"
  },
@@ -337,8 +409,32 @@
  "Könnern": {
   "zuletzt": "2026-11-27"
  },
+ "Könnern|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Köthen": {
   "zuletzt": "2026-11-27"
+ },
+ "Landkreis Anhalt-Bitterfeld|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Börde|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Harz|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Jerichower Land|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Mansfeld-Südharz|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Stendal|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Wittenberg|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Landsberg": {
   "zuletzt": "2026-11-27"
@@ -352,8 +448,14 @@
  "Leuna": {
   "zuletzt": "2026-11-27"
  },
+ "Leuna|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Loitsche-Heinrichsberg": {
   "zuletzt": "2026-11-27"
+ },
+ "Loitsche-Heinrichsberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Lutherstadt Wittenberg": {
   "zuletzt": "2026-11-27"
@@ -362,10 +464,13 @@
   "zuletzt": "2026-11-27"
  },
  "Magdeburg": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Mansfeld": {
   "zuletzt": "2026-11-27"
+ },
+ "Mansfeld|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Meineweh": {
   "zuletzt": "2026-11-27"
@@ -385,9 +490,12 @@
  "Möckern": {
   "zuletzt": "2026-11-27"
  },
+ "Möckern|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Möser": {
   "si_max": 2213,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Mücheln": {
   "zuletzt": "2026-11-27"
@@ -413,9 +521,12 @@
  "Nienburg": {
   "zuletzt": "2026-11-27"
  },
+ "Nienburg (Saale)|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Nordharz": {
   "si_max": 190,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Oberharz am Brocken": {
   "zuletzt": "2026-11-27"
@@ -429,20 +540,32 @@
  "Oranienbaum-Wörlitz": {
   "zuletzt": "2026-11-27"
  },
+ "Oranienbaum-Wörlitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Oschersleben": {
   "zuletzt": "2026-11-27"
  },
  "Oschersleben (Bode)": {
   "zuletzt": "2026-11-27"
  },
+ "Oschersleben (Bode)|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Osterburg": {
   "zuletzt": "2026-11-27"
+ },
+ "Osterburg (Altmark)|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Osterfeld": {
   "zuletzt": "2026-11-27"
  },
  "Osternienburger Land": {
   "zuletzt": "2026-11-27"
+ },
+ "Osternienburger Land|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Osterwieck": {
   "zuletzt": "2026-11-27"
@@ -454,13 +577,19 @@
   "zuletzt": "2026-11-27"
  },
  "Portal Beteiligung Sachsen-Anhalt": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Quedlinburg": {
   "zuletzt": "2026-11-27"
  },
+ "Quedlinburg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Querfurt": {
   "zuletzt": "2026-11-27"
+ },
+ "Querfurt|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Raguhn-Jeßnitz": {
   "zuletzt": "2026-11-27"
@@ -471,14 +600,29 @@
  "Rohrberg": {
   "zuletzt": "2026-11-27"
  },
+ "Saalekreis|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Sachsen-Anhalt|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Salzlandkreis|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Salzwedel": {
   "zuletzt": "2026-11-27"
+ },
+ "Salzwedel|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Sandau": {
   "zuletzt": "2026-11-27"
  },
  "Sandersdorf-Brehna": {
   "zuletzt": "2026-11-27"
+ },
+ "Sandersdorf-Brehna|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Schkopau": {
   "zuletzt": "2026-11-27"
@@ -490,7 +634,7 @@
   "zuletzt": "2026-11-27"
  },
  "Schraplau": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Schwanebeck": {
   "zuletzt": "2026-11-27"
@@ -513,6 +657,9 @@
  "Seeland": {
   "zuletzt": "2026-11-27"
  },
+ "Seeland|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Selke-Aue": {
   "zuletzt": "2026-11-27"
  },
@@ -530,16 +677,22 @@
  },
  "Südharz": {
   "si_max": 113388,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Sülzetal": {
   "zuletzt": "2026-11-27"
+ },
+ "Sülzetal|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Süplingen": {
   "zuletzt": "2026-11-27"
  },
  "Tangerhütte": {
   "zuletzt": "2026-11-27"
+ },
+ "Tangerhütte|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Tangermünde": {
   "zuletzt": "2026-11-27"
@@ -556,38 +709,74 @@
  "Verbandsgemeinde Arneburg-Goldbeck": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Arneburg-Goldbeck|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verbandsgemeinde Flechtingen": {
   "zuletzt": "2026-11-28"
+ },
+ "Verbandsgemeinde Flechtingen|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verbandsgemeinde Mansfelder Grund-Helbra": {
   "zuletzt": "2026-11-28"
  },
+ "Verbandsgemeinde Mansfelder Grund-Helbra|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verwaltungsgemeinschaft Arendsee-Kalbe": {
   "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Arendsee-Kalbe|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verwaltungsgemeinschaft Hohe Börde": {
   "zuletzt": "2026-11-28"
  },
+ "Verwaltungsgemeinschaft Hohe Börde|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verwaltungsgemeinschaft Oebisfelde-Calvörde": {
   "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Oebisfelde-Calvörde|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verwaltungsgemeinschaft Salzwedel-Land": {
   "zuletzt": "2026-11-28"
  },
+ "Verwaltungsgemeinschaft Salzwedel-Land|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verwaltungsgemeinschaft Westliche Börde": {
   "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft Westliche Börde|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Verwaltungsgemeinschaft Wörlitzer Winkel": {
   "zuletzt": "2026-11-28"
  },
+ "Verwaltungsgemeinschaft Wörlitzer Winkel|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Verwaltungsgemeinschaft „Börde“ Wanzleben": {
   "zuletzt": "2026-11-28"
+ },
+ "Verwaltungsgemeinschaft „Börde“ Wanzleben|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Völpke": {
   "zuletzt": "2026-11-27"
  },
+ "Völpke|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Wallhausen": {
   "zuletzt": "2026-11-27"
+ },
+ "Wallhausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Wallstawe": {
   "zuletzt": "2026-11-27"
@@ -597,6 +786,9 @@
  },
  "Wefensleben": {
   "zuletzt": "2026-11-27"
+ },
+ "Wefensleben|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Wegeleben": {
   "zuletzt": "2026-11-27"
@@ -622,18 +814,27 @@
  "Wimmelburg": {
   "zuletzt": "2026-11-27"
  },
+ "Wittenberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Wolmirsleben": {
   "zuletzt": "2026-11-27"
  },
  "Wolmirstedt": {
   "si_max": 3941,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Wust-Fischbeck": {
   "zuletzt": "2026-11-27"
  },
+ "Wust-Fischbeck|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Zahna-Elster": {
   "zuletzt": "2026-11-27"
+ },
+ "Zahna-Elster|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Zehrental": {
   "zuletzt": "2026-11-27"
@@ -649,6 +850,9 @@
  },
  "Zörbig": {
   "zuletzt": "2026-11-27"
+ },
+ "Zörbig|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "_nachklaeren": {
   "https://ratsinfo.kitu-genossenschaft.de/arneburggoldbeck_bi/to0050.asp?__ktonr=59823": "2026-11-27",
@@ -667,43 +871,118 @@
   "https://sessionnet.gemeinde-moeser.de/sessionnet/bi/vo0050.asp?__kvonr=4479": "2026-11-27",
   "https://sessionnet.gemeinde-moeser.de/sessionnet/bi/vo0050.asp?__kvonr=4620": "2026-11-27",
   "https://weida-land.gremien.info/oparl/paper/2025112205100013": "2026-11-27",
+  "https://www.arneburg-goldbeck.de/wp-content/uploads/2025/04/Leitlinie_PV_Wind_20250210.pdf": "2026-11-29",
   "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0079.pdf": "2026-11-27",
   "https://www.harzgerode.de/rechtsgrundlagen/1/satzungen.html?modus=drucken": "2026-11-27",
   "https://www.stadt-genthin.de/seite/359294/bekanntmachungen.html?modus=drucken": "2026-11-27"
  },
+ "_regex": {
+  "version": 2
+ },
  "_verworfen": [
-  "http://buergerinfo.halle.de/to0050.asp?__ktonr=226330",
-  "http://buergerinfo.halle.de/to0050.asp?__ktonr=228284",
-  "http://buergerinfo.halle.de/to0050.asp?__ktonr=228307",
-  "http://buergerinfo.halle.de/to0050.asp?__ktonr=228490",
-  "http://buergerinfo.halle.de/to0050.asp?__ktonr=228491",
-  "http://buergerinfo.halle.de/to0050.asp?__ktonr=246040",
-  "https://ratsinfo.kitu-genossenschaft.de/arneburggoldbeck_bi/to0050.asp?__ktonr=63150",
-  "https://ratsinfo.kitu-genossenschaft.de/arneburggoldbeck_bi/to0050.asp?__ktonr=63151",
-  "https://ratsinfo.kitu-genossenschaft.de/arneburggoldbeck_bi/to0050.asp?__ktonr=64205",
-  "https://ratsinfo.kitu-genossenschaft.de/arneburggoldbeck_bi/to0050.asp?__ktonr=64959",
-  "https://ratsinfo.kitu-genossenschaft.de/arneburggoldbeck_bi/to0050.asp?__ktonr=65969",
-  "https://ratsinfo.kitu-genossenschaft.de/arneburggoldbeck_bi/to0050.asp?__ktonr=66705",
-  "https://ratsinfo.kitu-genossenschaft.de/arneburggoldbeck_bi/to0050.asp?__ktonr=68290",
-  "https://ratsinfo.kitu-genossenschaft.de/arneburggoldbeck_bi/to0050.asp?__ktonr=69279",
-  "https://ratsinfo.kitu-genossenschaft.de/arneburggoldbeck_bi/vo0050.asp?__kvonr=11626",
-  "https://ratsinfo.magdeburg.de/oparl/bodies/0001/papers/vo/243456",
-  "https://ratsinfo.magdeburg.de/oparl/bodies/0001/papers/vo/243489",
-  "https://ratsinfo.magdeburg.de/oparl/bodies/0001/papers/vo/244186",
-  "https://ratsinfo.magdeburg.de/oparl/bodies/0001/papers/vo/245377",
-  "https://ratsinfo.magdeburg.de/oparl/bodies/0001/papers/vo/246311",
-  "https://ratsinfo.magdeburg.de/oparl/bodies/0001/papers/vo/247223",
-  "https://ratsinfo.magdeburg.de/oparl/bodies/0001/papers/vo/247748",
-  "https://ratsinfo.magdeburg.de/oparl/bodies/0001/papers/vo/248755",
-  "https://ratsinfo.magdeburg.de/oparl/bodies/0001/papers/vo/249092",
-  "https://ratsinfo.magdeburg.de/oparl/bodies/0001/papers/vo/249107",
-  "https://ratsinfo.magdeburg.de/oparl/bodies/0001/papers/vo/249306",
-  "https://sessionnet.dessau.de/bi/vo0050.asp?__kvonr=19483",
-  "https://sessionnet.dessau.de/bi/vo0050.asp?__kvonr=19484",
-  "https://sessionnet.dessau.de/bi/vo0050.asp?__kvonr=19485",
-  "https://sessionnet.dessau.de/bi/vo0050.asp?__kvonr=19486",
-  "https://sessionnet.gemeinde-moeser.de/sessionnet/bi/vo0050.asp?__kvonr=4453",
-  "https://weida-land.gremien.info/oparl/paper/202270212100032",
-  "https://weida-land.gremien.info/oparl/paper/202351508100009"
+  "https://kvhsmshshop.erwachsenenbildung-lsa.de/img/cms/KVHS-MSH-Angebote-Aktuell.pdf",
+  "https://leben-in-wittenberg.de/media/06-marketing-seite/downloads/imagebroschuere_de_doppelseiten_web.pdf",
+  "https://lutherstadt-wittenberg.de/fileadmin/redakteure/downloads/allgemeine_PDF/2022/Stadtplan-Abreiss_A4_2019_print.pdf",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3181.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3188.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3204.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3249.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3250.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3251.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3252.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3284.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3298.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3324.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3326.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3346.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3371.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3379.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3399.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3418.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3435.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3471.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3497.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3513.1..PDF",
+  "https://www.hoheboerde.de/fileadmin/download/MBL/Erscheinung_MBL_2027_f%C3%BCr_Homepage.pdf",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_2945_1.PDF?1705304197",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_2946_1.PDF?1705304276",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_2947_1.PDF?1705305757",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_2968_1.PDF?1705582100",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_2994_1.PDF?1707124276",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_3004_1.PDF?1707465210",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_3024_1.PDF?1709282279",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_3040_1.PDF?1710491349",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_3108_1.PDF?1712907394",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_3109_1.PDF?1712907500",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_3110_1.PDF?1712907577",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_3111_1.PDF?1712907652",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_3151_1.PDF?1715166974",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_3175_1.PDF?1716532806",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_3222_1.PDF?1720766465",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_3226_1.PDF?1721309760",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_3227_1.PDF?1721383708",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_3228_1.PDF?1721893707",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_3276_1.PDF?1723801583",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_3277_1.PDF?1723801766",
+  "https://www.oscherslebenbode.de/media/custom/2962_4024_1.PDF?1764572444",
+  "https://www.oscherslebenbode.de/media/custom/2962_4087_1.PDF?1766137232",
+  "https://www.oscherslebenbode.de/media/custom/2962_4140_1.PDF?1769759356",
+  "https://www.oscherslebenbode.de/media/custom/2962_4185_1.PDF?1772184753",
+  "https://www.oscherslebenbode.de/media/custom/2962_4305_1.PDF?1775134447",
+  "https://www.oscherslebenbode.de/media/custom/2962_4376_1.PDF?1777897967",
+  "https://www.oscherslebenbode.de/media/custom/2962_4448_1.PDF?1780297628",
+  "https://www.oscherslebenbode.de/media/custom/2962_4501_1.PDF?1782890498",
+  "https://www.oscherslebenbode.de/media/custom/2962_4539_1.PDF?1785418276",
+  "https://www.oscherslebenbode.de/media/custom/2962_4615_1.PDF?1788173241",
+  "https://www.oscherslebenbode.de/media/custom/2962_4628_1.PDF?1788597399",
+  "https://www.oscherslebenbode.de/media/custom/2962_4662_1.PDF?1790578313",
+  "https://www.oscherslebenbode.de/media/custom/2962_4722_1.PDF?1793626412",
+  "https://www.oscherslebenbode.de/media/custom/safe/2962_4569_1.PDF?1786601818",
+  "https://www.osterburg.de/fileadmin/Download/Wohnen_Leben/ELSA-Praesentation_Sicherheitsbefragtung-Osterburg_BKA_2025-03.pdf",
+  "https://www.osterburg.de/fileadmin/Download/Wohnen_Leben/Folien-Ergebnisse-Sicherheitsbefragung-Osterburg_Hochschule-Stendal_2025-03.pdf",
+  "https://www.osterburg.de/fileadmin/Download/Wohnen_Leben/Gesamt-Ergebnisse-Sicherheitsbefragung-Osterburg_Hochschule-Stendal_2025-02.pdf",
+  "https://www.salzwedel.de/media/rss/Bekanntmachungen.xml",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/0/8/b/3/08b3429bbed62f4ed74c22ce713eac9d06ddd099/Versammlung%20Jagdgenossenschaft%20Grauingen%20am%2030.10.2026.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/0/a/0/9/0a091f57f0506c96bd6c86f10a80967d5298eb31/Bekanntmachung%20der%20Erg%C3%A4nzungswahl%20des%20Gemeinderates%20Erxleben.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/1/7/b/8/17b86c11512ea622c84e6c318b1fde5c26d523fe/%C3%96ffentliche%20Bekanntmachung%20Verbandsschau%20Unterhaltungsverband%20Aller%20im%20Zeitraum%20vom%2002.06.%20-%2025.06.2026.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/1/8/8/5/1885e8916fd220f167ba6786d0684dfd2759e7db/%C3%96ffentliche%20Bekanntmachung%20-%20Schlussfeststellung%20Bodenordnung%20Uhrsleben%20Ortslage%20Verf.-Kennung%20OK0005%20v.%2022.01.2024.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/2/3/a/f/23af891410080e9e071651cfd4b83eec2019ee20/%C3%96ffentliche%20Bekanntmachung-%20Satzung%20zur%20Verleihung%20von%20Ehrenb%C3%BCrgerrechten%20usw.%20der%20Gemeinde%20Calv%C3%B6rde%20v.%2026.06.2025.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/3/6/c/8/36c8ea71753e87e54630d2de6ed5e39df52b11c8/Wahlbekanntmachung%20Landtagswahl%202026.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/3/d/6/4/3d64c9853935f000938f84592da1ece70fbcf606/Wahlbekanntmachung%20B%C3%BCrgermeisterwahl%202026.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/4/e/8/0/4e808f7a986e4a370cbce8799d25b02ec06a5423/Bekanntmachung%20des%20Gemeindewahlleiters%20und%20dessen%20Stellvertreterin%20zur%20Erg%C3%A4nzungswahl%20des%20Gemeinderates%20in%20der%20Gemeinde%20Erxleben.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/4/e/d/b/4edbc9925fd0071a3204cd225b485561950e48cd/Bekanntmachung%20Wahlergebnis%20B%C3%BCrgermeisterwahl%20Erxleben.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/5/8/d/0/58d09b7de1aebda61a5b16cdeeb1f42dc7668ee0/Bekanntmachung%20des%20Gemeindewahlleiters%20und%20des%20Stellvertreters%20f%C3%BCr%20die%20Wahl%20des%20B%C3%BCrgermeisters%20in%20der%20Gem.%20Erxleben.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/5/c/7/5/5c754b01f90664f7cd0e56170179047a29f5c048/Bekanntmachung%20ALFF%20Salzwedel%20v.%2023.06.2026_Bodenordnungsverf.%20Potzehne-Parleib-vorzeitige%20Ausf%C3%BChrungsanordnung%20611%20B10.02.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/5/d/6/5/5d65e328d5457bb04fee06662e1b9e0ce7172a1d/%C3%96ffentliche%20Bekanntmachung%20der%20Sitzung%20des%20Hauptausschusses%20des%20VGR%20am%2028.05.2024.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/6/1/7/c/617c3712a15d2476f0936c43e9a760ec6c4f96fd/Bekanntmachung%20Sitzung%20Gemeindewahlausschuss.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/8/7/d/e/87def8fe438f19b9c222e629423b794139626b62/Wahlbekanntmachung%20f%C3%BCr%20die%20Wahl%20zum%2021.%20Deutschen%20Bundestag%20am%2023.02.2025.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/8/b/b/3/8bb3029538acca55de53071d9e5289ca22449f75/Bekanntmachung%20der%20zugelassenen%20Bewerber%20f%C3%BCr%20die%20B%C3%BCrgermeisterwahl%20in%20der%20Gemeinde%20Erxleben.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/a/9/f/8/a9f8bc70591f6ca3415da7886aa2fd1b28b23a97/%C3%96ffentliche%20Bekanntmachung%20der%20Sitzung%20des%20Verbandsgemeinderates%20Flechtingen%20am%2026.03.2024.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/a/a/d/4/aad4ebbfdddae447f52d17cd245cb9b9e97dfd45/Bekanntmachung%20ALFF%20Halberstadt%20v.%2027.02.2026_Schlussfeststellung%20beschleun.%20Zusammenlegungsverfahr.%20Gruenes%20Band%20-%20Allertal%20GRB%20029_.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/a/b/9/1/ab9114d2b0e0b996e696087d1093e74410aee44f/ALFF%20Wanzleben%20-%20%C3%96ffentliche%20Bekanntmachung%20vom%2022.08.2024%20Flurbereinigungsverfahren%20Rottmersleben-Olbe%20Verf.-Nr.%20BK%200012.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/c/4/d/7/c4d73c1aec4ec0cb6cda1a209cffee3bf263cb7e/%C3%96ffentliche%20Bekanntmachung%20-%20Widmungsverf%C3%BCgung%20Hauptstra%C3%9Fe%2C%20Kl%C3%BCden%20v.%2023.03.2026.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/c/8/0/3/c8039b36c87ef5d83d817a4c50d9e585eb0072a2/ALFF%20Wanzleben%20-%20%C3%96ffentliche%20Bekanntmachung%203.%20%C3%84nderungsanordnung%20vom%2026.08.2024%20Verf.-Nr.%2027%20BK%207008%20OU%20Wedringen%20B71n.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/c/a/f/4/caf475503ac6da724ab34735bcae2b592641e81a/Bekanntmachung%20des%20Gemeindewahlausschuss%20f%C3%BCr%20die%20B%C3%BCrgermeisterwahl%20in%20der%20Gem.%20Erxleben.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/d/e/6/0/de607d8e7b04c3ce429d382b8b371c3c159e2bb7/2025-07-07_Bekanntmachung%20Best%C3%A4tigung%20der%20Jahresrechnung%202020%20und%20Entlastung%202020.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/d/f/5/1/df519c6bd34eea3a2ebe47f057da51e41380d425/%C3%96ffentliche%20Bekanntmachung%20-%20Widmungsverf%C3%BCgung%20An%20der%20Kirche%2C%20Elsebeck%20v.%2023.03.2026.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/e/9/c/a/e9ca2d7c1baef6fe4e8550e66b0efee6f6bd090e/Oeff.%20Bekanntm.%201.%20%C3%84nderungssatzung%20v.%2022.09.2026%20zur%20HS%20VG%20Flechtingen%20v.%2029.10.2024.pdf",
+  "https://www.wittenberg.de/downloads/datei/MjgxZTdhZDVlMTBjN2UwYnNNQjQ5UmhnMG1sWXVaUGhGOGh2d0FpN3hKOHVkU2d0WEY4azNoOWRrWnJXa3k0N0M3QVdSejRqS093bys4eGZNSm9zS1NwaHZWZXlobHQ2b1B2ODhCK1R3bmNtNHFSdThLNjJXVVVQWkdlMlhGbnE3SERkRzJiZ0ZsYlNsU3NQ",
+  "https://www.wittenberg.de/downloads/datei/NDdkYzEyZmY2ZTFhMWYzNTYxdFk4TzFxci9IRTVLcEdRTW9mTVNFZXYvNmZTSVk3TFpQaHpyb0VuUkFsSTNpSFB6emJ3OUFrdHRhc21pdmVob1A5cGZlOWdBcHZKcHkzVWd0K3pEN0p2TU9idi9hbFFoYVgrSnRiNC9tMkMzcGsvQVRPWmpHb2U4anpmRmUw",
+  "https://www.wittenberg.de/downloads/datei/NWUyNmM4YTljNTM4Y2JiOC9laWtXQTRZY2JQUUVwR3VyNHQ5VHBXWnVzR3FiOFB3SjZQT0g2WWxsQkhUTEVKL2ZFdnRZblN6SjBKaVNXQ2pSNXI1MG9aQ09KMy91T2VkcHdhOXZFUXpzcnhPelRING8vT0VxNmoxYklBeGJZZU5JTGJ6aWZyVTkwT1A3V1pT",
+  "https://www.wittenberg.de/downloads/datei/NjM4YTc0ZmEwYmQwODAzNExwbTRKbXZVSUNsWGx3N3N2SkR2S25YeVIzUEg2OXM3TjJSNE56eUcyQlNiRW1MZWhjSjJIMStIcjlJdTAydzJiZFgxNE0wTUIrUTJoUzVVYjFFZ3pPdDVhZ1lQUUx4RGxuMGZ1NG5OK3RnSVJoVXNKU1BKcHEzaDN6UTYyYkhoRENqMmhqT1AzN3p4YnFaS1hrRkNQUT09",
+  "https://www.wittenberg.de/downloads/datei/NjZhNGI4N2VmYzMxODU2Y0ZVK1U5SS9BaVAzRDdRcGUrV3paSXBkYnhIRE5aZXU0ZWhJZnZRT2Nac1d0TjU0TWFSRlRYWThQT0Y4Y3pMT3FvYkZsN3dyRUNuTTE3WEdZQ3ZCbFhtdllsbnJqRDBGNUs0cVJ6VXUwa0h1WEFYSDdvazFMMDVvejNDNmNEbkF2",
+  "https://www.wittenberg.de/downloads/datei/NzZkOGY0MzQxZTZhMmQ5M0hjbEpiUnVpRkk1aW1DY0hjMnFjdi9DM2tXRW9jQWJRYW8vRjcvejc1eHFRY3YrN204WldGMDVqdmtreWh1YWJKUFhsQjNOUW9TNEJEVWZvR0VxQ0xtMzZmeStuTTJLU3JZMGlEalBuZmV5aTJkdEdUU1NxVTVHQkVoQmYvMyta",
+  "https://www.wittenberg.de/downloads/datei/OWZlNzg4YjNiZGE2OGY3N2o5a1BrOCtBbzZlRjUzNkx1VHdzcU1vSzJuNnl1QkR5ZVVPWXRHQnJ3eFdvUjNoeDBMSVNmNTNWUGFzTUhWbDJxSzQ3VnA3VElRb1ZBNUNBbUYzRkJyRHovVktFRTNhcXV5ak90dHJXb2R4aGdDUk5KSnp1TlZ3d2dLajcvVG0z",
+  "https://www.wittenberg.de/downloads/datei/YjU3ZmZmOTY2NDc1OWQ5M2JMR2U5b0FOYUlqOWVLYjJhdWtIQnJjSmMxaW5aRkNEYWpkR1VGS1BMVDJXSE1ySGxWNjFkaTFDWEp6WVY5aFZYcUZ2QWwrMHQ1bkszWWpBRFFCNndHZjJDWTh3bGtFZFg1d1JNSjNGcWx0aUE1SXk0SVJBNEdSc2tQUjhvODBC",
+  "https://www.wittenberg.de/downloads/datei/YjllNjc3ZDMzNDEwOTZjYVpFSzNtRldFcGhwRlZ4UStoNi9UNnh2bE5ha2JBTDFUTkdtbWVvaytWek1YYmJ5WnhZdlByN2pMU0pnakZKS1pLcGVSMk04S0pRZjFpM21CN3NDK3o0aE0xSC9jK0piVkJ2cGlZM2p6RGk3SVp4VHRZWjd0NGhoanJkOXErTDBs",
+  "https://www.wittenberg.de/downloads/datei/YzIzOGZjMGZmMGQ1NGU4NWxZb3FLRytFK0EvUERFb0svaWxCOCs3by9VNXFoNnFOOWFBek8rUVdFZklGVC9ERTdielVGY1NTeWJoQUYxdUI1UjZRQkxjUXhDU0tRM1FJWE9kaVpHcFRlS0tKUGtEVGFVdFNnQzNOWTVIR3pHcEU3ZkRrbGluVk9tNkF6Rlpo",
+  "https://www.wittenberg.de/downloads/datei/ZTViZjRiM2I2M2M1YzhlOTdtamhWVUVGSUdETmtmbXdBT1JvMjVWRFlzd05LNXVvcUtCZkJRbDVBcDFKSXZiendrSTZTMWpDcWJkMXRLamE5S21kb2QxVHcvYlZWR213YmF6MzYvL0hCR1hxbEhjQVBlT2Y1M2tEZkMxSjFzckpna3QweDkrcjN5OFAxRUFB",
+  "https://www.wittenberg.de/downloads/datei/ZTdhZGJjZDA4ZmIwMzU4OXYyVXBMeVFLTnVEN2NTN1dmOWU2Z3RwcVZNOHlyMVdEWitCd1NoTlRJVEhueE56WUVXbUhnMUVTU2ljTTlUb1BtekVpYklkL044bnJVdEdOQ2FYVEV4VnBFbG9wd2JvVnNwVG1GMEc1ZXN1em81am5FYjRJUnNjZVN1K2JjQkVi",
+  "https://www.wittenberg.de/downloads/datei/ZWU1NzRhYTAxZDM0ZmNmY2h3NFdGMjllZ2pGUGxqcTY5L2lDbHdaUjhwVWZkcXQ1cmJZSldPNlMxMG14c2FtakVzL2l2NUkvNWVxRHhoamVuc04vUlVWVEZFQ1JxWmxqcFlnK0dDQm03Tjdpa1JvTVFVZFhtTWwyNHl2allDd0dDWS8vNHZDYlRVNndoYjNi",
+  "https://www.wittenberg.de/downloads/datei/ZWU5NzUwM2Q2ZTE4NzY2ZlFHSDhLY25MWmh2NyszdUhWTEhNN0lOMWJaeGZtdzJZdTE0blYwdVp2cnRpT3lqZkRlakRBN3FFVFZsNTk2MlRXN2tFVks0TVlHbGdEQm9IYUxsUG9GTDdFQ0F0MlVHNk1NTlduM1hwMko5VmIydlVTQWFmL1ZYeHdmaGpLeTNB",
+  "https://www.wittenberg.de/downloads/datei/ZjE4Y2QxMDc2YjRlYTA4MVl5bEx5RENVUEJXT0phRGtISnNmallxL1lLWG1paEdTeG9TeXdzSlRQbXI3ejBManNKdXVwWWtDbjdPT2J0dmJHVm5GY3FPQ3NrOEp5bDdwYW1PMFVvRmVxMzh3RGdORjJlQklkdGhoaUtseFZFK3ExRm9FaTJ3R3IzTk81UFNT",
+  "https://www.wittenberg.de/medien/dokumente/kontakt_interne_meldestelle_stand_maerz_2024.pdf?20240618103931",
+  "https://www.wittenberg.de/medien/dokumente/red.schluss_erscheinung_amtsblatt_2026_aktualisierung.pdf?20261106153739",
+  "https://www.wittenberg.de/medien/dokumente/red.schluss_erscheinung_amtsblatt_2027.pdf?20261106154002"
  ]
 }
