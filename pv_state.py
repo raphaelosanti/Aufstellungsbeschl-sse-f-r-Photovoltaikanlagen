@@ -49,6 +49,16 @@ def repariere_text(t):
 REGEX_VERSION = 2   # erhöhen, wenn PV_RE/PLANUNG_RE geändert werden: verworfene Seiten werden dann erneut geprüft
 
 
+def unplausibel(d: dict) -> bool:
+    """Heuristisch erfasster Eintrag ohne jeden PV-Hinweis: weder im Titel/Plannamen noch als erkanntes Konzept
+    (Freifläche, Agri-PV …). Das sind meist Mischausgaben (Amtsblatt, Homepage), in denen PV irgendwo anders vorkommt:
+    'Zimmerei mit Wohngebäude', 'Fahrradabstellanlagen', 'Milieuschutz-Satzung'. 9 % der Projekte hingen nur an solchen."""
+    if d.get("extraktion") != "heuristik" or d.get("konzept"):
+        return False
+    import pv_beschluesse as pv  # lazy, vermeidet Zirkelimport
+    return not pv.PV_RE.search(f"{d.get('titel') or ''} {d.get('planname') or ''}")
+
+
 class Zustand:
     def __init__(self, verzeichnis: str, land: str):
         os.makedirs(verzeichnis, exist_ok=True)
@@ -65,11 +75,14 @@ class Zustand:
                     if zeile.strip():
                         d = json.loads(zeile)
                         d = {k: repariere_text(v) for k, v in d.items()}   # alte Einträge mit kaputten Umlauten heilen
+                        if unplausibel(d):
+                            self.verworfen.add(self.key(d))
+                            continue
                         self.eintraege[self.key(d)] = d
         if os.path.exists(self.marken_pfad):
             with open(self.marken_pfad, encoding="utf-8") as f:
                 self.marken = json.load(f)
-        self.verworfen = set(self.marken.pop("_verworfen", []))
+        self.verworfen |= set(self.marken.pop("_verworfen", []))
         if self.marken.get("_regex", {}).get("version") != REGEX_VERSION:
             # Der PV-Suchausdruck hat sich geändert (z. B. "Fotovoltaik"): früher verworfene Seiten neu prüfen lassen
             self.verworfen = set()
@@ -90,6 +103,9 @@ class Zustand:
 
     def add(self, d: dict) -> None:
         k = self.key(d)
+        if unplausibel(d):
+            self.verworfen.add(k)
+            return
         if k not in self.eintraege:
             self.neu += 1
         self.eintraege[k] = d
