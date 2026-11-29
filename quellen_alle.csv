@@ -1124,3 +1124,219 @@ Stadt Bremen – Deputation Mobilität Bau Stadtentwicklung,Bremen,bremen,https:
 Bremerhaven,Bremerhaven,auto,https://sitzungsapp.bremerhaven.de/ris/bremerhaven/,Bremen,"altes RIS; neues System (Session) seit 02.07.2026 geplant, Adresse ungeprüft"
 Portal DiPlanung Bremen,,portal,https://hb.beteiligung.diplanung.de/,Bremen,Landesportal; Sonde 2026-11-23: erreichbar
 Bremerhaven,Freie Hansestadt Bremen,sessionnet,https://sitzungsdienst.bremerhaven.de/,Bremen,Bremerhaven
+Berlin,Deutschland,auto,https://berlin.more-rubin1.de/,Berlin,Berlin; Städte-Nachsuche
+Bremen,Freie Hansestadt Bremen,auto,https://bremen.more-rubin1.de/,Bremen,Bremen; Städte-Nachsuche
+Frankfurt am Main,Regierungsbezirk Darmstadt,auto,https://frankfurtammain.more-rubin1.de/,Hessen,Frankfurt am Main; Städte-Nachsuche
+Essen,Regierungsbezirk Düsseldorf,auto,https://essen.more-rubin1.de/,Nordrhein-Westfalen,Essen; Städte-Nachsuche
+Dortmund,Regierungsbezirk Arnsberg,auto,https://dortmund.more-rubin1.de/,Nordrhein-Westfalen,Dortmund; Städte-Nachsuche
+# Augsburg,Schwaben,auto,https://www.augsburg.sitzung-online.de/public/si010/,Bayern,robots.txt verbietet Bots; Augsburg; Städte-Nachsuche
+Stuttgart,Königreich Württemberg,auto,https://stuttgart.more-rubin1.de/,Baden-Württemberg,Stuttgart; Städte-Nachsuche
+Hamburg,Deutschland,auto,https://hamburg.more-rubin1.de/,Hamburg,Hamburg; Städte-Nachsuche
+München,Oberbayern,auto,https://muenchen.more-rubin1.de/,Bayern,München; Städte-Nachsuche
+Hannover,Region Hannover,auto,https://hannover.more-rubin1.de/,Niedersachsen,Hannover; Städte-Nachsuche
+Duisburg,Regierungsbezirk Düsseldorf,auto,https://duisburg.more-rubin1.de/,Nordrhein-Westfalen,Duisburg; Städte-Nachsuche
+Wiesbaden,Regierungsbezirk Darmstadt,auto,https://wiesbaden.more-rubin1.de/,Hessen,Wiesbaden; Städte-Nachsuche
+Chemnitz,,auto,https://chemnitz.more-rubin1.de/,Sachsen,Chemnitz; Städte-Nachsuche
+Erfurt,,sessionnet,https://buergerinfo.erfurt.de/,Thüringen,Erfurt; Städte-Nachsuche
+Oberhausen,Regierungsbezirk Düsseldorf,oparl,https://ratsinfo.oberhausen.de/oparl/system,Nordrhein-Westfalen,Oberhausen; Städte-Nachsuche
+Gelsenkirchen,Regierungsbezirk Münster,auto,https://gelsenkirchen.more-rubin1.de/,Nordrhein-Westfalen,Gelsenkirchen; Städte-Nachsuche
+Mannheim,Regierungsbezirk Karlsruhe,auto,https://mannheim.more-rubin1.de/,Baden-Württemberg,Mannheim; Städte-Nachsuche
+Karlsruhe,Regierungsbezirk Karlsruhe,auto,https://karlsruhe.more-rubin1.de/,Baden-Württemberg,Karlsruhe; Städte-Nachsuche
+Kiel,,auto,https://kiel.more-rubin1.de/,Schleswig-Holstein,Kiel; Städte-Nachsuche
+Rostock,,auto,https://rostock.more-rubin1.de/,Mecklenburg-Vorpommern,Rostock; Städte-Nachsuche
+Lübeck,,auto,https://luebeck.more-rubin1.de/,Schleswig-Holstein,Lübeck; Städte-Nachsuche
+Kassel,Bezirk Kassel,auto,https://kassel.more-rubin1.de/,Hessen,Kassel; Städte-Nachsuche
+Potsdam,,auto,https://potsdam.more-rubin1.de/,Brandenburg,Potsdam; Städte-Nachsuche
+Ludwigshafen am Rhein,,auto,https://ludwigshafenamrhein.more-rubin1.de/,Rheinland-Pfalz,Ludwigshafen am Rhein; Städte-Nachsuche
+# Osnabrück,Regierungsbezirk Weser-Ems,auto,https://www.osnabrueck.sitzung-online.de/public/,Niedersachsen,robots.txt verbietet Bots; Osnabrück; Städte-Nachsuche
+Darmstadt,Regierungsbezirk Darmstadt,oparl,https://ris.darmstadt.de/oparl/system,Hessen,Darmstadt; Städte-Nachsuche
+Heidelberg,Regierungsbezirk Karlsruhe,auto,https://heidelberg.more-rubin1.de/,Baden-Württemberg,Heidelberg; Städte-Nachsuche
+Paderborn,Kreis Paderborn,auto,https://paderborn.more-rubin1.de/,Nordrhein-Westfalen,Paderborn; Städte-Nachsuche
+Leverkusen,Regierungsbezirk Köln,sessionnet,https://ratsinfo.leverkusen.de/,Nordrhein-Westfalen,Leverkusen; Städte-Nachsuche
+Offenbach am Main,Regierungsbezirk Darmstadt,auto,https://offenbachammain.more-rubin1.de/,Hessen,Offenbach am Main; Städte-Nachsuche
+Regensburg,Oberpfalz,auto,https://regensburg.more-rubin1.de/,Bayern,Regensburg; Städte-Nachsuche
+Herne,Regierungsbezirk Arnsberg,auto,https://herne.more-rubin1.de/,Nordrhein-Westfalen,Herne; Städte-Nachsuche
+Fürth,Fürstentum Ansbach,sessionnet,https://stadtrat.fuerth.de/,Bayern,Fürth; Städte-Nachsuche
+Pforzheim,Regierungsbezirk Karlsruhe,auto,https://pforzheim.more-rubin1.de/,Baden-Württemberg,Pforzheim; Städte-Nachsuche
+Erlangen,Mittelfranken,sessionnet,https://ratsinfo.erlangen.de/,Bayern,Erlangen; Städte-Nachsuche
+Amt Bornefeld,Arrondissement Elberfeld,sessionnet,https://www.remscheid.de/politik-verwaltung/rat-der-stadt/ratsinformationssystem/,Nordrhein-Westfalen,Remscheid; Städte-Nachsuche
+Mülheim an der Ruhr,Regierungsbezirk Düsseldorf,auto,https://muelheimanderruhr.more-rubin1.de/,Nordrhein-Westfalen,Mülheim an der Ruhr; Städte-Nachsuche
+Heilbronn,Regierungsbezirk Stuttgart,auto,https://heilbronn.more-rubin1.de/,Baden-Württemberg,Heilbronn; Städte-Nachsuche
+Göttingen,Göttingen,auto,https://goettingen.more-rubin1.de/,Niedersachsen,Göttingen; Städte-Nachsuche
+Recklinghausen,Kreis Recklinghausen,auto,https://recklinghausen.more-rubin1.de/,Nordrhein-Westfalen,Recklinghausen; Städte-Nachsuche
+Moers,Kreis Wesel,oparl,https://ris.moers.de/webservice/oparl/v1.1/system,Nordrhein-Westfalen,Moers; Städte-Nachsuche
+Bottrop,Regierungsbezirk Münster,auto,https://bottrop.more-rubin1.de/,Nordrhein-Westfalen,Bottrop; Städte-Nachsuche
+Reutlingen,Reutlingen,auto,https://reutlingen.more-rubin1.de/,Baden-Württemberg,Reutlingen; Städte-Nachsuche
+Wolfsburg,,auto,https://wolfsburg.more-rubin1.de/,Niedersachsen,Wolfsburg; Städte-Nachsuche
+Trier,,auto,https://trier.more-rubin1.de/,Rheinland-Pfalz,Trier; Städte-Nachsuche
+Siegen,Kreis Siegen-Wittgenstein,auto,https://siegen.more-rubin1.de/,Nordrhein-Westfalen,Siegen; Städte-Nachsuche
+Kaiserslautern,,auto,https://kaiserslautern.more-rubin1.de/,Rheinland-Pfalz,Kaiserslautern; Städte-Nachsuche
+Gütersloh,Kreis Gütersloh,auto,https://guetersloh.more-rubin1.de/,Nordrhein-Westfalen,Gütersloh; Städte-Nachsuche
+# Hanau,Regierungsbezirk Darmstadt,auto,https://www.hanau.sitzung-online.de/personal/logon/,Hessen,robots.txt verbietet Bots; Hanau; Städte-Nachsuche
+# Gera,,auto,https://gera.ratsinfomanagement.net/,Thüringen,robots.txt verbietet Bots; Gera; Städte-Nachsuche
+# Iserlohn,Märkischer Kreis,auto,https://www.iserlohn.sitzung-online.de/public/gr020/,Nordrhein-Westfalen,robots.txt verbietet Bots; Iserlohn; Städte-Nachsuche
+Schwerin,,sessionnet,https://bi.schwerin.de/,Mecklenburg-Vorpommern,Schwerin; Städte-Nachsuche
+Ludwigsburg,Ludwigsburg,auto,https://ludwigsburg.more-rubin1.de/,Baden-Württemberg,Ludwigsburg; Städte-Nachsuche
+Esslingen am Neckar,Esslingen,auto,https://esslingenamneckar.more-rubin1.de/,Baden-Württemberg,Esslingen am Neckar; Städte-Nachsuche
+Witten,Ennepe-Ruhr-Kreis,sessionnet,https://www.witten.de/bi/,Nordrhein-Westfalen,Witten; Städte-Nachsuche
+Flensburg,,auto,https://flensburg.more-rubin1.de/,Schleswig-Holstein,Flensburg; Städte-Nachsuche
+Hildesheim,Hildesheim,auto,https://hildesheim.more-rubin1.de/,Niedersachsen,Hildesheim; Städte-Nachsuche
+Cottbus,,auto,https://cottbus.more-rubin1.de/,Brandenburg,Cottbus; Städte-Nachsuche
+Lünen,Kreis Unna,auto,https://luenen.ratsinfomanagement.net/,Nordrhein-Westfalen,Lünen; Städte-Nachsuche
+# Minden,Kreis Minden-Lübbecke,auto,https://minden.ratsinfomanagement.net/startseite/,Nordrhein-Westfalen,robots.txt verbietet Bots; Minden; Städte-Nachsuche
+Villingen-Schwenningen,Schwarzwald-Baar-Kreis,auto,https://villingen-schwenningen.more-rubin1.de/,Baden-Württemberg,Villingen-Schwenningen; Städte-Nachsuche
+Ratingen,Kreis Mettmann,auto,https://ratingen.more-rubin1.de/,Nordrhein-Westfalen,Ratingen; Städte-Nachsuche
+# Velbert,Kreis Mettmann,auto,https://velbert.ratsinfomanagement.net/startseite/,Nordrhein-Westfalen,robots.txt verbietet Bots; Velbert; Städte-Nachsuche
+Gießen,Gießen,auto,https://giessen.more-rubin1.de/,Hessen,Gießen; Städte-Nachsuche
+Worms,,auto,https://worms.more-rubin1.de/,Rheinland-Pfalz,Worms; Städte-Nachsuche
+Delmenhorst,,auto,https://delmenhorst.more-rubin1.de/,Niedersachsen,Delmenhorst; Städte-Nachsuche
+Marl,Kreis Recklinghausen,auto,https://marl.more-rubin1.de/,Nordrhein-Westfalen,Marl; Städte-Nachsuche
+Viersen,Kreis Viersen,auto,https://viersen.more-rubin1.de/,Nordrhein-Westfalen,Viersen; Städte-Nachsuche
+Zwickau,Zwickau,auto,https://zwickau.more-rubin1.de/,Sachsen,Zwickau; Städte-Nachsuche
+Gladbeck,Kreis Recklinghausen,auto,https://gladbeck.more-rubin1.de/,Nordrhein-Westfalen,Gladbeck; Städte-Nachsuche
+Rheine,Kreis Steinfurt,auto,https://rheine.more-rubin1.de/,Nordrhein-Westfalen,Rheine; Städte-Nachsuche
+Bamberg,Oberfranken,auto,https://bamberg.more-rubin1.de/,Bayern,Bamberg; Städte-Nachsuche
+# Marburg,Marburg-Biedenkopf,auto,https://www.marburg.sitzung-online.de/public/si010/,Hessen,robots.txt verbietet Bots; Marburg; Städte-Nachsuche
+Lüdenscheid,Märkischer Kreis,sessionnet,https://buergerinfo.luedenscheid.de/,Nordrhein-Westfalen,Lüdenscheid; Städte-Nachsuche
+Aschaffenburg,Unterfranken,auto,https://aschaffenburg.more-rubin1.de/,Bayern,Aschaffenburg; Städte-Nachsuche
+Bayreuth,Oberfranken,auto,https://bayreuth.more-rubin1.de/,Bayern,Bayreuth; Städte-Nachsuche
+Brandenburg an der Havel,,auto,https://brandenburganderhavel.more-rubin1.de/,Brandenburg,Brandenburg an der Havel; Städte-Nachsuche
+Lüneburg,Lüneburg,auto,https://lueneburg.more-rubin1.de/,Niedersachsen,Lüneburg; Städte-Nachsuche
+Arnsberg,Hochsauerlandkreis,auto,https://arnsberg.more-rubin1.de/,Nordrhein-Westfalen,Arnsberg; Städte-Nachsuche
+Dorsten,Kreis Recklinghausen,auto,https://dorsten.more-rubin1.de/,Nordrhein-Westfalen,Dorsten; Städte-Nachsuche
+Landshut,Niederbayern,auto,https://landshut.more-rubin1.de/,Bayern,Landshut; Städte-Nachsuche
+Schwäbisch Gmünd,Heiliges Römisches Reich,sessionnet,https://bi.schwaebisch-gmuend.de/,Baden-Württemberg,Schwäbisch Gmünd; Städte-Nachsuche
+# Fulda,Fulda,auto,https://fulda.ratsinfomanagement.net/,Hessen,robots.txt verbietet Bots; Fulda; Städte-Nachsuche
+Kempten,Schwaben,auto,https://kempten.more-rubin1.de/,Bayern,Kempten; Städte-Nachsuche
+Offenburg,Ortenaukreis,auto,https://offenburg.more-rubin1.de/,Baden-Württemberg,Offenburg; Städte-Nachsuche
+Dormagen,Rhein-Kreis Neuss,auto,https://dormagen.more-rubin1.de/,Nordrhein-Westfalen,Dormagen; Städte-Nachsuche
+Celle,Celle,auto,https://celle.more-rubin1.de/,Niedersachsen,Celle; Städte-Nachsuche
+Dinslaken,Kreis Wesel,auto,https://dinslaken.more-rubin1.de/,Nordrhein-Westfalen,Dinslaken; Städte-Nachsuche
+Neuwied,Neuwied,auto,https://neuwied.more-rubin1.de/,Rheinland-Pfalz,Neuwied; Städte-Nachsuche
+Hürth,Rhein-Erft-Kreis,auto,https://huerth.more-rubin1.de/,Nordrhein-Westfalen,Hürth; Städte-Nachsuche
+Neu-Ulm,Neu-Ulm,auto,https://neu-ulm.more-rubin1.de/,Bayern,Neu-Ulm; Städte-Nachsuche
+Weimar,,auto,https://weimar.more-rubin1.de/,Thüringen,Weimar; Städte-Nachsuche
+Friedrichshafen,Vereinbarte Verwaltungsgemeinschaft Friedrichshafen,auto,https://friedrichshafen.more-rubin1.de/,Baden-Württemberg,Friedrichshafen; Städte-Nachsuche
+Wesel,Kreis Wesel,auto,https://wesel.more-rubin1.de/,Nordrhein-Westfalen,Wesel; Städte-Nachsuche
+Herten,Kreis Recklinghausen,auto,https://herten.more-rubin1.de/,Nordrhein-Westfalen,Herten; Städte-Nachsuche
+Garbsen,Region Hannover,auto,https://garbsen.more-rubin1.de/,Niedersachsen,Garbsen; Städte-Nachsuche
+Baden-Baden,Regierungsbezirk Karlsruhe,auto,https://baden-baden.more-rubin1.de/,Baden-Württemberg,Baden-Baden; Städte-Nachsuche
+Stolberg,Städteregion Aachen,auto,https://stolberg.more-rubin1.de/,Nordrhein-Westfalen,Stolberg; Städte-Nachsuche
+Unna,Kreis Unna,auto,https://unna.more-rubin1.de/,Nordrhein-Westfalen,Unna; Städte-Nachsuche
+Göppingen,Göppingen,auto,https://goeppingen.more-rubin1.de/,Baden-Württemberg,Göppingen; Städte-Nachsuche
+Lingen,Emsland,auto,https://lingen.ratsinfomanagement.net/,Niedersachsen,Lingen; Städte-Nachsuche
+Nordhorn,Grafschaft Bentheim,auto,https://nordhorn.more-rubin1.de/,Niedersachsen,Nordhorn; Städte-Nachsuche
+Neubrandenburg,Mecklenburgische Seenplatte,auto,https://neubrandenburg.more-rubin1.de/,Mecklenburg-Vorpommern,Neubrandenburg; Städte-Nachsuche
+Hameln,Hameln-Pyrmont,auto,https://hameln.more-rubin1.de/,Niedersachsen,Hameln; Städte-Nachsuche
+Euskirchen,Kreis Euskirchen,auto,https://euskirchen.more-rubin1.de/,Nordrhein-Westfalen,Euskirchen; Städte-Nachsuche
+Görlitz,Görlitz,auto,http://www.more-rubin.de/,Sachsen,Görlitz; Städte-Nachsuche
+# Langenhagen,Region Hannover,auto,https://www.langenhagen.sitzung-online.de/public/,Niedersachsen,robots.txt verbietet Bots; Langenhagen; Städte-Nachsuche
+Hilden,Kreis Mettmann,sessionnet,https://gi.hilden.de/bi/,Nordrhein-Westfalen,Hilden; Städte-Nachsuche
+Meerbusch,Rhein-Kreis Neuss,oparl,https://ratsinfo.meerbusch.de/oparl/system,Nordrhein-Westfalen,Meerbusch; Städte-Nachsuche
+Kleve,Kreis Kleve,oparl,https://ris.kleve.de/webservice/oparl/v1.1/system,Nordrhein-Westfalen,Kleve; Städte-Nachsuche
+Sankt Augustin,Rhein-Sieg-Kreis,sessionnet,https://www.sankt-augustin.de/bi/,Nordrhein-Westfalen,Sankt Augustin; Städte-Nachsuche
+Greifswald,Vorpommern-Greifswald,auto,https://greifswald.more-rubin1.de/,Mecklenburg-Vorpommern,Greifswald; Städte-Nachsuche
+Frankfurt (Oder),,auto,https://frankfurt.more-rubin1.de/,Brandenburg,Frankfurt (Oder); Städte-Nachsuche
+Bad Homburg vor der Höhe,Hochtaunuskreis,auto,https://badhomburgvorderhoehe.more-rubin1.de/,Hessen,Bad Homburg vor der Höhe; Städte-Nachsuche
+Hattingen,Ennepe-Ruhr-Kreis,auto,https://hattingen.more-rubin1.de/,Nordrhein-Westfalen,Hattingen; Städte-Nachsuche
+Frechen,Rhein-Erft-Kreis,auto,https://frechen.more-rubin1.de/,Nordrhein-Westfalen,Frechen; Städte-Nachsuche
+Ibbenbüren,Kreis Steinfurt,auto,https://ibbenbueren.more-rubin1.de/,Nordrhein-Westfalen,Ibbenbüren; Städte-Nachsuche
+Schweinfurt,Unterfranken,auto,https://schweinfurt.more-rubin1.de/,Bayern,Schweinfurt; Städte-Nachsuche
+Passau,Hochstift Passau,auto,https://passau.more-rubin1.de/,Bayern,Passau; Städte-Nachsuche
+Wolfenbüttel,Wolfenbüttel,auto,https://wolfenbuettel.more-rubin1.de/,Niedersachsen,Wolfenbüttel; Städte-Nachsuche
+Gummersbach,Oberbergischer Kreis,auto,https://gummersbach.more-rubin1.de/,Nordrhein-Westfalen,Gummersbach; Städte-Nachsuche
+Rastatt,Rastatt,auto,https://rastatt.more-rubin1.de/,Baden-Württemberg,Rastatt; Städte-Nachsuche
+Böblingen,Böblingen,auto,https://boeblingen.more-rubin1.de/,Baden-Württemberg,Böblingen; Städte-Nachsuche
+Bad Oeynhausen,Kreis Minden-Lübbecke,auto,https://badoeynhausen.more-rubin1.de/,Nordrhein-Westfalen,Bad Oeynhausen; Städte-Nachsuche
+Heidenheim an der Brenz,Heidenheim,auto,https://heidenheimanderbrenz.more-rubin1.de/,Baden-Württemberg,Heidenheim an der Brenz; Städte-Nachsuche
+Elmshorn,Kreis Pinneberg,auto,https://elmshorn.more-rubin1.de/,Schleswig-Holstein,Elmshorn; Städte-Nachsuche
+Ravensburg,Ravensburg,auto,https://ravensburg.more-rubin1.de/,Baden-Württemberg,Ravensburg; Städte-Nachsuche
+Peine,Peine,auto,https://peine.more-rubin1.de/,Niedersachsen,Peine; Städte-Nachsuche
+Cuxhaven,Cuxhaven,auto,https://stadt-cuxhaven.ratsinfomanagement.net/,Niedersachsen,Cuxhaven; Städte-Nachsuche
+Stade,Stade,auto,https://stade.more-rubin1.de/,Niedersachsen,Stade; Städte-Nachsuche
+Alsdorf,Städteregion Aachen,auto,https://alsdorf.more-rubin1.de/,Nordrhein-Westfalen,Alsdorf; Städte-Nachsuche
+Oranienburg,Oberhavel,auto,https://oranienburg.more-rubin1.de/,Brandenburg,Oranienburg; Städte-Nachsuche
+Leonberg,Böblingen,auto,https://leonberg.more-rubin1.de/,Baden-Württemberg,Leonberg; Städte-Nachsuche
+# Soest,Kreis Soest,auto,https://www.soest.sitzung-online.de/public/,Nordrhein-Westfalen,robots.txt verbietet Bots; Soest; Städte-Nachsuche
+Herzogenrath,Städteregion Aachen,auto,https://herzogenrath.more-rubin1.de/,Nordrhein-Westfalen,Herzogenrath; Städte-Nachsuche
+Freising,Freising,auto,https://freising.more-rubin1.de/,Bayern,Freising; Städte-Nachsuche
+Bergkamen,Kreis Unna,auto,https://bergkamen.more-rubin1.de/,Nordrhein-Westfalen,Bergkamen; Städte-Nachsuche
+Straubing,Niederbayern,auto,https://straubing.more-rubin1.de/,Bayern,Straubing; Städte-Nachsuche
+Landau in der Pfalz,,auto,https://landauinderpfalz.more-rubin1.de/,Rheinland-Pfalz,Landau in der Pfalz; Städte-Nachsuche
+Goslar,Goslar,auto,https://goslar.more-rubin1.de/,Niedersachsen,Goslar; Städte-Nachsuche
+Dachau,Dachau,auto,https://dachau.more-rubin1.de/,Bayern,Dachau; Städte-Nachsuche
+Hennef,Rhein-Sieg-Kreis,auto,https://hennef.more-rubin1.de/,Nordrhein-Westfalen,Hennef; Städte-Nachsuche
+Bruchsal,Karlsruhe,auto,https://bruchsal.more-rubin1.de/,Baden-Württemberg,Bruchsal; Städte-Nachsuche
+Albstadt,Vereinbarte Verwaltungsgemeinschaft Albstadt,auto,https://albstadt.more-rubin1.de/,Baden-Württemberg,Albstadt; Städte-Nachsuche
+Gotha,Gotha,auto,https://gotha.more-rubin1.de/,Thüringen,Gotha; Städte-Nachsuche
+Bünde,Kreis Herford,auto,https://buende.more-rubin1.de/,Nordrhein-Westfalen,Bünde; Städte-Nachsuche
+Falkensee,Havelland,sessionnet,https://falkensee.ris.itebo.de/bi/,Brandenburg,Falkensee; Städte-Nachsuche
+Neunkirchen,Neunkirchen,auto,https://neunkirchen.more-rubin1.de/,Saarland,Neunkirchen; Städte-Nachsuche
+Fellbach,Rems-Murr-Kreis,auto,https://fellbach.more-rubin1.de/,Baden-Württemberg,Fellbach; Städte-Nachsuche
+Filderstadt,Esslingen,auto,https://filderstadt.more-rubin1.de/,Baden-Württemberg,Filderstadt; Städte-Nachsuche
+Weinheim,Rhein-Neckar-Kreis,auto,https://weinheim.more-rubin1.de/,Baden-Württemberg,Weinheim; Städte-Nachsuche
+Lutherstadt Wittenberg,Kreis Wittenberg,auto,https://lutherstadtwittenberg.more-rubin1.de/,Sachsen-Anhalt,Lutherstadt Wittenberg; Städte-Nachsuche
+Oberursel,Hochtaunuskreis,auto,https://oberursel.more-rubin1.de/,Hessen,Oberursel; Städte-Nachsuche
+Rottenburg am Neckar,Tübingen,auto,https://rottenburgamneckar.more-rubin1.de/,Baden-Württemberg,Rottenburg am Neckar; Städte-Nachsuche
+Rodgau,Offenbach,auto,https://rodgau.more-rubin1.de/,Hessen,Rodgau; Städte-Nachsuche
+Pinneberg,Kreis Pinneberg,auto,https://pinneberg.more-rubin1.de/,Schleswig-Holstein,Pinneberg; Städte-Nachsuche
+# Gifhorn,Gifhorn,auto,https://www.stadt-gifhorn.sitzung-online.de/public/,Niedersachsen,robots.txt verbietet Bots; Gifhorn; Städte-Nachsuche
+Amberg,Naabkreis,sessionnet,https://buergerinfo.amberg.de/,Bayern,Amberg; Städte-Nachsuche
+Bernau bei Berlin,Barnim,auto,https://bernaubeiberlin.more-rubin1.de/,Brandenburg,Bernau bei Berlin; Städte-Nachsuche
+Memmingen,Schwaben,auto,https://memmingen.more-rubin1.de/,Bayern,Memmingen; Städte-Nachsuche
+Lehrte,Region Hannover,auto,https://lehrte.more-rubin1.de/,Niedersachsen,Lehrte; Städte-Nachsuche
+Monheim am Rhein,Kreis Mettmann,auto,https://monheimamrhein.more-rubin1.de/,Nordrhein-Westfalen,Monheim am Rhein; Städte-Nachsuche
+Bietigheim-Bissingen,Ludwigsburg,auto,https://bietigheim-bissingen.more-rubin1.de/,Baden-Württemberg,Bietigheim-Bissingen; Städte-Nachsuche
+Borken,Kreis Borken,auto,https://borken.more-rubin1.de/,Nordrhein-Westfalen,Borken; Städte-Nachsuche
+Wismar,Nordwestmecklenburg,auto,https://wismar.more-rubin1.de/,Mecklenburg-Vorpommern,Wismar; Städte-Nachsuche
+Weiden in der Oberpfalz,Oberpfalz,auto,https://weideninderoberpfalz.more-rubin1.de/,Bayern,Weiden in der Oberpfalz; Städte-Nachsuche
+Kirchheim unter Teck,Esslingen,auto,https://kirchheimunterteck.more-rubin1.de/,Baden-Württemberg,Kirchheim unter Teck; Städte-Nachsuche
+Kamen,Kreis Unna,auto,https://kamen.more-rubin1.de/,Nordrhein-Westfalen,Kamen; Städte-Nachsuche
+Freiberg,Mittelsachsen,auto,https://freiberg.more-rubin1.de/,Sachsen,Freiberg; Städte-Nachsuche
+Coburg,Oberfranken,oparl,https://ris.coburg.de/webservice/oparl/v1.1/system,Bayern,Coburg; Städte-Nachsuche
+Löhne,Kreis Herford,auto,https://loehne.more-rubin1.de/,Nordrhein-Westfalen,Löhne; Städte-Nachsuche
+# Buxtehude,Stade,auto,https://www.buxtehude.sitzung-online.de/personal/logon/,Niedersachsen,robots.txt verbietet Bots; Buxtehude; Städte-Nachsuche
+Wunstorf,Kurfürstentum Braunschweig-Lüneburg,auto,https://wunstorf.more-rubin1.de/,Niedersachsen,Wunstorf; Städte-Nachsuche
+Dreieich,Offenbach,auto,https://dreieich.more-rubin1.de/,Hessen,Dreieich; Städte-Nachsuche
+Buchholz in der Nordheide,Harburg,auto,https://buchholzindernordheide.more-rubin1.de/,Niedersachsen,Buchholz in der Nordheide; Städte-Nachsuche
+Laatzen,Region Hannover,auto,https://laatzen.more-rubin1.de/,Niedersachsen,Laatzen; Städte-Nachsuche
+Nürtingen,Esslingen,auto,https://nuertingen.more-rubin1.de/,Baden-Württemberg,Nürtingen; Städte-Nachsuche
+Bensheim,Bergstraße,auto,https://bensheim.more-rubin1.de/,Hessen,Bensheim; Städte-Nachsuche
+# Lemgo,Kreis Lippe,auto,https://lemgo.ratsinfomanagement.net/,Nordrhein-Westfalen,robots.txt verbietet Bots; Lemgo; Städte-Nachsuche
+Völklingen,Regionalverband Saarbrücken,auto,https://voelklingen.more-rubin1.de/,Saarland,Völklingen; Städte-Nachsuche
+Ansbach,Fürstentum Ansbach,auto,https://ansbach.more-rubin1.de/,Bayern,Ansbach; Städte-Nachsuche
+Pirna,Sächsische Schweiz-Osterzgebirge,auto,https://pirna.more-rubin1.de/,Sachsen,Pirna; Städte-Nachsuche
+Ostfildern,Esslingen,auto,https://ostfildern.more-rubin1.de/,Baden-Württemberg,Ostfildern; Städte-Nachsuche
+Königswinter,Bürgermeisterei Königswinter,auto,https://koenigswinter.more-rubin1.de/,Nordrhein-Westfalen,Königswinter; Städte-Nachsuche
+# Hofheim am Taunus,Main-Taunus-Kreis,auto,https://www.hofheim.sitzung-online.de/public/,Hessen,robots.txt verbietet Bots; Hofheim am Taunus; Städte-Nachsuche
+Nordhausen,Nordhausen,auto,https://nordhausen.more-rubin1.de/,Thüringen,Nordhausen; Städte-Nachsuche
+Kehl,Ortenaukreis,auto,https://kehl.more-rubin1.de/,Baden-Württemberg,Kehl; Städte-Nachsuche
+Ahaus,Kreis Borken,auto,https://ahaus.more-rubin1.de/,Nordrhein-Westfalen,Ahaus; Städte-Nachsuche
+Würselen,Städteregion Aachen,auto,https://wuerselen.more-rubin1.de/,Nordrhein-Westfalen,Würselen; Städte-Nachsuche
+Mettmann,Kreis Mettmann,auto,https://mettmann.more-rubin1.de/,Nordrhein-Westfalen,Mettmann; Städte-Nachsuche
+Freital,Sächsische Schweiz-Osterzgebirge,sessionnet,https://www.freital.de/buergerinfo/,Sachsen,Freital; Städte-Nachsuche
+Königs Wusterhausen,Dahme-Spreewald,auto,https://koenigswusterhausen.more-rubin1.de/,Brandenburg,Königs Wusterhausen; Städte-Nachsuche
+Ilmenau,Ilm-Kreis,auto,https://ilmenau.more-rubin1.de/,Thüringen,Ilmenau; Städte-Nachsuche
+Kamp-Lintfort,Kreis Wesel,auto,https://kamp-lintfort.more-rubin1.de/,Nordrhein-Westfalen,Kamp-Lintfort; Städte-Nachsuche
+Warendorf,Kreis Warendorf,oparl,https://ratsinfo.warendorf.de/webservice/oparl/v1.1/system,Nordrhein-Westfalen,Warendorf; Städte-Nachsuche
+Haltern am See,Kreis Recklinghausen,auto,https://halternamsee.more-rubin1.de/,Nordrhein-Westfalen,Haltern am See; Städte-Nachsuche
+Maintal,Main-Kinzig-Kreis,auto,https://maintal.more-rubin1.de/,Hessen,Maintal; Städte-Nachsuche
+Neu-Isenburg,Offenbach,auto,https://neu-isenburg.more-rubin1.de/,Hessen,Neu-Isenburg; Städte-Nachsuche
+Backnang,Vereinbarte Verwaltungsgemeinschaft Backnang,auto,https://backnang.more-rubin1.de/,Baden-Württemberg,Backnang; Städte-Nachsuche
+Langen,Offenbach,auto,https://langen.more-rubin1.de/,Hessen,Langen; Städte-Nachsuche
+Ettlingen,Karlsruhe,auto,https://ettlingen.more-rubin1.de/,Baden-Württemberg,Ettlingen; Städte-Nachsuche
+Meppen,Emsland,auto,https://meppen.ratsinfomanagement.net/,Niedersachsen,Meppen; Städte-Nachsuche
+Saarlouis,Saarlouis,auto,https://saarlouis.more-rubin1.de/,Saarland,Saarlouis; Städte-Nachsuche
+# Cloppenburg,Cloppenburg,auto,https://cloppenburg.ratsinfomanagement.net/,Niedersachsen,robots.txt verbietet Bots; Cloppenburg; Städte-Nachsuche
+Bitterfeld-Wolfen,Anhalt-Bitterfeld,sessionnet,https://ratsinfo.bitterfeld-wolfen.de/,Sachsen-Anhalt,Bitterfeld-Wolfen; Städte-Nachsuche
+Fürstenfeldbruck,Fürstenfeldbruck,auto,https://fuerstenfeldbruck.more-rubin1.de/,Bayern,Fürstenfeldbruck; Städte-Nachsuche
+Stendal,Stendal,auto,https://stendal.more-rubin1.de/,Sachsen-Anhalt,Stendal; Städte-Nachsuche
+Papenburg,Emsland,auto,https://papenburg.more-rubin1.de/,Niedersachsen,Papenburg; Städte-Nachsuche
+Beckum,Kreis Warendorf,auto,https://beckum.more-rubin1.de/,Nordrhein-Westfalen,Beckum; Städte-Nachsuche
+Weißenfels,Burgenlandkreis,auto,https://weissenfels.more-rubin1.de/,Sachsen-Anhalt,Weißenfels; Städte-Nachsuche
+Bautzen,Bautzen,auto,https://bautzen.more-rubin1.de/,Sachsen,Bautzen; Städte-Nachsuche
+Halberstadt,Harz,auto,https://halberstadt.more-rubin1.de/,Sachsen-Anhalt,Halberstadt; Städte-Nachsuche
+Crailsheim,Schwäbisch Hall,auto,https://crailsheim.more-rubin1.de/,Baden-Württemberg,Crailsheim; Städte-Nachsuche
+Limburg an der Lahn,Limburg-Weilburg,auto,https://limburganderlahn.more-rubin1.de/,Hessen,Limburg an der Lahn; Städte-Nachsuche
+Mühlhausen/Thüringen,Unstrut-Hainich-Kreis,auto,https://muehlhausenthueringen.more-rubin1.de/,Thüringen,Mühlhausen/Thüringen; Städte-Nachsuche
+Bad Vilbel,Wetteraukreis,auto,https://badvilbel.more-rubin1.de/,Hessen,Bad Vilbel; Städte-Nachsuche
