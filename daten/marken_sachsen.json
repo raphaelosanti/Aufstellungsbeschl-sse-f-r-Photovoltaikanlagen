@@ -461,6 +461,9 @@
  "Elsnig": {
   "zuletzt": "2026-11-29"
  },
+ "Elsnig|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Elsterberg": {
   "zuletzt": "2026-11-26"
  },
@@ -738,7 +741,7 @@
   "zuletzt": "2026-11-29"
  },
  "Görlitz": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Görlitz|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -966,6 +969,9 @@
  "Kodersdorf": {
   "zuletzt": "2026-11-26"
  },
+ "Kodersdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Kottmar": {
   "zuletzt": "2026-11-26"
  },
@@ -1035,6 +1041,9 @@
  "Lampertswalde": {
   "zuletzt": "2026-11-26"
  },
+ "Landkreis Bautzen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Landkreis Bautzen|verwaltung": {
   "zuletzt": "2026-11-29"
  },
@@ -1044,22 +1053,37 @@
  "Landkreis Görlitz|verwaltung": {
   "zuletzt": "2026-11-29"
  },
+ "Landkreis Leipzig|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Landkreis Leipzig|verwaltung": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Löbau-Zittau|verwaltung": {
   "zuletzt": "2026-11-29"
  },
+ "Landkreis Meißen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Landkreis Meißen|verwaltung": {
   "zuletzt": "2026-11-29"
  },
+ "Landkreis Mittelsachsen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Landkreis Mittelsachsen|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Nordsachsen|amtsblatt": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Nordsachsen|verwaltung": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Sächsische Schweiz-Osterzgebirge|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Zwickau|amtsblatt": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Zwickau|verwaltung": {
@@ -1588,7 +1612,7 @@
   "zuletzt": "2026-11-26"
  },
  "Pirna": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Pirna|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -1819,14 +1843,23 @@
  "Schirgiswalde-Kirschau": {
   "zuletzt": "2026-11-26"
  },
+ "Schirgiswalde-Kirschau|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Schkeuditz": {
   "zuletzt": "2026-11-26"
+ },
+ "Schkeuditz|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Schleife": {
   "zuletzt": "2026-11-26"
  },
  "Schlettau": {
   "zuletzt": "2026-11-26"
+ },
+ "Schlettau|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Schmiedeberg": {
   "zuletzt": "2026-11-26"
@@ -1852,14 +1885,26 @@
  "Schönau-Berzdorf auf dem Eigen": {
   "zuletzt": "2026-11-26"
  },
+ "Schönau-Berzdorf auf dem Eigen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Schönbach": {
   "zuletzt": "2026-11-26"
+ },
+ "Schönbach|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Schönberg": {
   "zuletzt": "2026-11-26"
  },
+ "Schönberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Schöneck/Vogtland": {
   "zuletzt": "2026-11-26"
+ },
+ "Schöneck/Vogtland|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Schönfeld": {
   "zuletzt": "2026-11-29"
@@ -1876,20 +1921,35 @@
  "Schöpstal": {
   "zuletzt": "2026-11-26"
  },
+ "Schöpstal|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Sebnitz": {
   "zuletzt": "2026-11-26"
  },
  "Seelitz": {
   "zuletzt": "2026-11-26"
  },
+ "Seelitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Sehmatal": {
   "zuletzt": "2026-11-26"
+ },
+ "Sehmatal|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Seiffen/Erzgeb.": {
   "zuletzt": "2026-11-26"
  },
+ "Seiffen/Erzgeb.|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Seifhennersdorf": {
   "zuletzt": "2026-11-26"
+ },
+ "Seifhennersdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Sohland am Rotstein": {
   "zuletzt": "2026-11-26"
@@ -1903,8 +1963,14 @@
  "St. Egidien": {
   "zuletzt": "2026-11-26"
  },
+ "St. Egidien|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Stadt Wehlen": {
   "zuletzt": "2026-11-26"
+ },
+ "Stadt Wehlen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Stauchitz": {
   "zuletzt": "2026-11-26"
@@ -1912,8 +1978,14 @@
  "Steina": {
   "zuletzt": "2026-11-26"
  },
+ "Steina|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Steinberg": {
   "zuletzt": "2026-11-26"
+ },
+ "Steinberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Steinigtwolmsdorf": {
   "zuletzt": "2026-11-26"
@@ -1921,8 +1993,14 @@
  "Stollberg/Erzgeb.": {
   "zuletzt": "2026-11-26"
  },
+ "Stollberg/Erzgeb.|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Stolpen": {
   "zuletzt": "2026-11-26"
+ },
+ "Stolpen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Strehla": {
   "zuletzt": "2026-11-26"
@@ -1933,11 +2011,20 @@
  "Struppen": {
   "zuletzt": "2026-11-26"
  },
+ "Struppen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Stützengrün": {
   "zuletzt": "2026-11-26"
  },
+ "Stützengrün|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Tannenberg": {
   "zuletzt": "2026-11-26"
+ },
+ "Tannenberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Taucha": {
   "zuletzt": "2026-11-26"
@@ -1950,6 +2037,9 @@
  },
  "Thalheim/Erzgeb.": {
   "zuletzt": "2026-11-26"
+ },
+ "Thalheim/Erzgeb.|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Thallwitz": {
   "zuletzt": "2026-11-26"
@@ -1966,11 +2056,17 @@
  "Thiendorf": {
   "zuletzt": "2026-11-26"
  },
+ "Thiendorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Thum": {
   "zuletzt": "2026-11-26"
  },
  "Tirpersdorf": {
   "zuletzt": "2026-11-26"
+ },
+ "Tirpersdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Torgau": {
   "zuletzt": "2026-11-26"
@@ -1980,6 +2076,9 @@
  },
  "Trebsen/Mulde": {
   "zuletzt": "2026-11-26"
+ },
+ "Trebsen/Mulde|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Treuen": {
   "zuletzt": "2026-11-26"
@@ -2101,11 +2200,17 @@
  "Vierkirchen": {
   "zuletzt": "2026-11-26"
  },
+ "Vogtlandkreis|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Vogtlandkreis|verwaltung": {
   "zuletzt": "2026-11-29"
  },
  "Wachau": {
   "zuletzt": "2026-11-26"
+ },
+ "Wachau|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Waldenburg": {
   "zuletzt": "2026-11-26"
@@ -2113,8 +2218,14 @@
  "Waldheim": {
   "zuletzt": "2026-11-26"
  },
+ "Waldheim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Waldhufen": {
   "zuletzt": "2026-11-26"
+ },
+ "Waldhufen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Wechselburg": {
   "zuletzt": "2026-11-29"
@@ -2131,6 +2242,9 @@
  "Weißenberg": {
   "zuletzt": "2026-11-26"
  },
+ "Weißenberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Weißenborn/Erzgeb.": {
   "zuletzt": "2026-11-26"
  },
@@ -2139,6 +2253,9 @@
  },
  "Weißwasser/O.L.": {
   "zuletzt": "2026-11-26"
+ },
+ "Weißwasser/O.L.|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Werda": {
   "zuletzt": "2026-11-26"
@@ -2165,11 +2282,20 @@
  "Wilsdruff": {
   "zuletzt": "2026-11-26"
  },
+ "Wilsdruff|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Wilthen": {
   "zuletzt": "2026-11-26"
  },
+ "Wilthen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Wittichenau": {
   "zuletzt": "2026-11-26"
+ },
+ "Wittichenau|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Wolkenstein": {
   "zuletzt": "2026-11-29"
@@ -2179,6 +2305,9 @@
  },
  "Wülknitz": {
   "zuletzt": "2026-11-26"
+ },
+ "Wülknitz|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Zeithain": {
   "zuletzt": "2026-11-29"
@@ -2195,11 +2324,17 @@
  "Zschopau": {
   "zuletzt": "2026-11-26"
  },
+ "Zschopau|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Zschorlau": {
   "zuletzt": "2026-11-26"
  },
  "Zwenkau": {
   "zuletzt": "2026-11-26"
+ },
+ "Zwenkau|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Zwickau": {
   "zuletzt": "2026-11-29"
@@ -2221,21 +2356,41 @@
   "http://bad-brambach.de/Bauamt/Anlage10.pdf": "2026-11-26",
   "http://bad-brambach.de/Bauamt/Anlage2.pdf": "2026-11-26",
   "http://bad-brambach.de/Bauamt/Anlage4.2.pdf": "2026-11-26",
+  "http://www.berthelsdorf.de/fileadmin/media/dokumente/Kontakt/2026/Kontakt_14-26.pdf#0": "2026-11-29",
   "http://www.bobritzsch.de/news/1/1286355/nachrichten/berichterstattung-zur-kommunalen-ertragsbeteiligung-an-photovoltaik-freiflaechenanlagen-2025.html?modus=drucken": "2026-11-26",
   "http://www.bobritzsch.de/seite/853827/erneuerbare-energien.html?modus=drucken": "2026-11-26",
   "https://buergerinfo.zwoenitz.de/to0050.php?__ktonr=21901": "2026-11-26",
+  "https://elsterheide.de/wp-content/uploads/sites/3/2026/10/2.-Entwurf-Planzeichnung-Begruendung-Umweltbericht.pdf#1": "2026-11-29",
+  "https://kitzscher.de/upload/download/2025/ausgaben/kiz-07-2025-oa.pdf#1": "2026-11-29",
   "https://kitzscher.de/upload/download/2025/bekanntmachungen/bekanntmachung-agri-photovoltaik-neu.pdf": "2026-11-26",
+  "https://klipphausen.de/wp-content/uploads/2026/10/November-2.pdf#0": "2026-11-29",
+  "https://www.annaberg-buchholz.de/stadtpolitik/aktuelles/amtsblatt/2025/Stadtanzeiger-10_2025-2.pdf#0": "2026-11-29",
+  "https://www.annaberg-buchholz.de/stadtpolitik/aktuelles/amtsblatt/2025/Stadtanzeiger-10_2025-2.pdf#1": "2026-11-29",
+  "https://www.auerbach-erzgebirge.de/images/48_2025_Einladung_18_Sitzung_Gemeinderat_Auerbach_am_15_12_2025.pdf#0": "2026-11-29",
+  "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2026/Amtsblatt_Nr._7_vom_15.04.2026.pdf#0": "2026-11-29",
   "https://www.bernsdorf.de/files/pdf/Bebauung/Solarpark%20Zei%C3%9Fholz_Entwurf%20Rechtsplan.pdf": "2026-11-26",
   "https://www.bobritzsch-hilbersdorf.de/news/1/1286355/nachrichten/berichterstattung-zur-kommunalen-ertragsbeteiligung-an-photovoltaik-freiflaechenanlagen-2025.html?modus=drucken": "2026-11-26",
   "https://www.bobritzsch-hilbersdorf.de/seite/853827/erneuerbare-energien.html?modus=drucken": "2026-11-26",
   "https://www.coswig.de/de/files/coswig/stadtleben/bauen_wohnen/fnp_b-plan/52_Solarpark_Brockwitz_Rechtsplan.pdf": "2026-11-26",
+  "https://www.diera-zehren.de/fileadmin/user_upload/dateien/PDFs/2-Gemeinde/6-Amtsblatt/2026/2026-03-AB-Diera-Zehren.pdf#0": "2026-11-29",
   "https://www.doberschuetz.eu/dob/buergerservice/aktuelle-Bauleitplanverfahren/Entwurf-B-Plan-Photovoltaik-Doberschuetz-Sued/Bekanntmachung-erneute-Offenlage-B-Plan.pdf": "2026-11-26",
   "https://www.doberschuetz.eu/dob/buergerservice/aktuelle-Bauleitplanverfahren/Offenlage-Solarpark-Moertitz/Erschliessungsplan_B_Plan_PV_Anlage_Moertitz_20240418.pdf": "2026-11-26",
+  "https://www.dommitzsch.de/fileadmin/user_upload/Stadt-Dommitzsch/stadt-und-ortsrecht/amtsblatt/2026/Amtsblatt_Februar_2026.pdf#0": "2026-11-29",
+  "https://www.gelenau.de/images/amtsblatt/2025/ALLES_MaeRZ_WEB.pdf#2": "2026-11-29",
   "https://www.gemeinde-dennheritz.de/wp-content/uploads/2020/10/Bebauungsplan_Solarpark_A4_Dennheritz.pdf": "2026-11-26",
+  "https://www.gornau.de/fileadmin/user_upload/Gornau_07_2025.pdf#0": "2026-11-29",
+  "https://www.gornau.de/fileadmin/user_upload/Gornau_09_2025.pdf#0": "2026-11-29",
+  "https://www.grossenhain.de/grossenhainer-amtsblatt/articles/archiv-amtsblaetter-2024.html?_hash=eZzhhfHSZVgtIhDMmLZ1Vee8%2BqG%2BPs2cSUBXGgRreFs%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A18363%3B%7D&d=attachment&f=Amtsblatt_Ausgabe_12_2024_11_12_2024.pdf&p=pdf%2FAmtsblatt%2F2024%2FAmtsblatt_Ausgabe_12_2024_11_12_2024.pdf#0": "2026-11-29",
   "https://www.heidenau.de/ris/buergerinfo/to0050.php?__ktonr=18952": "2026-11-26",
   "https://www.heidenau.de/ris/buergerinfo/to0050.php?__ktonr=34338": "2026-11-26",
+  "https://www.herrnhut.de/fileadmin/media/dokumente/Kontakt/2026/Kontakt_14-26.pdf#0": "2026-11-29",
   "https://www.ihk.de/dresden/hauptnavigation/wirtschaftsstandort/regionalplanung-bauleitplanung-5951584#89f15e8f4f32": "2026-11-26",
+  "https://www.oederan.de/fileadmin/user_upload/stadt-buergerservice/Amtsblaetter/02_Februar.pdf#0": "2026-11-29",
+  "https://www.reichenbach-vogtland.de/fileadmin/user_upload/reichenbach/pdf/01_stadt_buerger/01_amtsblaetter/_anzeiger_06_2026_druck.pdf#0": "2026-11-29",
+  "https://www.reichenbach-vogtland.de/fileadmin/user_upload/reichenbach/pdf/01_stadt_buerger/01_amtsblaetter/_anzeiger_07_2026_final.pdf#0": "2026-11-29",
   "https://www.stadt-groeditz.de/fileadmin/user_upload/inhalt/rathaus_service/amtsblatt/eAmtsblatt_2026/eAmtsblatt_22_2026.pdf": "2026-11-26",
+  "https://www.stadt-lengenfeld.de/wp-content/uploads/2024/03/Lengenfelder-Amtsblatt-April-2024.pdf#0": "2026-11-29",
+  "https://www.stadt-lengenfeld.de/wp-content/uploads/2026/01/LA-421.pdf#0": "2026-11-29",
   "https://www.waldhufen.de/wp-content/uploads/2025/03/08_Solarpark-Jaenkendorf-ASB-Karte-2024-11.pdf": "2026-11-26",
   "https://www.waldhufen.de/wp-content/uploads/2025/03/08_Solarpark-Jaenkendorf-ASB-Text-2024-11.pdf": "2026-11-26"
  },
@@ -2243,6 +2398,8 @@
   "version": 2
  },
  "_verworfen": [
+  "http://bad-brambach.de/Bauamt/Anlage2.pdf",
+  "http://bad-brambach.de/Bauamt/Anlage4.2.pdf",
   "http://www.bergen-vogtland.de/verwaltung/amtsblatt_240112.pdf",
   "http://www.bergen-vogtland.de/verwaltung/amtsblatt_240308.pdf",
   "http://www.bergen-vogtland.de/verwaltung/amtsblatt_240510.pdf",
@@ -2257,6 +2414,7 @@
   "http://www.bergen-vogtland.de/verwaltung/amtsblatt_260508.pdf",
   "http://www.bergen-vogtland.de/verwaltung/amtsblatt_260710.pdf",
   "http://www.bergen-vogtland.de/verwaltung/amtsblatt_260911.pdf",
+  "http://www.bergen-vogtland.de/verwaltung/amtsblatt_260911.pdf#0",
   "http://www.bergen-vogtland.de/verwaltung/amtsblatt_261113.pdf",
   "http://www.bergen-vogtland.de/verwaltung/amtsblatt_sonderdruck_240202.pdf",
   "http://www.bergen-vogtland.de/verwaltung/amtsblatt_sonderdruck_240419.pdf",
@@ -2268,6 +2426,7 @@
   "http://www.berthelsdorf.de/fileadmin/media/dokumente/Kontakt/2026/Kontakt_04-26.pdf",
   "http://www.berthelsdorf.de/fileadmin/media/dokumente/Kontakt/2026/Kontakt_05-26.pdf",
   "http://www.berthelsdorf.de/fileadmin/media/dokumente/Kontakt/2026/Kontakt_06-26.pdf",
+  "http://www.berthelsdorf.de/fileadmin/media/dokumente/Kontakt/2026/Kontakt_06-26.pdf#0",
   "http://www.berthelsdorf.de/fileadmin/media/dokumente/Kontakt/2026/Kontakt_07-26.pdf",
   "http://www.berthelsdorf.de/fileadmin/media/dokumente/Kontakt/2026/Kontakt_08-26.pdf",
   "http://www.berthelsdorf.de/fileadmin/media/dokumente/Kontakt/2026/Kontakt_10-26.pdf",
@@ -2283,6 +2442,26 @@
   "http://www.berthelsdorf.de/fileadmin/media/dokumente/Kontakt/2026/Kontakt_20-26.pdf",
   "http://www.berthelsdorf.de/fileadmin/media/dokumente/Kontakt/2026/Kontakt_22-26.pdf",
   "http://www.berthelsdorf.de/fileadmin/media/dokumente/Kontakt/Kontakt_09-26.pdf",
+  "http://www.dommitzsch.de/fileadmin/user_upload/Stadt-Dommitzsch/Bekanntmachungen/05102023_DSE_Wahlhelfer_Dommitzsch.pdf",
+  "http://www.dommitzsch.de/fileadmin/user_upload/Stadt-Dommitzsch/Bekanntmachungen/Bekanntmachung_Einsichtnahme_Waehlerverzeichnis.pdf",
+  "http://www.dommitzsch.de/fileadmin/user_upload/Stadt-Dommitzsch/Bekanntmachungen/Bekanntmachung_Wahlergebnis.pdf",
+  "http://www.dommitzsch.de/fileadmin/user_upload/Stadt-Dommitzsch/Bekanntmachungen/Medieninformation_Landeswahlleiter.pdf",
+  "http://www.dommitzsch.de/fileadmin/user_upload/Stadt-Dommitzsch/Bekanntmachungen/OEffentliche_Bekanntmachung_Wahlvorschlaege.pdf",
+  "http://www.dommitzsch.de/fileadmin/user_upload/Stadt-Dommitzsch/Bekanntmachungen/Wahlbekanntmachung.pdf",
+  "http://www.dommitzsch.de/fileadmin/user_upload/Stadt-Dommitzsch/Bekanntmachungen/Wahlbekanntmachung_Dommitzsch.pdf",
+  "http://www.dommitzsch.de/fileadmin/user_upload/Stadt-Dommitzsch/stadt-und-ortsrecht/amtsblatt/2026/Amtsblatt_April_2026.pdf",
+  "http://www.dommitzsch.de/fileadmin/user_upload/Stadt-Dommitzsch/stadt-und-ortsrecht/amtsblatt/2026/Amtsblatt_August_2026.pdf",
+  "http://www.dommitzsch.de/fileadmin/user_upload/Stadt-Dommitzsch/stadt-und-ortsrecht/amtsblatt/2026/Amtsblatt_Februar_2026.pdf",
+  "http://www.dommitzsch.de/fileadmin/user_upload/Stadt-Dommitzsch/stadt-und-ortsrecht/amtsblatt/2026/Amtsblatt_Januar_2026.pdf",
+  "http://www.dommitzsch.de/fileadmin/user_upload/Stadt-Dommitzsch/stadt-und-ortsrecht/amtsblatt/2026/Amtsblatt_Juli_2026.pdf",
+  "http://www.dommitzsch.de/fileadmin/user_upload/Stadt-Dommitzsch/stadt-und-ortsrecht/amtsblatt/2026/Amtsblatt_Juni_2026.pdf",
+  "http://www.dommitzsch.de/fileadmin/user_upload/Stadt-Dommitzsch/stadt-und-ortsrecht/amtsblatt/2026/Amtsblatt_M%C3%A4rz_2026.pdf",
+  "http://www.dommitzsch.de/fileadmin/user_upload/Stadt-Dommitzsch/stadt-und-ortsrecht/amtsblatt/2026/Amtsblatt_Mai_2026.pdf",
+  "http://www.dommitzsch.de/fileadmin/user_upload/Stadt-Dommitzsch/stadt-und-ortsrecht/amtsblatt/2026/Amtsblatt_November_2026.pdf",
+  "http://www.dommitzsch.de/fileadmin/user_upload/Stadt-Dommitzsch/stadt-und-ortsrecht/amtsblatt/2026/Amtsblatt_Oktober_2026.pdf",
+  "http://www.dommitzsch.de/fileadmin/user_upload/Stadt-Dommitzsch/stadt-und-ortsrecht/amtsblatt/2026/Amtsblatt_September_2026.pdf",
+  "http://www.dommitzsch.de/fileadmin/user_upload/Stadt-Dommitzsch/stadt-und-ortsrecht/amtsblatt/2026/Sonderausgabe_2591.pdf",
+  "http://www.dommitzsch.de/fileadmin/user_upload/Stadt-Dommitzsch/stadt-und-ortsrecht/amtsblatt/2027/Redaktionsschl%C3%BCsse_Amtsblatt_2027.pdf",
   "http://www.erlbach-vogtland.de/media/Default/1_Amtsblatt/KleinanzeigenAuftrag.pdf",
   "http://www.lauter-sachsen.de/de/verwaltung-rathaus/downloads/mitteilungsblatt/",
   "http://www.lauter-sachsen.de/fileadmin/Mitteilungsblatt_11-2026_Inet.pdf",
@@ -2335,15 +2514,18 @@
   "https://amtsblatt.niederau.info/catalogs/niederau_0624/pdf/complete.pdf",
   "https://amtsblatt.niederau.info/catalogs/niederau_0723/pdf/complete.pdf",
   "https://amtsblatt.niederau.info/catalogs/niederau_0724/pdf/complete.pdf",
+  "https://amtsblatt.niederau.info/catalogs/niederau_0724/pdf/complete.pdf#0",
   "https://amtsblatt.niederau.info/catalogs/niederau_0823/pdf/complete.pdf",
   "https://amtsblatt.niederau.info/catalogs/niederau_0824/pdf/complete.pdf",
   "https://amtsblatt.niederau.info/catalogs/niederau_0924/pdf/complete.pdf",
   "https://amtsblatt.niederau.info/catalogs/niederau_1023/pdf/complete.pdf",
+  "https://amtsblatt.niederau.info/catalogs/niederau_1023/pdf/complete.pdf#0",
   "https://amtsblatt.niederau.info/catalogs/niederau_1024/pdf/complete.pdf",
   "https://amtsblatt.niederau.info/catalogs/niederau_1123/pdf/complete.pdf",
   "https://amtsblatt.niederau.info/catalogs/niederau_1124/pdf/complete_print.pdf",
   "https://amtsblatt.niederau.info/catalogs/niederau_1223/pdf/complete.pdf",
   "https://amtsblatt.niederau.info/catalogs/niederau_1224/pdf/complete.pdf",
+  "https://buergerinfo.zwoenitz.de/vo0050.php?__kvonr=7146",
   "https://cdn.website-editor.net/s/28a8ca9c735c4f3c8a022c83e3afd682/files/uploaded/20241217135322.pdf?Expires=1798233592&Signature=WrjZErPoJ2DmgF9GquIRTOr7i7k5ZQ74XzZildunPoP3jp39xxC~8vPvukzLS4hQRh1CgzN~RIvpqioqkm60UwxYPYOZA5iwgxc95g4JPWLDGbC3h3DJZpfjZOUDLliu5S4GeqXf8kP0l-7lH4w4HCgxKpIx~gluNVa20r9Ja6E~MW4NCJ0pJwYkSoo3o7cHWWvQNO6r7flx4XzMRbR9wfI3cpIE7gcSJKcOhVclf9PIkUusDgokf2X7d9H7mPrRPZkwd8uVtSER2qCSWfHcm72RTywedelJiYx~VzVKMTqXm2z3fnlAxOu8NNoOx1HPxZekzMNRJJZBxXJ0KbfZMA__&Key-Pair-Id=K2NXBXLF010TJW",
   "https://cdn.website-editor.net/s/28a8ca9c735c4f3c8a022c83e3afd682/files/uploaded/Auslegung+HH+2026.pdf?Expires=1798233592&Signature=lSCWeVu19rJU8yzkA0N~k7e2lLHLjM9nzwu4bC7TD2Xeg4N92lNZDMbTUcDR-W6lSy-0q0LOrli2HnoD9vKnWv0cYiL21m-LTLffQabFMWA5XPOBivSh5zFGPKC5456tMnVnyunAHjEIn633GpmaQqP0-L41juzU7KvIIPfszWhssdCGeCb-8S84IoX76kiUz5lQzdCjj2FyAi~l9m4dQ9KYl6y1ZSOBkSDDvdeMXxlQLuCf7qpWJJBz8sx4o241Cvsp61aPqZn1m4PbKGV9KducV-Cx3IsU9ri4~WhbOuGnRs6-H02FZ8ZCR9x8SN98j-~RTTiblrfiH8us3-DWkA__&Key-Pair-Id=K2NXBXLF010TJW",
   "https://cdn.website-editor.net/s/28a8ca9c735c4f3c8a022c83e3afd682/files/uploaded/Bekanntmachung+Wahlergebnis+B%C3%BCrgermeisterwahl+10.08.2025.pdf?Expires=1798233592&Signature=k4~R3SG9veql6lQSieLHFAR7Qu7aXy717bGf7iJWWVU56Jo7G3trqdeK~9LnBdbFjRg-ZfIuupJjg1HIleueOfA7E7iJgIr9hGbqTxFWM3UxFZlCtXTzzl1qW~j4eCRXMZ~mRI9fBkaNZfPDbZuqhayVCbp10cXD0BrvRikFGyd6ZOolyI5Ul~DcaUZL46agg-qJLd70-cIyupX4HZxYaZ5XqaXUhXWTxviDl5vVEdhgKTU1gXn1Q0qdNGtSvnCD2gdD1UMUrScmgdjM093uGqkGO1FNfdFdjwaneft-vPKKrSVlci9eckXZXUWp9JFogur5ymXMVMxv~BDqr85kPg__&Key-Pair-Id=K2NXBXLF010TJW",
@@ -2392,6 +2574,7 @@
   "https://elsterberg.de/files/pdf-dateien/Amtsblaetter/2026/2026-10-21 TO FBA 28.10.2026.pdf",
   "https://elsterberg.de/files/pdf-dateien/Amtsblaetter/2026/2026-10-29 HA 04.11.2026.pdf",
   "https://elsterberg.de/files/pdf-dateien/Amtsblaetter/2026/2026-11-26 HA 02.12.2026.pdf",
+  "https://elsterberg.de/files/pdf-dateien/elsterberger-nachrichten/2026/20261014-elsterberger-nachrichten-nummer10-2026.pdf",
   "https://elsterheide.de/wp-content/uploads/sites/3/2026/09/22.-GR-Sitzung-vom-29.09.2026-Ortsuebliche-Bekanntmachung-.pdf",
   "https://elsterheide.de/wp-content/uploads/sites/3/2026/10/2.-Entwurf-Planzeichnung-Begruendung-Umweltbericht.pdf",
   "https://elsterheide.de/wp-content/uploads/sites/3/2026/10/Ortsuebliche-Bekanntmachung.pdf",
@@ -2404,8 +2587,11 @@
   "https://gemeinde-drebach.de/wp-content/uploads/Amtsblatt-Februar-2024.pdf",
   "https://gemeinde-drebach.de/wp-content/uploads/Amtsblatt-Februar-2025.pdf",
   "https://gemeinde-drebach.de/wp-content/uploads/Amtsblatt-Januar-2025.pdf",
+  "https://gemeinde-drebach.de/wp-content/uploads/Amtsblatt-Januar-2025.pdf#0",
+  "https://gemeinde-drebach.de/wp-content/uploads/Amtsblatt-Januar-2025.pdf#1",
   "https://gemeinde-drebach.de/wp-content/uploads/Amtsblatt-Juli-2024.pdf",
   "https://gemeinde-drebach.de/wp-content/uploads/Amtsblatt-Juli-2025.pdf",
+  "https://gemeinde-drebach.de/wp-content/uploads/Amtsblatt-Juli-2025.pdf#0",
   "https://gemeinde-drebach.de/wp-content/uploads/Amtsblatt-Juni-2024.pdf",
   "https://gemeinde-drebach.de/wp-content/uploads/Amtsblatt-Juni-2025.pdf",
   "https://gemeinde-drebach.de/wp-content/uploads/Amtsblatt-Maerz-2024.pdf",
@@ -2424,11 +2610,13 @@
   "https://gemeinde-niederwiesa.de/wp-content/uploads/2023/06/Anlage-5_BPlaeneUndSatzungen.pdf",
   "https://gemeinde-niederwiesa.de/wp-content/uploads/2023/06/Anlage-6_Gefahrenkarte_Hochwasser.pdf",
   "https://gemeinde-niederwiesa.de/wp-content/uploads/2023/06/Begruendung_FB_11_2022.pdf",
+  "https://gemeinde-niederwiesa.de/wp-content/uploads/2023/06/Begruendung_FB_11_2022.pdf#0",
   "https://gemeinde-niederwiesa.de/wp-content/uploads/2023/06/FNP_Niederwiesa_FB-11-2022_221123.pdf",
   "https://gemeinde-reinsberg.de/wp-content/uploads/2025/01/AGR_01_2025_oA.pdf",
   "https://gemeinde-reinsberg.de/wp-content/uploads/2025/02/AGR_02_2025_oA.pdf",
   "https://gemeinde-reinsberg.de/wp-content/uploads/2025/03/AGR_03_2025_oA.pdf",
   "https://gemeinde-reinsberg.de/wp-content/uploads/2025/04/AGR_04_2025_oA.pdf",
+  "https://gemeinde-reinsberg.de/wp-content/uploads/2025/04/AGR_04_2025_oA.pdf#0",
   "https://gemeinde-reinsberg.de/wp-content/uploads/2025/05/AGR_05_2025_oA.pdf",
   "https://gemeinde-reinsberg.de/wp-content/uploads/2025/06/AGR_06_2025_oA.pdf",
   "https://gemeinde-reinsberg.de/wp-content/uploads/2025/07/AGR_07_2025_oA.pdf",
@@ -2513,9 +2701,11 @@
   "https://kitzscher.de/upload/download/2025/ausgaben/kiz-11-2025-oa.pdf",
   "https://kitzscher.de/upload/download/2025/ausgaben/kiz-12-2025-oa.pdf",
   "https://kitzscher.de/upload/download/2026/ausgaben/KIZ_01_2026_oA.pdf",
+  "https://kitzscher.de/upload/download/2026/ausgaben/KIZ_01_2026_oA.pdf#0",
   "https://kitzscher.de/upload/download/2026/ausgaben/kiz-02-2026-oa.pdf",
   "https://kitzscher.de/upload/download/2026/ausgaben/kiz-03-2026-oa.pdf",
   "https://kitzscher.de/upload/download/2026/ausgaben/kiz-04-2026-oa.pdf",
+  "https://kitzscher.de/upload/download/2026/ausgaben/kiz-04-2026-oa.pdf#0",
   "https://kitzscher.de/upload/download/2026/ausgaben/kiz-05-2026-oa.pdf",
   "https://kitzscher.de/upload/download/2026/ausgaben/kiz-06-2026-oa.pdf",
   "https://kitzscher.de/upload/download/2026/ausgaben/kiz-07-2026-oa.pdf",
@@ -2525,20 +2715,27 @@
   "https://kitzscher.de/upload/download/2026/ausgaben/kiz-11-2026-oa.pdf",
   "https://klipphausen.de/wp-content/uploads/2023/03/doc01958420230314133441-1.pdf",
   "https://klipphausen.de/wp-content/uploads/2026/01/oA_KLP_01_2026.pdf",
+  "https://klipphausen.de/wp-content/uploads/2026/01/oA_KLP_01_2026.pdf#0",
   "https://klipphausen.de/wp-content/uploads/2026/02/oA_KLP_02_2026.pdf",
   "https://klipphausen.de/wp-content/uploads/2026/03/KLP_03_2026_OA.pdf",
+  "https://klipphausen.de/wp-content/uploads/2026/03/KLP_03_2026_OA.pdf#0",
   "https://klipphausen.de/wp-content/uploads/2026/04/oA_KLP_04_2026.pdf",
+  "https://klipphausen.de/wp-content/uploads/2026/04/oA_KLP_04_2026.pdf#0",
   "https://klipphausen.de/wp-content/uploads/2026/04/oA_KLP_05_2026.pdf",
+  "https://klipphausen.de/wp-content/uploads/2026/04/oA_KLP_05_2026.pdf#0",
   "https://klipphausen.de/wp-content/uploads/2026/06/oA_KLP_06_2026-1.pdf",
   "https://klipphausen.de/wp-content/uploads/2026/06/oA_KLP_07_2026.pdf",
   "https://klipphausen.de/wp-content/uploads/2026/08/KLP_08_2026_oa.pdf",
   "https://klipphausen.de/wp-content/uploads/2026/09/KLP_10_2026_oA.pdf",
+  "https://klipphausen.de/wp-content/uploads/2026/09/KLP_10_2026_oA.pdf#0",
+  "https://klipphausen.de/wp-content/uploads/2026/09/KLP_10_2026_oA.pdf#1",
   "https://klipphausen.de/wp-content/uploads/2026/09/oA_KLP_09_2026.pdf",
   "https://klipphausen.de/wp-content/uploads/2026/10/August-2.pdf",
   "https://klipphausen.de/wp-content/uploads/2026/10/Dezember-2.pdf",
   "https://klipphausen.de/wp-content/uploads/2026/10/Juli-2.pdf",
   "https://klipphausen.de/wp-content/uploads/2026/10/Juni-2.pdf",
   "https://klipphausen.de/wp-content/uploads/2026/10/Mai-2.pdf",
+  "https://klipphausen.de/wp-content/uploads/2026/10/Mai-2.pdf#0",
   "https://klipphausen.de/wp-content/uploads/2026/10/November-2.pdf",
   "https://klipphausen.de/wp-content/uploads/2026/10/Oktober-3.pdf",
   "https://klipphausen.de/wp-content/uploads/2026/10/September-3.pdf",
@@ -2576,6 +2773,7 @@
   "https://loebnitz-am-see.de/wp-content/uploads/2025/12/2026-Redaktionstermine.pdf",
   "https://loebnitz-am-see.de/wp-content/uploads/2025/12/Einladung-Ratssitzung-30.11.2026-2.pdf",
   "https://loebnitz-am-see.de/wp-content/uploads/2026/01/2026-01-30_Amtsblatt-Gemeinde-Loebnitz-Nr.01-2026_DSGVO.pdf",
+  "https://loebnitz-am-see.de/wp-content/uploads/2026/01/2026-01-30_Amtsblatt-Gemeinde-Loebnitz-Nr.01-2026_DSGVO.pdf#0",
   "https://loebnitz-am-see.de/wp-content/uploads/2026/01/2026-03-27_Amtsblatt-Gemeinde-Loebnitz-Nr.03-2026_DSGVO.pdf",
   "https://loebnitz-am-see.de/wp-content/uploads/2026/06/2026-06-26_OeBM-Durchfuehrung_Wahl-BM-Loebnitz.pdf",
   "https://loebnitz-am-see.de/wp-content/uploads/2026/06/2026-06-29_Amtsblatt-Gemeinde-Loebnitz-Nr.06-2026_DSGVO.pdf",
@@ -2608,10 +2806,13 @@
   "https://markneukirchen.de/media/Default/1_Amtsblatt/Markneukirchner_Zeitung-11-2026.pdf",
   "https://markneukirchen.de/media/Default/1_Amtsblatt/Markneukirchner_Zeitung-12-2026.pdf",
   "https://markneukirchen.de/media/Default/1_Amtsblatt/Markneukirchner_Zeitung-13-2026.pdf",
+  "https://markneukirchen.de/media/Default/1_Amtsblatt/Markneukirchner_Zeitung-13-2026.pdf#0",
+  "https://markneukirchen.de/media/Default/1_Amtsblatt/Markneukirchner_Zeitung-13-2026.pdf#3",
   "https://markneukirchen.de/media/Default/1_Amtsblatt/Markneukirchner_Zeitung-14-2026.pdf",
   "https://markneukirchen.de/media/Default/1_Amtsblatt/Markneukirchner_Zeitung-15-2026.pdf",
   "https://markneukirchen.de/media/Default/1_Amtsblatt/Markneukirchner_Zeitung-16-2026.pdf",
   "https://markneukirchen.de/media/Default/1_Amtsblatt/Markneukirchner_Zeitung-17-2026.pdf",
+  "https://markneukirchen.de/media/Default/3_Bekanntmachungen/3.2_PDF/2026/2026.06.25_Flaechennutzungsplan_BeteiligungOeffentlichkeit.pdf",
   "https://markneukirchen.de/media/Default/user_upload/Markneukirchner_Zeitung-01-2026.pdf",
   "https://markneukirchen.de/media/Default/user_upload/Markneukirchner_Zeitung-02-2026.pdf",
   "https://markneukirchen.de/media/Default/user_upload/Markneukirchner_Zeitung-04-2026.pdf",
@@ -2751,6 +2952,26 @@
   "https://schmoelln-putzkau.de/download/amtsblatt-kw-48-2026/?wpdmdl=12006&refresh=6b0bab261aacb1795926822",
   "https://schmoelln-putzkau.de/download/amtsblatt-nr-11-2025/12-2025-20-03-2025/",
   "https://schmoelln-putzkau.de/download/amtsblatt-schmoelln-putzkau-kw-43/?wpdmdl=11989&refresh=6b0bab261f3c11795926822",
+  "https://seiffen.de/wp-content/uploads/2025/04/Amtsblatt-05-2025.pdf",
+  "https://seiffen.de/wp-content/uploads/2025/05/Amtsblatt-06-2025.pdf",
+  "https://seiffen.de/wp-content/uploads/2025/06/Amtsblatt-07-2025.pdf",
+  "https://seiffen.de/wp-content/uploads/2025/07/Amtsblatt-08-2025-1.pdf",
+  "https://seiffen.de/wp-content/uploads/2025/08/Amtsblatt-09-2025-1.pdf",
+  "https://seiffen.de/wp-content/uploads/2025/09/Amtsblatt-10-2025.pdf",
+  "https://seiffen.de/wp-content/uploads/2025/10/Amtsblatt-11-2025.pdf",
+  "https://seiffen.de/wp-content/uploads/2025/11/Amtsblatt-12-2025.pdf",
+  "https://seiffen.de/wp-content/uploads/2025/12/Amtsblatt-1-2026.pdf",
+  "https://seiffen.de/wp-content/uploads/2026/01/seiffen.de-amtsblatt-amtsblatt-2-2026.pdf",
+  "https://seiffen.de/wp-content/uploads/2026/02/seiffen.de-amtsblatt-amtsbaltt-3-2026.pdf",
+  "https://seiffen.de/wp-content/uploads/2026/03/seiffen.de-amtsblatt-amtsblatt-4-2026.pdf",
+  "https://seiffen.de/wp-content/uploads/2026/04/seiffen.de-amtsblatt-amtsblatt-5-2026.pdf",
+  "https://seiffen.de/wp-content/uploads/2026/06/seiffen.de-amtsblatt-amtsblatt-6-2026-1.pdf",
+  "https://seiffen.de/wp-content/uploads/2026/07/seiffen.de-amtsblatt-amtsblatt-7-2006-1.pdf",
+  "https://seiffen.de/wp-content/uploads/2026/07/seiffen.de-amtsblatt-amtsblatt-8-2026.pdf",
+  "https://seiffen.de/wp-content/uploads/2026/08/seiffen.de-amtsblatt-amtsblatt-9-2026-1.pdf",
+  "https://seiffen.de/wp-content/uploads/2026/09/seiffen.de-amtsblatt-amtsblatt-10-2026.pdf",
+  "https://seiffen.de/wp-content/uploads/2026/10/seiffen.de-amtsblatt-amtsblatt-11-2026-3.pdf",
+  "https://seiffen.de/wp-content/uploads/2026/11/seiffen.de-amtsblatt-amtsblatt-12-2026.pdf",
   "https://session.wilkau-hasslau.de/bi/to0050.php?__ktonr=13085",
   "https://stadt-falkenstein.de/media/Default/3_PDF-Bekanntmachungen/4_Amtsblatt/2025/Amtsblatt-Stadt-Falkenstein-12-2025.pdf",
   "https://stadt-falkenstein.de/media/Default/3_PDF-Bekanntmachungen/4_Amtsblatt/2025/Amtsblatt_Stadt_Falkenstein_04_2025.pdf",
@@ -2812,6 +3033,26 @@
   "https://vv-wildenstein.com/wp-content/uploads/2026/11/12-26.pdf",
   "https://vv-wildenstein.com/wp-content/uploads/2026/11/Amtsblatt_12_2026_web.pdf",
   "https://vv-wildenstein.com/wp-content/uploads/2026/11/Einleger_Amtsblatt_November_26.pdf",
+  "https://wittichenau.de/wp-content/uploads/2026/01/amtsblatt2601seite1.pdf",
+  "https://wittichenau.de/wp-content/uploads/2026/01/amtsblatt2602Gesamt.pdf",
+  "https://wittichenau.de/wp-content/uploads/2026/02/amtsblatt2603Gesamt.pdf",
+  "https://wittichenau.de/wp-content/uploads/2026/03/amtsblatt2604Gesamt.pdf",
+  "https://wittichenau.de/wp-content/uploads/2026/03/amtsblatt2605Gesamt.pdf",
+  "https://wittichenau.de/wp-content/uploads/2026/03/amtsblatt2606Gesamt.pdf",
+  "https://wittichenau.de/wp-content/uploads/2026/04/amtsblatt2607Gesamt.pdf",
+  "https://wittichenau.de/wp-content/uploads/2026/04/amtsblatt2608Gesamt.pdf",
+  "https://wittichenau.de/wp-content/uploads/2026/05/amtsblatt2609Gesamt.pdf",
+  "https://wittichenau.de/wp-content/uploads/2026/06/amtsblatt2610Gesamt.pdf",
+  "https://wittichenau.de/wp-content/uploads/2026/06/amtsblatt2611Gesamt.pdf",
+  "https://wittichenau.de/wp-content/uploads/2026/07/amtsblatt2612Gesamt.pdf",
+  "https://wittichenau.de/wp-content/uploads/2026/08/amtsblatt2613Gesamt.pdf",
+  "https://wittichenau.de/wp-content/uploads/2026/08/amtsblatt2614Gesamt.pdf",
+  "https://wittichenau.de/wp-content/uploads/2026/08/amtsblatt2615Gseite1.pdf",
+  "https://wittichenau.de/wp-content/uploads/2026/09/amtsblatt2616Gesamt.pdf",
+  "https://wittichenau.de/wp-content/uploads/2026/09/amtsblatt2617Gesamt.pdf",
+  "https://wittichenau.de/wp-content/uploads/2026/10/amtsblatt2618Gesamt.pdf",
+  "https://wittichenau.de/wp-content/uploads/2026/10/amtsblatt2619Gesamt.pdf",
+  "https://wittichenau.de/wp-content/uploads/2026/11/amtsblatt2620Gesamt.pdf",
   "https://www.annaberg-buchholz.de/stadtpolitik/aktuelles/amtsblatt/2025/Stadtanzeiger-01_2025_Endversion.pdf",
   "https://www.annaberg-buchholz.de/stadtpolitik/aktuelles/amtsblatt/2025/Stadtanzeiger-02_2025_web_100dpi.pdf",
   "https://www.annaberg-buchholz.de/stadtpolitik/aktuelles/amtsblatt/2025/Stadtanzeiger-03_2025.pdf",
@@ -2842,8 +3083,10 @@
   "https://www.auerbach-erzgebirge.de/images/41_2026_Bekanntmachung_27__Sitzung_Gemeinderat_am_14_09_2026.pdf",
   "https://www.auerbach-erzgebirge.de/images/42_2026_Einladung_29_Sitzung_Gemeinderat_Auerbach_am_09_11_2026.pdf",
   "https://www.auerbach-erzgebirge.de/images/43_2025_Einladung_16_Sitzung_Gemeinderat_Auerbach_am_27_10_2025.pdf",
+  "https://www.auerbach-erzgebirge.de/images/43_2025_Einladung_16_Sitzung_Gemeinderat_Auerbach_am_27_10_2025.pdf#0",
   "https://www.auerbach-erzgebirge.de/images/43_2026_Bekanntmachung_28__Sitzung_Gemeinderat_am_05_10_2026.pdf",
   "https://www.auerbach-erzgebirge.de/images/44_2025_Bekanntmachung_16__Sitzung_Gemeinderat_am_27_10_2025.pdf",
+  "https://www.auerbach-erzgebirge.de/images/44_2025_Bekanntmachung_16__Sitzung_Gemeinderat_am_27_10_2025.pdf#0",
   "https://www.auerbach-erzgebirge.de/images/44_2026_Einladung_zur_10_Sitzung_Gemeinschaftsausschuss_der_VG_am_01_12_2026.pdf",
   "https://www.auerbach-erzgebirge.de/images/45_2025_Einladung_17_Sitzung_Gemeinderat_Auerbach_am_17_11_2025.pdf",
   "https://www.auerbach-erzgebirge.de/images/46_2025_Bekanntmachung_Verfahrensgrenze_Flurbereinigung_Hormersdorf_Ank%C3%BCndigung_Grenztermin_und_Offenlegung.pdf",
@@ -2918,6 +3161,7 @@
   "https://www.baerenstein-erzgebirge.de/fileadmin/user_upload/amtsblatt/2024/01-2024.pdf",
   "https://www.baerenstein-erzgebirge.de/fileadmin/user_upload/amtsblatt/2024/02-2024_.pdf",
   "https://www.baerenstein-erzgebirge.de/fileadmin/user_upload/amtsblatt/2024/03-2024.pdf",
+  "https://www.baerenstein-erzgebirge.de/fileadmin/user_upload/amtsblatt/2024/03-2024.pdf#0",
   "https://www.baerenstein-erzgebirge.de/fileadmin/user_upload/amtsblatt/2024/04-2024.pdf",
   "https://www.baerenstein-erzgebirge.de/fileadmin/user_upload/amtsblatt/2024/05-2024.pdf",
   "https://www.baerenstein-erzgebirge.de/fileadmin/user_upload/amtsblatt/2024/06-2024.pdf",
@@ -2926,6 +3170,7 @@
   "https://www.baerenstein-erzgebirge.de/fileadmin/user_upload/amtsblatt/2024/10-2024.pdf",
   "https://www.baerenstein-erzgebirge.de/fileadmin/user_upload/amtsblatt/2025/01-2025.pdf",
   "https://www.baerenstein-erzgebirge.de/fileadmin/user_upload/amtsblatt/2025/02-2025.pdf",
+  "https://www.baerenstein-erzgebirge.de/fileadmin/user_upload/amtsblatt/2025/02-2025.pdf#0",
   "https://www.baerenstein-erzgebirge.de/fileadmin/user_upload/amtsblatt/2025/03-2025.pdf",
   "https://www.baerenstein-erzgebirge.de/fileadmin/user_upload/amtsblatt/2025/04-2025.pdf",
   "https://www.baerenstein-erzgebirge.de/fileadmin/user_upload/amtsblatt/2025/05-2025.pdf",
@@ -3149,6 +3394,7 @@
   "https://www.diera-zehren.de/fileadmin/user_upload/dateien/PDFs/2-Gemeinde/6-Amtsblatt/2026/2026-03-AB-Diera-Zehren.pdf",
   "https://www.diera-zehren.de/fileadmin/user_upload/dateien/PDFs/2-Gemeinde/6-Amtsblatt/2026/2026-04-AB-Diera-Zehren.pdf",
   "https://www.diera-zehren.de/fileadmin/user_upload/dateien/PDFs/2-Gemeinde/6-Amtsblatt/2026/2026-05-AB-Diera-Zehren.pdf",
+  "https://www.diera-zehren.de/fileadmin/user_upload/dateien/PDFs/2-Gemeinde/6-Amtsblatt/2026/2026-05-AB-Diera-Zehren.pdf#0",
   "https://www.diera-zehren.de/fileadmin/user_upload/dateien/PDFs/2-Gemeinde/6-Amtsblatt/2026/2026-06-AB-Diera-Zehren.pdf",
   "https://www.diera-zehren.de/fileadmin/user_upload/dateien/PDFs/2-Gemeinde/6-Amtsblatt/2026/2026-07-AB-Diera-Zehren.pdf",
   "https://www.diera-zehren.de/fileadmin/user_upload/dateien/PDFs/2-Gemeinde/6-Amtsblatt/2026/2026-08-AB-Diera-Zehren.pdf",
@@ -3168,6 +3414,7 @@
   "https://www.doberschau-gaussig.de/files/inhalt/pdf/Bekanntmachungen/ElektroAmtsblatt/eAmtsblatt2026/04_26_elektro%20Amtsblatt.pdf",
   "https://www.doberschau-gaussig.de/files/inhalt/pdf/Bekanntmachungen/ElektroAmtsblatt/eAmtsblatt2026/05_26_elektro%20Amtsblatt.pdf",
   "https://www.doberschau-gaussig.de/files/inhalt/pdf/Bekanntmachungen/ElektroAmtsblatt/eAmtsblatt2026/06_26_elektro%20Amtsblatt.pdf",
+  "https://www.doberschau-gaussig.de/files/inhalt/pdf/Bekanntmachungen/ElektroAmtsblatt/eAmtsblatt2026/06_26_elektro%20Amtsblatt.pdf#0",
   "https://www.doberschau-gaussig.de/files/inhalt/pdf/Bekanntmachungen/ElektroAmtsblatt/eAmtsblatt2026/07_26_elektro%20Amtsblatt2.pdf",
   "https://www.doberschau-gaussig.de/files/inhalt/pdf/Bekanntmachungen/ElektroAmtsblatt/eAmtsblatt2026/08_26_elektro%20Amtsblatt.pdf",
   "https://www.doberschau-gaussig.de/files/inhalt/pdf/Bekanntmachungen/ElektroAmtsblatt/eAmtsblatt2026/09_26_elektro%20Amtsblatt.pdf",
@@ -3226,9 +3473,11 @@
   "https://www.dorfhain.de/verwaltung/dokumente/amtsblatt/category/2-amtsblaetter?start=80",
   "https://www.dorfhain.de/verwaltung/dokumente/amtsblatt/search",
   "https://www.dorfhain.de/verwaltung/dokumente/amtsblatt/send/2-amtsblaetter/266-amtsblatt-2026-04",
+  "https://www.dorfhain.de/verwaltung/dokumente/amtsblatt/send/2-amtsblaetter/266-amtsblatt-2026-04#0",
   "https://www.dorfhain.de/verwaltung/dokumente/amtsblatt/send/2-amtsblaetter/273-amtsblatt-2026-05",
   "https://www.dorfhain.de/verwaltung/dokumente/amtsblatt/send/2-amtsblaetter/274-amtsblatt-2026-06",
   "https://www.dorfhain.de/verwaltung/dokumente/amtsblatt/send/2-amtsblaetter/285-amtsblatt-2026-07",
+  "https://www.dorfhain.de/verwaltung/dokumente/amtsblatt/send/2-amtsblaetter/285-amtsblatt-2026-07#0",
   "https://www.dorfhain.de/verwaltung/dokumente/amtsblatt/send/2-amtsblaetter/286-amtsblatt-2026-08",
   "https://www.dorfhain.de/verwaltung/dokumente/amtsblatt/send/2-amtsblaetter/293-amtsblatt-2026-09",
   "https://www.dorfhain.de/verwaltung/dokumente/amtsblatt/send/2-amtsblaetter/294-sonderamtsblatt-2026-01-haushalt",
@@ -3274,6 +3523,7 @@
   "https://www.eibenstock.de/fileadmin/Pool/Auersbergbote/2026/2026-09-10-ABB-18-26.pdf",
   "https://www.eibenstock.de/fileadmin/Pool/Auersbergbote/2026/2026-09-24-ABB-19-26.pdf",
   "https://www.eibenstock.de/fileadmin/Pool/Auersbergbote/2026/2026-10-08-ABB-20-26.pdf",
+  "https://www.eibenstock.de/fileadmin/Pool/Auersbergbote/2026/2026-10-08-ABB-20-26.pdf#0",
   "https://www.eibenstock.de/fileadmin/Pool/Auersbergbote/2026/2026-10-22-ABB-21-26.pdf",
   "https://www.elstra.de/media/files/haushalt-2026-einschliesslich-satzung-und-vorbericht.pdf",
   "https://www.elstra.de/media/files/haushaltssatzung-stadt-elstra-2026.pdf",
@@ -3326,6 +3576,7 @@
   "https://www.freiberg.de/fileadmin/Amtsblatt/2025/SB2025_09.pdf",
   "https://www.freiberg.de/fileadmin/Amtsblatt/2025/SB2025_10.pdf",
   "https://www.freiberg.de/fileadmin/Amtsblatt/2025/SB2025_11.pdf",
+  "https://www.freiberg.de/fileadmin/Amtsblatt/2025/SB2025_11.pdf#0",
   "https://www.freiberg.de/fileadmin/Amtsblatt/2026/SB2026_01.pdf",
   "https://www.freiberg.de/fileadmin/Amtsblatt/2026/SB2026_02.pdf",
   "https://www.freiberg.de/fileadmin/Amtsblatt/2026/SB2026_03.pdf",
@@ -3394,6 +3645,7 @@
   "https://www.gemeinde-bennewitz.de/portal/dokumenteplus-900000130-22940.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0",
   "https://www.gemeinde-bennewitz.de/portal/dokumenteplus-900000154-22940.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0",
   "https://www.gemeinde-bennewitz.de/portal/dokumenteplus-900000158-22940.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0",
+  "https://www.gemeinde-dennheritz.de/wp-content/uploads/2020/10/Bebauungsplan_Solarpark_A4_Dennheritz.pdf",
   "https://www.gemeinde-dennheritz.de/wp-content/uploads/2024/02/Karte_1_Nacht.pdf",
   "https://www.gemeinde-dennheritz.de/wp-content/uploads/2024/02/Karte_1_Tag.pdf",
   "https://www.gemeinde-dennheritz.de/wp-content/uploads/2024/02/Karte_2_Nacht.pdf",
@@ -3451,6 +3703,22 @@
   "https://www.gemeinde-rossau.de/wp-content/uploads/2026/10/ROS_10_2026_OA.pdf",
   "https://www.gemeinde-rossau.de/wp-content/uploads/2026/11/Aufruf_01-2027.pdf",
   "https://www.gemeinde-rossau.de/wp-content/uploads/2026/11/Bekanntmachung-der-Saechsischen-Tierseuchenkasse_Gemeinden-2027.pdf",
+  "https://www.gemeinde-schoepstal.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_01_2026.pdf",
+  "https://www.gemeinde-schoepstal.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_02_2026.pdf",
+  "https://www.gemeinde-schoepstal.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_03_2026.pdf",
+  "https://www.gemeinde-schoepstal.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_04_2026.pdf",
+  "https://www.gemeinde-schoepstal.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_04_2026.pdf#1",
+  "https://www.gemeinde-schoepstal.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_05_2026.pdf",
+  "https://www.gemeinde-schoepstal.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_06_2026.pdf",
+  "https://www.gemeinde-schoepstal.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_07_2026.pdf",
+  "https://www.gemeinde-schoepstal.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_08_2026.pdf",
+  "https://www.gemeinde-schoepstal.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_09_2026.pdf",
+  "https://www.gemeinde-schoepstal.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_10_2026.pdf",
+  "https://www.gemeinde-schoepstal.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_11_2026.pdf",
+  "https://www.gemeinde-schoepstal.de/wp-content/uploads/Termine-RSET-2026.pdf",
+  "https://www.gemeinde-wuelknitz.de/aktuelles/bekanntmachungen/elektronisches-amtsblatt-der-gemeinde-wuelknitz-nr-e33-2026.html?file=files/Wuelknitz/Downloads/Dokumente/Mitteilungsblatt/Elektronisches%20Mitteilungsblatt%20der%20Gemeinde%20W%C3%BClknitz%202026/2026-e33%20Orts%C3%BCbliche%20Bekanntgabe%20der%20Sitzung%20des%20Verwaltungsausschusses%20W%C3%BClknitz%20am%20Montag%2C%2016.%20November%202026.pdf",
+  "https://www.gemeinde-wuelknitz.de/aktuelles/bekanntmachungen/elektronisches-amtsblatt-der-gemeinde-wuelknitz-nr-e34-2026.html?file=files/Wuelknitz/Downloads/Dokumente/Mitteilungsblatt/Elektronisches%20Mitteilungsblatt%20der%20Gemeinde%20W%C3%BClknitz%202026/2026-e34%20Orts%C3%BCbliche%20Bekanntgabe%20der%20Sitzung%20des%20Ortschaftsrates%20Streumen%20am%20Montag%2C%2023.%20November%202026.pdf",
+  "https://www.gemeinde-wuelknitz.de/aktuelles/bekanntmachungen/elektronisches-amtsblatt-der-gemeinde-wuelknitz-nr-e35-2026.html?file=files/Wuelknitz/Downloads/Dokumente/Mitteilungsblatt/Elektronisches%20Mitteilungsblatt%20der%20Gemeinde%20W%C3%BClknitz%202026/2026-e35%20Orts%C3%BCbliche%20Bekanntgabe%20der%20Sitzung%20des%20Ortschaftsrates%20Tiefenau%20am%20Freitag%20den%2027.%20November%202026.pdf",
   "https://www.gemeindeoberwiera.de/wp-content/uploads/2025/01/WTN_01_2025.pdf",
   "https://www.gemeindeoberwiera.de/wp-content/uploads/2025/02/WTN-02_25.pdf",
   "https://www.gemeindeoberwiera.de/wp-content/uploads/2025/04/WTN-03_25.pdf",
@@ -3495,7 +3763,9 @@
   "https://www.gornau.de/fileadmin/user_upload/02_2026.pdf",
   "https://www.gornau.de/fileadmin/user_upload/03_2026.pdf",
   "https://www.gornau.de/fileadmin/user_upload/04-2026.pdf",
+  "https://www.gornau.de/fileadmin/user_upload/04-2026.pdf#0",
   "https://www.gornau.de/fileadmin/user_upload/05_2026.pdf",
+  "https://www.gornau.de/fileadmin/user_upload/05_2026.pdf#0",
   "https://www.gornau.de/fileadmin/user_upload/06-2026.pdf",
   "https://www.gornau.de/fileadmin/user_upload/07_2026_.pdf",
   "https://www.gornau.de/fileadmin/user_upload/08_2026.pdf",
@@ -3552,8 +3822,10 @@
   "https://www.grossenhain.de/grossenhainer-amtsblatt.html?_hash=WKCnAD%2FMjKvdHBGaczsfjWV5%2B8jOjdaWas9fteBb7Rw%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A18948%3B%7D&d=attachment&f=Amtsblatt_Ausgabe_07_2026_29_07_2026.pdf&p=pdf%2FAmtsblatt%2F2026%2FAmtsblatt_Ausgabe_07_2026_29_07_2026.pdf",
   "https://www.grossenhain.de/grossenhainer-amtsblatt.html?_hash=frB1M%2Fg0fj2IUNCnhjdT9MbQFL3oQcfRFR%2B9hFgATsQ%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A18948%3B%7D&d=attachment&f=Amtsblatt_Ausgabe_06_2026_24_06_2026.pdf&p=pdf%2FAmtsblatt%2F2026%2FAmtsblatt_Ausgabe_06_2026_24_06_2026.pdf",
   "https://www.grossenhain.de/grossenhainer-amtsblatt.html?_hash=i80i0jauaVZ%2F75pooOUbb8ccLM1InRTuBlkkWVhVdV8%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A18948%3B%7D&d=attachment&f=Amtsblatt_Ausgabe_04_2026_29_04_2026.pdf&p=pdf%2FAmtsblatt%2F2026%2FAmtsblatt_Ausgabe_04_2026_29_04_2026.pdf",
+  "https://www.grossenhain.de/grossenhainer-amtsblatt.html?_hash=i80i0jauaVZ%2F75pooOUbb8ccLM1InRTuBlkkWVhVdV8%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A18948%3B%7D&d=attachment&f=Amtsblatt_Ausgabe_04_2026_29_04_2026.pdf&p=pdf%2FAmtsblatt%2F2026%2FAmtsblatt_Ausgabe_04_2026_29_04_2026.pdf#0",
   "https://www.grossenhain.de/grossenhainer-amtsblatt.html?_hash=igh%2FNv4KzvKIpcFFAPu8Jvk7x5uKu90O49BaKuo0Obw%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A18948%3B%7D&d=attachment&f=Amtsblatt_Ausgabe_09_2026_30_09_2026.pdf&p=pdf%2FAmtsblatt%2F2026%2FAmtsblatt_Ausgabe_09_2026_30_09_2026.pdf",
   "https://www.grossenhain.de/grossenhainer-amtsblatt.html?_hash=nCpnlYpVDQarclw4G5idLmbzhgtswQ1zOKGrkxWk2W8%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A18948%3B%7D&d=attachment&f=Amtsblatt_Ausgabe_02_2026_25_02_2026.pdf&p=pdf%2FAmtsblatt%2F2026%2FAmtsblatt_Ausgabe_02_2026_25_02_2026.pdf",
+  "https://www.grossenhain.de/grossenhainer-amtsblatt.html?_hash=nCpnlYpVDQarclw4G5idLmbzhgtswQ1zOKGrkxWk2W8%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A18948%3B%7D&d=attachment&f=Amtsblatt_Ausgabe_02_2026_25_02_2026.pdf&p=pdf%2FAmtsblatt%2F2026%2FAmtsblatt_Ausgabe_02_2026_25_02_2026.pdf#0",
   "https://www.grossenhain.de/grossenhainer-amtsblatt.html?_hash=oBawBWGLeqQEWgfS%2BN%2BOQISaQrjtE4FtiIMxl%2FmnBN4%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A18948%3B%7D&d=attachment&f=Amtsblatt_Ausgabe_11_2026_25_11_2026.pdf&p=pdf%2FAmtsblatt%2F2026%2FAmtsblatt_Ausgabe_11_2026_25_11_2026.pdf",
   "https://www.grossenhain.de/grossenhainer-amtsblatt/articles/amtsblaetter-2025.html?_hash=6SQmOMJtSfvwtIe0NKQQHT%2FmaI5tkZe70VB0bbjzbXg%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A18362%3B%7D&d=attachment&f=Amtsblatt_Ausgabe_04_2025_30_04_2025.pdf&p=pdf%2FAmtsblatt%2F2025%2FAmtsblatt_Ausgabe_04_2025_30_04_2025.pdf",
   "https://www.grossenhain.de/grossenhainer-amtsblatt/articles/amtsblaetter-2025.html?_hash=8HOe8X7D6Uu1NAA3OjTC%2BsUJmkXSZPZjXqECcgOgVYU%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A18362%3B%7D&d=attachment&f=Amtsblatt_Ausgabe_02_2025_26_02_2025.pdf&p=pdf%2FAmtsblatt%2F2025%2FAmtsblatt_Ausgabe_02_2025_26_02_2025.pdf",
@@ -3609,6 +3881,7 @@
   "https://www.herrnhut.de/fileadmin/media/dokumente/Kontakt/2026/Kontakt_04-26.pdf",
   "https://www.herrnhut.de/fileadmin/media/dokumente/Kontakt/2026/Kontakt_05-26.pdf",
   "https://www.herrnhut.de/fileadmin/media/dokumente/Kontakt/2026/Kontakt_06-26.pdf",
+  "https://www.herrnhut.de/fileadmin/media/dokumente/Kontakt/2026/Kontakt_06-26.pdf#0",
   "https://www.herrnhut.de/fileadmin/media/dokumente/Kontakt/2026/Kontakt_07-26.pdf",
   "https://www.herrnhut.de/fileadmin/media/dokumente/Kontakt/2026/Kontakt_08-26.pdf",
   "https://www.herrnhut.de/fileadmin/media/dokumente/Kontakt/2026/Kontakt_10-26.pdf",
@@ -3645,6 +3918,7 @@
   "https://www.hochkirch.de/files/media/amtsblatt/2026/amtsblatt-20-2026-auslegung-planfeststellungsbeschluss-b178n.pdf",
   "https://www.hochkirch.de/files/media/amtsblatt/2026/amtsblatt-21-2026-einladung-gemeinderat-08-12-2026_.pdf",
   "https://www.hohndorf.com/?sdm_process_download=1&download_id=2018",
+  "https://www.hohndorf.com/?sdm_process_download=1&download_id=2018#0",
   "https://www.hohndorf.com/?sdm_process_download=1&download_id=2082",
   "https://www.hohnstein.de/wp-content/uploads/2023/07/2705_Hohnstein_29_23.pdf",
   "https://www.hohnstein.de/wp-content/uploads/2025/01/Mitteilungsblatt-Stadt-Hohnstein-17.01.2025.pdf",
@@ -3652,10 +3926,12 @@
   "https://www.hohnstein.de/wp-content/uploads/2026/02/Mitteilungsblatt-Stadt-Hohnstein-20.02.2026.pdf",
   "https://www.hohnstein.de/wp-content/uploads/2026/03/Mitteilungsblatt-Stadt-Hohnstein-20.03.2026.pdf",
   "https://www.hohnstein.de/wp-content/uploads/2026/04/Mitteilungsblatt-Stadt-Hohnstein-24.04.2026.pdf",
+  "https://www.hohnstein.de/wp-content/uploads/2026/04/Mitteilungsblatt-Stadt-Hohnstein-24.04.2026.pdf#0",
   "https://www.hohnstein.de/wp-content/uploads/2026/05/25.02.2026.pdf",
   "https://www.hohnstein.de/wp-content/uploads/2026/05/25.03.2026.pdf",
   "https://www.hohnstein.de/wp-content/uploads/2026/05/29.04.2026.pdf",
   "https://www.hohnstein.de/wp-content/uploads/2026/05/Mitteilungsblatt-Stadt-Hohnstein-22.05.2026.pdf",
+  "https://www.hohnstein.de/wp-content/uploads/2026/05/Mitteilungsblatt-Stadt-Hohnstein-22.05.2026.pdf#0",
   "https://www.hohnstein.de/wp-content/uploads/2026/06/Mitteilungsblatt-Stadt-Hohnstein-19.06.2026.pdf",
   "https://www.hohnstein.de/wp-content/uploads/2026/07/Mitteilungsblatt-Stadt-Hohnstein-24.07.2026.pdf",
   "https://www.hohnstein.de/wp-content/uploads/2026/08/01.07.2026.pdf",
@@ -3672,6 +3948,7 @@
   "https://www.horka.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_04_2026.pdf",
   "https://www.horka.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_06_2026.pdf",
   "https://www.horka.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_07_2026.pdf",
+  "https://www.horka.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_08_2026.pdf",
   "https://www.horka.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_09_2026.pdf",
   "https://www.horka.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_10_2026.pdf",
   "https://www.horka.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_11_2026.pdf",
@@ -3694,8 +3971,10 @@
   "https://www.hoyerswerda.de/wp-content/uploads/formulare/Amtsblaetter/Archiv/2023/1006_26_10_2023.pdf",
   "https://www.hoyerswerda.de/wp-content/uploads/formulare/Amtsblaetter/Archiv/2023/1007_16_11_2023.pdf",
   "https://www.hoyerswerda.de/wp-content/uploads/formulare/Amtsblaetter/Archiv/2023/1008_24_11_2023.pdf",
+  "https://www.hoyerswerda.de/wp-content/uploads/formulare/Amtsblaetter/Archiv/2023/1008_24_11_2023.pdf#0",
   "https://www.hoyerswerda.de/wp-content/uploads/formulare/Amtsblaetter/Archiv/2023/1009_12_12_2023.pdf",
   "https://www.hoyerswerda.de/wp-content/uploads/formulare/Amtsblaetter/Archiv/2023/1010_21_12_2023.pdf",
+  "https://www.inetz.de/fileadmin/dokumente/04_Service/01_Netzauskunft/20220721_Schachtscheinformular_01.pdf",
   "https://www.jahnsdorf-erzgeb.de/fileadmin/mediamanager/2026-08-31.pdf",
   "https://www.jahnsdorf-erzgeb.de/fileadmin/mediamanager/2026-09-28.pdf",
   "https://www.jahnsdorf-erzgeb.de/fileadmin/mediamanager/Bekanntgabe_2026-10-26.pdf",
@@ -3779,6 +4058,19 @@
   "https://www.kirchberg.de/wp-content/uploads/2024/09/295304744-juli_2022.pdf",
   "https://www.kirchberg.de/wp-content/uploads/2024/09/30677968-mai_2022.pdf",
   "https://www.kirchberg.de/wp-content/uploads/2024/09/311207351-23_06_2021.pdf",
+  "https://www.kodersdorf.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_01_2026.pdf",
+  "https://www.kodersdorf.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_02_2026.pdf",
+  "https://www.kodersdorf.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_03_2026.pdf",
+  "https://www.kodersdorf.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_04_2026.pdf",
+  "https://www.kodersdorf.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_04_2026.pdf#1",
+  "https://www.kodersdorf.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_05_2026.pdf",
+  "https://www.kodersdorf.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_06_2026.pdf",
+  "https://www.kodersdorf.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_07_2026.pdf",
+  "https://www.kodersdorf.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_08_2026.pdf",
+  "https://www.kodersdorf.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_09_2026.pdf",
+  "https://www.kodersdorf.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_10_2026.pdf",
+  "https://www.kodersdorf.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_11_2026.pdf",
+  "https://www.kodersdorf.de/wp-content/uploads/2026-Termine.pdf",
   "https://www.koenigshain.com/wp-content/uploads/2024/02/K-SEPA-Firmen-Lastschriftmandat.pdf",
   "https://www.koenigshain.com/wp-content/uploads/2024/02/K-SEPA-Lastschriftmandat.pdf",
   "https://www.koenigshain.com/wp-content/uploads/2024/10/K-Bekanntmachung-JA-2014.pdf",
@@ -3801,6 +4093,48 @@
   "https://www.koenigshain.com/wp-content/uploads/2026/09/K-Bekanntmachung-JA-2021.pdf",
   "https://www.koenigswalde.de/app/download/34244622/Mediendaten+K%C3%B6nigswalder+Dorfblatt+2026.pdf",
   "https://www.koenigswalde.de/app/download/37642371/%C3%96ffnungszeiten+der+Wertstoffh%C3%B6fe+im+Erzgebirgskreis+Jahreswechsel+2026+-+2027.pdf",
+  "https://www.landkreis-bautzen.de/download/landrat/Elektronisches_Amtsblatt_272026_vom_08.07.2026.pdf",
+  "https://www.landkreis-bautzen.de/download/landrat/Elektronisches_Amtsblatt_282026_vom_15.07.2026.pdf",
+  "https://www.landkreis-bautzen.de/download/landrat/Elektronisches_Amtsblatt_292026_vom_22.07.2026.pdf",
+  "https://www.landkreis-bautzen.de/download/landrat/Elektronisches_Amtsblatt_302026_vom_29.07.2026.pdf",
+  "https://www.landkreis-bautzen.de/download/landrat/Elektronisches_Amtsblatt_312026_vom_05.08.2026.pdf",
+  "https://www.landkreis-bautzen.de/download/landrat/Elektronisches_Amtsblatt_322026_vom_12.08.2026.pdf",
+  "https://www.landkreis-bautzen.de/download/landrat/Elektronisches_Amtsblatt_332026_vom_19.08.2026.pdf",
+  "https://www.landkreis-bautzen.de/download/landrat/Elektronisches_Amtsblatt_342026_vom_26.08.2026.pdf",
+  "https://www.landkreis-bautzen.de/download/landrat/Elektronisches_Amtsblatt_352026_vom_02.09.2026.pdf",
+  "https://www.landkreis-bautzen.de/download/landrat/Elektronisches_Amtsblatt_362026_vom_09.09.2026.pdf",
+  "https://www.landkreis-bautzen.de/download/landrat/Elektronisches_Amtsblatt_372026_vom_16.09.2026.pdf",
+  "https://www.landkreis-bautzen.de/download/landrat/Elektronisches_Amtsblatt_382026_vom_23.09.2026.pdf",
+  "https://www.landkreis-bautzen.de/download/landrat/Elektronisches_Amtsblatt_392026_vom_30.09.2026.pdf",
+  "https://www.landkreis-bautzen.de/download/landrat/Elektronisches_Amtsblatt_402026_vom_07.10.2026.pdf",
+  "https://www.landkreis-bautzen.de/download/landrat/Elektronisches_Amtsblatt_412026_vom_14.10.2026.pdf",
+  "https://www.landkreis-bautzen.de/download/landrat/Elektronisches_Amtsblatt_422026_vom_21.10.2026.pdf",
+  "https://www.landkreis-bautzen.de/download/landrat/Elektronisches_Amtsblatt_432026_vom_28.10.2026.pdf",
+  "https://www.landkreis-bautzen.de/download/landrat/Elektronisches_Amtsblatt_442026_vom_04.11.2026.pdf",
+  "https://www.landkreis-bautzen.de/download/landrat/Elektronisches_Amtsblatt_462026_vom_18.11.2026.pdf",
+  "https://www.landkreis-bautzen.de/download/landrat/Elektronisches_Amtsblatt_472026_vom_25.11.2026.pdf",
+  "https://www.landkreis-nordsachsen.de/files/lktdo_user/user_upload/Landkreis/Amtsblatt/2026/Ausgabe_01_-_09.01.2026.pdf",
+  "https://www.landkreis-nordsachsen.de/files/lktdo_user/user_upload/Landkreis/Amtsblatt/2026/Ausgabe_02_-_23.01.2026.pdf",
+  "https://www.landkreis-nordsachsen.de/files/lktdo_user/user_upload/Landkreis/Amtsblatt/2026/Ausgabe_03_-_06.02.2026.pdf",
+  "https://www.landkreis-nordsachsen.de/files/lktdo_user/user_upload/Landkreis/Amtsblatt/2026/Ausgabe_04_-_20.02.2026.pdf",
+  "https://www.landkreis-nordsachsen.de/files/lktdo_user/user_upload/Landkreis/Amtsblatt/2026/Ausgabe_05_-_06.03.2026.pdf",
+  "https://www.landkreis-nordsachsen.de/files/lktdo_user/user_upload/Landkreis/Amtsblatt/2026/Ausgabe_06_-_20.03.2026.pdf",
+  "https://www.landkreis-nordsachsen.de/files/lktdo_user/user_upload/Landkreis/Amtsblatt/2026/Ausgabe_07_-_02.04.2026.pdf",
+  "https://www.landkreis-nordsachsen.de/files/lktdo_user/user_upload/Landkreis/Amtsblatt/2026/Ausgabe_07_-_02.04.2026.pdf#0",
+  "https://www.landkreis-nordsachsen.de/files/lktdo_user/user_upload/Landkreis/Amtsblatt/2026/Ausgabe_08_-_17.04.2026.pdf",
+  "https://www.landkreis-nordsachsen.de/files/lktdo_user/user_upload/Landkreis/Amtsblatt/2026/Ausgabe_09_-_30.04.2026.pdf",
+  "https://www.landkreis-nordsachsen.de/files/lktdo_user/user_upload/Landkreis/Amtsblatt/2026/Ausgabe_10_-_15.05.2026.pdf",
+  "https://www.landkreis-nordsachsen.de/files/lktdo_user/user_upload/Landkreis/Amtsblatt/2026/Ausgabe_11_-_29.05.2026.pdf",
+  "https://www.landkreis-nordsachsen.de/files/lktdo_user/user_upload/Landkreis/Amtsblatt/2026/Ausgabe_12_-_12.06.2026.pdf",
+  "https://www.landkreis-nordsachsen.de/files/lktdo_user/user_upload/Landkreis/Amtsblatt/2026/Ausgabe_13_-_26.06.2026.pdf",
+  "https://www.landkreis-nordsachsen.de/files/lktdo_user/user_upload/Landkreis/Amtsblatt/2026/Ausgabe_14_-_10.07.2026.pdf",
+  "https://www.landkreis-nordsachsen.de/files/lktdo_user/user_upload/Landkreis/Amtsblatt/2026/Ausgabe_15_-_24.07.2026.pdf",
+  "https://www.landkreis-nordsachsen.de/files/lktdo_user/user_upload/Landkreis/Amtsblatt/2026/Ausgabe_16_-_07.08.2026.pdf",
+  "https://www.landkreis-nordsachsen.de/files/lktdo_user/user_upload/Landkreis/Amtsblatt/2026/Ausgabe_17_-_21.08.2026.pdf",
+  "https://www.landkreis-nordsachsen.de/files/lktdo_user/user_upload/Landkreis/Amtsblatt/2026/Ausgabe_18_-_04.09.2026.pdf",
+  "https://www.landkreis-nordsachsen.de/files/lktdo_user/user_upload/Landkreis/Amtsblatt/2026/Ausgabe_19_-_18.09.2026.pdf",
+  "https://www.landkreis-nordsachsen.de/files/lktdo_user/user_upload/Landkreis/Amtsblatt/2026/Ausgabe_24_-_27.11.2026.pdf",
+  "https://www.landkreisleipzig.de/landratsamt/aktuelles/amtsblatt/download/rss.xml",
   "https://www.lauter-bernsbach.de/de/verwaltung-rathaus/downloads/mitteilungsblatt/",
   "https://www.lauter-bernsbach.de/fileadmin/Mitteilungsblatt_11-2026_Inet.pdf",
   "https://www.lauter-bernsbach.de/fileadmin/user_upload/Juli__Mitteilungsblatt_Juli_2025_.pdf",
@@ -3834,9 +4168,11 @@
   "https://www.lohmen-sachsen.de/wp-content/uploads/2026/01/20250828_Basteianzeiger_August2025.pdf",
   "https://www.lohmen-sachsen.de/wp-content/uploads/2026/01/BA_20240826.pdf",
   "https://www.lohmen-sachsen.de/wp-content/uploads/2026/01/BA_20240927.pdf",
+  "https://www.lohmen-sachsen.de/wp-content/uploads/2026/01/BA_20240927.pdf#0",
   "https://www.lohmen-sachsen.de/wp-content/uploads/2026/01/BA_20241025.pdf",
   "https://www.lohmen-sachsen.de/wp-content/uploads/2026/01/BA_20241129.pdf",
   "https://www.lohmen-sachsen.de/wp-content/uploads/2026/01/BA_20241220.pdf",
+  "https://www.lohmen-sachsen.de/wp-content/uploads/2026/01/BA_20241220.pdf#0",
   "https://www.lohmen-sachsen.de/wp-content/uploads/2026/01/BA_20250131.pdf",
   "https://www.lohmen-sachsen.de/wp-content/uploads/2026/01/BA_20250228_k.pdf",
   "https://www.lohmen-sachsen.de/wp-content/uploads/2026/01/BA_20250328.pdf",
@@ -3850,6 +4186,7 @@
   "https://www.lohmen-sachsen.de/wp-content/uploads/2026/01/BA_20251219.pdf",
   "https://www.lohmen-sachsen.de/wp-content/uploads/2026/04/03.pdf",
   "https://www.lohmen-sachsen.de/wp-content/uploads/2026/04/BA_20260130.pdf",
+  "https://www.lohmen-sachsen.de/wp-content/uploads/2026/04/BA_20260130.pdf#0",
   "https://www.lohmen-sachsen.de/wp-content/uploads/2026/04/BA_20260227.pdf",
   "https://www.lohsa.de/amtsblatt.html?_hash=%2FDsY3p29ukB1wCEBMOu8gYzDXmqG%2FuocFrJmhgsw6IE%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2388%3B%7D&d=attachment&f=Ausgabe+August.pdf&p=inhalte%2Fpdf%2FAmtsblatt%2F2025%2FAusgabe+August.pdf",
   "https://www.lohsa.de/amtsblatt.html?_hash=5HrmU7P%2Fi6AloXZCrTQ2YdCDxSfRyC1%2FXATPYmhaADo%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2520%3B%7D&d=attachment&f=Ausgabe+M%C3%A4rz.pdf&p=inhalte%2Fpdf%2FAmtsblatt%2F2026%2FAusgabe+M%C3%A4rz.pdf",
@@ -3858,6 +4195,7 @@
   "https://www.lohsa.de/amtsblatt.html?_hash=GxnvmsOzB1p5%2FANjMXDXPwuqbWcpkojqvj7fbTdfjIA%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2520%3B%7D&d=attachment&f=Ausgabe+April.pdf&p=inhalte%2Fpdf%2FAmtsblatt%2F2026%2FAusgabe+April.pdf",
   "https://www.lohsa.de/amtsblatt.html?_hash=LPhWxx8rEyISjtdnTQtDwt90nv9mPDXCLLOxvgQhP7M%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2520%3B%7D&d=attachment&f=Ausgabe+Juli.pdf&p=inhalte%2Fpdf%2FAmtsblatt%2F2026%2FAusgabe+Juli.pdf",
   "https://www.lohsa.de/amtsblatt.html?_hash=LVVmKlK6wCxmGjZgcEIbXm%2B5aGVCKEkM%2Fn47fUVsZho%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2388%3B%7D&d=attachment&f=Ausgabe+M%C3%A4rz.pdf&p=inhalte%2Fpdf%2FAmtsblatt%2F2025%2FAusgabe+M%C3%A4rz.pdf",
+  "https://www.lohsa.de/amtsblatt.html?_hash=MocD7CWYmHMT1hnubK4xWE1pFuFDQQK1K2dC8d6FeL0%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2520%3B%7D&d=attachment&f=Ausgabe+November.pdf&p=inhalte%2Fpdf%2FAmtsblatt%2F2026%2FAusgabe+November.pdf",
   "https://www.lohsa.de/amtsblatt.html?_hash=Q8vzYzWQAHgXv7hsP9pwrXHXZ%2BzSTz4C0BGzd%2F%2BqX34%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2520%3B%7D&d=attachment&f=Ausgabe+Februar.pdf&p=inhalte%2Fpdf%2FAmtsblatt%2F2026%2FAusgabe+Februar.pdf",
   "https://www.lohsa.de/amtsblatt.html?_hash=SWVyAfoVrAQncJBLsiCLl8VDqq6s00VgyTSaeg1LQDw%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2388%3B%7D&d=attachment&f=Ausgabe+Oktober.pdf&p=inhalte%2Fpdf%2FAmtsblatt%2F2025%2FAusgabe+Oktober.pdf",
   "https://www.lohsa.de/amtsblatt.html?_hash=Upnt3FqywFm%2FK%2BY54wdmlRqM6b4GevxDKC2I%2Bie87h4%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2520%3B%7D&d=attachment&f=Ausgabe+Juni.pdf&p=inhalte%2Fpdf%2FAmtsblatt%2F2026%2FAusgabe+Juni.pdf",
@@ -3919,6 +4257,7 @@
   "https://www.marienberg.de/fileadmin/user_upload/Bergstadt_Marienberg/Rathaus/Der_Herzog_21_2026_eBook.pdf",
   "https://www.marienberg.de/fileadmin/user_upload/Bergstadt_Marienberg/Rathaus/Der_Herzog_22_2026_eBook.pdf",
   "https://www.marienberg.de/fileadmin/user_upload/Bergstadt_Marienberg/Rathaus/Der_Herzog_5_2026_eBook_02.pdf",
+  "https://www.marienberg.de/fileadmin/user_upload/Bergstadt_Marienberg/Rathaus/Der_Herzog_5_2026_eBook_02.pdf#0",
   "https://www.marienberg.de/fileadmin/user_upload/Bergstadt_Marienberg/Rathaus/Der_Herzog_6_2026_eBook.pdf",
   "https://www.marienberg.de/fileadmin/user_upload/Bergstadt_Marienberg/Rathaus/Der_Herzog_7_2026_eBook.pdf",
   "https://www.marienberg.de/fileadmin/user_upload/Bergstadt_Marienberg/Rathaus/Der_Herzog_8_2026_eBook.pdf",
@@ -3944,6 +4283,7 @@
   "https://www.meerane.de/files/files/de/Stadtverwaltung/Amtsblatt/Amtsblatt%20-%20aktuelle%20Ausgabe/ab_meerane_2026_07_18.pdf",
   "https://www.meerane.de/files/files/de/Stadtverwaltung/Amtsblatt/Amtsblatt%20-%20aktuelle%20Ausgabe/ab_meerane_2026_08_15.pdf",
   "https://www.meerane.de/files/files/de/Stadtverwaltung/Amtsblatt/Amtsblatt%20-%20aktuelle%20Ausgabe/ab_meerane_2026_09_19.pdf",
+  "https://www.meerane.de/files/files/de/Stadtverwaltung/Amtsblatt/Amtsblatt%20-%20aktuelle%20Ausgabe/ab_meerane_2026_09_19.pdf#0",
   "https://www.meerane.de/files/files/de/Stadtverwaltung/Amtsblatt/Amtsblatt%20-%20aktuelle%20Ausgabe/ab_meerane_2026_10_17.pdf",
   "https://www.mittelherwigsdorf.de/fileadmin/user_upload/Mittelherwigsdorf_2026_11.pdf",
   "https://www.mittelherwigsdorf.de/fileadmin/user_upload/PDF/Amtsblatt/2026/Mittelherwigsdorf_2026_10.pdf",
@@ -4061,7 +4401,9 @@
   "https://www.niederdorf-erzgebirge.de/wp-content/uploads/2023/11/11.2023.pdf",
   "https://www.niederdorf-erzgebirge.de/wp-content/uploads/2024/01/01.2024.pdf",
   "https://www.niederdorf-erzgebirge.de/wp-content/uploads/2024/01/12.2023.pdf",
+  "https://www.niederdorf-erzgebirge.de/wp-content/uploads/2024/01/12.2023.pdf#0",
   "https://www.niederdorf-erzgebirge.de/wp-content/uploads/2024/04/02.2024.pdf",
+  "https://www.niederdorf-erzgebirge.de/wp-content/uploads/2024/04/02.2024.pdf#0",
   "https://www.niederdorf-erzgebirge.de/wp-content/uploads/2024/04/03.2024.pdf",
   "https://www.niederdorf-erzgebirge.de/wp-content/uploads/2024/04/04.2024.pdf",
   "https://www.niederdorf-erzgebirge.de/wp-content/uploads/2024/06/06.2024.pdf",
@@ -4088,6 +4430,7 @@
   "https://www.oderwitz.de/fileadmin/user_upload/Fotos/Buergerservice_und_Verwaltung/Buergerservice/Amtsblatt/2026/251731_Oderwitz_01_26_Archiv.pdf",
   "https://www.oderwitz.de/fileadmin/user_upload/Fotos/Buergerservice_und_Verwaltung/Buergerservice/Amtsblatt/2026/260137_Oderwitz_02_26_Archiv.pdf",
   "https://www.oderwitz.de/fileadmin/user_upload/Fotos/Buergerservice_und_Verwaltung/Buergerservice/Amtsblatt/2026/260297_Oderwitz_03_26_Archiv.pdf",
+  "https://www.oderwitz.de/fileadmin/user_upload/Fotos/Buergerservice_und_Verwaltung/Buergerservice/Amtsblatt/2026/260297_Oderwitz_03_26_Archiv.pdf#0",
   "https://www.oderwitz.de/fileadmin/user_upload/Fotos/Buergerservice_und_Verwaltung/Buergerservice/Amtsblatt/2026/260694_Oderwitz_05_26_Archiv.pdf",
   "https://www.oderwitz.de/fileadmin/user_upload/Fotos/Buergerservice_und_Verwaltung/Buergerservice/Amtsblatt/2026/260961_Oderwitz_07_26_Archiv.pdf",
   "https://www.oderwitz.de/fileadmin/user_upload/Fotos/Buergerservice_und_Verwaltung/Buergerservice/Amtsblatt/2026/261151_Oderwitz_08_26_Archiv.pdf",
@@ -4106,6 +4449,7 @@
   "https://www.oederan.de/fileadmin/user_upload/stadt-buergerservice/Amtsblaetter/Anzeiger_April_2025_oA.pdf",
   "https://www.oederan.de/fileadmin/user_upload/stadt-buergerservice/Amtsblaetter/Anzeiger_Aug_2025_oA.pdf",
   "https://www.oederan.de/fileadmin/user_upload/stadt-buergerservice/Amtsblaetter/Anzeiger_Dez_2025_oA.pdf",
+  "https://www.oederan.de/fileadmin/user_upload/stadt-buergerservice/Amtsblaetter/Anzeiger_Dez_2025_oA.pdf#0",
   "https://www.oederan.de/fileadmin/user_upload/stadt-buergerservice/Amtsblaetter/Anzeiger_Feb._2025_oA.pdf",
   "https://www.oederan.de/fileadmin/user_upload/stadt-buergerservice/Amtsblaetter/Anzeiger_Jan_2025_oA.pdf",
   "https://www.oederan.de/fileadmin/user_upload/stadt-buergerservice/Amtsblaetter/Anzeiger_Juli_2025_oA.pdf",
@@ -4117,6 +4461,7 @@
   "https://www.oederan.de/fileadmin/user_upload/stadt-buergerservice/Amtsblaetter/Anzeiger_Sep_2025_oA.pdf",
   "https://www.oederan.de/fileadmin/user_upload/stadt-buergerservice/Breitbandausbau/20260824_Informationsbrochure.pdf",
   "https://www.oelsnitz.de/fileadmin/oelsnitz/bilder/buerger/Bekanntmachungen/2024-05-29_Oelsnitz-Vogtl_LAPoM_Bericht_beschlossen.pdf",
+  "https://www.oelsnitz.de/fileadmin/oelsnitz/bilder/buerger/Bekanntmachungen/Meiser_Juni_2025/Begruendung_mit_Umweltbericht_Meiser.pdf",
   "https://www.oelsnitz.de/fileadmin/oelsnitz/bilder/buerger/Bekanntmachungen/Meiser_Juni_2025/Bekanntmachung_Meiser.pdf",
   "https://www.oelsnitz.de/fileadmin/oelsnitz/bilder/buerger/Bekanntmachungen/Meiser_Juni_2025/Deckblatt_Meiser.pdf",
   "https://www.oelsnitz.de/fileadmin/oelsnitz/bilder/buerger/Bekanntmachungen/Meiser_Juni_2025/Planzeichnung_Meiser.pdf",
@@ -4133,6 +4478,7 @@
   "https://www.oelsnitz.de/fileadmin/oelsnitz/bilder/buerger/Bekanntmachungen/VEBL_Meiser_Maerz_2024/Anlage_4.3_-_Nachweis_Versickerungsbecken.pdf",
   "https://www.oelsnitz.de/fileadmin/oelsnitz/bilder/buerger/Bekanntmachungen/VEBL_Meiser_Maerz_2024/Anlage_5_GE01_-_UEbersichtsplan_Erkundungspunkte.pdf",
   "https://www.oelsnitz.de/fileadmin/oelsnitz/bilder/buerger/Bekanntmachungen/VEBL_Meiser_Maerz_2024/Begruendung-VEPL-Meiser_12__2024-02-20_.pdf",
+  "https://www.oelsnitz.de/fileadmin/oelsnitz/bilder/buerger/Bekanntmachungen/VEBL_Meiser_Maerz_2024/Begruendung-VEPL-Meiser_12__2024-02-20_.pdf#0",
   "https://www.oelsnitz.de/fileadmin/oelsnitz/bilder/buerger/Bekanntmachungen/VEBL_Meiser_Maerz_2024/Deckblatt_10-Titelblatt_Meiser__1.Entwurf_von_2024-02-20_.pdf",
   "https://www.oelsnitz.de/fileadmin/oelsnitz/bilder/buerger/Bekanntmachungen/VEBL_Meiser_Maerz_2024/VEPL-Meiser_24__2024-02_.pdf",
   "https://www.oelsnitz.de/fileadmin/oelsnitz/bilder/wirtschaft/EFRE_2021-2027/01-05_Leitungsplan_BA_2_Lindenpark.pdf",
@@ -4214,6 +4560,7 @@
   "https://www.pirna.de/fileadmin/user_upload/1_Stadtinfo/1-4-presse/1-4-1-amtsblatt/2026/anzeiger-amtsblatt-pirna-2026_ausgabe-20.pdf",
   "https://www.pirna.de/fileadmin/user_upload/1_Stadtinfo/1-4-presse/1-4-1-amtsblatt/2026/anzeiger-amtsblatt-pirna-2026_ausgabe-21.pdf",
   "https://www.pirna.de/fileadmin/user_upload/1_Stadtinfo/1-4-presse/1-4-1-amtsblatt/2026/anzeiger-amtsblatt-pirna-2026_ausgabe-22.pdf",
+  "https://www.pirna.de/fileadmin/user_upload/1_Stadtinfo/1-4-presse/1-4-1-amtsblatt/2026/anzeiger-amtsblatt-pirna-2026_ausgabe-22.pdf#2",
   "https://www.pirna.de/fileadmin/user_upload/1_Stadtinfo/1-4-presse/1-4-1-amtsblatt/2027/Erscheinungstermine-Pirnaer-Anzeiger_2027.pdf",
   "https://www.pirna.de/fileadmin/user_upload/1_Stadtinfo/1-4-presse/1-4-1-amtsblatt/DS_Formular_Foto-einverstaendnisDSGVO_Stand20260903.pdf",
   "https://www.radebeul.de/radebeulmedia/Dokumente/Amtsblatt/2025/Amtsblatt-April-2025.pdf",
@@ -4260,6 +4607,7 @@
   "https://www.raschau-markersbach.de/fileadmin/user_upload/2025_04.pdf",
   "https://www.raschau-markersbach.de/fileadmin/user_upload/2025_06.pdf",
   "https://www.raschau-markersbach.de/fileadmin/user_upload/2025_07.pdf",
+  "https://www.raschau-markersbach.de/fileadmin/user_upload/2025_07.pdf#0",
   "https://www.raschau-markersbach.de/fileadmin/user_upload/2025_08.pdf",
   "https://www.raschau-markersbach.de/fileadmin/user_upload/2025_09.pdf",
   "https://www.raschau-markersbach.de/fileadmin/user_upload/2025_11.pdf",
@@ -4276,9 +4624,11 @@
   "https://www.raschau-markersbach.de/fileadmin/user_upload/veranstaltungen/2941_Raschau-Markersbach_36_26-1_NEU.pdf",
   "https://www.raschau-markersbach.de/fileadmin/user_upload/veranstaltungen/Ausgabe_11.pdf",
   "https://www.raschau-markersbach.de/fileadmin/user_upload/veranstaltungen/Mitteilungsblatt_Juli_2026.pdf",
+  "https://www.rathaus-altenberg.de/bilder/2026/05/20260422-prasentation-flachenziel-windkraft-19052026.pdf",
   "https://www.reichenbach-vogtland.de/fileadmin/user_upload/reichenbach/pdf/01_stadt_buerger/01_amtsblaetter/_anzeiger_01_2026-druck.pdf",
   "https://www.reichenbach-vogtland.de/fileadmin/user_upload/reichenbach/pdf/01_stadt_buerger/01_amtsblaetter/_anzeiger_02_2026.pdf",
   "https://www.reichenbach-vogtland.de/fileadmin/user_upload/reichenbach/pdf/01_stadt_buerger/01_amtsblaetter/_anzeiger_03_2026_.pdf",
+  "https://www.reichenbach-vogtland.de/fileadmin/user_upload/reichenbach/pdf/01_stadt_buerger/01_amtsblaetter/_anzeiger_03_2026_.pdf#0",
   "https://www.reichenbach-vogtland.de/fileadmin/user_upload/reichenbach/pdf/01_stadt_buerger/01_amtsblaetter/_anzeiger_04_2026.pdf",
   "https://www.reichenbach-vogtland.de/fileadmin/user_upload/reichenbach/pdf/01_stadt_buerger/01_amtsblaetter/_anzeiger_05_2026_io.pdf",
   "https://www.reichenbach-vogtland.de/fileadmin/user_upload/reichenbach/pdf/01_stadt_buerger/01_amtsblaetter/_anzeiger_06_2026_druck.pdf",
@@ -4368,6 +4718,7 @@
   "https://www.rosswein.de/wp-content/uploads/2026/09/RWN_09_2026.pdf",
   "https://www.rosswein.de/wp-content/uploads/2026/10/RWN_10_2026_oA.pdf",
   "https://www.rosswein.de/wp-content/uploads/2026/11/RWN_11_2026.pdf",
+  "https://www.scheibenberg.de/amtsblatt/Amtsblatt_01_2025.pdf",
   "https://www.scheibenberg.de/amtsblatt/Amtsblatt_01_2026.pdf",
   "https://www.scheibenberg.de/amtsblatt/Amtsblatt_02_2025.pdf",
   "https://www.scheibenberg.de/amtsblatt/Amtsblatt_02_2026.pdf",
@@ -4388,6 +4739,107 @@
   "https://www.scheibenberg.de/amtsblatt/Amtsblatt_10_2026.pdf",
   "https://www.scheibenberg.de/amtsblatt/Amtsblatt_11_2026.pdf",
   "https://www.scheibenberg.de/amtsblatt/Amtsblatt_12_2026.pdf",
+  "https://www.schkeuditz.de/downloads/datei/MmI2NTRjOTIwNDBiNmY2OENNeFRRNUpqNHM1RC9GME5zRFJGSFhwRTRvQXo3WW5UVXdTeHRsQy9iUkV3ay91eFA2dXlxWEFQQW5nK1gzcUtaWUN2c01XMXRBYVNCaUVVdm1iN09sSXVNbGJoRVMyTlc3Vk14bisvdS9aT1kvcU5kaG1xQmVxQTZsZ3dSbHdSczNKTjlFUUUzZjZpVm9CQ29HSGxBdz09",
+  "https://www.schkeuditz.de/downloads/datei/MmI2NTRjOTIwNDBiNmY2OENNeFRRNUpqNHM1RC9GME5zRFJGSFhwRTRvQXo3WW5UVXdTeHRsQy9iUkV3ay91eFA2dXlxWEFQQW5nK1gzcUtaWUN2c01XMXRBYVNCaUVVdm1iN09sSXVNbGJoRVMyTlc3Vk14bisvdS9aT1kvcU5kaG1xQmVxQTZsZ3dSbHdSczNKTjlFUUUzZjZpVm9CQ29HSGxBdz09#0",
+  "https://www.schkeuditz.de/downloads/datei/MmIxZmYyNTM0MDE4YjJjMnFBeW9WbVJJUlZTcHZWb3NzenZ1SFlNc3lqd3d4TGxQMjZic21oUzZCcjNzY2I0WjNmZEsySzRwZW9MeUlJRk95TVRvbXNjaG5ZNlAyTG5KeUNUbnpNSDJvU0NyZEJUVktTdEtMRjVBZU15Q0tZR2FZZXNTV3RQNU9LMjg4dkphQTlRK3BHbnRpUU0xTGJUK1ZlZW83QT09",
+  "https://www.schkeuditz.de/downloads/datei/MzI0NDY2Mzc5YjFjNTQ2YzZibk1QUzZ4Z3NGMGkzbHR1b1A1TWNxaTBMYktNQThaSG45UE1ZNWtlZE05MG9uRXBDS2lzOXZOYUIwQUJ0YjRMYW5ZYjg0OGcwRFcvZ1JOUHBBZmVnNnpDaGswYTFxWFlMZHZFR1Vwb2tIUlEwQzhZY2ptbjkxT05sQWIranlvR0U1UnpOYVd6Wk5WL2dTWXN4N0xkUT09",
+  "https://www.schkeuditz.de/downloads/datei/NGQ2MzBlZGU1NWVjZjNiYW14SjhwWnpJQWpqcE1lRXRtZFBKRjFFTCtHakxNR2RFaVhtUEprclhkbkNjbER0VGkzTm9NZU5tVHR3TnlBazVuU2MvQ00zYXNRMXNFaUYveVZGN2dCTnYrK044cHA0OUl2aGJncFFTN0NJanE4RmtwdDhSODdqYktoam1ETXZpL0twWE1rK2kvL2w0czBGWTRSbWphUT09",
+  "https://www.schkeuditz.de/downloads/datei/NTFhMGM1NjU0YWNhZDNhZGZPcVpGN1BQdktUcmh3UjFVSHFlTlFGTFpxMS8vamtnQk0vM1dDNGxrTzFhdXFvanhZUFR1YXBzQ3JLQXJpOGVTYzZBd1JlbzBDcGhmb1JESW5xYlFha1BURGo0NHRyNWk4S1grdmN6TGlJYUlhU1Q3WHpvZEZOQ3Zyb2ZUM1p2c2wwYmF2Uk1RaUpVNWVwUDY5aVhrQT09",
+  "https://www.schkeuditz.de/downloads/datei/NWVhYzMyY2ZhZTVhMjI1ODkwNWhwSVJkL0gzN293b1hxTXpoSVJzUWhSdjVjRS9XdDlZYWZMQmRxcUZjdnI4RjhqY0ttUVdZZ2VEcjhrVzdrVzlOWHd5ZjFiYmpaV2MrdDYrb005ckRlYVlsRjdUaFhrQW5HUGN2MjNpSWRpTzF2b2JPQWorbUM0bUpoWmg0N2NKNU5yZ3ZPdzAvNFhEaXN0eFRBZz09",
+  "https://www.schkeuditz.de/downloads/datei/Njc3NDRlN2IzOTkwZjIwNExRL1MrRFZlWUgzVVhxZWk5QityNkUrWmV1SFE1S2k2SDE2RzlGbGowOGMwTkM0aGtaK3Q4aDl2M1lZQXdWM2JnaHJTQnprYjlvTnFzMjY5TVdHMklkVDNBN3dFejBlUjNhNlpnVDB2YjJHOU4wTzFDZ201YlNzV1grSmZQL0RIZWFIaXpVNk5FckR2eGI1cDJCNUhTZz09",
+  "https://www.schkeuditz.de/downloads/datei/NjczOWM0Zjk5YTgyZDAwMmlzVTdDTlVCVzFBR1BoWDJSbzZEYlpXU1h2dTI0VFlXK3kwSmI1Z2llWE5kUnlhWWl4eCtTOG43c2JXMEdDR2ZFRmFTSEZpZk8wM2psYmZnanIzZkRrb0plL3BERStvU3RWYkhUSnNNazVRZHdkMXQ1S0ZFQXRrb3gyWjFIZENuWUt6dVBpNWViMXF2VitYRUJobEJsZz09",
+  "https://www.schkeuditz.de/downloads/datei/NjdiZjRmYzljNTljNTM2NjBINGNpR0VaK1JzREtYZGVqOGFCQXNWMXJ4d3hVdHZzNm80a0M0NWEyR1dyMmI3V1QrOTdmamRERXhrZi9CaWVCM3VybktndFlMbEJxYUdVbk1YbG9wZFh2RENPZDQ2THpvZXcwZ0tqRjJTVjE5aGVlNDVVazYwMjAyN2Zta1JINklIeHl0Ymt6UHZDbUhqSTdUWmZtdz09",
+  "https://www.schkeuditz.de/downloads/datei/NjljODU1NDdjN2JhZTRjZWxINDNnelkzQ292N1NEckljRUlRUjJmVmtwU3JKSm9MMWo2a3R1S1dLdkFxTXY1VHFZc3VNWENiVnhsSGhLWG1IRHFqSHNzYXFDRFJSUVBVY2RzUFVZa1RFODRnMUUxMVMzM2pjaENJSzdoMmFSSGhvS044dHhWVGdZK0d3TE5YdW8vT1EyRXBjVVFlLzErWWplR21aUT09",
+  "https://www.schkeuditz.de/downloads/datei/NzVhMjIzOGRiMmQwYjQ3YzFkRlRGQkJtc3RnOWRQejN5c2ZzTFZmNzFmYXFsZndmMFAyNi9LZXFjN2Y0UytLdW05WVJGc2ZrNU5SRElubzRkc0x4ZmhQZ0dPSjViOGdTbWFUTXZGdll6L0dJbllLcFJmUVdWZGRLRkZGdDJBTGl6SFc4T1pxNHFwS01ESVk2OE94M29tRDRTL2ZmcDIyT3JPT05yZz09",
+  "https://www.schkeuditz.de/downloads/datei/NzVhMjIzOGRiMmQwYjQ3YzFkRlRGQkJtc3RnOWRQejN5c2ZzTFZmNzFmYXFsZndmMFAyNi9LZXFjN2Y0UytLdW05WVJGc2ZrNU5SRElubzRkc0x4ZmhQZ0dPSjViOGdTbWFUTXZGdll6L0dJbllLcFJmUVdWZGRLRkZGdDJBTGl6SFc4T1pxNHFwS01ESVk2OE94M29tRDRTL2ZmcDIyT3JPT05yZz09#1",
+  "https://www.schkeuditz.de/downloads/datei/ODhjNmQzYWQyMDU0NzU2ZFJEeUNXakJOYS9zR0R0KzZia0plVnQ5RktFb09qNFpHMFlDcFFLYkdBNjU5Wi9mVktFeEgvbmlvc3pqN1R0LzRpdFFFd21CVW9DM050UHg0SWlFUU1FZitsendTK081THRrTWFWME5ORGtBQmRRTEFPNmpmRk5DU24xMmpqYjBQMVJ3czJ3emI4ZVdHek9rQ1F2ZTNLUT09",
+  "https://www.schkeuditz.de/downloads/datei/OWE5NzEyODdiNzQxYTRiMTMxQjQ4Z1Nqa0s0RDV6eDh5UTl1dERseTdYdWxLalVidDFoSnFhRjBPZUJvYWlzTUpLbGY4RXNYUkkza0tZdFFrS0thaHJoKytCbDBReVI1NzFFOHhqUHRKWWp5di9TYk1pbjVYVWpsd3ZPbk9PL1lzcENGZ0F5ZkdzZnlkRUhQRFR1UmNoRXpLVVM2ZjBQczNONklOZz09",
+  "https://www.schkeuditz.de/downloads/datei/YTE5N2NlNDczYmRmYzNlM2R4SjI4aGoyMm5Va1ZQRW5sdkxadjA1ODB6UjdOdEFvMlJzUTNDZ2FrYWdSa1hvUU5uRVM3NmI3N3p5TTJLemJ2ZTBEcmRReGR2YXlJY2d5V1BJWG42ZHBXekV4U3FiLzZINGVreGFDY2xJbnJzMUd5YUJFSDlhYVBlVUkzQUVqNzV2RDFQcnRrTFVSRUtmMFJlV3FKQT09",
+  "https://www.schkeuditz.de/downloads/datei/YjgyYWM1MWY4ODNhODQ3ZStWN2ZiTC9hYy9vVlk0MTd0WFBLTTgzbVI5WEpXbURnWkpIaHUvdXd2Y2JIcHBUU0g4eFh0RTZDc2JRY0NtZHhLeTBEQXZRMy9XZGFncFdFaXlEMzJtZDI2M013c3JqNlFKNlhWcy9za3lEbWMxMm5PMFFVSjhxUzVEUEZWODhuMTl1N1JlaEhqQVBZa3MxTENWUk44dz09",
+  "https://www.schkeuditz.de/downloads/datei/YmQ1MDllNTlhMjQyNDU5YngvTndwVGg2THFUTTR1RFE0eG5oNGtVaHZZeWJKKzhqU0w5aW90Qy9aK1dIMC80M3pZVVFJNThuSmtLNGJmSGVtQlYvbnVFTjFyMlVsUjh2TGN3d0RrRVVVUkNHMDBRVmdFUUVEK2lsMkdEemZ3Ym96c3d3OEpuTXZjQmF4aERTQjM3YlhmamNOMWFjdG90QUJlYk8zQT09",
+  "https://www.schkeuditz.de/downloads/datei/ZDhjYzRkYzQ1OTQ5MjE2MzR4NWdFOXQzOGJLQzYvQjBZdGJhUWRuMFlTNlVqek0rRS9HQTYzYzhqVmpaVGhBQTE5TGVUOEduRE5zbG5wcEtkRzJrTVR3Y1llVGpXZG9yNmd6aGM4dnBJanV4N2VBcUg3cTVwWDBlZVp6VVRpVkEyeUZOeTFweW5vNDg0cHZnbm4zT2k5bUhUd1BXTVEvZVREMG9Ydz09",
+  "https://www.schkeuditz.de/downloads/datei/ZTUwNDJhMjY1YmRiZThlMlJ4alQ1ZURabzVpb2d5YXF6QzdvWEdqY0FWV1NFUkN2VmdwQWlDUVlPUm5XVjN6VXhOMDZHTFR2cW9KKzFnYVFKWkR5SWRpS1VoWTlOdHFJOFMzVlJtQXhLWElUQzBKeExzTzZhRU5RY1JKWVRnbXdhSXZaMndVZHo1T3JybGpVNHhuc2xzRnlyV2hwZUNNbDVadkZsZz09",
+  "https://www.schkeuditz.de/downloads/datei/ZTg5YjI2OTNmYzYyNGM0NEw5MGZ0aXJhejY5WFJ2OGtTMzJtZ3cxaGJFUDdQcWhVVEZoR0x3MTRwNmZER1VqU3kyMTZvYWhibE5EOTN1SzNpZGZSUGhBRzFjQ3dYeDVjUGQ0RDFiSHg1aTZLeXJRelBQNXd0RzZsd2JZSGVVd1ZSTS9DUWQ3UHRRbTl0eXBTOUZ3blJ5MGNwSWNKV1lJWml0b1BVZz09",
+  "https://www.schkeuditz.de/downloads/datei/ZThkOTQ1YjY3ZDZjYjE5MFh4eTZHNENTc2UwQ2lXTDNob2hVRFpXaU9zZ2pQNHRnMGxUNFVyOS8wWFRiV0dwSzJzSVBoMTFBUFpOZnRoOG81ZldJL3dRM2dST2lOOTlnckpjczBPMUJpTGl5UklCVEpjWFZSWWdnZTV1UmV2Rmt2ek5nT0NoOW04bjE4RjA5RjVTK0NEd1V0OWNaSXZlMUNZaGdmQT09",
+  "https://www.schkeuditz.de/downloads/datei/ZThkOTQ1YjY3ZDZjYjE5MFh4eTZHNENTc2UwQ2lXTDNob2hVRFpXaU9zZ2pQNHRnMGxUNFVyOS8wWFRiV0dwSzJzSVBoMTFBUFpOZnRoOG81ZldJL3dRM2dST2lOOTlnckpjczBPMUJpTGl5UklCVEpjWFZSWWdnZTV1UmV2Rmt2ek5nT0NoOW04bjE4RjA5RjVTK0NEd1V0OWNaSXZlMUNZaGdmQT09#0",
+  "https://www.schlettau.de/April_2.pdf",
+  "https://www.schlettau.de/August.pdf",
+  "https://www.schlettau.de/August_2025.pdf",
+  "https://www.schlettau.de/Dezember.pdf",
+  "https://www.schlettau.de/Dezember_2025.pdf",
+  "https://www.schlettau.de/Februar_2.pdf",
+  "https://www.schlettau.de/Januar_3.pdf",
+  "https://www.schlettau.de/Juli.pdf",
+  "https://www.schlettau.de/Juli_1.pdf",
+  "https://www.schlettau.de/Juni.pdf",
+  "https://www.schlettau.de/Juni_1.pdf",
+  "https://www.schlettau.de/Mai_1.pdf",
+  "https://www.schlettau.de/Mrz_2.pdf",
+  "https://www.schlettau.de/November.pdf",
+  "https://www.schlettau.de/November_2.pdf",
+  "https://www.schlettau.de/Oktober_1.pdf",
+  "https://www.schlettau.de/Oktober_2025.pdf",
+  "https://www.schlettau.de/Schild_Erweiterungsbau_Turnhal.pdf",
+  "https://www.schlettau.de/September.pdf",
+  "https://www.schlettau.de/September_1.pdf",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/19_2026.pdf",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/20_2026_.pdf",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/21_2026.pdf",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/22-2026.pdf",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/23_2026.pdf",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/24_2026__1_.pdf",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/25_2026.pdf",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/26_2026.pdf",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/Archiv/2025/01-2025.pdf",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/Archiv/2025/02-2025.pdf",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/Archiv/2025/03-2025.pdf",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/Archiv/2025/04-2025.pdf",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/Archiv/2025/05-2025.pdf",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/Archiv/2025/06-2025.pdf",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/Archiv/2025/07-2025.pdf",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/Archiv/2025/08-2025.pdf",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/Archiv/2025/09-2025.pdf",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/Archiv/2025/09-2025.pdf#0",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/Archiv/2025/10-2025.pdf",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/Archiv/2025/10-2025.pdf#0",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/Archiv/2025/11-2025.pdf",
+  "https://www.schoenau-berzdorf.de/fileadmin/user_upload/Digitales_Amtsblatt/Archiv/2025/12-2025.pdf",
+  "https://www.sehmatal.de/fileadmin/images/1_Rathaus/Aktuelles/Arschbombe_2026_tschechisch.pdf",
+  "https://www.sehmatal.de/fileadmin/images/1_Rathaus/Bekanntmachungen/Auslegung_Entwurf_HH_2026.pdf",
+  "https://www.sehmatal.de/fileadmin/images/1_Rathaus/Bekanntmachungen/Bekanntmachung_BK_Kitas_2025.pdf",
+  "https://www.sehmatal.de/fileadmin/images/1_Rathaus/Bekanntmachungen/Haushaltssatzung_2026.pdf",
+  "https://www.seifhennersdorf.de/elektronisches-amtsblatt?file=files/media/downloads/amtsblaetter/2026/Nr.012026.pdf",
+  "https://www.seifhennersdorf.de/elektronisches-amtsblatt?file=files/media/downloads/amtsblaetter/2026/Nr.022026.pdf",
+  "https://www.seifhennersdorf.de/elektronisches-amtsblatt?file=files/media/downloads/amtsblaetter/2026/Nr.032026.pdf",
+  "https://www.seifhennersdorf.de/elektronisches-amtsblatt?file=files/media/downloads/amtsblaetter/2026/Nr.042026.pdf",
+  "https://www.seifhennersdorf.de/elektronisches-amtsblatt?file=files/media/downloads/amtsblaetter/2026/Nr.052026.pdf",
+  "https://www.seifhennersdorf.de/elektronisches-amtsblatt?file=files/media/downloads/amtsblaetter/2026/Nr.062026.pdf",
+  "https://www.seifhennersdorf.de/elektronisches-amtsblatt?file=files/media/downloads/amtsblaetter/2026/Nr.072026.pdf",
+  "https://www.seifhennersdorf.de/elektronisches-amtsblatt?file=files/media/downloads/amtsblaetter/2026/Nr.082026.pdf",
+  "https://www.seifhennersdorf.de/elektronisches-amtsblatt?file=files/media/downloads/amtsblaetter/2026/Nr.092026.pdf",
+  "https://www.seifhennersdorf.de/elektronisches-amtsblatt?file=files/media/downloads/amtsblaetter/2026/Nr.102026.pdf",
+  "https://www.seifhennersdorf.de/elektronisches-amtsblatt?file=files/media/downloads/amtsblaetter/2026/Nr.112026.pdf",
+  "https://www.seifhennersdorf.de/elektronisches-amtsblatt?file=files/media/downloads/amtsblaetter/2026/Nr.122026.pdf",
+  "https://www.seifhennersdorf.de/elektronisches-amtsblatt?file=files/media/downloads/amtsblaetter/2026/Nr.132026.pdf",
+  "https://www.seifhennersdorf.de/elektronisches-amtsblatt?file=files/media/downloads/amtsblaetter/2026/Nr.142026.pdf",
+  "https://www.seifhennersdorf.de/elektronisches-amtsblatt?file=files/media/downloads/amtsblaetter/2026/Nr.152026.pdf",
+  "https://www.seifhennersdorf.de/elektronisches-amtsblatt?file=files/media/downloads/amtsblaetter/2026/Nr.162026.pdf",
+  "https://www.seifhennersdorf.de/elektronisches-amtsblatt?file=files/media/downloads/amtsblaetter/archiv/2025/Nr.%20172025.pdf",
+  "https://www.seifhennersdorf.de/elektronisches-amtsblatt?file=files/media/downloads/amtsblaetter/archiv/2025/Nr.012025.pdf",
+  "https://www.seifhennersdorf.de/elektronisches-amtsblatt?file=files/media/downloads/amtsblaetter/archiv/2025/Nr.022025.pdf",
+  "https://www.seifhennersdorf.de/elektronisches-amtsblatt?file=files/media/downloads/amtsblaetter/archiv/2025/Nr.032025.pdf",
+  "https://www.st-egidien.de/wp-content/uploads/GemStEg/Haushaltswirtschaft/2022/2022-11-30_Entwurf_Haushaltssatzung_2022.pdf",
+  "https://www.st-egidien.de/wp-content/uploads/GemStEg/Haushaltswirtschaft/2023/2023-06-27_Entwurf_Haushaltssatzung_2023.pdf",
+  "https://www.st-egidien.de/wp-content/uploads/GemStEg/Haushaltswirtschaft/2023/2023-10-16_Haushaltssatzung_2023_Haushaltsplan.pdf",
+  "https://www.st-egidien.de/wp-content/uploads/GemStEg/Haushaltswirtschaft/2024/2024-10-21_Entwurf_Haushaltssatzung_2024.pdf",
+  "https://www.st-egidien.de/wp-content/uploads/GemStEg/Haushaltswirtschaft/2024/2024-12-12_Haushaltssatzung_2024_Haushaltsplan.pdf",
+  "https://www.st-egidien.de/wp-content/uploads/GemStEg/Haushaltswirtschaft/2025/2025-10-07_Entwurf_Haushaltssatzung_2025.pdf",
+  "https://www.st-egidien.de/wp-content/uploads/GemStEg/Haushaltswirtschaft/2025/2025-10-30_Jahresabschluß_2013.pdf",
+  "https://www.st-egidien.de/wp-content/uploads/GemStEg/Haushaltswirtschaft/2025/2025-12-11_Haushaltssatzung_2025_Haushaltsplan.pdf",
+  "https://www.st-egidien.de/wp-content/uploads/GemStEg/Haushaltswirtschaft/2026/2022-08-11_Beteiligungsbericht_2020.pdf",
+  "https://www.st-egidien.de/wp-content/uploads/GemStEg/Haushaltswirtschaft/2026/2026-05-28_Beteiligungsbericht_2021.pdf",
+  "https://www.st-egidien.de/wp-content/uploads/GemStEg/Haushaltswirtschaft/2026/2026-05-28_Beteiligungsbericht_2022.pdf",
+  "https://www.st-egidien.de/wp-content/uploads/GemStEg/Haushaltswirtschaft/2026/2026-08-28_Entwurf_Haushaltssatzung_2026.pdf",
   "https://www.stadt-dohna.de/stadt-dohna/bekanntmachungen/?downloadID=15152",
   "https://www.stadt-dohna.de/stadt-dohna/bekanntmachungen/?downloadID=15811",
   "https://www.stadt-dohna.de/stadt-dohna/bekanntmachungen/?downloadID=18332",
@@ -4407,8 +4859,10 @@
   "https://www.stadt-geyer.de/fileadmin/user_upload/Amtsblatt_04-2026-07.pdf",
   "https://www.stadt-geyer.de/fileadmin/user_upload/Amtsblatt_16-2026-07.pdf",
   "https://www.stadt-geyer.de/fileadmin/user_upload/Amtsblatt__01-2025-07.pdf",
+  "https://www.stadt-geyer.de/fileadmin/user_upload/Amtsblatt__02-2026-07.pdf",
   "https://www.stadt-geyer.de/fileadmin/user_upload/Amtsblatt__03-2026-07.pdf",
   "https://www.stadt-geyer.de/fileadmin/user_upload/Amtsblatt__05-2026-07.pdf",
+  "https://www.stadt-geyer.de/fileadmin/user_upload/Amtsblatt__05-2026-07.pdf#0",
   "https://www.stadt-geyer.de/fileadmin/user_upload/Amtsblatt__06-2026-07.pdf",
   "https://www.stadt-geyer.de/fileadmin/user_upload/Amtsblatt__07-2026-07.pdf",
   "https://www.stadt-geyer.de/fileadmin/user_upload/Amtsblatt__08-2026-07.pdf",
@@ -4467,6 +4921,7 @@
   "https://www.stadt-lengenfeld.de/wp-content/uploads/2024/05/Lengenfelder-Amtsblatt-Juni-2024.pdf",
   "https://www.stadt-lengenfeld.de/wp-content/uploads/2024/07/Lengenfelder-Amtsblatt-August-2024.pdf",
   "https://www.stadt-lengenfeld.de/wp-content/uploads/2024/07/Lengenfelder-Amtsblatt-Juli-2024.pdf",
+  "https://www.stadt-lengenfeld.de/wp-content/uploads/2024/07/Lengenfelder-Amtsblatt-Juli-2024.pdf#0",
   "https://www.stadt-lengenfeld.de/wp-content/uploads/2025/12/LA-420.pdf",
   "https://www.stadt-lengenfeld.de/wp-content/uploads/2026/01/LA-421.pdf",
   "https://www.stadt-lengenfeld.de/wp-content/uploads/2026/02/LA-422.pdf",
@@ -4486,6 +4941,8 @@
   "https://www.stadt-regis-breitingen.de/wp-content/uploads/2026/01/REG_04_2025_oA.pdf",
   "https://www.stadt-regis-breitingen.de/wp-content/uploads/2026/01/REG_05_2025_oA.pdf",
   "https://www.stadt-regis-breitingen.de/wp-content/uploads/2026/01/REG_06_2025_oA.pdf",
+  "https://www.stadt-regis-breitingen.de/wp-content/uploads/2026/01/REG_06_2025_oA.pdf#0",
+  "https://www.stadt-regis-breitingen.de/wp-content/uploads/2026/01/REG_06_2025_oA.pdf#1",
   "https://www.stadt-regis-breitingen.de/wp-content/uploads/2026/01/REG_07_2025_oA.pdf",
   "https://www.stadt-regis-breitingen.de/wp-content/uploads/2026/01/REG_08_2025_oA-1.pdf",
   "https://www.stadt-regis-breitingen.de/wp-content/uploads/2026/03/REG_01_2026_oA.pdf",
@@ -4498,12 +4955,236 @@
   "https://www.stadt-regis-breitingen.de/wp-content/uploads/2026/07/REG_07_2026_oA.pdf",
   "https://www.stadt-regis-breitingen.de/wp-content/uploads/2026/08/REG_08_2026_oA.pdf",
   "https://www.stadt-regis-breitingen.de/wp-content/uploads/2026/09/REG_09_2026_oA.pdf",
+  "https://www.stadt-regis-breitingen.de/wp-content/uploads/2026/10/B-Plan-Blumrodaer-Str.pdf",
   "https://www.stadt-regis-breitingen.de/wp-content/uploads/2026/10/REG_10_2026_oA.pdf",
   "https://www.stadt-regis-breitingen.de/wp-content/uploads/2026/11/REG_11_2026_oA.pdf",
+  "https://www.stadt-schirgiswalde-kirschau.de/files/schirkau/amtsblatt/2026/Amtsblatt%20Nr.%2035-2-2026.pdf",
+  "https://www.stadt-schirgiswalde-kirschau.de/files/schirkau/amtsblatt/2026/Amtsblatt%20Nr.%2036-1-2026.pdf",
+  "https://www.stadt-schirgiswalde-kirschau.de/files/schirkau/amtsblatt/2026/Amtsblatt%20Nr.%2036-2-2026.pdf",
+  "https://www.stadt-schirgiswalde-kirschau.de/files/schirkau/amtsblatt/2026/Amtsblatt%20Nr.%2037-1-2026.pdf",
+  "https://www.stadt-schirgiswalde-kirschau.de/files/schirkau/amtsblatt/2026/Amtsblatt%20Nr.%2037-2-2026.pdf",
+  "https://www.stadt-schirgiswalde-kirschau.de/files/schirkau/amtsblatt/2026/Amtsblatt%20Nr.%2038-1-2026.pdf",
+  "https://www.stadt-schirgiswalde-kirschau.de/files/schirkau/amtsblatt/2026/Amtsblatt%20Nr.%2039-1-2026.pdf",
+  "https://www.stadt-schirgiswalde-kirschau.de/files/schirkau/amtsblatt/2026/Amtsblatt%20Nr.%2040-1-2026.pdf",
+  "https://www.stadt-schirgiswalde-kirschau.de/files/schirkau/amtsblatt/2026/Amtsblatt%20Nr.%2041-1-2026.pdf",
+  "https://www.stadt-schirgiswalde-kirschau.de/files/schirkau/amtsblatt/2026/Amtsblatt%20Nr.%2041-2-2026.pdf",
+  "https://www.stadt-schirgiswalde-kirschau.de/files/schirkau/amtsblatt/2026/Amtsblatt%20Nr.%2042-1-2026.pdf",
+  "https://www.stadt-schirgiswalde-kirschau.de/files/schirkau/amtsblatt/2026/Amtsblatt%20Nr.%2044-1-2026.pdf",
+  "https://www.stadt-schirgiswalde-kirschau.de/files/schirkau/amtsblatt/2026/Amtsblatt%20Nr.%2045-1-2026.pdf",
+  "https://www.stadt-schirgiswalde-kirschau.de/files/schirkau/amtsblatt/2026/Amtsblatt%20Nr.%2045-2-2026.pdf",
+  "https://www.stadt-schirgiswalde-kirschau.de/files/schirkau/amtsblatt/2026/Amtsblatt%20Nr.%2045-3-2026.pdf",
+  "https://www.stadt-schirgiswalde-kirschau.de/files/schirkau/amtsblatt/2026/Amtsblatt%20Nr.%2046-1-2026.pdf",
+  "https://www.stadt-schirgiswalde-kirschau.de/files/schirkau/amtsblatt/2026/Amtsblatt%20Nr.%2046-2-2026.pdf",
+  "https://www.stadt-schirgiswalde-kirschau.de/files/schirkau/amtsblatt/2026/Amtsblatt%20Nr.%2047-1-2026.pdf",
+  "https://www.stadt-schirgiswalde-kirschau.de/files/schirkau/amtsblatt/2026/Amtsblatt%20Nr.%2047-2-2026.pdf",
+  "https://www.stadt-schirgiswalde-kirschau.de/files/schirkau/amtsblatt/2026/Amtsblatt%20Nr.%2048-1-2026.pdf",
+  "https://www.stadt-schoeneck.de/wp-content/uploads/2023/01/Erblaubnisschein-Erdarbeiten.pdf",
+  "https://www.stadt-waldheim.de/downloads/datei/MWRjZDQ0MTk0MzM1MDQ3N3dCSGs3Szd0OFhMQi9OY01TeThmUnQrRUwrUDJLMWgvWDZQNkxaejNsR2ZWY3RMTlFtOWJZMnloVXllNTgrY3pNLzVtc2Mwd3RvQ1pnTjJhUzEzRUZZUTIycDNXbHJBd2FZZWl1N2VzcW9weC9sVHJIVjVjMlZXUDRoT1M2NVJ5WG5tSkNKWERPVHJ1ZlNUcWtHV0prUT09",
+  "https://www.stadt-waldheim.de/downloads/datei/YWY2MjVkYjU3NGNkMjY1MHNTWnNGMUFYdFFZZmNKR1pVbkp4eURKcmE4eGxvV1hTZm1Ya0hPbHJBNCtJRERydjFRRFhGUENodU1CdFgwaW0zd2YwMVFEUldjdXMwbUFPZWpET0tOZE5ja3RqOHFqTVJjak1IdGoxUEExT0Z4S1d0TUdqcnkyQ1ZyVDA1dW9pK004ZU52UnRhTzBuTTRYeitURXJHb1hPcVhMV3grMVg2T3NuY2ozT2J0ST0",
+  "https://www.stadt-waldheim.de/portal/dokumenteplus-900000039-26400.html?ordner=1&containerSort=1&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.stadt-waldheim.de/portal/dokumenteplus-900000040-26400.html?ordner=1&containerSort=1&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.stadt-waldheim.de/portal/dokumenteplus-900000049-26400.html?ordner=1&containerSort=1&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.stadt-waldheim.de/portal/dokumenteplus-900000150-26400.html?ordner=1&containerSort=1&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.stadt-waldheim.de/portal/dokumenteplus-900000176-26400.html?ordner=1&containerSort=1&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.stadt-waldheim.de/portal/dokumenteplus-900000198-26400.html?ordner=1&containerSort=1&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.stadt-waldheim.de/portal/dokumenteplus-900000221-26400.html?ordner=1&containerSort=1&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.stadt-waldheim.de/portal/dokumenteplus-900000243-26400.html?ordner=1&containerSort=1&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.stadt-waldheim.de/portal/dokumenteplus-900000257-26400.html?ordner=1&containerSort=1&schwelle_zuklappen=10&naviID=0&brotID=0",
+  "https://www.stadt-weissenberg.de/fileadmin/user_upload/amtsblatt/2025/Amtsblatt_04_April.pdf",
+  "https://www.stadt-weissenberg.de/fileadmin/user_upload/amtsblatt/2025/Amtsblatt_05-Mai.pdf",
+  "https://www.stadt-weissenberg.de/fileadmin/user_upload/amtsblatt/2025/Amtsblatt_06-Juni.pdf",
+  "https://www.stadt-weissenberg.de/fileadmin/user_upload/amtsblatt/2025/Amtsblatt_07-Juli.pdf",
+  "https://www.stadt-weissenberg.de/fileadmin/user_upload/amtsblatt/2025/Amtsblatt_08_August.pdf",
+  "https://www.stadt-weissenberg.de/fileadmin/user_upload/amtsblatt/2025/Amtsblatt_09_September.pdf",
+  "https://www.stadt-weissenberg.de/fileadmin/user_upload/amtsblatt/2025/Amtsblatt_10_Oktober.pdf",
+  "https://www.stadt-weissenberg.de/fileadmin/user_upload/amtsblatt/2025/Amtsblatt_11_November.pdf",
+  "https://www.stadt-weissenberg.de/fileadmin/user_upload/amtsblatt/2025/Amtsblatt_12_Dezember.pdf",
+  "https://www.stadt-weissenberg.de/fileadmin/user_upload/amtsblatt/2026/Amtsblatt_01_Januar.pdf",
+  "https://www.stadt-weissenberg.de/fileadmin/user_upload/amtsblatt/2026/Amtsblatt_02_Februar.pdf",
+  "https://www.stadt-weissenberg.de/fileadmin/user_upload/amtsblatt/2026/Amtsblatt_03_Maerz.pdf",
+  "https://www.stadt-weissenberg.de/fileadmin/user_upload/amtsblatt/2026/Amtsblatt_04_April.pdf",
+  "https://www.stadt-weissenberg.de/fileadmin/user_upload/amtsblatt/2026/Amtsblatt_05_Mai.pdf",
+  "https://www.stadt-weissenberg.de/fileadmin/user_upload/amtsblatt/2026/Amtsblatt_06_Juni.pdf",
+  "https://www.stadt-weissenberg.de/fileadmin/user_upload/amtsblatt/2026/Amtsblatt_07_Juli.pdf",
+  "https://www.stadt-weissenberg.de/fileadmin/user_upload/amtsblatt/2026/Amtsblatt_08_August.pdf",
+  "https://www.stadt-weissenberg.de/fileadmin/user_upload/amtsblatt/2026/Amtsblatt_09_September.pdf",
+  "https://www.stadt-weissenberg.de/fileadmin/user_upload/amtsblatt/2026/Amtsblatt_10_Oktober.pdf",
+  "https://www.stadt-weissenberg.de/fileadmin/user_upload/amtsblatt/2026/Amtsblatt_11_November.pdf",
+  "https://www.steina-sachsen.de/amtsblatt.html?_hash=%2BDfweDMSqnepqC6Ggwb6LkmRWLTJ3KOFON8KaOJ3axQ%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1224%3B%7D&d=attachment&f=November+2025.pdf&p=inhalt%2Fpdf%2Famtsblatt%2F2025%2FNovember+2025.pdf",
+  "https://www.steina-sachsen.de/amtsblatt.html?_hash=0sd0gw%2BB0eQbVJH%2FdUp0RWMVmKXSHJW2c%2Fis4Sfvq14%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1386%3B%7D&d=attachment&f=M%C3%A4rz+2026.pdf&p=inhalt%2Fpdf%2Famtsblatt%2F2026%2FM%C3%A4rz+2026.pdf",
+  "https://www.steina-sachsen.de/amtsblatt.html?_hash=1E6H6g9%2BMmuXp%2FvsIX45zga8w1mbdnJRff5moznkCH4%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1224%3B%7D&d=attachment&f=Januar+2025.pdf&p=inhalt%2Fpdf%2Famtsblatt%2F2025%2FJanuar+2025.pdf",
+  "https://www.steina-sachsen.de/amtsblatt.html?_hash=2bPKd9leNPjQ8LpZy5GNrK%2FTzXzeM3nBSfVJW17br%2FI%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1224%3B%7D&d=attachment&f=August+2025.pdf&p=inhalt%2Fpdf%2Famtsblatt%2F2025%2FAugust+2025.pdf",
+  "https://www.steina-sachsen.de/amtsblatt.html?_hash=4DkW3CZFR0iaWv7VTYlPCRi%2BbNdovpI35qURPRrdyp4%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1386%3B%7D&d=attachment&f=Mai+2026.pdf&p=inhalt%2Fpdf%2Famtsblatt%2F2026%2FMai+2026.pdf",
+  "https://www.steina-sachsen.de/amtsblatt.html?_hash=9GFZqSVVFLkktr%2BaCMzeCu%2BqBGkFDmoZYYmTGf4v%2BY0%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1224%3B%7D&d=attachment&f=Juli+2025.pdf&p=inhalt%2Fpdf%2Famtsblatt%2F2025%2FJuli+2025.pdf",
+  "https://www.steina-sachsen.de/amtsblatt.html?_hash=DrZddcKCCJ%2Fva557JNZs3wK0D%2FgLaPEcIYQNekfxspU%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1224%3B%7D&d=attachment&f=Mai+2025.pdf&p=inhalt%2Fpdf%2Famtsblatt%2F2025%2FMai+2025.pdf",
+  "https://www.steina-sachsen.de/amtsblatt.html?_hash=FRfftKx7VR6YZySc0xgqCUxif3QVjqnAT641N0dpY2s%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1224%3B%7D&d=attachment&f=Dezember+2025.pdf&p=inhalt%2Fpdf%2Famtsblatt%2F2025%2FDezember+2025.pdf",
+  "https://www.steina-sachsen.de/amtsblatt.html?_hash=NuzYmGzOoQ60fjZLmeIFPIfuZdwVH51FcCYxZh8M%2Fk0%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1224%3B%7D&d=attachment&f=Februar+2025.pdf&p=inhalt%2Fpdf%2Famtsblatt%2F2025%2FFebruar+2025.pdf",
+  "https://www.steina-sachsen.de/amtsblatt.html?_hash=PYRrdtOfZPhmIPO%2BYvN9nju0wHrR5A5ghmo3TXF0sAs%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1386%3B%7D&d=attachment&f=April+2026.pdf&p=inhalt%2Fpdf%2Famtsblatt%2F2026%2FApril+2026.pdf",
+  "https://www.steina-sachsen.de/amtsblatt.html?_hash=QFADmw73uzX8PeH43yrogucz8XmJsf2RZvwRUUHcfOs%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1386%3B%7D&d=attachment&f=Juni+2026.pdf&p=inhalt%2Fpdf%2Famtsblatt%2F2026%2FJuni+2026.pdf",
+  "https://www.steina-sachsen.de/amtsblatt.html?_hash=R1yma3OOoiUw1%2FqZPHej9JPDV3vGKImdZCOfWwafiRs%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1224%3B%7D&d=attachment&f=Juni+2025.pdf&p=inhalt%2Fpdf%2Famtsblatt%2F2025%2FJuni+2025.pdf",
+  "https://www.steina-sachsen.de/amtsblatt.html?_hash=Ve1uydEz895pPcC%2B2HjB3vt3lhHjdBPt35C6VG9al7A%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1224%3B%7D&d=attachment&f=September+2025.pdf&p=inhalt%2Fpdf%2Famtsblatt%2F2025%2FSeptember+2025.pdf",
+  "https://www.steina-sachsen.de/amtsblatt.html?_hash=ZepqR4P2QPKQl5kinGHeZVpc8Vt473A3ZD4%2F3DDmsek%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1224%3B%7D&d=attachment&f=April+2025.pdf&p=inhalt%2Fpdf%2Famtsblatt%2F2025%2FApril+2025.pdf",
+  "https://www.steina-sachsen.de/amtsblatt.html?_hash=eEBArZgX1xW3aUTqJKYCJJChrsp6eHhJac8z2gdh0y0%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1224%3B%7D&d=attachment&f=Oktober+2025.pdf&p=inhalt%2Fpdf%2Famtsblatt%2F2025%2FOktober+2025.pdf",
+  "https://www.steina-sachsen.de/amtsblatt.html?_hash=fXe%2F3YuHl9yfOrLiCdihorEMakujB0dyleK7%2FT911DY%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1386%3B%7D&d=attachment&f=August+2026.pdf&p=inhalt%2Fpdf%2Famtsblatt%2F2026%2FAugust+2026.pdf",
+  "https://www.steina-sachsen.de/amtsblatt.html?_hash=sEpcogWHXwlavJMsz8iv9q9fhtKTMXbQ1CKNtUPBhwQ%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1386%3B%7D&d=attachment&f=Januar+2026.pdf&p=inhalt%2Fpdf%2Famtsblatt%2F2026%2FJanuar+2026.pdf",
+  "https://www.steina-sachsen.de/amtsblatt.html?_hash=uK%2FqWiYaloPTEomzNK2C%2BTa5Nth%2FJu80l9E8cTBAdv8%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1386%3B%7D&d=attachment&f=Februar+2026.pdf&p=inhalt%2Fpdf%2Famtsblatt%2F2026%2FFebruar+2026.pdf",
+  "https://www.steina-sachsen.de/amtsblatt.html?_hash=xI3l1lW4x3fBZZHnEgFRGJhNMmzNuLM7wVkxBLDSbqU%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1224%3B%7D&d=attachment&f=M%C3%A4rz+2025.pdf&p=inhalt%2Fpdf%2Famtsblatt%2F2025%2FM%C3%A4rz+2025.pdf",
+  "https://www.steina-sachsen.de/amtsblatt.html?_hash=xt105zubRExT7G17RbaJQbHsQmp1DLNNwFjeKycHows%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1386%3B%7D&d=attachment&f=Juli+2026.pdf&p=inhalt%2Fpdf%2Famtsblatt%2F2026%2FJuli+2026.pdf",
+  "https://www.stollberg-erzgebirge.de/wp-content/uploads/2024/03/1037994878-amtsblatt_10.pdf",
+  "https://www.stollberg-erzgebirge.de/wp-content/uploads/2024/03/1051744337-amtsblatt_9.pdf",
+  "https://www.stollberg-erzgebirge.de/wp-content/uploads/2024/03/1101277167-amtsblatt_5.pdf",
+  "https://www.stollberg-erzgebirge.de/wp-content/uploads/2024/03/1236589125-amtsblatt_8.pdf",
+  "https://www.stollberg-erzgebirge.de/wp-content/uploads/2024/03/1394875781-amtsblatt_4.pdf",
+  "https://www.stollberg-erzgebirge.de/wp-content/uploads/2024/03/1400005464-amtsblatt_2.pdf",
+  "https://www.stollberg-erzgebirge.de/wp-content/uploads/2024/03/1439551424-amtsblatt_11.pdf",
+  "https://www.stollberg-erzgebirge.de/wp-content/uploads/2024/03/1952691204-amtsblatt_1.pdf",
+  "https://www.stollberg-erzgebirge.de/wp-content/uploads/2024/03/2097001249-amtsblatt_3.pdf",
+  "https://www.stollberg-erzgebirge.de/wp-content/uploads/2024/03/239173448-amtsblatt_6.pdf",
+  "https://www.stollberg-erzgebirge.de/wp-content/uploads/2026/05/Amtsblatt-Nr.-07_2026.pdf",
+  "https://www.stollberg-erzgebirge.de/wp-content/uploads/2026/05/Amtsblatt-Nr.-6-vom-06.05.2026.pdf",
+  "https://www.stollberg-erzgebirge.de/wp-content/uploads/2026/06/Amtsblatt-Nr.-08_2026-vom-09.06.2026.pdf",
+  "https://www.stollberg-erzgebirge.de/wp-content/uploads/2026/07/Amtsblatt-Nr.-09_2026-geschwaerzt-vom-23.06.2026.pdf",
+  "https://www.stollberg-erzgebirge.de/wp-content/uploads/2026/07/Amtsblatt-Nr.-10.pdf",
+  "https://www.stollberg-erzgebirge.de/wp-content/uploads/2026/09/Amtsblatt-Nr.-11-Name-geschwaerzt.pdf",
+  "https://www.stollberg-erzgebirge.de/wp-content/uploads/2026/09/Amtsblatt-Nr.-12.pdf",
+  "https://www.stollberg-erzgebirge.de/wp-content/uploads/2026/09/Amtsblatt-Nr.-13-mit-geschwaerztem-Namen.pdf",
+  "https://www.stollberg-erzgebirge.de/wp-content/uploads/2026/10/Amtsblatt-Nr.-14-vom-05.10.2026.pdf",
+  "https://www.stollberg-erzgebirge.de/wp-content/uploads/2026/10/Amtsblatt-Nr.15-vom-26.10.2026.pdf",
+  "https://www.stolpen.de/unsere-stadt/rathaus/amtsblatt?_hash=0Y6bX27HJ%2BjL71FaHSElbc2SU04gs0KjmCza674tW0c%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1913%3B%7D&d=attachment&f=13-2024.pdf&p=theme-files%2Fupload%2FAmtsblatt%2F2024%2F13-2024.pdf",
+  "https://www.stolpen.de/unsere-stadt/rathaus/amtsblatt?_hash=2DE2v%2B5Ovj1iUvkEhz1%2FJxsqt30zi6ms2uDQQuzce6g%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2399%3B%7D&d=attachment&f=5-2025.pdf&p=theme-files%2Fupload%2FAmtsblatt%2F2025%2F5-2025.pdf",
+  "https://www.stolpen.de/unsere-stadt/rathaus/amtsblatt?_hash=6xOfP%2BEl%2Fytmmspm5RNZPmeQNO47LhFCXb%2FlgO8EFxQ%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2399%3B%7D&d=attachment&f=3-2025.pdf&p=theme-files%2Fupload%2FAmtsblatt%2F2025%2F3-2025.pdf",
+  "https://www.stolpen.de/unsere-stadt/rathaus/amtsblatt?_hash=9VRJB149qv1DD82ua5tnPE2yBo62B7Bdo61Zhk6bHGY%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2399%3B%7D&d=attachment&f=12-2025.pdf&p=theme-files%2Fupload%2FAmtsblatt%2F2025%2F12-2025.pdf",
+  "https://www.stolpen.de/unsere-stadt/rathaus/amtsblatt?_hash=9tuM4d3JIT%2BUXagFUHbgIzPlMLx%2F7Ea7OxjdC296ASc%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2399%3B%7D&d=attachment&f=8-2025.pdf&p=theme-files%2Fupload%2FAmtsblatt%2F2025%2F8-2025.pdf",
+  "https://www.stolpen.de/unsere-stadt/rathaus/amtsblatt?_hash=JKC80AO%2BCTerpKs5REORPlk0soZnpc178WuPJY%2FvpTI%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2399%3B%7D&d=attachment&f=7-2025.pdf&p=theme-files%2Fupload%2FAmtsblatt%2F2025%2F7-2025.pdf",
+  "https://www.stolpen.de/unsere-stadt/rathaus/amtsblatt?_hash=JdDXWagKNmz1IA3h%2FHhiM%2FVcjyJW348i3Wasyw9rCAQ%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2399%3B%7D&d=attachment&f=12-2025+Anzeigen+Teil+1.pdf&p=theme-files%2Fupload%2FAmtsblatt%2F2025%2F12-2025+Anzeigen+Teil+1.pdf",
+  "https://www.stolpen.de/unsere-stadt/rathaus/amtsblatt?_hash=L2O9eO6%2FIsBL4E%2BCJkGdUHh6pWvd2c9DsyzASvmMBms%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2399%3B%7D&d=attachment&f=2-2025.pdf&p=theme-files%2Fupload%2FAmtsblatt%2F2025%2F2-2025.pdf",
+  "https://www.stolpen.de/unsere-stadt/rathaus/amtsblatt?_hash=W3Bram0iMz9QV%2BOWnGuni4a8RUVFd3xe9W9BbPFo1rA%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2399%3B%7D&d=attachment&f=10-2025.pdf&p=theme-files%2Fupload%2FAmtsblatt%2F2025%2F10-2025.pdf",
+  "https://www.stolpen.de/unsere-stadt/rathaus/amtsblatt?_hash=WodybnuPN0mLJfnCjpYCa6I%2BXtZTf1%2BVAXwH8JIpPzA%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2399%3B%7D&d=attachment&f=12-2025+Anzeigen+Teil+2.pdf&p=theme-files%2Fupload%2FAmtsblatt%2F2025%2F12-2025+Anzeigen+Teil+2.pdf",
+  "https://www.stolpen.de/unsere-stadt/rathaus/amtsblatt?_hash=bPstu1dvi%2Fhi%2Flv%2BXkQE9ZS51pKVmKBQrHUoNn0eHFw%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1913%3B%7D&d=attachment&f=9-2024-Sonderausgabe.pdf&p=theme-files%2Fupload%2FAmtsblatt%2F2024%2F9-2024-Sonderausgabe.pdf",
+  "https://www.stolpen.de/unsere-stadt/rathaus/amtsblatt?_hash=d%2F3miCKmnggvE7%2FOr%2FNdzbOWJa87b1m4o3XO0kRhxAI%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1913%3B%7D&d=attachment&f=12-2024.pdf&p=theme-files%2Fupload%2FAmtsblatt%2F2024%2F12-2024.pdf",
+  "https://www.stolpen.de/unsere-stadt/rathaus/amtsblatt?_hash=ergF4czLfVx5aPhxe%2BsMexPevoBQ%2B78glEzmNRE0lNE%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2399%3B%7D&d=attachment&f=4-2025.pdf&p=theme-files%2Fupload%2FAmtsblatt%2F2025%2F4-2025.pdf",
+  "https://www.stolpen.de/unsere-stadt/rathaus/amtsblatt?_hash=hYEwuTuZvYKw473ZLIWm6bTOSXNjuZgu%2Bx6pX8wwgD0%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2399%3B%7D&d=attachment&f=6-2025.pdf&p=theme-files%2Fupload%2FAmtsblatt%2F2025%2F6-2025.pdf",
+  "https://www.stolpen.de/unsere-stadt/rathaus/amtsblatt?_hash=kpPgBawmjrdmUXkf%2B4mGViHop3F0ZV25qIP60%2FX9QGQ%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2399%3B%7D&d=attachment&f=1-2025.pdf&p=theme-files%2Fupload%2FAmtsblatt%2F2025%2F1-2025.pdf",
+  "https://www.stolpen.de/unsere-stadt/rathaus/amtsblatt?_hash=m6sqDL0dabWpf6BNNmSwo15LKxbmWSaDYX%2FmKZDUn8w%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2399%3B%7D&d=attachment&f=12-2025+Anzeigen+Teil+3.pdf&p=theme-files%2Fupload%2FAmtsblatt%2F2025%2F12-2025+Anzeigen+Teil+3.pdf",
+  "https://www.stolpen.de/unsere-stadt/rathaus/amtsblatt?_hash=nAUjeLK3eaEZ6dTlbl37lCNjklZLOEMvTRmVlTB7b1o%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1913%3B%7D&d=attachment&f=11-2024.pdf&p=theme-files%2Fupload%2FAmtsblatt%2F2024%2F11-2024.pdf",
+  "https://www.stolpen.de/unsere-stadt/rathaus/amtsblatt?_hash=qERGWBMfsRA8zpStgxMib3VISJYKZx7%2F8oo1g1CjNhs%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2399%3B%7D&d=attachment&f=9-2025.pdf&p=theme-files%2Fupload%2FAmtsblatt%2F2025%2F9-2025.pdf",
+  "https://www.stolpen.de/unsere-stadt/rathaus/amtsblatt?_hash=slleF5xBoqmlpVPhg2B3XIZUDL8xTMbFQ%2Fj5qWs6auc%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2399%3B%7D&d=attachment&f=11-2025.pdf&p=theme-files%2Fupload%2FAmtsblatt%2F2025%2F11-2025.pdf",
+  "https://www.stolpen.de/unsere-stadt/rathaus/amtsblatt?_hash=yNJUV%2FK0JS%2BWOnG7xhJZpZytJ0hgqBGJONoKs8ckt1o%3D&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A1913%3B%7D&d=attachment&f=10-2024.pdf&p=theme-files%2Fupload%2FAmtsblatt%2F2024%2F10-2024.pdf",
+  "https://www.struppen.de/pdf-amtsblatt/2024/04-2024.pdf?m=1714458156&",
+  "https://www.struppen.de/pdf-amtsblatt/2024/05-2024.pdf?m=1717401730&",
+  "https://www.struppen.de/pdf-amtsblatt/2024/06-2024.pdf?m=1719569636&",
+  "https://www.struppen.de/pdf-amtsblatt/2024/07-2024.pdf?m=1721975168&",
+  "https://www.struppen.de/pdf-amtsblatt/2024/08-2024.pdf?m=1725264563&",
+  "https://www.struppen.de/pdf-amtsblatt/2024/09-2024.pdf?m=1727436419&",
+  "https://www.struppen.de/pdf-amtsblatt/2024/10-2024.pdf?m=1730214210&",
+  "https://www.struppen.de/pdf-amtsblatt/2024/11-2024.pdf?m=1732872680&",
+  "https://www.struppen.de/pdf-amtsblatt/2024/12-2024.pdf?m=1735899921&",
+  "https://www.struppen.de/pdf-amtsblatt/2025/01-2025.pdf?m=1738930673&",
+  "https://www.struppen.de/pdf-amtsblatt/2025/02-2025.pdf?m=1740739851&",
+  "https://www.struppen.de/pdf-amtsblatt/2025/03-2025.pdf?m=1743497871&",
+  "https://www.struppen.de/pdf-amtsblatt/2025/04-2025.pdf?m=1746461657&",
+  "https://www.struppen.de/pdf-amtsblatt/2025/05-2025.pdf?m=1748876289&",
+  "https://www.struppen.de/pdf-amtsblatt/2025/07-2025.pdf?m=1754548867&",
+  "https://www.struppen.de/pdf-amtsblatt/2025/08-2025.pdf?m=1756721888&",
+  "https://www.struppen.de/pdf-amtsblatt/2025/09-2025.pdf?m=1759129706&",
+  "https://www.struppen.de/pdf-amtsblatt/2025/10-2025_0.pdf?m=1776936082&",
+  "https://www.struppen.de/pdf-amtsblatt/2025/11-2025.pdf?m=1764577556&",
+  "https://www.struppen.de/pdf-amtsblatt/2025/12-2025.pdf?m=1766066679&",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_02_Februar_2026_www.pdf",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_03_2025_Maerz_www.pdf",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_03_Maerz_2026_www.pdf",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_04_2025_April_www.pdf",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_04_April_2026_www.pdf",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_05_2025_Mai_www.pdf",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_05_Mai_2026-www.pdf",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_06_2025_Juni_www.pdf",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_06_Juni_2026_www.pdf",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_07_2025_Juli_www.pdf",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_07_2025_Juli_www.pdf#0",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_07_Juli_2026_www.pdf",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_08_2025_August_www.pdf",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_08_2025_August_www.pdf#0",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_08_August_2026_www.pdf",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_09_September_2026_www.pdf",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_10_2025_Oktober_www.pdf",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_10_Oktober_2026_www.pdf",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_11_2025_November_www.pdf",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_11_November_2026_www.pdf",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_12_2025_Dezember_www.pdf",
+  "https://www.stuetzengruen.de/fileadmin/user_upload/GA_Januar_2026.pdf",
+  "https://www.thalheim-erzgeb.de/wp-content/uploads/2026/08/2026-08-13_Bekanntmachung_Nr.-15.pdf",
+  "https://www.thalheim-erzgeb.de/wp-content/uploads/2026/09/2026-09-01_Bekanntmachung_Nr.-16-Sitzung-des-Stadtrates-am-10.09.2026.pdf",
+  "https://www.thalheim-erzgeb.de/wp-content/uploads/2026/09/2026-09-11_Bekanntmachung_Nr.-17-Haushaltssatzung-1.pdf",
+  "https://www.thalheim-erzgeb.de/wp-content/uploads/2026/09/2026-09-29_Bekanntmachung_Nr.-18.pdf",
+  "https://www.thalheim-erzgeb.de/wp-content/uploads/2026/09/2026-09-29_Bekanntmachung_Nr.-19.pdf",
+  "https://www.thalheim-erzgeb.de/wp-content/uploads/2026/10/2026-09-30_Bekanntmachung_Nr.-20-Sitzung-des-Stadtrates-am-08.10.2026.pdf",
+  "https://www.thalheim-erzgeb.de/wp-content/uploads/2026/10/2026-10-16_Bekanntmachung_Nr.-22-Haushaltssatzung.pdf",
+  "https://www.thalheim-erzgeb.de/wp-content/uploads/2026/10/2026-10-28_Bekanntmachung_Nr.-23-Sitzung-des-Stadtrates-am-05.11.2026-2.pdf",
+  "https://www.thalheim-erzgeb.de/wp-content/uploads/2026/10/2026_10_06_Elektronisches-Amtsblatt-Nr-21.pdf",
+  "https://www.thalheim-erzgeb.de/wp-content/uploads/2026/11/2026-11-03_Bekanntmachung_Nr.-24.pdf",
+  "https://www.thalheim-erzgeb.de/wp-content/uploads/2026/11/2026-11-04_Bekanntmachung_Nr.-25.pdf",
+  "https://www.thalheim-erzgeb.de/wp-content/uploads/2026/11/2026-11-12_Bekanntmachung_Nr.-26.pdf",
+  "https://www.thiendorf.de/download/publications/bekanntgaben_bekanntmachungen/gemeinde-thiendorf_beteiligungsbericht-2025_final.pdf",
+  "https://www.thiendorf.de/download/publications/bekanntgaben_bekanntmachungen/gemeinde-thiendorf_beteiligungsbericht-2025_final.pdf#0",
+  "https://www.thiendorf.de/download/publications/bekanntgaben_bekanntmachungen/ortsuebliche-bekanntgabe-beteiligungsbericht-2025.pdf",
+  "https://www.trebsen.de/portal/dokumenteplus-900000007-27470.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0",
+  "https://www.trebsen.de/portal/dokumenteplus-900000008-27470.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0",
+  "https://www.trebsen.de/portal/dokumenteplus-900000027-27470.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0",
+  "https://www.trebsen.de/portal/dokumenteplus-900000028-27470.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0",
+  "https://www.trebsen.de/portal/dokumenteplus-900000065-27470.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0",
+  "https://www.trebsen.de/portal/dokumenteplus-900000079-27470.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0",
+  "https://www.trebsen.de/portal/dokumenteplus-900000126-27470.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0",
+  "https://www.trebsen.de/portal/dokumenteplus-900000188-27470.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0",
+  "https://www.trebsen.de/portal/dokumenteplus-900000352-27470.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000278&brotID=900000278",
+  "https://www.trebsen.de/portal/dokumenteplus-900000383-27470.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000278&brotID=900000278",
+  "https://www.trebsen.de/portal/dokumenteplus-900000386-27470.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0",
+  "https://www.trebsen.de/portal/dokumenteplus-900000536-27470.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000278&brotID=900000278",
+  "https://www.trebsen.de/portal/dokumenteplus-900000557-27470.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=0&brotID=0",
+  "https://www.vogtlandkreis.de/output/download.php?file=%2Fmedia%2Fcustom%2F3434_7142_1.PDF%3F1787142837&fn=Amtsblatt_des_Vogtlandkreises_42_10_19.08.2026",
+  "https://www.vogtlandkreis.de/output/download.php?file=%2Fmedia%2Fcustom%2F3434_7217_1.PDF%3F1788513711&fn=Amtsblatt_des_Vogtlandkreises_43_10_04.09.2026",
+  "https://www.vogtlandkreis.de/output/download.php?file=%2Fmedia%2Fcustom%2F3434_7227_1.PDF%3F1789040559&fn=Amtsblatt_des_Vogtlandkreises_44_10_10.09.2026",
+  "https://www.vogtlandkreis.de/output/download.php?file=%2Fmedia%2Fcustom%2F3434_7237_1.PDF%3F1789041863&fn=Amtsblatt_des_Vogtlandkreises_45_10_10.09.2026_11",
+  "https://www.vogtlandkreis.de/output/download.php?file=%2Fmedia%2Fcustom%2F3434_7256_1.PDF%3F1789727566&fn=Amtsblatt_des_Vogtlandkreises_46_10_18.09.2026",
+  "https://www.vogtlandkreis.de/output/download.php?file=%2Fmedia%2Fcustom%2F3434_7270_1.PDF%3F1790144940&fn=Amtsblatt_des_Vogtlandkreises_47_10_23.09.2026",
+  "https://www.vogtlandkreis.de/output/download.php?file=%2Fmedia%2Fcustom%2F3434_7282_1.PDF%3F1790581594&fn=Amtsblatt_des_Vogtlandkreises_48_10_28.09.2026",
+  "https://www.vogtlandkreis.de/output/download.php?file=%2Fmedia%2Fcustom%2F3434_7283_1.PDF%3F1790581681&fn=Amtsblatt_des_Vogtlandkreises_49_10_28.09.2026",
+  "https://www.vogtlandkreis.de/output/download.php?file=%2Fmedia%2Fcustom%2F3434_7346_1.PDF%3F1791380343&fn=Amtsblatt_des_Vogtlandkreises_50_10_07.10.2026",
+  "https://www.vogtlandkreis.de/output/download.php?file=%2Fmedia%2Fcustom%2F3434_7392_1.PDF%3F1791975936&fn=Amtsblatt_des_Vogtlandkreises_51_10_14.10.2026-1",
+  "https://www.vogtlandkreis.de/output/download.php?file=%2Fmedia%2Fcustom%2F3434_7401_1.PDF%3F1792057271&fn=Amtsblatt_des_Vogtlandkreises_52_10_15.10.2026",
+  "https://www.vogtlandkreis.de/output/download.php?file=%2Fmedia%2Fcustom%2F3434_7442_1.PDF%3F1793019562&fn=Amtsblatt_des_Vogtlandkreises_53_10_26.10.2026",
+  "https://www.vogtlandkreis.de/output/download.php?file=%2Fmedia%2Fcustom%2F3434_7490_1.PDF%3F1793796439&fn=Amtsblatt_des_Vogtlandkreises_54_10_05.11.2026",
+  "https://www.vogtlandkreis.de/output/download.php?file=%2Fmedia%2Fcustom%2F3434_7528_1.PDF%3F1794389167&fn=Amtsblatt_des_Vogtlandkreises_55_10_11.11.2026",
+  "https://www.vogtlandkreis.de/output/download.php?file=%2Fmedia%2Fcustom%2F3434_7529_1.PDF%3F1795097551&fn=Amtsblatt_des_Vogtlandkreises_56_10_11.11.2026",
+  "https://www.vogtlandkreis.de/output/download.php?file=%2Fmedia%2Fcustom%2F3434_7581_1.PDF%3F1795090544&fn=Amtsblatt_des_Vogtlandkreises_57_10_19.11.2026",
+  "https://www.vogtlandkreis.de/output/download.php?file=%2Fmedia%2Fcustom%2F3434_7582_1.PDF%3F1795090546&fn=Amtsblatt_des_Vogtlandkreises_58_10_19.11.2026",
+  "https://www.vogtlandkreis.de/output/download.php?file=%2Fmedia%2Fcustom%2F3434_7586_1.PDF%3F1795433425&fn=Amtsblatt_des_Vogtlandkreises_59_10_23.11.2026-1",
+  "https://www.vogtlandkreis.de/output/download.php?file=%2Fmedia%2Fcustom%2F3434_7587_1.PDF%3F1795433425&fn=Amtsblatt_des_Vogtlandkreises_60_10_23.11.2026-1",
+  "https://www.vogtlandkreis.de/output/download.php?file=%2Fmedia%2Fcustom%2F3434_7592_1.PDF%3F1795535926&fn=Amtsblatt_des_Vogtlandkreises_61_10_24.11.2026",
+  "https://www.waldhufen.de/wp-content/uploads/2023/05/2021-05-Mai.pdf",
+  "https://www.waldhufen.de/wp-content/uploads/2023/05/2021-06-Juni.pdf",
+  "https://www.waldhufen.de/wp-content/uploads/2023/05/2021-07-Juli.pdf",
+  "https://www.waldhufen.de/wp-content/uploads/2023/05/2021-08-August.pdf",
+  "https://www.waldhufen.de/wp-content/uploads/2023/05/2021-09-September.pdf",
+  "https://www.waldhufen.de/wp-content/uploads/2023/05/2021-10-Oktober.pdf",
+  "https://www.waldhufen.de/wp-content/uploads/2023/05/2021-11-November-2021.pdf",
+  "https://www.waldhufen.de/wp-content/uploads/2023/05/2021-12-Dezember.pdf",
+  "https://www.waldhufen.de/wp-content/uploads/2023/05/2022-01-Januar.pdf",
+  "https://www.waldhufen.de/wp-content/uploads/2023/05/2022-02-Februar.pdf",
+  "https://www.waldhufen.de/wp-content/uploads/2023/05/2022-03-Maerz.pdf",
+  "https://www.waldhufen.de/wp-content/uploads/2023/05/2022-04-April.pdf",
+  "https://www.waldhufen.de/wp-content/uploads/2023/05/2022-05-Mai.pdf",
+  "https://www.waldhufen.de/wp-content/uploads/2023/05/2022-06-Juni.pdf",
+  "https://www.waldhufen.de/wp-content/uploads/2023/05/2022-08-August.pdf",
+  "https://www.waldhufen.de/wp-content/uploads/2023/05/2022-09-September.pdf",
+  "https://www.waldhufen.de/wp-content/uploads/2023/05/2022-10-Oktober.pdf",
+  "https://www.waldhufen.de/wp-content/uploads/2023/05/2022-11-November.pdf",
+  "https://www.waldhufen.de/wp-content/uploads/2023/05/2022-22-Dezember.pdf",
+  "https://www.waldhufen.de/wp-content/uploads/2024/06/0716_001.pdf",
   "https://www.weisserschoeps-neisse.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_01_2026.pdf",
   "https://www.weisserschoeps-neisse.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_02_2026.pdf",
   "https://www.weisserschoeps-neisse.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_03_2026.pdf",
   "https://www.weisserschoeps-neisse.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_04_2026.pdf",
+  "https://www.weisserschoeps-neisse.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_04_2026.pdf#1",
   "https://www.weisserschoeps-neisse.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_05_2026.pdf",
   "https://www.weisserschoeps-neisse.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_06_2026.pdf",
   "https://www.weisserschoeps-neisse.de/wp-content/plugins/amtsblatt/upload/Amtsblatt_07_2026.pdf",
@@ -4514,7 +5195,31 @@
   "https://www.weisserschoeps-neisse.de/wp-content/uploads/Einwilligungserklärung.pdf",
   "https://www.weisserschoeps-neisse.de/wp-content/uploads/Termine-RSET-2026.pdf",
   "https://www.weisserschoeps-neisse.de/wp-content/uploads/Termine-RSET-2027.pdf",
+  "https://www.wilsdruff.de/download/1175",
+  "https://www.wilsdruff.de/download/1678",
+  "https://www.wilsdruff.de/download/2054",
+  "https://www.wilsdruff.de/download/2663",
+  "https://www.wilsdruff.de/download/3167",
+  "https://www.wilsdruff.de/download/349",
+  "https://www.wilsdruff.de/download/3661",
+  "https://www.wilsdruff.de/download/371",
+  "https://www.wilsdruff.de/media/3661",
+  "https://www.wilsdruff.de/media/4088",
+  "https://www.wilsdruff.de/media/4105",
+  "https://www.wilsdruff.de/media/4264",
+  "https://www.wilsdruff.de/media/4478",
+  "https://www.wilsdruff.de/media/4528",
+  "https://www.wilsdruff.de/media/4948",
+  "https://www.wilsdruff.de/media/5011",
+  "https://www.wilsdruff.de/media/5127",
+  "https://www.wilsdruff.de/media/5127#0",
+  "https://www.wilsdruff.de/media/5131",
+  "https://www.wilsdruff.de/media/5138",
+  "https://www.wilsdruff.de/media/5142",
   "https://www.za-sws.de/user/ab2026/06_Bockau.pdf",
+  "https://www.zschopau.de/sites/default/files/downloads/2026-06/Anmeldung%20der%20Schulanf%C3%A4nger_2027_28%20%28002%29.pdf",
+  "https://www.zschopau.de/sites/default/files/downloads/2026-11/Haushaltsplanentwurf%202027_2028.pdf",
+  "https://www.zschopau.de/sites/default/files/downloads/2026-11/Zschopau%20orts%C3%BCbl.%20Bekanntgabe%20%C3%B6ffentl.%20Auslegung%20Entwurf%20Haushaltssatzung%202027_2028%20Internet.pdf",
   "https://www.zwickau.de/media/downloads/image/01_buerger/EW-Versammlung-Marienthal_111219.pdf",
   "https://www.zwickau.de/media/downloads/image/01_buerger/EWV-Sued-Ost_140219.pdf",
   "https://www.zwickau.de/media/downloads/image/01_buerger/e_amtsblatt/2026/Elektronisches-Amtsblatt-2026_44.pdf",
