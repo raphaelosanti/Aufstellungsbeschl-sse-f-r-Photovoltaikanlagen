@@ -32,6 +32,7 @@ PV_URL = re.compile(r"solar|photovoltaik|fotovoltaik|pv-?park|freiflaech|freifl�
 SKIP = re.compile(r"\.(png|jpe?g|gif|svg|css|js|ico|woff2?|zip|mp4|docx?|xlsx?)(\?|$)|mailto:|tel:", re.I)
 MAX_SEITEN = 20
 MAX_TIEFE = 2
+MAX_SEITEN_LUECKE = 45   # für Gemeinden mit Freiflächenpark im MaStR, aber ohne Treffer im Register
 
 
 def homepage_vorlagen(http, q, seit: str | None, zustand=None):
@@ -41,7 +42,9 @@ def homepage_vorlagen(http, q, seit: str | None, zustand=None):
     queue: list[tuple[str, int]] = [(q.url, 0)]
     gesehen: set[str] = set()
     treffer = 0
-    while queue and len(gesehen) < MAX_SEITEN:
+    max_seiten = MAX_SEITEN_LUECKE if pv.luecke(q) else MAX_SEITEN     # MaStR-Lücken tiefer durchsuchen
+    max_tiefe = MAX_TIEFE + 1 if pv.luecke(q) else MAX_TIEFE
+    while queue and len(gesehen) < max_seiten:
         url, tiefe = queue.pop(0)
         url = url.split("#")[0]
         if url in gesehen or SKIP.search(url):
@@ -66,7 +69,7 @@ def homepage_vorlagen(http, q, seit: str | None, zustand=None):
             continue
         except Exception:  # noqa: BLE001
             continue
-        if soup is not None and tiefe < MAX_TIEFE:
+        if soup is not None and tiefe < max_tiefe:
             for a in soup.find_all("a", href=True):
                 absu = urljoin(url, a["href"]).split("#")[0]
                 h = urlparse(absu).netloc.removeprefix("www.")
