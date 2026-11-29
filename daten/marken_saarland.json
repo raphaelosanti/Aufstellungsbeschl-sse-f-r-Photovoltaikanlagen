@@ -60,13 +60,22 @@
  "Kirkel": {
   "zuletzt": "2026-11-27"
  },
+ "Landkreis Merzig-Wadern|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Landkreis Merzig-Wadern|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Neunkirchen|amtsblatt": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Neunkirchen|verwaltung": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Saarlouis|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis St. Wendel|amtsblatt": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis St. Wendel|verwaltung": {
@@ -115,7 +124,7 @@
   "zuletzt": "2026-11-29"
  },
  "Neunkirchen": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Nohfelden": {
   "zuletzt": "2026-11-27"
@@ -172,7 +181,7 @@
   "zuletzt": "2026-11-29"
  },
  "Saarlouis": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Saarlouis|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -232,7 +241,7 @@
   "zuletzt": "2026-11-29"
  },
  "Völklingen": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Völklingen|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -259,8 +268,10 @@
   "zuletzt": "2026-11-29"
  },
  "_nachklaeren": {
+  "https://perl.saarland/mitteilungsblatt-mosella.html?file=files/Rathaus/mosella/2026/Mosella%202026%20KW32.pdf#0": "2026-11-29",
   "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-07-01_Hauptausschuss_BM.pdf#0": "2026-11-27",
-  "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-07-03_BM.pdf#0": "2026-11-27"
+  "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-07-03_BM.pdf#0": "2026-11-27",
+  "https://www.saarlouis.de/media/umfpwsgn/2_fnp-2023_begründung.pdf#0": "2026-11-29"
  },
  "_regex": {
   "version": 2
@@ -312,9 +323,11 @@
   "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-04-03_OR_Hoechen_BM.pdf",
   "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-04-03_OR_Kleinottweiler_BM.pdf",
   "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-07-01_Hauptausschuss_BM.pdf",
+  "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-07-01_Hauptausschuss_BM.pdf#0",
   "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-07-01_OR_Frankenholz_BM.pdf",
   "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-07-02_OR_Hoechen_BM.pdf",
   "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-07-03_BM.pdf",
+  "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-07-03_BM.pdf#0",
   "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2025-11-18_Hauptausschuss_BM.pdf",
   "https://www.bexbach.de/fileadmin/user_upload/bexbach/Presse/Material_2025/OEffentliche_Bekanntmachungen/2026/Juni/2026_06_10_Bek_StR_18.06.2026.pdf",
   "https://www.blieskastel.de/fileadmin/user_upload/Blieskastel/PDF-Dokumente/Amtliche_Bekanntmachungen/2026/2026-09-16_Bek_OR_Brenschelbach.pdf",
@@ -377,6 +390,26 @@
   "https://www.homburg.de/media/nazlhlkq/archivsatzung-2023.pdf",
   "https://www.homburg.de/media/t0dpwvwq/flyer_eutb_08_2025.pdf",
   "https://www.homburg.de/media/yaapijwa/abstimmungszettel_ausfuellbar-1.pdf",
+  "https://www.merzig-wadern.de/media/custom/2875_13539_1.PDF?1772698455",
+  "https://www.merzig-wadern.de/media/custom/2875_13546_1.PDF?1773055054",
+  "https://www.merzig-wadern.de/media/custom/2875_13571_1.PDF?1773993803",
+  "https://www.merzig-wadern.de/media/custom/2875_13622_1.PDF?1776256013",
+  "https://www.merzig-wadern.de/media/custom/2875_13651_1.PDF?1777380556",
+  "https://www.merzig-wadern.de/media/custom/2875_13745_1.PDF?1779199098",
+  "https://www.merzig-wadern.de/media/custom/2875_13768_1.PDF?1780037238",
+  "https://www.merzig-wadern.de/media/custom/2875_13789_1.PDF?1781254668",
+  "https://www.merzig-wadern.de/media/custom/2875_13818_1.PDF?1782390671",
+  "https://www.merzig-wadern.de/media/custom/2875_13864_1.PDF?1785751494",
+  "https://www.merzig-wadern.de/media/custom/2875_13885_1.PDF?1787214763",
+  "https://www.merzig-wadern.de/media/custom/2875_13902_1.PDF?1788327084",
+  "https://www.merzig-wadern.de/media/custom/2875_13905_1.PDF?1788357776",
+  "https://www.merzig-wadern.de/media/custom/2875_13921_1.PDF?1789113033",
+  "https://www.merzig-wadern.de/media/custom/2875_13966_1.PDF?1791887326",
+  "https://www.merzig-wadern.de/media/custom/2875_13976_1.PDF?1792485562",
+  "https://www.merzig-wadern.de/media/custom/2875_13987_1.PDF?1793096851",
+  "https://www.merzig-wadern.de/media/custom/2875_13999_1.PDF?1793879625",
+  "https://www.merzig-wadern.de/media/custom/2875_14016_1.PDF?1794568420",
+  "https://www.merzig-wadern.de/media/custom/2875_14030_1.PDF?1795687975",
   "https://www.mettlach.de/rathaus-online/dokumentenausgabebox/",
   "https://www.mettlach.de/wp-content/uploads/2025/01/notfallschutz-cattenom.pdf",
   "https://www.mettlach.de/wp-content/uploads/NEU-Telefonverzeichnis-Gemeinde-Mettlach-1.pdf",
@@ -409,11 +442,13 @@
   "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/11-26/2026-11-17_Bekanntmachung_OR_Schwarzenbach.pdf",
   "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/11-26/2026-11-17_OR_Primstal_Bekanntmachung.pdf",
   "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/11-26/2026-11-18_BA_Bekanntmachung.pdf",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/11-26/2026-11-18_BA_Bekanntmachung.pdf#0",
   "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/11-26/2026-11-18_Bekanntmachung_HA.pdf",
   "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/11-26/2026-11-18_Bekanntmachung_OR_Braunshausen.pdf",
   "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/11-26/2026-11-18_KA_Bekanntmachung.pdf",
   "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/11-26/2026-11-18_WA_Bekanntmachung.pdf",
   "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/11-26/2026-11-19_Bekanntmachung_GR.pdf",
+  "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/11-26/2026-11-19_Bekanntmachung_GR.pdf#0",
   "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/Oktober/2026-10-26_Bekanntmachung_OR_Sitzerath.pdf",
   "https://www.nonnweiler.de/fileadmin/user_upload/Nonnweiler/1_Rathaus_und_Gemeinde/Bekanntmachungen_Sitzungen/Oktober/2026-10-29_OR_Primstal_Bekanntmachung_oeffentlich.pdf",
   "https://www.rehlingen-siersburg.de/fileadmin/user_upload/Fotos/Wahlen/Bundestagswahl_2025/%C3%96ffnungszeiten_des_Wahlamtes.pdf",
@@ -439,6 +474,7 @@
   "https://www.saarlouis.de/media/1hnazo2w/4_anlagen_tabelle-2_altlasten-bzw-altlastenverdächtige-flächen.pdf",
   "https://www.saarlouis.de/media/3pwpjkgv/5_beiplan_altlasten_nord.pdf",
   "https://www.saarlouis.de/media/bzbldylf/14_fnp-2023_umweltbericht.pdf",
+  "https://www.saarlouis.de/media/bzbldylf/14_fnp-2023_umweltbericht.pdf#0",
   "https://www.saarlouis.de/media/cuqpv3vg/6_beiplan_altlasten_süd.pdf",
   "https://www.saarlouis.de/media/dnff0dvu/12_beiplan_richtfunk_nord.pdf",
   "https://www.saarlouis.de/media/dzzey3fn/ortsrecht-a-5-3.pdf",
