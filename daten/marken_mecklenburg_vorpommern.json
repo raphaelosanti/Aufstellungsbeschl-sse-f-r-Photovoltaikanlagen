@@ -117,6 +117,9 @@
   "si_max": 2728,
   "zuletzt": "2026-11-29"
  },
+ "Amt Schwaan": {
+  "zuletzt": "2026-11-29"
+ },
  "Ankershagen": {
   "zuletzt": "2026-11-26"
  },
@@ -878,7 +881,7 @@
   "zuletzt": "2026-11-29"
  },
  "Greifswald": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Greifswald|amtsblatt": {
   "zuletzt": "2026-11-29"
@@ -1426,7 +1429,13 @@
  "Lancken-Granitz": {
   "zuletzt": "2026-11-26"
  },
+ "Landkreis Ludwigslust-Parchim|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Landkreis Ludwigslust-Parchim|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Mecklenburgische Seenplatte|amtsblatt": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Mecklenburgische Seenplatte|verwaltung": {
@@ -1441,7 +1450,13 @@
  "Landkreis Rostock|verwaltung": {
   "zuletzt": "2026-11-29"
  },
+ "Landkreis Vorpommern-Greifswald|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Landkreis Vorpommern-Greifswald|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Vorpommern-Rügen|amtsblatt": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Vorpommern-Rügen|verwaltung": {
@@ -2746,6 +2761,8 @@
   "http://www.amt-niepars.de/files/daten/02-gemeinden/Niepars/Bauleitplanung/Nr.%2017%20-%20Solarpark%20Martensdorf/14.12.2023/Artenschutzfachbeitrag%2006.10.2023%20.pdf": "2026-11-27",
   "http://www.amt-niepars.de/files/daten/02-gemeinden/Niepars/Bauleitplanung/Nr.%2017%20-%20Solarpark%20Martensdorf/14.12.2023/Umweltbericht%20Entwurf%20%20Martensdorf%2010.11.2023.pdf": "2026-11-27",
   "http://www.amt-woldegk.de/assets/95513/2022_12_B_Plan_Solarpark_36_Karte.pdf": "2026-11-27",
+  "http://www.amt-woldegk.de/assets/99897/2026-08-06_Zusammenfassende_Erkl%C3%A4rung.pdf#0": "2026-11-29",
+  "http://www.schoenberger-land.de/media/custom/2618_4147_1.PDF?1776666117#0": "2026-11-29",
   "https://amt-anklam-land.de/wp-content/uploads/2023/09/Bekanntmachung-Aufstellungsbeschluss-B-Plan-Nr.-4-Solarpark-Bargischow-Nordost.pdf": "2026-11-27",
   "https://bis.amt-parchimer-umland.de/vo0050.asp?__kvonr=3481&smcspf=4": "2026-11-27",
   "https://bis.amt-parchimer-umland.de/vo0050.asp?__kvonr=3523&smcspf=4": "2026-11-27",
@@ -2764,6 +2781,7 @@
   "https://bis.amt-parchimer-umland.de/vo0050.asp?__kvonr=5258&smcspf=4": "2026-11-27",
   "https://bis.amt-parchimer-umland.de/vo0050.asp?__kvonr=5260&smcspf=4": "2026-11-27",
   "https://bis.amt-parchimer-umland.de/vo0050.asp?__kvonr=5262&smcspf=4": "2026-11-27",
+  "https://gemeindesanitz.de/wp-content/uploads/2025/12/03_Umweltbericht_FNP_Juli_25.pdf#1": "2026-11-29",
   "https://ris.darss-fischland.de/bi/vo0050.php?__kvonr=759": "2026-11-26",
   "https://sessionnet.wolgast.de/sessionnet/buergerinfo/vo0050.php?__kvonr=7183": "2026-11-26",
   "https://sessionnet.wolgast.de/sessionnet/buergerinfo/vo0050.php?__kvonr=9384": "2026-11-26",
@@ -2772,13 +2790,23 @@
   "https://webris.stralsund.de/buergerinfo/to0050.asp?__ktonr=74748": "2026-11-26",
   "https://webris.stralsund.de/buergerinfo/to0050.asp?__ktonr=74749": "2026-11-26",
   "https://www.amt-gnoien.de/Informationen_zu_Photovoltaikanlagen.cfm": "2026-11-27",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2025/12-25.pdf#0": "2026-11-29",
   "https://www.amt-niepars.de/files/daten/02-gemeinden/Niepars/Bauleitplanung/Nr.%2017%20-%20Solarpark%20Martensdorf/14.12.2023/Artenschutzfachbeitrag%2006.10.2023%20.pdf": "2026-11-27",
   "https://www.amt-niepars.de/files/daten/02-gemeinden/Niepars/Bauleitplanung/Nr.%2017%20-%20Solarpark%20Martensdorf/14.12.2023/Umweltbericht%20Entwurf%20%20Martensdorf%2010.11.2023.pdf": "2026-11-27",
   "https://www.amt.windmuehlenstadt-woldegk.de/assets/95513/2022_12_B_Plan_Solarpark_36_Karte.pdf": "2026-11-27",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/99897/2026-08-06_Zusammenfassende_Erkl%C3%A4rung.pdf#0": "2026-11-29",
   "https://www.dargun.de/files/downloads/3%20Bekanntmachungen%20und%20Ortsrecht/Bauleitplanung/4.1%20AFB%20B-Plan%2019%20Entwurf%202023-08-16%20ohne%20Anhang.pdf": "2026-11-27",
   "https://www.dargun.de/files/downloads/3%20Bekanntmachungen%20und%20Ortsrecht/Bauleitplanung/Bestand%20B-Plan%20Nr.%2019%20Sondergebiet%20Photovoltaikanlage%20Dargun.pdf": "2026-11-27",
+  "https://www.grabow.de/wp-content/uploads/2025/01/Amtsanzeiger_2025_07.pdf#0": "2026-11-29",
   "https://www.ihk.de/schwerin/standort-westmecklenburg/raumordnung-und-bauleitplanung/bauleitplanung-und-verfahren/bauleitplanverfahren-aktuell-3454382#ae6ee347f62d": "2026-11-27",
-  "https://www.strasburg.de/wp-content/uploads/Ausgrenzung-FNP-September-2018-1.pdf": "2026-11-27"
+  "https://www.jarmen.de/gemeinden/voelschow/dokumente/oeffentliche-bekanntmachungen-gemeinde-voelschow.html#4": "2026-11-29",
+  "https://www.schoenberger-land.de/media/custom/2618_4147_1.PDF?1776666117#0": "2026-11-29",
+  "https://www.schwaan.de/wp-content/uploads/6.3_04-Aeußerung-LAKD_2025-06-06.pdf#0": "2026-11-29",
+  "https://www.schwaan.de/wp-content/uploads/6.5_14-Aeußerung-Forstamt_2025-05-19.pdf#0": "2026-11-29",
+  "https://www.schwaan.de/wp-content/uploads/Umweltbericht_inkl.-Anlagen_2026-04-27.pdf#1": "2026-11-29",
+  "https://www.schwaan.de/wp-content/uploads/Umweltbericht_inkl.-Anlagen_2026-04-27.pdf#2": "2026-11-29",
+  "https://www.strasburg.de/wp-content/uploads/Ausgrenzung-FNP-September-2018-1.pdf": "2026-11-27",
+  "https://www.suederholz.de/portal/dokumenteplus-900000086-29280.html?ordner=1&containerSort=0&schwelle_zuklappen=0&naviID=900000050&brotID=900000050#0": "2026-11-29"
  },
  "_regex": {
   "version": 2
@@ -2919,6 +2947,7 @@
   "http://www.amt-woldegk.de/assets/99894/2026-10-22_Bekanntmachung.pdf",
   "http://www.amt-woldegk.de/assets/99895/2026-09-18_Satzung.pdf",
   "http://www.amt-woldegk.de/assets/99896/2026-09-04_Begr%C3%BCndung.pdf",
+  "http://www.amt-woldegk.de/assets/99896/2026-09-04_Begr%C3%BCndung.pdf#0",
   "http://www.amt-woldegk.de/assets/99897/2026-08-06_Zusammenfassende_Erkl%C3%A4rung.pdf",
   "http://www.amt-woldegk.de/assets/99917/2026-11-02_Bekanntmachung_Aufstellung__Entwurf_(PDF).pdf",
   "http://www.amt-woldegk.de/assets/99918/2026-06-30_Begr%C3%BCndung.pdf",
@@ -2943,6 +2972,7 @@
   "http://www.schoenberg-land.de/media/custom/2618_4001_1.PDF?1765516404",
   "http://www.schoenberg-land.de/media/custom/2618_4080_1.PDF?1772128606",
   "http://www.schoenberg-land.de/media/custom/2618_4122_1.PDF?1774335508",
+  "http://www.schoenberg-land.de/media/custom/2618_4122_1.PDF?1774335508#0",
   "http://www.schoenberg-land.de/media/custom/2618_4147_1.PDF?1776666117",
   "http://www.schoenberg-land.de/media/custom/2618_4193_1.PDF?1779777649",
   "http://www.schoenberg-land.de/media/custom/2618_4237_1.PDF?1782109010",
@@ -2963,11 +2993,13 @@
   "http://www.schoenberger-land.de/media/custom/2618_4049_1.PDF?1769586467",
   "http://www.schoenberger-land.de/media/custom/2618_4080_1.PDF?1772128606",
   "http://www.schoenberger-land.de/media/custom/2618_4122_1.PDF?1774335508",
+  "http://www.schoenberger-land.de/media/custom/2618_4122_1.PDF?1774335508#0",
   "http://www.schoenberger-land.de/media/custom/2618_4147_1.PDF?1776666117",
   "http://www.schoenberger-land.de/media/custom/2618_4193_1.PDF?1779777649",
   "http://www.schoenberger-land.de/media/custom/2618_4237_1.PDF?1782109010",
   "http://www.schoenberger-land.de/media/custom/2618_4275_1.PDF?1784279363",
   "http://www.schoenberger-land.de/media/custom/2618_4320_1.PDF?1787812272",
+  "http://www.schoenberger-land.de/media/custom/2618_4320_1.PDF?1787812272#0",
   "http://www.schoenberger-land.de/media/custom/2618_4341_1.PDF?1789972258",
   "http://www.schoenberger-land.de/media/custom/2618_4390_1.PDF?1792515289",
   "http://www.schoenberger-land.de/media/custom/2618_4440_1.PDF?1795505721",
@@ -3060,6 +3092,7 @@
   "https://amtneverin.de/wp-content/uploads/2025/11/2024-04.pdf",
   "https://amtneverin.de/wp-content/uploads/2025/11/2024-05.pdf",
   "https://amtneverin.de/wp-content/uploads/2025/11/2024-06.pdf",
+  "https://amtneverin.de/wp-content/uploads/2025/11/2024-06.pdf#0",
   "https://amtneverin.de/wp-content/uploads/2025/11/2024-07.pdf",
   "https://amtneverin.de/wp-content/uploads/2025/11/2024-08.pdf",
   "https://amtneverin.de/wp-content/uploads/2025/11/2024-09.pdf",
@@ -3093,6 +3126,8 @@
   "https://bis.amt-parchimer-umland.de/vo0050.asp?__kvonr=5472&smcspf=4",
   "https://bis.amt-parchimer-umland.de/vo0050.asp?__kvonr=5532&smcspf=4",
   "https://bis.amt-parchimer-umland.de/vo0050.asp?__kvonr=5564&smcspf=4",
+  "https://bis.amt-parchimer-umland.de/vo0050.asp?__kvonr=5661&smcspf=4",
+  "https://bis.amt-parchimer-umland.de/vo0050.asp?__kvonr=5686&smcspf=4",
   "https://dargun.de/files/downloads/Wirtschaft_und_Bauen/TouristischeErschließungdeutsch.pdf",
   "https://dargun.de/files/downloads/Wirtschaft_und_Bauen/TouristischeErschließungenglisch.pdf",
   "https://dargun.de/files/downloads/Wirtschaft_und_Bauen/TouristischeErschließungpolnisch.pdf",
@@ -3274,7 +3309,10 @@
   "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/01-26.pdf",
   "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/02-26.pdf",
   "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/03-26.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/03-26.pdf#0",
   "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/04-26.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/04-26.pdf#0",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/04-26.pdf#1",
   "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/05-26.pdf",
   "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/06-26.pdf",
   "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/07-26.pdf",
@@ -3282,6 +3320,8 @@
   "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/09-26.pdf",
   "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/10-26.pdf",
   "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/11-26.pdf",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/11-26.pdf#0",
+  "https://www.amt-guestrow-land.de/images/pdf/Amtsanzeiger/2026/11-26.pdf#1",
   "https://www.amt-hagenow-land.de/medien/dokumente/20261217_naka_hagenower_kommunalanzeiger.pdf?20251222132350",
   "https://www.amt-hagenow-land.de/medien/dokumente/26053_ortsuebliche_bekanntmachung_seite_1_08_07_26_vbh_neu.pdf?20260714155102",
   "https://www.amt-hagenow-land.de/medien/dokumente/260818_bgu3_54_hagenower_kommunalanzeiger.pdf?20260907133109",
@@ -3340,6 +3380,7 @@
   "https://www.amt-ssl.de/amtsblatt/2025_04.pdf",
   "https://www.amt-ssl.de/amtsblatt/2025_05.pdf",
   "https://www.amt-ssl.de/amtsblatt/2025_06.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2025_06.pdf#0",
   "https://www.amt-ssl.de/amtsblatt/2025_07.pdf",
   "https://www.amt-ssl.de/amtsblatt/2025_08.pdf",
   "https://www.amt-ssl.de/amtsblatt/2025_09.pdf",
@@ -3348,6 +3389,7 @@
   "https://www.amt-ssl.de/amtsblatt/2025_12.pdf",
   "https://www.amt-ssl.de/amtsblatt/2026_01.pdf",
   "https://www.amt-ssl.de/amtsblatt/2026_02.pdf",
+  "https://www.amt-ssl.de/amtsblatt/2026_02.pdf#0",
   "https://www.amt-ssl.de/amtsblatt/2026_03.pdf",
   "https://www.amt-ssl.de/amtsblatt/2026_04.pdf",
   "https://www.amt-ssl.de/amtsblatt/2026_05.pdf",
@@ -3406,6 +3448,7 @@
   "https://www.amt.windmuehlenstadt-woldegk.de/assets/99894/2026-10-22_Bekanntmachung.pdf",
   "https://www.amt.windmuehlenstadt-woldegk.de/assets/99895/2026-09-18_Satzung.pdf",
   "https://www.amt.windmuehlenstadt-woldegk.de/assets/99896/2026-09-04_Begr%C3%BCndung.pdf",
+  "https://www.amt.windmuehlenstadt-woldegk.de/assets/99896/2026-09-04_Begr%C3%BCndung.pdf#0",
   "https://www.amt.windmuehlenstadt-woldegk.de/assets/99897/2026-08-06_Zusammenfassende_Erkl%C3%A4rung.pdf",
   "https://www.amt.windmuehlenstadt-woldegk.de/assets/99917/2026-11-02_Bekanntmachung_Aufstellung__Entwurf_(PDF).pdf",
   "https://www.amt.windmuehlenstadt-woldegk.de/assets/99918/2026-06-30_Begr%C3%BCndung.pdf",
@@ -3575,6 +3618,26 @@
   "https://www.guestrow.de/fileadmin/downloads/satzungen/Betriebssatzung_SAB_vom_18.12.2018.pdf",
   "https://www.hagenow.de/service-fuer-buerger/downloadcenter/bekanntmachungen-und-sonstiges.html",
   "https://www.jarmen.de/gemeinden/voelschow/dokumente/oeffentliche-bekanntmachungen-gemeinde-voelschow.html",
+  "https://www.kreis-vg.de/media/custom/2098_572_1.PDF?1512978327",
+  "https://www.kreis-vg.de/media/custom/2164_4431_1.PDF?1470712806",
+  "https://www.kreis-vg.de/media/custom/3079_11524_1.PDF?1794563913",
+  "https://www.kreis-vg.de/media/custom/3079_11545_1.PDF?1795090787",
+  "https://www.kreis-vg.de/media/custom/3079_11546_1.PDF?1795090861",
+  "https://www.kreis-vg.de/media/custom/3079_11553_1.PDF?1795197404",
+  "https://www.kreis-vg.de/media/custom/3079_11608_1.PDF?1795603478",
+  "https://www.kreis-vg.de/media/custom/3079_11609_1.PDF?1795603513",
+  "https://www.kreis-vg.de/media/custom/3079_11616_1.PDF?1795690969",
+  "https://www.kreis-vg.de/media/custom/3079_11617_1.PDF?1795691204",
+  "https://www.kreis-vg.de/media/custom/3079_11618_1.PDF?1795691246",
+  "https://www.kreis-vg.de/media/custom/3079_11619_1.PDF?1795691287",
+  "https://www.kreis-vg.de/media/custom/3079_11620_1.PDF?1795691319",
+  "https://www.kreis-vg.de/media/custom/3079_11622_1.PDF?1795692617",
+  "https://www.kreis-vg.de/media/custom/3079_11625_1.PDF?1795696610",
+  "https://www.kreis-vg.de/media/custom/3079_11654_1.PDF?1795764114",
+  "https://www.kreis-vg.de/media/custom/3079_11655_1.PDF?1795764168",
+  "https://www.kreis-vg.de/media/custom/3079_3025_1.PDF?1602752753",
+  "https://www.kreis-vg.de/media/custom/3079_5695_1.PDF?1666847946",
+  "https://www.kreis-vg.de/media/custom/3079_6689_1.PDF?1694582487",
   "https://www.lallf.de/fileadmin/media/PDF/fischer/1_Formulare/190125_F_Antrag_FSaL_2019.pdf",
   "https://www.lallf.de/fileadmin/media/PDF/fischer/1_Formulare/F_Antrag_zbFS_2016.pdf",
   "https://www.landhagen.de/wp-content/uploads/2026/08/100-Hauptsatzung-des-Amtes-Landhagen-vom-25.06.2026.pdf",
@@ -3597,6 +3660,26 @@
   "https://www.landhagen.de/wp-content/uploads/2026/11/08.-Bekanntmachung-im-Internet_Widmungsverfuegung-Strasse-_Am-Jaegerstieg_mit-Lageplan-Stand-12.11.2026.pdf",
   "https://www.landhagen.de/wp-content/uploads/2026/11/11925_Aushang_OrtsueblBekanntmachung_OffenlNiederschrift.pdf",
   "https://www.landhagen.de/wp-content/uploads/2026/11/220-Lesefassung-Satzung-ueber-die-Erhebung-einer-Hundesteuer.pdf",
+  "https://www.lk-vr.de/media/custom/2151_1485_1.PDF?1420620529",
+  "https://www.lk-vr.de/media/custom/3034_5674_1.PDF?1793602082",
+  "https://www.lk-vr.de/media/custom/3034_8782_1.PDF?1790672973",
+  "https://www.lk-vr.de/media/custom/3034_8789_1.PDF?1790690086",
+  "https://www.lk-vr.de/media/custom/3034_8797_1.PDF?1790848671",
+  "https://www.lk-vr.de/media/custom/3034_8906_1.PDF?1792141313",
+  "https://www.lk-vr.de/media/custom/3034_8953_1.PDF?1792667567",
+  "https://www.lk-vr.de/media/custom/3034_8969_1.PDF?1793097418",
+  "https://www.lk-vr.de/media/custom/3034_8979_1.PDF?1793282673",
+  "https://www.lk-vr.de/media/custom/3034_8982_1.PDF?1793358278",
+  "https://www.lk-vr.de/media/custom/3034_8983_1.PDF?1793358411",
+  "https://www.lk-vr.de/media/custom/3034_8991_1.PDF?1793698737",
+  "https://www.lk-vr.de/media/custom/3034_8998_1.PDF?1793872914",
+  "https://www.lk-vr.de/media/custom/3034_8999_1.PDF?1793873040",
+  "https://www.lk-vr.de/media/custom/3034_9004_1.PDF?1794228002",
+  "https://www.lk-vr.de/media/custom/3034_9019_1.PDF?1794308457",
+  "https://www.lk-vr.de/media/custom/3034_9047_1.PDF?1794983019",
+  "https://www.lk-vr.de/media/custom/3034_9085_1.PDF?1795429812",
+  "https://www.lk-vr.de/media/custom/3034_9109_1.PDF?1795620046",
+  "https://www.lk-vr.de/media/rss/AmtlicheBekanntmachungen_LKVR.xml",
   "https://www.luebtheen.de/downloads/datei/Nzg1ZGFkNTFlNjNhNDE4MzkzaXdtVlpORG04R1VNYXNLWUZKZjdXYVlWWVpsU0JBUUpnL0duSVBPckJNaE1RQWFZY3l3ejZ0eXVFYVd5cGw2YTlxd0JydTZUOEdlSERhdUh0SHlqekhETE5obU5JZGxBSDJlUUZPcTFUZUpGOGlGNWp2ekd0OS9YRFhvSUdxYUFQbjZVMDZwZmFDVGV2TDA5LzcwRnVHVFA0cmorK3N2VHhXdXA0Ym90UU9LNkxrTjBFTHdwc25GdW53MzZLTDQwa1Q0amdGSXNKOWdsazhMS3hUNUVSV0haait0RXNkaWdQMk5HbGJiVzA9",
   "https://www.luebtheen.de/downloads/datei/OWU0ODU3NWIxZThhNWUwMHFIcVh0a3RkVkx5T0JSZ2V4emp4Q05HVnN5cGdpcC9tYll3RTRlc2FoZEpXK1gxek5kZ1hyck5Sc24vS0pTMWZwWUc5MjZ2Z2ZsOHBUUHFyMEZ6Qy9JVkVOWFUzNkQxRXIwa3dabnFmNTNsSjdXZ1pnN0oyUEdCQy9kWHZITk95aG5IcXhuSGpFbmwzK2NuRzVFb0JyZzhtWmJWcHFHS3VMcnIyeHppYVFkSlU3bEUxSVVyazF1TjhSa3lOcEFoeDBPMVZWNG9xTzcxMmoyQlB1WFhUREpmUzJUeVRTNFRKRnJERmlhWGJ4RHE2VHRhZ3BQcUJGdHplY3FtdHViK2Q",
   "https://www.luebtheen.de/medien/dokumente/2026_08_18_bekanntmachung_einsicht_ins_waehlerverzeichnis_und_die_erteilung_von_wahlscheinen.pdf?20260907143706",
@@ -3653,9 +3736,12 @@
   "https://www.pasewalk.de/wp-content/uploads/2025/12/25-12-01-Uebersichtsplan-Widmung-Vallentinscher-Kamp.pdf",
   "https://www.pasewalk.de/wp-content/uploads/2025/12/25-12-02-Verfuegung-Widmung-Vallentinscher-Kamp.pdf",
   "https://www.pasewalk.de/wp-content/uploads/2026/04/01_Planzeichnung-.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2026/04/01_Planzeichnung-.pdf#0",
   "https://www.pasewalk.de/wp-content/uploads/2026/04/01_Planzeichnung-vom-20.01.2026.pdf",
   "https://www.pasewalk.de/wp-content/uploads/2026/04/02_Begruendung-vom-20.01.2026.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2026/04/02_Begruendung-vom-20.01.2026.pdf#0",
   "https://www.pasewalk.de/wp-content/uploads/2026/04/02_Begruendung.pdf",
+  "https://www.pasewalk.de/wp-content/uploads/2026/04/02_Begruendung.pdf#0",
   "https://www.pasewalk.de/wp-content/uploads/2026/04/03_Umweltbericht-vom-20.01.2026.pdf",
   "https://www.pasewalk.de/wp-content/uploads/2026/04/04_Anlage-zur-Begruendung_A1_Abwaegungsprotokoll-vom-20.01.2026.pdf",
   "https://www.pasewalk.de/wp-content/uploads/2026/04/26-04-10-Bekanntmachung-Eroerterungstermin-Stadt-Pasewalk.pdf",
@@ -3690,16 +3776,19 @@
   "https://www.schoenberger-land.de/media/custom/2618_4049_1.PDF?1769586467",
   "https://www.schoenberger-land.de/media/custom/2618_4080_1.PDF?1772128606",
   "https://www.schoenberger-land.de/media/custom/2618_4122_1.PDF?1774335508",
+  "https://www.schoenberger-land.de/media/custom/2618_4122_1.PDF?1774335508#0",
   "https://www.schoenberger-land.de/media/custom/2618_4147_1.PDF?1776666117",
   "https://www.schoenberger-land.de/media/custom/2618_4193_1.PDF?1779777649",
   "https://www.schoenberger-land.de/media/custom/2618_4237_1.PDF?1782109010",
   "https://www.schoenberger-land.de/media/custom/2618_4275_1.PDF?1784279363",
   "https://www.schoenberger-land.de/media/custom/2618_4320_1.PDF?1787812272",
+  "https://www.schoenberger-land.de/media/custom/2618_4320_1.PDF?1787812272#0",
   "https://www.schoenberger-land.de/media/custom/2618_4341_1.PDF?1789972258",
   "https://www.schoenberger-land.de/media/custom/2618_4390_1.PDF?1792515289",
   "https://www.schoenberger-land.de/media/custom/2618_4440_1.PDF?1795505721",
   "https://www.schwaan.de/wp-content/uploads/0_Bekanntmachung-Auslegung_2026-07-20.pdf",
   "https://www.schwaan.de/wp-content/uploads/1_B-Plan-Planzeichnung-Entwurf-A0+_2026-06-08.pdf",
+  "https://www.schwaan.de/wp-content/uploads/1_B-Plan-Planzeichnung-Entwurf-A0+_2026-06-08.pdf#0",
   "https://www.schwaan.de/wp-content/uploads/2_B-Plan-Begruendung-Entwurf_ 2026-06-08.pdf",
   "https://www.schwaan.de/wp-content/uploads/3_B-Plan-Umweltbericht-inkl.Anlagen_ 2026-06-08.pdf",
   "https://www.schwaan.de/wp-content/uploads/4_FFH-Vertraeglichkeitsvorpruefung-inkl.Anlagen_2026-04-27.pdf",
