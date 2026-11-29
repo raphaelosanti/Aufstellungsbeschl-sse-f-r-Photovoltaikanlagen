@@ -68,7 +68,7 @@ BUNDESLAND_KUERZEL = {
 # Keywords
 # --------------------------------------------------------------------------- #
 PV_RE = re.compile(
-    r"photovoltai|solar|\bpv\b|pv-|agri-?pv|freifl[äa]chen-?anlage|sonnenenergie|energiepark",
+    r"photovoltai|fotovoltai|foto-?voltaik|solar|\bpv\b|pv-|ffpv|agri-?pv|freifl[äa]chen-?anlage|sonnenenergie|energiepark",
     re.I,
 )
 PLANUNG_RE = re.compile(
@@ -83,7 +83,7 @@ BESCHLUSS_TYPEN = [
     ("Aufstellungsbeschluss", r"aufstellungsbeschluss|aufstellung\b.{0,40}(bebauungsplan|b-plan)|einleitung (eines|des) (aufstellungs)?verfahren|"
                               r"planaufstellung|aufstellung (der|des|einer|eines)\b.{0,80}(bebauungsplan|flächennutzungsplan|b-plan|bauleitplan)|"
                               r"(?<!antrag auf )(?<!antrag zur )(?<!anfrage auf )(?<!anfrage zur )einleitung (des|eines) bauleitplanverfahrens|"
-                              r"aufstellung\b.{0,60}(vorhabenbezogen|solarpark|photovoltaik)"),
+                              r"aufstellung\b.{0,60}(vorhabenbezogen|solarpark|photovoltaik|fotovoltaik)"),
     ("Frühzeitige Beteiligung", r"fr[üu]hzeitige (öffentlichkeits)?beteiligung|§ ?3 abs\.? ?1|§ ?4 abs\.? ?1"),
     ("Entwurfs-/Auslegungsbeschluss", r"auslegungsbeschluss|offenlage|entwurfsbeschluss|billigung des entwurfs|öffentliche auslegung|veröffentlichung im internet|§ ?3 abs\.? ?2"),
     ("Abwägungsbeschluss", r"abwägung|abwaegung"),
@@ -93,11 +93,11 @@ BESCHLUSS_TYPEN = [
 NEGATIV_RE = re.compile(r"abgelehnt|ablehnung|aufhebung des aufstellungsbeschlusses|einstellung des verfahrens|nicht zugestimmt", re.I)
 
 KONZEPT_RE = [
-    ("Agri-PV", r"agri-?(pv|photovoltaik)|agrophotovoltaik|landwirtschaftliche (doppel|mit)nutzung"),
-    ("Moor-PV", r"moor-?(pv|photovoltaik)|wiedervernässung|moorboden"),
+    ("Agri-PV", r"agri-?(pv|photovoltaik|fotovoltaik)|agro-?(photo|foto)voltaik|landwirtschaftliche (doppel|mit)nutzung"),
+    ("Moor-PV", r"moor-?(pv|photovoltaik|fotovoltaik)|wiedervernässung|moorboden"),
     ("Floating-PV", r"floating|schwimmend"),
     ("Dach-PV", r"dachfläche|aufdach|dach-pv"),
-    ("Freifläche", r"freifl[äa]chen|ff-?pva|pv-?ffa|solarpark|sondergebiet (photovoltaik|solar)"),
+    ("Freifläche", r"freifl[äa]chen|ff-?pva|pv-?ffa|solarpark|sondergebiet (photovoltaik|fotovoltaik|solar)"),
 ]
 
 FIRMA_RE = re.compile(

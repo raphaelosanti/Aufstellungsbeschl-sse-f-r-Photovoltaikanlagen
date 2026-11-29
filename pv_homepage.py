@@ -27,8 +27,8 @@ from pv_amtsblatt import fenster
 FOLGEN = re.compile(
     r"bekanntmach|amtsblatt|mitteilungsblatt|bauleit|bebauungsplan|b-plan|bplan|flaechennutzung|"
     r"flächennutzung|oeffentliche-?bekannt|öffentliche|beteiligung|auslegung|planung|bauen|"
-    r"bekanntgabe|aktuelles|neuigkeiten|nachrichten|solar|photovoltaik|energie|ortsrecht|satzung", re.I)
-PV_URL = re.compile(r"solar|photovoltaik|pv-?park|freiflaech|freifläch", re.I)
+    r"bekanntgabe|aktuelles|neuigkeiten|nachrichten|solar|photovoltaik|fotovoltaik|energie|ortsrecht|satzung", re.I)
+PV_URL = re.compile(r"solar|photovoltaik|fotovoltaik|pv-?park|freiflaech|freifläch", re.I)
 SKIP = re.compile(r"\.(png|jpe?g|gif|svg|css|js|ico|woff2?|zip|mp4|docx?|xlsx?)(\?|$)|mailto:|tel:", re.I)
 MAX_SEITEN = 20
 MAX_TIEFE = 2
