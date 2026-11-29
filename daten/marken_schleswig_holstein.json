@@ -2,6 +2,9 @@
  "Achtrup": {
   "zuletzt": "2026-11-26"
  },
+ "Agethorst|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Ahlefeld-Bistensee": {
   "zuletzt": "2026-11-26"
  },
@@ -39,7 +42,7 @@
   "zuletzt": "2026-11-26"
  },
  "Altenholz": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Altenkrempe": {
   "zuletzt": "2026-11-26"
@@ -48,7 +51,19 @@
   "zuletzt": "2026-11-26"
  },
  "Amt Büsum-Wesselburen": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
+ },
+ "Amt Föhr-Amrum|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Amt Großer Plöner See|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Amt Hohe Elbgeest|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Amt Pellworm|verwaltung": {
+  "zuletzt": "2026-11-29"
  },
  "Appen": {
   "zuletzt": "2026-11-26"
@@ -66,7 +81,10 @@
   "zuletzt": "2026-11-26"
  },
  "Arpsdorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Arpsdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Ascheberg": {
   "zuletzt": "2026-11-26"
@@ -153,7 +171,7 @@
   "zuletzt": "2026-11-26"
  },
  "Basthorst": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Bebensee": {
   "zuletzt": "2026-11-26"
@@ -204,7 +222,7 @@
   "zuletzt": "2026-11-26"
  },
  "Bimöhlen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Bissee": {
   "zuletzt": "2026-11-26"
@@ -237,7 +255,7 @@
   "zuletzt": "2026-11-26"
  },
  "Bokhorst": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Boksee": {
   "zuletzt": "2026-11-26"
@@ -252,7 +270,7 @@
   "zuletzt": "2026-11-26"
  },
  "Bordelum": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Bordesholm": {
   "zuletzt": "2026-11-26"
@@ -261,10 +279,16 @@
   "zuletzt": "2026-11-26"
  },
  "Borgdorf-Seedorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Borgdorf-Seedorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Borgstedt": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Borgstedt|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Borgsum": {
   "zuletzt": "2026-11-26"
@@ -294,13 +318,16 @@
   "zuletzt": "2026-11-26"
  },
  "Bosbüll": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Bothkamp": {
   "zuletzt": "2026-11-26"
  },
  "Bovenau": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Bovenau|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Braak": {
   "zuletzt": "2026-11-26"
@@ -321,7 +348,7 @@
   "zuletzt": "2026-11-26"
  },
  "Bredenbek": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Bredstedt": {
   "zuletzt": "2026-11-26"
@@ -339,13 +366,16 @@
   "zuletzt": "2026-11-26"
  },
  "Brekendorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Breklum": {
   "zuletzt": "2026-11-26"
  },
  "Brickeln": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Brickeln|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Brinjahe": {
   "zuletzt": "2026-11-26"
@@ -369,7 +399,10 @@
   "zuletzt": "2026-11-26"
  },
  "Brunsbüttel": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Brunsbüttel|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Brunsmark": {
   "zuletzt": "2026-11-26"
@@ -396,10 +429,16 @@
   "zuletzt": "2026-11-26"
  },
  "Busdorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Busdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Busenwurth": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Busenwurth|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Bäk": {
   "zuletzt": "2026-11-26"
@@ -450,7 +489,10 @@
   "zuletzt": "2026-11-26"
  },
  "Büttel": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Büttel|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Christiansholm": {
   "zuletzt": "2026-11-26"
@@ -492,7 +534,7 @@
   "zuletzt": "2026-11-26"
  },
  "Dannewerk": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Dassendorf": {
   "zuletzt": "2026-11-26"
@@ -540,10 +582,13 @@
   "zuletzt": "2026-11-26"
  },
  "Dägeling": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Dätgen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Dätgen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Dörnick": {
   "zuletzt": "2026-11-26"
@@ -552,7 +597,7 @@
   "zuletzt": "2026-11-26"
  },
  "Dörpling": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Dörpstedt": {
   "zuletzt": "2026-11-26"
@@ -570,19 +615,22 @@
   "zuletzt": "2026-11-26"
  },
  "Eggebek": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Eggstedt": {
   "zuletzt": "2026-11-26"
  },
  "Ehndorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Ehndorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Einhaus": {
   "zuletzt": "2026-11-26"
  },
  "Eisendorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Ekenis": {
   "zuletzt": "2026-11-26"
@@ -603,13 +651,16 @@
   "zuletzt": "2026-11-26"
  },
  "Ellhöft": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Ellhöft|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Ellingstedt": {
   "zuletzt": "2026-11-26"
  },
  "Elmenhorst": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Elmshorn": {
   "zuletzt": "2026-11-26"
@@ -630,10 +681,10 @@
   "zuletzt": "2026-11-26"
  },
  "Emmelsbüll-Horsbüll": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Enge-Sande": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Engelbrechtsche Wildnis": {
   "zuletzt": "2026-11-26"
@@ -669,7 +720,10 @@
   "zuletzt": "2026-11-26"
  },
  "Felde": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Felde|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Felm": {
   "zuletzt": "2026-11-26"
@@ -681,7 +735,10 @@
   "zuletzt": "2026-11-26"
  },
  "Flensburg": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Flensburg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Flintbek": {
   "zuletzt": "2026-11-26"
@@ -696,7 +753,10 @@
   "zuletzt": "2026-11-26"
  },
  "Freienwill": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Freienwill|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Fresendelf": {
   "zuletzt": "2026-11-26"
@@ -744,7 +804,10 @@
   "zuletzt": "2026-11-26"
  },
  "Geesthacht": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Geesthacht|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Gelting": {
   "zuletzt": "2026-11-26"
@@ -753,7 +816,10 @@
   "zuletzt": "2026-11-26"
  },
  "Geschendorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Geschendorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Gettorf": {
   "zuletzt": "2026-11-26"
@@ -783,7 +849,7 @@
   "zuletzt": "2026-11-26"
  },
  "Gokels": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Goldebek": {
   "zuletzt": "2026-11-26"
@@ -816,7 +882,10 @@
   "zuletzt": "2026-11-26"
  },
  "Grevenkop": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Grevenkop|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Grevenkrug": {
   "zuletzt": "2026-11-26"
@@ -849,7 +918,10 @@
   "zuletzt": "2026-11-26"
  },
  "Groß Kummerfeld": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Groß Kummerfeld|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Groß Niendorf": {
   "zuletzt": "2026-11-26"
@@ -870,7 +942,10 @@
   "zuletzt": "2026-11-26"
  },
  "Groß Sarau": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Groß Sarau|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Groß Schenkenberg": {
   "zuletzt": "2026-11-26"
@@ -885,10 +960,10 @@
   "zuletzt": "2026-11-26"
  },
  "Großenaspe": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Großenbrode": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Großenrade": {
   "zuletzt": "2026-11-26"
@@ -900,7 +975,10 @@
   "zuletzt": "2026-11-26"
  },
  "Großhansdorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Großhansdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Großsolt": {
   "zuletzt": "2026-11-26"
@@ -921,13 +999,19 @@
   "zuletzt": "2026-11-26"
  },
  "Gudendorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Gudendorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Gudow": {
   "zuletzt": "2026-11-26"
  },
  "Göhl": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Göhl|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Göldenitz": {
   "zuletzt": "2026-11-26"
@@ -1011,7 +1095,7 @@
   "zuletzt": "2026-11-26"
  },
  "Hattstedt": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Hattstedtermarsch": {
   "zuletzt": "2026-11-26"
@@ -1050,10 +1134,13 @@
   "zuletzt": "2026-11-26"
  },
  "Heiligenhafen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Heiligenhafen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Heiligenstedten": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Heiligenstedtenerkamp": {
   "zuletzt": "2026-11-26"
@@ -1080,7 +1167,7 @@
   "zuletzt": "2026-11-26"
  },
  "Hemmingstedt": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Hennstedt": {
   "zuletzt": "2026-11-26"
@@ -1119,13 +1206,16 @@
   "zuletzt": "2026-11-26"
  },
  "Hohenwestedt": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Hohenwestedt|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Hohn": {
   "zuletzt": "2026-11-26"
  },
  "Hohwacht": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Hoisdorf": {
   "zuletzt": "2026-11-26"
@@ -1164,10 +1254,13 @@
   "zuletzt": "2026-11-26"
  },
  "Horst": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Horst (Holstein)|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Horstedt": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Hude": {
   "zuletzt": "2026-11-26"
@@ -1176,7 +1269,7 @@
   "zuletzt": "2026-11-26"
  },
  "Humptrup": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Husby": {
   "zuletzt": "2026-11-26"
@@ -1226,6 +1319,9 @@
  "IHK Schleswig-Holstein": {
   "zuletzt": "2026-11-28"
  },
+ "IHK Schleswig-Holstein|ihk": {
+  "zuletzt": "2026-11-29"
+ },
  "Idstedt": {
   "zuletzt": "2026-11-26"
  },
@@ -1233,7 +1329,7 @@
   "zuletzt": "2026-11-26"
  },
  "Jagel": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Jahrsdorf": {
   "zuletzt": "2026-11-26"
@@ -1257,13 +1353,16 @@
   "zuletzt": "2026-11-26"
  },
  "Juliusburg": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Juliusburg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Jörl": {
   "zuletzt": "2026-11-26"
  },
  "Jübek": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Kaaks": {
   "zuletzt": "2026-11-26"
@@ -1272,7 +1371,7 @@
   "zuletzt": "2026-11-26"
  },
  "Kaisborstel": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Kaiser-Wilhelm-Koog": {
   "zuletzt": "2026-11-26"
@@ -1305,7 +1404,7 @@
   "zuletzt": "2026-11-26"
  },
  "Kasseedorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Kastorf": {
   "zuletzt": "2026-11-26"
@@ -1347,7 +1446,7 @@
   "zuletzt": "2026-11-26"
  },
  "Klanxbüll": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Klappholz": {
   "zuletzt": "2026-11-26"
@@ -1369,7 +1468,7 @@
  },
  "Klein Pampau": {
   "si_max": 19594,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Klein Rheide": {
   "zuletzt": "2026-11-26"
@@ -1399,7 +1498,7 @@
   "zuletzt": "2026-11-26"
  },
  "Klixbüll": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Koberg": {
   "zuletzt": "2026-11-26"
@@ -1422,11 +1521,44 @@
  "Kotzenbüll": {
   "zuletzt": "2026-11-26"
  },
+ "Kreis Dithmarschen|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Kreis Herzogtum Lauenburg|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Kreis Nordfriesland|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Kreis Ostholstein|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Kreis Pinneberg|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Kreis Plön|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Kreis Rendsburg-Eckernförde|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Kreis Schleswig-Flensburg|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Kreis Segeberg|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Kreis Steinburg|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Kreis Stormarn|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
  "Krempdorf": {
   "zuletzt": "2026-11-26"
  },
  "Krempe": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Krempel": {
   "zuletzt": "2026-11-26"
@@ -1445,7 +1577,7 @@
  },
  "Krokau": {
   "si_max": 17957,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Kronprinzenkoog": {
   "zuletzt": "2026-11-26"
@@ -1460,10 +1592,16 @@
   "zuletzt": "2026-11-26"
  },
  "Kropp": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Kropp|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Krukow": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Krukow|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Krummbek": {
   "zuletzt": "2026-11-26"
@@ -1559,7 +1697,10 @@
   "zuletzt": "2026-11-26"
  },
  "Langwedel": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Langwedel|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Lankau": {
   "zuletzt": "2026-11-26"
@@ -1586,7 +1727,10 @@
   "zuletzt": "2026-11-26"
  },
  "Lehe": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Lehe|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Lehmkuhlen": {
   "zuletzt": "2026-11-26"
@@ -1634,7 +1778,7 @@
   "zuletzt": "2026-11-26"
  },
  "Looft": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Loop": {
   "zuletzt": "2026-11-26"
@@ -1643,7 +1787,10 @@
   "zuletzt": "2026-11-26"
  },
  "Lottorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Lottorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Luhnstedt": {
   "zuletzt": "2026-11-26"
@@ -1730,7 +1877,10 @@
   "zuletzt": "2026-11-26"
  },
  "Melsdorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Melsdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Meyn": {
   "zuletzt": "2026-11-26"
@@ -1769,7 +1919,10 @@
   "zuletzt": "2026-11-26"
  },
  "Möhnsen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Möhnsen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Mölln": {
   "zuletzt": "2026-11-26"
@@ -1787,7 +1940,7 @@
   "zuletzt": "2026-11-26"
  },
  "Mühbrook": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Mühlenbarbek": {
   "zuletzt": "2026-11-26"
@@ -1811,7 +1964,10 @@
   "zuletzt": "2026-11-26"
  },
  "Negernbötel": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Negernbötel|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Nehms": {
   "zuletzt": "2026-11-26"
@@ -1826,7 +1982,10 @@
   "zuletzt": "2026-11-26"
  },
  "Neu Duvenstedt": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
+ },
+ "Neu Duvenstedt|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Neuberend": {
   "zuletzt": "2026-11-26"
@@ -1835,7 +1994,7 @@
   "zuletzt": "2026-11-26"
  },
  "Neuenbrook": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Neuendorf b. Elmshorn": {
   "zuletzt": "2026-11-26"
@@ -1847,7 +2006,7 @@
   "zuletzt": "2026-11-26"
  },
  "Neuenkirchen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Neufeld": {
   "zuletzt": "2026-11-26"
@@ -1860,10 +2019,10 @@
  },
  "Neumünster": {
   "si_max": 9776,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Neustadt in Holstein": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Neuwittenbek": {
   "zuletzt": "2026-11-26"
@@ -1899,7 +2058,7 @@
   "zuletzt": "2026-11-26"
  },
  "Nindorf": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Norddeich": {
   "zuletzt": "2026-11-26"
@@ -1929,7 +2088,7 @@
   "zuletzt": "2026-11-27"
  },
  "Nortorf": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Nottfeld": {
   "zuletzt": "2026-11-27"
@@ -1967,6 +2126,9 @@
  "Oeversee": {
   "zuletzt": "2026-11-27"
  },
+ "Oeversee|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Offenbüttel": {
   "zuletzt": "2026-11-27"
  },
@@ -1975,7 +2137,7 @@
  },
  "Oldendorf": {
   "si_max": 5318,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Oldenswort": {
   "zuletzt": "2026-11-27"
@@ -2053,7 +2215,7 @@
   "zuletzt": "2026-11-27"
  },
  "Portal DiPlanung Schleswig-Holstein": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Postfeld": {
   "zuletzt": "2026-11-27"
@@ -2115,6 +2277,9 @@
  "Ratzeburg": {
   "zuletzt": "2026-11-27"
  },
+ "Ratzeburg|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Rehm-Flehde-Bargen": {
   "zuletzt": "2026-11-27"
  },
@@ -2126,7 +2291,7 @@
  },
  "Rendsburg": {
   "si_max": 7015,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Rethwisch": {
   "zuletzt": "2026-11-27"
@@ -2136,6 +2301,9 @@
  },
  "Rickert": {
   "zuletzt": "2026-11-27"
+ },
+ "Rickling|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Rieseby": {
   "zuletzt": "2026-11-27"
@@ -2209,6 +2377,9 @@
  "Saustrup": {
   "zuletzt": "2026-11-27"
  },
+ "Saustrup|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Schaalby": {
   "zuletzt": "2026-11-27"
  },
@@ -2218,11 +2389,17 @@
  "Schackendorf": {
   "zuletzt": "2026-11-27"
  },
+ "Schackendorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Schafflund": {
   "zuletzt": "2026-11-27"
  },
  "Schafstedt": {
   "zuletzt": "2026-11-27"
+ },
+ "Schafstedt|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Schalkholz": {
   "zuletzt": "2026-11-27"
@@ -2254,6 +2431,12 @@
  "Schlesen": {
   "zuletzt": "2026-11-27"
  },
+ "Schleswig-Holstein|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Schleswig|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Schlichting": {
   "zuletzt": "2026-11-27"
  },
@@ -2281,6 +2464,9 @@
  "Schwarzenbek": {
   "zuletzt": "2026-11-27"
  },
+ "Schwarzenbek|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Schwedeneck": {
   "zuletzt": "2026-11-27"
  },
@@ -2289,6 +2475,12 @@
  },
  "Schwesing": {
   "zuletzt": "2026-11-27"
+ },
+ "Schwissel|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
+ "Schönbek|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Schönberg": {
   "zuletzt": "2026-11-27"
@@ -2301,6 +2493,9 @@
  },
  "Schülldorf": {
   "zuletzt": "2026-11-27"
+ },
+ "Schülldorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Schülp b. Rendsburg": {
   "zuletzt": "2026-11-27"
@@ -2330,7 +2525,7 @@
   "zuletzt": "2026-11-27"
  },
  "Selk": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Seth": {
   "zuletzt": "2026-11-27"
@@ -2389,8 +2584,14 @@
  "Stapelfeld": {
   "zuletzt": "2026-11-27"
  },
+ "Stapelfeld|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Stedesand": {
   "zuletzt": "2026-11-27"
+ },
+ "Steenfeld|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Steinburg": {
   "zuletzt": "2026-11-27"
@@ -2400,6 +2601,9 @@
  },
  "Steinhorst": {
   "zuletzt": "2026-11-27"
+ },
+ "Stelle-Wittenwurth|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Sterley": {
   "zuletzt": "2026-11-27"
@@ -2422,6 +2626,9 @@
  "Stolpe": {
   "zuletzt": "2026-11-27"
  },
+ "Stolpe|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Stoltebüll": {
   "zuletzt": "2026-11-27"
  },
@@ -2436,6 +2643,9 @@
  },
  "Strukdorf": {
   "zuletzt": "2026-11-27"
+ },
+ "Strukdorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Struvenhütten": {
   "zuletzt": "2026-11-27"
@@ -2490,6 +2700,9 @@
  },
  "Südermarsch": {
   "zuletzt": "2026-11-27"
+ },
+ "Südermarsch|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Süderstapel": {
   "zuletzt": "2026-11-27"
@@ -2554,6 +2767,9 @@
  "Tolk": {
   "zuletzt": "2026-11-27"
  },
+ "Tornesch|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Trappenkamp": {
   "zuletzt": "2026-11-27"
  },
@@ -2577,7 +2793,7 @@
  },
  "Tönning": {
   "si_max": 304,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Tümlauer-Koog": {
   "zuletzt": "2026-11-27"
@@ -2605,6 +2821,9 @@
  },
  "Viöl": {
   "zuletzt": "2026-11-27"
+ },
+ "Viöl|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Vollerwiek": {
   "zuletzt": "2026-11-27"
@@ -2644,13 +2863,16 @@
  },
  "Wasbek": {
   "si_max": 1339,
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Weddelbrook": {
-  "zuletzt": "2026-11-28"
+  "zuletzt": "2026-11-29"
  },
  "Weede": {
   "zuletzt": "2026-11-27"
+ },
+ "Weede|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Weesby": {
   "zuletzt": "2026-11-27"
@@ -2819,24 +3041,251 @@
   "https://www.tellingstedt.de/gemeinde/energie/download/Quartierskonzept_Tellingstedt.pdf": "2026-11-27",
   "https://www.vg-barmstedt-hoernerkirchen.de/fileadmin/bilder/Amt_Hoernerkirchen/Bokel/Bebauungsplan_9/OEffentliche_Auslegung_B9/C_RK-Solar_Teil-II.pdf": "2026-11-27"
  },
+ "_regex": {
+  "version": 2
+ },
  "_verworfen": [
-  "https://bis.rendsburg.de/vo0050.asp?__kvonr=8797",
-  "https://ratsinfo.amt-probstei.de/bi/to0050.php?__ktonr=89520",
-  "https://ratsinfo.amt-probstei.de/bi/to0050.php?__ktonr=89561",
-  "https://ratsinfo.amt-probstei.de/bi/to0050.php?__ktonr=89578",
-  "https://ratsinfo.amt-probstei.de/bi/to0050.php?__ktonr=90751",
-  "https://ratsinfo.amt-probstei.de/bi/vo0050.php?__kvonr=19094",
+  "http://amt-bokhorst-wankendorf.de/wp-content/uploads/2021/08/broschuere_amt-bokhorst-wankendorf.pdf",
+  "http://www.amt-horst-herzhorn.de/fileadmin/Gemeinde/Dateien/Grundsteuerreform_ab_2025/Hebesaetze_2025_01.pdf",
+  "http://www.amt-horst-herzhorn.de/fileadmin/Gemeinde/Dateien/Grundsteuerreform_ab_2025/Musterbescheid_Homepage_01.pdf",
+  "http://www.amt-horst-herzhorn.de/fileadmin/Gemeinde/Dateien/Kleiderkammer/Kleiderkammer_Termine_2026.pdf",
+  "http://www.amt-leezen.de/fileadmin/Dateien/Buergerservice/pi_uaz_mpw0e_lt.pdf",
+  "http://www.amt-mittelholstein.de/fileadmin/Amt_Mittelholstein/Verwaltung_Kommunalpolitik/Wissenswertes___Nuetzliches/Amtsblatt/2026/Amtsblatt_des_Amtes_Mittelholstein_Nr._76_vom_10.11.2026.pdf",
+  "http://www.amt-mittelholstein.de/fileadmin/Amt_Mittelholstein/Verwaltung_Kommunalpolitik/Wissenswertes___Nuetzliches/Amtsblatt/2026/Amtsblatt_des_Amtes_Mittelholstein_Nr._77_vom_13.11.2026.pdf",
+  "http://www.amt-mittelholstein.de/fileadmin/Amt_Mittelholstein/Verwaltung_Kommunalpolitik/Wissenswertes___Nuetzliches/Amtsblatt/2026/Amtsblatt_des_Amtes_Mittelholstein_Nr._78_vom_17.11.2026.pdf",
+  "http://www.amt-mittelholstein.de/fileadmin/Amt_Mittelholstein/Verwaltung_Kommunalpolitik/Wissenswertes___Nuetzliches/Amtsblatt/2026/Amtsblatt_des_Amtes_Mittelholstein_Nr._79_vom_20.11.2026.pdf",
+  "http://www.amt-mittelholstein.de/fileadmin/Amt_Mittelholstein/Verwaltung_Kommunalpolitik/Wissenswertes___Nuetzliches/Amtsblatt/2026/Amtsblatt_des_Amtes_Mittelholstein_Nr._80_vom_24.11.2026.pdf",
+  "http://www.amt-mittelholstein.de/fileadmin/Amt_Mittelholstein/Verwaltung_Kommunalpolitik/Wissenswertes___Nuetzliches/Amtsblatt/2026/Amtsblatt_des_Amtes_Mittelholstein_Nr._81_vom_27.11.2026.pdf",
+  "https://kropp.de/wp-content/uploads/2026/11/16.11.2026-091517-AI-2026-Ausbruch-RD-Bargstall-16.11.2026-0116C7F4.docx-Sonstiges.pdf",
+  "https://lauenburg.de/pdf/bekanntmachungen/2026/2026-05-26-Einladung-Stadtvertretung-03-06-2026.pdf",
+  "https://lauenburg.de/pdf/bekanntmachungen/2026/2026-05-29-Einladung-BPA-08-06-2026.pdf",
+  "https://lauenburg.de/pdf/bekanntmachungen/2026/2026-06-02_Einladung-Ausschuss-GST-10-06-2026.pdf",
+  "https://lauenburg.de/pdf/bekanntmachungen/2026/2026-06-04_II_Aenderungsatzung_Traegerschaft_OGS.pdf",
+  "https://lauenburg.de/pdf/bekanntmachungen/2026/2026-06-04_Satzung_Benutzungsgebuehren_OGS.pdf",
+  "https://lauenburg.de/pdf/bekanntmachungen/2026/2026-06-04_Satzung_Traegerschaft_OGS.pdf",
+  "https://lauenburg.de/pdf/bekanntmachungen/2026/2026-06-05_Hebesatzsatzung_2026_2027.pdf",
+  "https://lauenburg.de/pdf/bekanntmachungen/2026/2026-06-10_Einladung-HA-18-06-2026.pdf",
+  "https://lauenburg.de/pdf/bekanntmachungen/2026/2026-06-10_Satzung-Stadtarchiv-2026.pdf",
+  "https://lauenburg.de/pdf/bekanntmachungen/2026/2026-07-01_Aufhebungssatzung_Ortsgestaltungssatzung.pdf",
+  "https://lauenburg.de/pdf/bekanntmachungen/2026/2026-07-02_II_Hauptsatzungsaenderung_Bauturbo.pdf",
+  "https://lauenburg.de/pdf/bekanntmachungen/2026/2026-07-14_Wahlaufruf_Seniorenbeirat_10-09-2026.pdf",
+  "https://lauenburg.de/pdf/bekanntmachungen/2026/2026-08-12_Einladung-HA-20-08-2026.pdf",
+  "https://lauenburg.de/pdf/bekanntmachungen/2026/2026-09-01_Einladung-GST-09-09-2026.pdf",
+  "https://lauenburg.de/pdf/bekanntmachungen/2026/2026-09-11_Einladung-Ausschuss-UED-21-09-2026.pdf",
+  "https://lauenburg.de/pdf/bekanntmachungen/2026/2026-09-15-Einladung-HA-24-09-2026.pdf",
+  "https://lauenburg.de/pdf/bekanntmachungen/2026/2026-09-21_Einladung_StV_29-09-2026.pdf",
+  "https://lauenburg.de/pdf/bekanntmachungen/2026/2026-09-25_Einladung-Ausschuss-BSK-06-10-2026.pdf",
+  "https://lauenburg.de/pdf/bekanntmachungen/2026/2026-10-02_3_Aenderung_Entschaedigungssatzung.pdf",
+  "https://lauenburg.de/pdf/bekanntmachungen/2026/2026-10-02_4_Aenderung-Geschaeftsordnung_Behindertenbeauftragter.pdf",
   "https://ratsinfo.amt-probstei.de/bi/vo0050.php?__kvonr=20588",
   "https://ratsinfo.toenning.de/bi/to0050.asp?__ktonr=2953",
   "https://ratsinfo.toenning.de/bi/to0050.asp?__ktonr=3070",
   "https://ratsinfo.toenning.de/bi/to0050.asp?__ktonr=3365",
   "https://ratsinfo.toenning.de/bi/vo0050.asp?__kvonr=241",
-  "https://sessionnet.amt-buechen.eu/bi/vo0050.php?__kvonr=10920",
-  "https://sessionnet.amt-buechen.eu/bi/vo0050.php?__kvonr=11062",
-  "https://sessionnet.amt-buechen.eu/bi/vo0050.php?__kvonr=11177",
-  "https://sessionnet.amt-buechen.eu/bi/vo0050.php?__kvonr=11382",
-  "https://sessionnet.amt-buechen.eu/bi/vo0050.php?__kvonr=11471",
-  "https://sessionnet.amt-buechen.eu/bi/vo0050.php?__kvonr=13597",
-  "https://www.ihk.de/schleswig-holstein/standortpolitik/raumordnung-regionalfoerderung/bauleitplanverfahren-ploen-1378658#79723ef27586"
+  "https://www.amt-achterwehr.de/fileadmin/Bilder/Buergerservice/Archiv_des_Amtes/Archivbibliothek_Achterwehr_12_2025.pdf",
+  "https://www.amt-achterwehr.de/fileadmin/Downloads/Gemeinden/Felde/Aktuelles/Merkblatt_FJNF.pdf",
+  "https://www.amt-achterwehr.de/fileadmin/Downloads/Gemeinden/Krummwisch/2020_1.pdf",
+  "https://www.amt-achterwehr.de/fileadmin/Downloads/Gemeinden/Krummwisch/2020_2.pdf",
+  "https://www.amt-achterwehr.de/fileadmin/Downloads/Gemeinden/Krummwisch/2021_1.pdf",
+  "https://www.amt-achterwehr.de/fileadmin/Downloads/Gemeinden/Krummwisch/2021_2a.pdf",
+  "https://www.amt-achterwehr.de/fileadmin/Downloads/Gemeinden/Krummwisch/2021_3c.pdf",
+  "https://www.amt-achterwehr.de/fileadmin/Downloads/Gemeinden/Krummwisch/2021_4.pdf",
+  "https://www.amt-achterwehr.de/fileadmin/Downloads/Gemeinden/Krummwisch/2022_1k.pdf",
+  "https://www.amt-achterwehr.de/fileadmin/Downloads/Gemeinden/Krummwisch/2022_2k.pdf",
+  "https://www.amt-achterwehr.de/fileadmin/Downloads/Gemeinden/Krummwisch/2022_3a.pdf",
+  "https://www.amt-achterwehr.de/fileadmin/Downloads/Gemeinden/Krummwisch/2022_4a.pdf",
+  "https://www.amt-achterwehr.de/fileadmin/Downloads/Gemeinden/Krummwisch/2023_1a.pdf",
+  "https://www.amt-achterwehr.de/fileadmin/Downloads/Gemeinden/Krummwisch/2023_2a.pdf",
+  "https://www.amt-achterwehr.de/fileadmin/Downloads/Gemeinden/Krummwisch/2023_3a.pdf",
+  "https://www.amt-achterwehr.de/fileadmin/Downloads/Gemeinden/Krummwisch/2023_4a.pdf",
+  "https://www.amt-achterwehr.de/fileadmin/Downloads/Gemeinden/Krummwisch/2024_1a.pdf",
+  "https://www.amt-achterwehr.de/fileadmin/Downloads/Gemeinden/Krummwisch/2024_2a.pdf",
+  "https://www.amt-achterwehr.de/fileadmin/Downloads/Gemeinden/Krummwisch/2024_3.pdf",
+  "https://www.amt-achterwehr.de/fileadmin/Downloads/Gemeinden/Krummwisch/2024_4.pdf",
+  "https://www.amt-burg-st-michaelisdonn.de/media/custom/2850_3555_1.PDF?1776082250",
+  "https://www.amt-burg-st-michaelisdonn.de/media/custom/2850_3574_1.PDF?1776083820",
+  "https://www.amt-burg-st-michaelisdonn.de/media/custom/2850_3575_1.PDF?1776084011",
+  "https://www.amt-burg-st-michaelisdonn.de/media/custom/2850_3576_1.PDF?1776084465",
+  "https://www.amt-burg-st-michaelisdonn.de/media/custom/2850_3577_1.PDF?1776084586",
+  "https://www.amt-burg-st-michaelisdonn.de/media/custom/2850_3578_1.PDF?1776084666",
+  "https://www.amt-burg-st-michaelisdonn.de/media/custom/2850_3592_1.PDF?1777272018",
+  "https://www.amt-burg-st-michaelisdonn.de/media/custom/2850_3613_1.PDF?1779438955",
+  "https://www.amt-burg-st-michaelisdonn.de/media/custom/2850_3614_1.PDF?1779439169",
+  "https://www.amt-burg-st-michaelisdonn.de/media/custom/2850_3615_1.PDF?1779779330",
+  "https://www.amt-burg-st-michaelisdonn.de/media/custom/2850_3620_1.PDF?1779779585",
+  "https://www.amt-burg-st-michaelisdonn.de/media/custom/2850_3622_1.PDF?1779943132",
+  "https://www.amt-burg-st-michaelisdonn.de/media/custom/2850_3638_1.PDF?1782219461",
+  "https://www.amt-burg-st-michaelisdonn.de/media/custom/2850_3662_1.PDF?1788949078",
+  "https://www.amt-burg-st-michaelisdonn.de/media/custom/2850_3674_1.PDF?1791970291",
+  "https://www.amt-burg-st-michaelisdonn.de/media/custom/2850_3683_1.PDF?1793690987",
+  "https://www.amt-burg-st-michaelisdonn.de/media/custom/2850_3686_1.PDF?1793693921",
+  "https://www.amt-burg-st-michaelisdonn.de/media/custom/2850_3695_1.PDF?1795176762",
+  "https://www.amt-heider-umland.de/fileadmin/inhalte/Amt/Bekanntmachungen_versch._GKZ/Entsch%C3%A4digungsatzung2027Amt.pdf",
+  "https://www.amt-heider-umland.de/fileadmin/inhalte/Amt/Hauptsatzung_Amt_neu_ab_01.01.2027.pdf",
+  "https://www.amt-heider-umland.de/fileadmin/inhalte/Wesseln/Bauleitplanung/Bekanntmachung_Veroeffentlichung_4._%C3%84nderung_B-Plan_5_Wesseln.pdf",
+  "https://www.amt-horst-herzhorn.de/fileadmin/Gemeinde/Bilder/Aktuelles/Schiedsamt/Info-Flyer-BDS.pdf",
+  "https://www.amt-huettener-berge.de/fileadmin/Bilder/AoeR/02.12.2026_Verwaltungsrat_AoeR_.pdf",
+  "https://www.amt-huettener-berge.de/fileadmin/Bilder/Gemeinden/Ascheffel/03.12.2026_Schulverbandsversammlung_Schulverband_Ascheffel.pdf",
+  "https://www.amt-huettener-berge.de/fileadmin/Bilder/Gemeinden/Borgstedt/03.12.2026_Gemeindevertretung_.pdf",
+  "https://www.amt-huettener-berge.de/fileadmin/Bilder/Gemeinden/Buensdorf/03.12.2026_Einwohnerversammlung_Buensdorf_.pdf",
+  "https://www.amt-huettener-berge.de/fileadmin/Bilder/Gemeinden/Osterby/02.12.2026_Gemeindevertretung_Osterby_.pdf",
+  "https://www.amt-huettener-berge.de/fileadmin/Bilder/Gemeinden/Owschlag/01.12.2026_Finanz-_und_Personalausschuss_Owschlag_.pdf",
+  "https://www.amt-huettener-berge.de/fileadmin/Bilder/Gemeinden/Sehestedt/01.12.2026_Gemeindevertretung_Sehestedt.pdf",
+  "https://www.amt-huettener-berge.de/fileadmin/Download/Nachrichten/Bekanntmachung_Wahlergebnis_Amt.pdf",
+  "https://www.amt-huettener-berge.de/fileadmin/Download/Nachrichten/Wahlbekanntmachung_-_alle_Gemeinden_-_fuers_Internet_ohne_Un.pdf",
+  "https://www.amt-huettener-berge.de/fileadmin/Download/Nachrichten/Wahlbekanntmachung_Bundestagswahl_2025_-_alle_Gemeinden_-_oh.PDF",
+  "https://www.amt-huettener-berge.de/fileadmin/Download/Wahlen/Bekanntmachung_ueber_das_Recht_auf_Einsicht_in_das_Waehlerve.pdf",
+  "https://www.amt-luetau.de/pdf/bekanntmachungen/2026/2026-03-23_Haushaltssatzung_Gemeinde_Luetau_2026.pdf",
+  "https://www.amt-luetau.de/pdf/bekanntmachungen/2026/2026-06-23_1_Aenderungssatzung-Hundesteuer-Krukow_2026.pdf",
+  "https://www.amt-luetau.de/pdf/bekanntmachungen/2026/2026-06-24_Einladung-Amtsausschuss-02-07-2026.pdf",
+  "https://www.amt-luetau.de/pdf/bekanntmachungen/2026/2026-06-30_1_Aenderungssatzung-Hundesteuer-Dalldorf_2026.pdf",
+  "https://www.amt-luetau.de/pdf/bekanntmachungen/2026/2026-07-01_1_Aenderungssatzung-Hundesteuer-Schnakenbek_2026.pdf",
+  "https://www.amt-luetau.de/pdf/bekanntmachungen/2026/2026-07-08_1_Aenderungssatzung-Hundesteuer-Kruezen_2026.pdf",
+  "https://www.amt-luetau.de/pdf/bekanntmachungen/2026/2026-07-10_1_Aenderungssatzung-Hundesteuer-Wangelau_2026.pdf",
+  "https://www.amt-luetau.de/pdf/bekanntmachungen/2026/2026-08-20_1_Aenderungssatzung-Juliusburg_2026.pdf",
+  "https://www.amt-luetau.de/pdf/bekanntmachungen/2026/2026-08-28_1_Aenderungssatzung-Hundesteuer-Basedow_2026.pdf",
+  "https://www.amt-luetau.de/pdf/bekanntmachungen/2026/2026-09-02_1_Aenderungssatzung-Hundesteuer-Lanze_2026.pdf",
+  "https://www.amt-luetau.de/pdf/bekanntmachungen/2026/2026-09-09_Einladung-GV-Luetau-17-09-2026.pdf",
+  "https://www.amt-luetau.de/pdf/bekanntmachungen/2026/2026-09-14-Einladung-GV-Buchhorst-22-09-2026.pdf",
+  "https://www.amt-luetau.de/pdf/bekanntmachungen/2026/2026-09-14-Einladung-GV-Schnakenbek-22-09-2026.pdf",
+  "https://www.amt-luetau.de/pdf/bekanntmachungen/2026/2026-09-16_1_Aenderung-Hauptsatzung-Amt-Luetau.pdf",
+  "https://www.amt-luetau.de/pdf/bekanntmachungen/2026/2026-09-18_2_Aenderungssatzung-Hundesteuersatzung-Luetau_2026.pdf",
+  "https://www.amt-luetau.de/pdf/bekanntmachungen/2026/2026-09-23_1_Aenderungssatzung-Hundesteuer-Buchhorst_2026.pdf",
+  "https://www.amt-luetau.de/pdf/bekanntmachungen/2026/2026-09-23_Einladung-GV-Wangelau-01-10-2026.pdf",
+  "https://www.amt-luetau.de/pdf/bekanntmachungen/2026/2026-10-05_I_Nachtragshaushaltssatzung-Kruezen-Haushaltsjahr-2026.pdf",
+  "https://www.amt-luetau.de/pdf/bekanntmachungen/2026/2026_09_22-Benutzungs-und-Gebuehrensatzung-fuer-den-Gemeinschaftsraum-der-Gemeinde-Wangelau.pdf",
+  "https://www.amt-luetau.de/pdf/bekanntmachungen/2026/2026_10_27_Bekanntmachung-Elbe-Sahms_1PAe.pdf",
+  "https://www.amt-nortorfer-land.de/fileadmin/Amt/Dateien/Amtliches_Bekanntmachungsblatt/2026/2026-10-23_02_Bekanntmachungsblatt.pdf",
+  "https://www.amt-nortorfer-land.de/fileadmin/Amt/Dateien/Amtliches_Bekanntmachungsblatt/2026/2026-10-30_02_Bekanntmachungsblatt2.pdf",
+  "https://www.amt-nortorfer-land.de/fileadmin/Amt/Dateien/Amtliches_Bekanntmachungsblatt/2026/2026-11-06_02_Bekanntmachungsblatt.pdf",
+  "https://www.amt-nortorfer-land.de/fileadmin/Amt/Dateien/Amtliches_Bekanntmachungsblatt/2026/2026-11-13_02_Bekanntmachungsblatt.pdf",
+  "https://www.amt-nortorfer-land.de/fileadmin/Amt/Dateien/Amtliches_Bekanntmachungsblatt/2026/2026-11-20_02_Bekanntmachungsblatt.pdf",
+  "https://www.amt-nortorfer-land.de/fileadmin/Amt/Dateien/Amtliches_Bekanntmachungsblatt/2026/2026-11-27_02_Bekanntmachungsblatt.pdf",
+  "https://www.amt-nortorfer-land.de/fileadmin/Amt/Dateien/Sonstiges/layout_nortorfer_land_1856_wz.pdf",
+  "https://www.amt-oldenburg-land.de/fileadmin/Amt/Dateien/Amtliche_Bekanntmachungen/Gro%C3%9Fenbrode/Nr._6_vom_26.11.2026.pdf",
+  "https://www.amt-oldenburg-land.de/fileadmin/Amt/Dateien/Amtliche_Bekanntmachungen/Heringsdorf/Nr._2_vom_27.11.2026.pdf",
+  "https://www.amt-schenefeld.de/fileadmin/Amt/Dateien/Amtliche_Bekanntmachungen/Amt_Schenefeld/2023/Widerspruchsrecht_nach____36_Abs._2_des_Bundesmeldegesetzes-BMG__Beka_285-2023.pdf",
+  "https://www.amt-schenefeld.de/fileadmin/Amt/Dateien/Amtliche_Bekanntmachungen/Amt_Schenefeld/2024/2024.10.09_Hauptausschusses_des_Amtes_Schenefeld.pdf",
+  "https://www.amt-schenefeld.de/fileadmin/Amt/Dateien/Amtliche_Bekanntmachungen/Amt_Schenefeld/2024/Anordnung_Abbrennverbot_Gemeinde_Schenefeld.pdf",
+  "https://www.amt-schenefeld.de/fileadmin/Amt/Dateien/Amtliche_Bekanntmachungen/Amt_Schenefeld/2024/Bekanntmachung_Nr._Widerspruchsrecht.pdf",
+  "https://www.amt-schenefeld.de/fileadmin/Amt/Dateien/Amtliche_Bekanntmachungen/Amt_Schenefeld/2024/Einladung_Amtsausschuss_21.11.2024_01.pdf",
+  "https://www.amt-schenefeld.de/fileadmin/Amt/Dateien/Amtliche_Bekanntmachungen/Amt_Schenefeld/2024/Einladung_Hauptausschss_06.11.2024.pdf",
+  "https://www.amt-schenefeld.de/fileadmin/Amt/Dateien/Amtliche_Bekanntmachungen/Amt_Schenefeld/2024/Einladung_Schulausschuss_Schenfeld_19.11.2024.pdf",
+  "https://www.amt-schenefeld.de/fileadmin/Amt/Dateien/Amtliche_Bekanntmachungen/Amt_Schenefeld/2025/2025-11-20_Amt_EL_x3l5.pdf",
+  "https://www.amt-schenefeld.de/fileadmin/Amt/Dateien/Amtliche_Bekanntmachungen/Amt_Schenefeld/2025/2025-12-10_Amt_EL_xive.pdf",
+  "https://www.amt-schenefeld.de/fileadmin/Amt/Dateien/Amtliche_Bekanntmachungen/Amt_Schenefeld/2025/Abbrennverbot_Amt_fuer_Gemeinde_Schenefeld_2025.docx.pdf",
+  "https://www.amt-schenefeld.de/fileadmin/Amt/Dateien/Amtliche_Bekanntmachungen/Amt_Schenefeld/2025/Einladung_Amt.pdf",
+  "https://www.amt-schenefeld.de/fileadmin/Amt/Dateien/Amtliche_Bekanntmachungen/Amt_Schenefeld/2026/2026-09-09_HASch_EL_i878.pdf",
+  "https://www.amt-schenefeld.de/fileadmin/Amt/Dateien/Amtliche_Bekanntmachungen/Amt_Schenefeld/2026/2026-09-17_SchulA_EL_5qgt.pdf",
+  "https://www.amt-schenefeld.de/fileadmin/Amt/Dateien/Amtliche_Bekanntmachungen/Amt_Schenefeld/2026/2026-10-06_Amt_EL_hna0.pdf",
+  "https://www.amt-schenefeld.de/fileadmin/Amt/Dateien/Amtliche_Bekanntmachungen/Amt_Schenefeld/2026/2026-11-02_SchulA_EL_9875.pdf",
+  "https://www.amt-schenefeld.de/fileadmin/Amt/Dateien/Amtliche_Bekanntmachungen/Amt_Schenefeld/2026/2026-11-19_HASch_EL_qeug.pdf",
+  "https://www.amt-schenefeld.de/fileadmin/Amt/Dateien/Haushaltsplaene/2026/24_-_Amt_Schenefeld_-_Haushaltssatzung_2026.pdf",
+  "https://www.amt-schenefeld.de/fileadmin/Amt/Dateien/Satzungen/Amt_Schenefeld/Hauptsatzung_Amt_2025.pdf",
+  "https://www.amt-schenefeld.de/fileadmin/Amt/Dateien/Satzungen/Amt_Schenefeld/Haushaltssatzung_2024.pdf",
+  "https://www.amt-schenefeld.de/fileadmin/Amt/Dateien/Satzungen/Schenefeld/2026-11-19_aBM_228-2026_Vorkaufsrechtssatzung.pdf",
+  "https://www.amtsiek.de/downloads/datei/MGVhOWQwZDUxMTc4MTEwNWRRbEtCVHU2RUt5Z0xKM0hWUkFoaU1aL3I0WVR5aHJhWFZqTGFQQWtmVW5nRlVJSHRzRWcydGxmRC9jSHVaSWM3STREeVlmZURwVkR6aGxNTis0R0pDWGlJamkrYmk3ZDlTMldPMFprUUM0UUVwdW5QK284Q1ZOYUQ1RnBrdkdUK1pMV0g5ZVU3OEhFaGx6cWN1WjdzZz09",
+  "https://www.amtsiek.de/downloads/datei/MTkyMGY1MzBiYmNkODNiNXBDaHBFVUQ1OERqczdPU3lBTlpvZm1IejZlTTNMQ2dYcHp2RUI2VHEvNVhIbzNwL0tyMWZuNndMdWpTQnVYRmxyc2ZTSE56YS9ISmUxMjNZMy9zTitQVGd4d3ErTFUyZDZxTVJvVW5kdjBqbTJ6NVNaYTloRndUNGFZQzh5SmJHYVkvSUxnWlNOTGl1NnNYUHJ6U1FNMXpuTmgyU3NTZ1ZNM3ZNWmg5czU3OD0",
+  "https://www.amtsiek.de/downloads/datei/MWEzMWVkMzQ2YmMxZmVmMXpSUEdQZW05UGNrTytqclhQUTFqZk5TR2ZEcmVIQmVzUnZnZ1k5T0tKbTg5ZmpZeU1TYktGUExXNFVGNndnUE5YcGlVb3h4UnBYdy82dWR0NXhvN1kwaU5GYWc3ODJGWCtPY25WMGJuUFkxeXRMYjRNa0pCcDBSYjdqSFg3RDRFdXNNUGVIZ2hjM0lBckdLOHNCYitTdz09",
+  "https://www.amtsiek.de/downloads/datei/MjBmYWU5NDE5YzU2MjRjN0tqRmdPYWlFTVNTT2toUGUzMEYrVXRHeUtpalROaGEveWpkdjRSZGQ3bzlEMzdzYTBIcDZjb2hxanRHRVd5VWNIRGtmT1FNTzh0Ymo5TG8rd2JWSWJQeGxHVktFaUxmL3BQdExWT2M5NEhoV0ppS2drYVc1b3F4cXk4NVJ3VVgrcWpRUXlFbVlaaURMK3Y0cW4wU0xlZz09",
+  "https://www.amtsiek.de/downloads/datei/NGYyZDNjNjNlMzkyYTg4Mkl2ZGp2NjZFVWk2ZStJZGJqSkZtbmc5cHduRk1CNldtZTBuem8weDNBT01seXcyVmlkcEp0TTdHTnRENXNuUUQ5Z3c5N3ZtQVVENHNWOGVac2RGRVZvVUNrQS95N2NtaE1nZ1pjWHIzUlBSMDJsSUtQRWQrUUYvbGF3RGZEYXI0VzdweTVwbEJLT042Wi8waHk4Mk02Zz09",
+  "https://www.amtsiek.de/downloads/datei/ODBlODllYmNlYjBiYTNkZlBsVWdocmtqSmx4b3Y2UWFtUzB1SDY5cnFBdnNjcWV1a05rR0RQWkhNRlN6YTlERnE3YzVoakwvYUtRa0FqTzBEMC9FQlAvbEhKVnU0Wi9LOVo0OXROT0VpR3ZxSnlVR1FtK0h3K2lYVElXY002aitnWlRlcWlaYVJnSExvTEl0NnhLMWw5T2l1dXhQN2g0OFJzTnhPZz09",
+  "https://www.amtsiek.de/downloads/datei/YWFkZGYxYTQ2MWU0MGJmYzlyQXVUYXRHSGNWSVhpK05ycTJyV0dMbVhiNENuQVhMZDFmSDZjSlRDd2hpSG41RnplMDRqVG4rb3U3cGZ2ZVZpdG1pY3BEL1YrWkd4RzdVT2wySE55Q0FKVTVpQzRROHFnTGluNGJubzl2dWJUeTRTK2VUa01JVEtsVDU0RHplb0ZkSjI4azZxbCs1Vk9rY3I3YnhhUT09",
+  "https://www.amtsiek.de/downloads/datei/YjUyMDBhOTE0YTBhOWU4ODREcDJTZFJzOU1sMkovN2lhNmQ1aFM3QUp3ZldQUWRQRmNQbFNpU3FycERPMXZDUmtadXRMcnpCcWsvU1hWVmFXbUEvdllFblJVRDNTQk9ZWlc2Sk5yWTNjSnBuVFp5Y2JSNHdBaGthWEdYc1A4QkE3Y2MrR09sSTFaSjkxODlzV0F0YWcrdnVocEczSHJwRDZhSEdmcEk1RzFGUHFiOEVpZHNuVXgwcmNjdz0",
+  "https://www.amtsiek.de/downloads/datei/ZDU1NjRkYTZjZWUxN2I4Zm1FOThLL3l5Y2tOSXZ1K2lMWE5zcnhtUE1HNm9qcFFjcTN3eFpnR0F0c05pNzVtZkJaSHljUzc1QUlESDJoMGc1UllyZzN2ZytHeHFFRGdXcXh3YmZsenlBS2NmQmJJUWM3Zm9kWFNqZ2xsU01ObTQvK3Ard2NyMGNzL0RMdXpKeThhTkp3bEx5dFhKNGhvVVM3SWFjbWZuU2RmSmxyS3VuZ1pqNVZKTGo4UT0",
+  "https://www.amtsiek.de/downloads/datei/ZDhhZDQxMDE1MmExODM4OGZJUG9GdnR1QXRhTjZLdlIrVmhOOXF2YnpHbWk4Wjh5SmxOVWJseDJwelFzVklpOUFkZ2RVUXhDSTlJZGt3ZUI5ZWYxWndFMXpHdEY2WFlqNXdDNlplbnZsVlNqQnM3RzljajlQSTIwQkRLcnR3SWRJVTgwdW5SbXM0SWhoeXA2UGdvVWVXZW03UGYwWDJqZ0FvS3MwR1NlRy9taFVuSmxrc3lLQ0trYlFXOD0",
+  "https://www.amtsiek.de/downloads/datei/ZmI5NDFhOTlhNDYxZTQ0MjJzT2piaGp6RE4rdlBnL2ptVU5wK2hvNTVVMDc4YW1HQU9JRjZ6U2Fqdzhrb2lndzk2cUZqY0tQUGxtUWtPUUtEWWFRRXhVcm92ckxiNkRTVGRXSk9nQ3pmZ2wwS05ZMVpmaUZUUU9OZlZxOHhScUlxRXR5T2IxaDFJdE9NZlBub1hmSkF5SDFyMUkvY2RYazBqQTNLUT09",
+  "https://www.amtsiek.de/downloads/datei/ZmNiZThlMDY5MTVhYjA1YVJndWpxZTkzcFBuY3FMdHZXUWlMdFhYQ1FTVmdvRmY4MzRkOXVYcXF3V3BCT1lnSHdHR3UzQTJIMng2SWJnK204MmhXelhIMWtIM0ZvZjhYTzl5N0tRK0V3ZnZYZGpGQVY4cEpGek9rMi9kdzMwZzQwVXFjU2xsRktKaFFLSkljRzVzanlqVXBtekpYeXo1MFdqaHNlUnBlQm50Q3ZnVy9qbktSN012YnU1MD0",
+  "https://www.bordesholm.de/fileadmin/Amt/Dateien/Archiv_Amt/Archivbibliothek.pdf",
+  "https://www.daetgen.de/fileadmin/Amt/Dateien/Sonstiges/layout_nortorfer_land_1856_wz.pdf",
+  "https://www.daetgen.de/fileadmin/Gemeinde_Daetgen/Dateien/Mitteilungsblatt/Rundbrief_2021.pdf",
+  "https://www.daetgen.de/fileadmin/Gemeinde_Daetgen/Dateien/Mitteilungsblatt/Rundbrief_2022-I.pdf",
+  "https://www.daetgen.de/fileadmin/Gemeinde_Daetgen/Dateien/Mitteilungsblatt/Rundbrief_2022-II.pdf",
+  "https://www.daetgen.de/fileadmin/Gemeinde_Daetgen/Dateien/Mitteilungsblatt/Rundbrief_2023-I.pdf",
+  "https://www.gemeinde-borgstedt.de/fileadmin/Bilder/AoeR/02.12.2026_Verwaltungsrat_AoeR_.pdf",
+  "https://www.gemeinde-borgstedt.de/fileadmin/Bilder/Gemeinden/Borgstedt/03.12.2026_Gemeindevertretung_.pdf",
+  "https://www.gemeinde-rickling.de/fileadmin/Dateien/Amt/Amtsbroschuere.pdf",
+  "https://www.gemeinde-rickling.de/fileadmin/Dateien/Amt/News_und_Veranstaltungen/Bekanntmachungen/Sonstige_Bekanntmachungnen/Bekanntmachung_Widerspruchsrechte_BMG_01.06.2026.pdf",
+  "https://www.gemeinde-rickling.de/fileadmin/Dateien/Gemeinde_Rickling/Bu__rgerservice___Politik/Politik___Ortsrecht/Ortsrecht/2026/4._NTS_Hauptsatzung-Bek.pdf",
+  "https://www.gemeinde-rickling.de/fileadmin/Dateien/Gemeinde_Rickling/Bu__rgerservice___Politik/Ver-___Entsorgung/Abfallentsorgung/Bekanntmachung_Anlieferung_Kompostplatz_Rickling_2026.pdf",
+  "https://www.gemeinde-rickling.de/fileadmin/Dateien/Gemeinde_Rickling/News_und_Veranstaltungen/Bekanntmachungen/Finanzausschuss/2026/2026-11-19_06FinA_BM.pdf",
+  "https://www.gemeinde-rickling.de/fileadmin/Dateien/Gemeinde_Rickling/News_und_Veranstaltungen/Bekanntmachungen/Gemeindevertretung/2026/2026-12-03_06GV_BM.pdf",
+  "https://www.gemeinde-rickling.de/fileadmin/Dateien/Gemeinde_Rickling/News_und_Veranstaltungen/Bekanntmachungen/Schul-_und_Kindertagesstaettenausschuss/2026/2026-11-12_06SchulKiTaA_BM.pdf",
+  "https://www.gemeinde-rickling.de/fileadmin/Dateien/Gemeinde_Rickling/Vereine___Verbaende/Antragsformular_Landfrauen.pdf",
+  "https://www.grosshansdorf.de/dokumente/satzungen-bekanntmachungen/satzungen-schulverband-grosshansdorf/1.-aenderung-der-verbandssatzung-des-schulverbandes-grosshansdorf-vom-20.12.2021.pdf?cid=kj",
+  "https://www.grosshansdorf.de/dokumente/satzungen-bekanntmachungen/satzungen-schulverband-grosshansdorf/2.-aenderung-der-verbandssatzung-des-schulverbandes-grosshansdorf-vom-11.05.2023.pdf?cid=km",
+  "https://www.grosshansdorf.de/dokumente/satzungen-bekanntmachungen/satzungen-schulverband-grosshansdorf/3.-aenderung-der-verbandssatzung-des-schulverbandes-grosshansdorf-vom-03.08.2023.pdf?cid=ky",
+  "https://www.grosshansdorf.de/dokumente/satzungen-bekanntmachungen/satzungen-schulverband-grosshansdorf/4.-aenderung-der-verbandssatzung-des-schulverbandes-grosshansdorf-vom-01.04.2026.pdf?cid=1oj",
+  "https://www.grosshansdorf.de/dokumente/satzungen-bekanntmachungen/satzungen-schulverband-grosshansdorf/geschaeftsordnung-endfassung.pdf?cid=lp",
+  "https://www.grosshansdorf.de/dokumente/satzungen-bekanntmachungen/satzungen-schulverband-grosshansdorf/gescho-vom-22.05.2023-i.-d.-f.-der-1.-aenderung-vom-29.06.2023.pdf?cid=ly",
+  "https://www.grosshansdorf.de/dokumente/satzungen-bekanntmachungen/satzungen-schulverband-grosshansdorf/haushaltssatzung-des-schulverbandes-grosshansdorf-fuer-das-haushaltsjahr-2026.pdf?cid=1ua",
+  "https://www.grosshansdorf.de/dokumente/satzungen-bekanntmachungen/satzungen-schulverband-grosshansdorf/s-g-schulen-alkohol.pdf?cid=l4",
+  "https://www.grosshansdorf.de/dokumente/satzungen-bekanntmachungen/satzungen-schulverband-grosshansdorf/s-g-schulverband-entschaedigung.pdf?cid=l7",
+  "https://www.grosshansdorf.de/dokumente/satzungen-bekanntmachungen/satzungen-schulverband-grosshansdorf/satzung-ueber-stundung-niederschlagung-und-erlass-von-anspruechen-vom-29.08.2016.pdf?cid=lm",
+  "https://www.grosshansdorf.de/dokumente/satzungen-bekanntmachungen/satzungen-schulverband-grosshansdorf/verbandssatzung-des-schulverbandes-grosshansdorf-vom-29.08.2016.pdf?cid=kg",
+  "https://www.grosskummerfeld.de/fileadmin/Dateien/Amt/Amtsbroschuere.pdf",
+  "https://www.grosskummerfeld.de/fileadmin/Dateien/Gemeinde_Gross_Kummerfeld/News_und_Veranstaltungen/Bekanntmachungen/Gemeindevertretung/2026/2026-12-07_04GV_BM.pdf",
+  "https://www.grosskummerfeld.de/fileadmin/Dateien/Gemeinde_Gross_Kummerfeld/News_und_Veranstaltungen/Bekanntmachungen/Gemeindevertretung/2026/20261028_Bek_Namenvergabe.pdf",
+  "https://www.grosskummerfeld.de/fileadmin/Dateien/Gemeinde_Gross_Kummerfeld/News_und_Veranstaltungen/Satzungen/2026/5._NTS_Entsch%C3%A4digungssatzung-Bek.pdf",
+  "https://www.grosskummerfeld.de/fileadmin/Dateien/Gemeinde_Gross_Kummerfeld/Unsere_Gemeinde/Bauen___Wohnen/Bebauungsplaene/Nummer_8/20261120__Bek._Satzungsbeschluss_B-Plan8_korrigiert.pdf",
+  "https://www.heiligenhafen.de/fileadmin/download/Bekanntmachungen/20240611_Einl_oeffentliche_Sitzung_SBR.pdf",
+  "https://www.heiligenhafen.de/fileadmin/download/Bekanntmachungen/Bekanntmachung_Widersprueche_2026.pdf",
+  "https://www.heiligenhafen.de/fileadmin/download/Bekanntmachungen/Feuerwehrgebuehrensatzung_1.pdf",
+  "https://www.heiligenhafen.de/fileadmin/download/Bekanntmachungen/Hafenabgaben_1.pdf",
+  "https://www.heiligenhafen.de/fileadmin/download/Bekanntmachungen/Hauptsatzung_2026_3.pdf",
+  "https://www.heiligenhafen.de/fileadmin/download/Bekanntmachungen/I._Nachtragshaushaltssatzung_2026.pdf",
+  "https://www.heiligenhafen.de/fileadmin/download/Bekanntmachungen/Kurabgabe_2027.pdf",
+  "https://www.heiligenhafen.de/fileadmin/download/Bekanntmachungen/Kurabgabe_3.pdf",
+  "https://www.heiligenhafen.de/fileadmin/download/Bekanntmachungen/SB_neues_Mitglied.pdf",
+  "https://www.heiligenhafen.de/fileadmin/download/Bekanntmachungen/STV_240926.pdf",
+  "https://www.heiligenhafen.de/fileadmin/download/Bekanntmachungen/STV_250626.pdf",
+  "https://www.heiligenhafen.de/fileadmin/download/Bekanntmachungen/STV_251126.pdf",
+  "https://www.heiligenhafen.de/fileadmin/download/Bekanntmachungen/Satzung_Seniorenbeirat_2026.pdf",
+  "https://www.heiligenhafen.de/fileadmin/download/Bekanntmachungen/Sitzung_STV_2026-10-27.pdf",
+  "https://www.heiligenhafen.de/fileadmin/download/Bekanntmachungen/Sitzungen_Q2_2026.pdf",
+  "https://www.heiligenhafen.de/fileadmin/download/Bekanntmachungen/Sitzungen_Q3_2026.pdf",
+  "https://www.heiligenhafen.de/fileadmin/download/Bekanntmachungen/Stellenausschreibung_Behindertenbeauftragter.pdf",
+  "https://www.heiligenhafen.de/fileadmin/download/Neufassung_der_Richtlien_fuer_die_Vergabe_von_Grundstuecken.pdf",
+  "https://www.heiligenhafen.de/fileadmin/download/Neufassung_der_Verkaufsbedingungen_fuer_das_Bauprojekt_B-Plan_94.pdf",
+  "https://www.heiligenhafen.de/fileadmin/download/Seniorenbeirat/20250410_Einl.oeffentl_SBR_Final.pdf",
+  "https://www.ihk.de/schleswig-holstein/standortpolitik/raumordnung-regionalfoerderung/bauleitplanverfahren-ploen-1378658#79723ef27586",
+  "https://www.langwedel-sh.de/fileadmin/Amt/Dateien/Sonstiges/layout_nortorfer_land_1856_wz.pdf",
+  "https://www.langwedel-sh.de/fileadmin/Gemeinde_Langwedel/Dateien/Mitteilungsblatt/B%C3%BCrgermeister_Info_02-24.pdf",
+  "https://www.langwedel-sh.de/fileadmin/Gemeinde_Langwedel/Dateien/Mitteilungsblatt/B%C3%BCrgermeister_Info_03-24.pdf",
+  "https://www.langwedel-sh.de/fileadmin/Gemeinde_Langwedel/Dateien/Mitteilungsblatt/Baustelleninfo_Langwedel.pdf",
+  "https://www.langwedel-sh.de/fileadmin/Gemeinde_Langwedel/Dateien/Mitteilungsblatt/Bu__rgermeister_Info_01-23.pdf",
+  "https://www.langwedel-sh.de/fileadmin/Gemeinde_Langwedel/Dateien/Mitteilungsblatt/Bu__rgermeister_Info_02-23.pdf",
+  "https://www.langwedel-sh.de/fileadmin/Gemeinde_Langwedel/Dateien/Mitteilungsblatt/OEffentliche_Mitteilung_zur_Baustelle_vom_3.11.2022.pdf",
+  "https://www.ratzeburg.de/media/custom/1281_2086_1.PDF?1231325411",
+  "https://www.ratzeburg.de/media/custom/2559_7857_1.PDF?1767701070",
+  "https://www.ratzeburg.de/media/custom/2559_7864_1.PDF?1768554130",
+  "https://www.ratzeburg.de/media/custom/2559_7910_1.PDF?1794300396",
+  "https://www.ratzeburg.de/media/custom/2559_7944_1.PDF?1773399067",
+  "https://www.ratzeburg.de/media/custom/2559_7947_1.PDF?1773995947",
+  "https://www.ratzeburg.de/media/custom/2559_7961_1.PDF?1774544722",
+  "https://www.ratzeburg.de/media/custom/2559_7962_1.PDF?1775578263",
+  "https://www.ratzeburg.de/media/custom/2559_7986_1.PDF?1777277099",
+  "https://www.ratzeburg.de/media/custom/2559_8046_1.PDF?1781252033",
+  "https://www.ratzeburg.de/media/custom/2559_8072_1.PDF?1782383578",
+  "https://www.ratzeburg.de/media/custom/2559_8073_1.PDF?1794398576",
+  "https://www.ratzeburg.de/media/custom/2559_8118_1.PDF?1782986229",
+  "https://www.ratzeburg.de/media/custom/2559_8129_1.PDF?1783420086",
+  "https://www.ratzeburg.de/media/custom/2559_8210_1.PDF?1790150628",
+  "https://www.ratzeburg.de/media/custom/2559_8211_1.PDF?1790150804",
+  "https://www.ratzeburg.de/media/custom/2559_8215_1.PDF?1790341667",
+  "https://www.ratzeburg.de/media/custom/2559_8231_1.PDF?1791271815",
+  "https://www.ratzeburg.de/media/custom/2559_8289_1.PDF?1794389416",
+  "https://www.ratzeburg.de/media/custom/2559_8320_1.PDF?1795785245",
+  "https://www.stadt.brunsbuettel.de/fileadmin/Stadt_Brunsbuettel/Dateien/News/Amtliche_Bekanntmachungen/Brunsbuettel_2040_Einladung_Auftakt_250326.pdf",
+  "https://www.stadt.brunsbuettel.de/fileadmin/Stadt_Brunsbuettel/Dateien/News/Amtliche_Bekanntmachungen/Kurs_Brunsbuettel_2040_-_Pressemitteilung.pdf",
+  "https://www.stadt.brunsbuettel.de/fileadmin/Stadt_Brunsbuettel/Dateien/Satzungen_und_Verordnungen/Archiv/1770_325_1.PDF",
+  "https://www.stadt.brunsbuettel.de/fileadmin/Stadt_Brunsbuettel/Dateien/Satzungen_und_Verordnungen/Archiv/1770_330_1.PDF",
+  "https://www.stadt.brunsbuettel.de/fileadmin/Stadt_Brunsbuettel/Dateien/Zukunftsbild_Brunsbuettel_2040/Brochuere_Kurs_Brunsbuettel_2040.pdf",
+  "https://www.stadt.brunsbuettel.de/fileadmin/Stadt_Brunsbuettel/Dateien/Zukunftsbild_Brunsbuettel_2040/Kurs_Brunsbuettel_2040_-_Leinen_los.pdf",
+  "https://www.tornesch.de/fileadmin/Gemeinde/Dateien/Bekanntmachungen/2026-08-27_Einwohnerversammlung_Bekanntmachung.pdf",
+  "https://www.tornesch.de/fileadmin/Gemeinde/Dateien/Bekanntmachungen/Hauptsatzung_2019_3._Nachtrag_final.pdf",
+  "https://www.tornesch.de/fileadmin/Gemeinde/Dateien/Stadtarchiv/2411_2795_1.pdf",
+  "https://www.tornesch.de/fileadmin/Gemeinde/Dateien/Stadtarchiv/Benutzungsantrag_Stadtarchiv.pdf",
+  "https://www.tornesch.de/fileadmin/Gemeinde/Dateien/W%C3%A4rmeplanung/Kommunale_W%C3%A4rmeplanung_f%C3%BCr_die_Stadt_Tornesch.pdf"
  ]
 }
