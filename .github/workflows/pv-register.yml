@@ -24,10 +24,10 @@ jobs:
   sammeln:
     if: ${{ github.event.inputs.nur_export != 'true' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 355
     strategy:
       fail-fast: false
-      max-parallel: 4
+      max-parallel: 8
       matrix:
         land: [Brandenburg, Sachsen-Anhalt, Mecklenburg-Vorpommern, Sachsen, Thüringen, Niedersachsen,
                Schleswig-Holstein, Nordrhein-Westfalen, Hessen, Rheinland-Pfalz, Baden-Württemberg,
@@ -60,7 +60,7 @@ jobs:
           LLM=""
           if [ -n "$GEMINI_API_KEY" ]; then LLM="--llm gemini"; fi
           python pv_beschluesse.py --quellen quellen_alle.csv --land "${{ matrix.land }}" \
-            --seit "$SEIT" --daten daten --out "/tmp/${{ matrix.land }}.xlsx" --parallel 6 --nachklaeren 200 $LLM
+            --seit "$SEIT" --daten daten --out "/tmp/${{ matrix.land }}.xlsx" --parallel 6 --nachklaeren 500 $LLM
       - name: Gemeinden ohne RIS – Bekanntmachungen auf der Homepage (Rest der Laufzeit)
         if: always() && hashFiles('quellen_homepage.csv') != ''
         timeout-minutes: 90
@@ -76,7 +76,7 @@ jobs:
             --seit "$SEIT" --daten daten --out "/tmp/${{ matrix.land }}_homepage.xlsx" --parallel 6 $LLM
       - name: Weitere Quellen – IHK-Planverfahrenslisten, Hessen-Verzeichnis, Amtsblätter
         if: always()
-        timeout-minutes: 40
+        timeout-minutes: 95
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -88,7 +88,7 @@ jobs:
           for f in quellen_ihk.csv quellen_verzeichnis.csv quellen_amtsblatt.csv quellen_verwaltung.csv; do
             [ -f "$f" ] || continue
             python pv_beschluesse.py --quellen "$f" --land "${{ matrix.land }}" \
-              --seit "$SEIT" --daten daten --out "/tmp/${{ matrix.land }}_$f.xlsx" --parallel 6 $LLM
+              --seit "$SEIT" --daten daten --out "/tmp/${{ matrix.land }}_$f.xlsx" --parallel 10 $LLM
           done
       - name: Bestand committen
         if: always()

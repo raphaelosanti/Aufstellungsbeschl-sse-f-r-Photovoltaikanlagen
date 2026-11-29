@@ -128,6 +128,13 @@ class Quelle:
     typ: str            # "oparl" | "html" | "auto"
     url: str            # OParl-System-URL, RIS-Basis-URL oder Vorlagenübersicht
     bundesland: str = "Brandenburg"
+    liste: str = ""     # aus welcher Zusatzliste (amtsblatt, verzeichnis, ihk, verwaltung); trennt die Abfragemarke
+
+
+def marke_name(q: "Quelle") -> str:
+    """Schlüssel der Abfragemarke. Zusatzlisten tragen ihren Listennamen, sonst teilten sich z. B. die Homepage und das
+    Amtsblatt derselben Gemeinde eine Marke, und die zweite Quelle galt als 'gerade erst abgefragt'."""
+    return f"{q.name}|{q.liste}" if q.liste else q.name
 
 
 @dataclass
@@ -978,9 +985,15 @@ def schreibe_excel(beschluesse: list[Beschluss], quellen: list[Quelle], pfad: st
 # --------------------------------------------------------------------------- #
 # Main
 # --------------------------------------------------------------------------- #
+ZUSATZLISTEN = ("amtsblatt", "verzeichnis", "ihk", "verwaltung")
+
+
 def lade_quellen(pfad: str) -> list[Quelle]:
+    stamm = os.path.splitext(os.path.basename(pfad))[0].removeprefix("quellen_")
+    liste = stamm if stamm in ZUSATZLISTEN else ""
     with open(pfad, encoding="utf-8") as f:
-        return [Quelle(**{k: (v or "").strip() for k, v in row.items() if k in Quelle.__dataclass_fields__})
+        return [Quelle(**{k: (v or "").strip() for k, v in row.items() if k in Quelle.__dataclass_fields__ and k != "liste"},
+                       liste=liste)
                 for row in csv.DictReader(f) if row.get("url") and not row["name"].startswith("#")]
 
 
@@ -994,17 +1007,17 @@ SPERRE = threading.RLock()   # schützt Zustand, Geocoder und Protokoll bei para
 def reihenfolge(quellen: list[Quelle], z: Zustand) -> list[Quelle]:
     """Noch nie abgefragte Quellen zuerst, danach die am längsten nicht abgefragten. So kommt bei knapper Laufzeit
     jeder Lauf bei den Quellen weiter, statt immer wieder dieselben ersten abzuarbeiten."""
-    nie = sum(1 for q in quellen if not z.marke(q.name, "zuletzt"))
+    nie = sum(1 for q in quellen if not z.marke(marke_name(q), "zuletzt"))
     if quellen:
         print(f"   {len(quellen)} Quellen, davon {nie} noch nie abgefragt (kommen zuerst)")
-    return sorted(quellen, key=lambda q: (z.marke(q.name, "zuletzt") or "0000-00-00"))
+    return sorted(quellen, key=lambda q: (z.marke(marke_name(q), "zuletzt") or "0000-00-00"))
 
 
 def sammle_quelle(http, q: Quelle, a, z: Zustand, geo, protokoll: list) -> None:
     """Eine Quelle abrufen. Neue Beschlüsse landen im Zustand z (und werden nie zweimal verarbeitet)."""
     erneut_nach = {"homepage": 21, "amtsblatt": 6, "ihk": 2}.get(q.typ.lower())   # Tage bis zur nächsten Abfrage
     if erneut_nach:   # Massenquellen: nur alle paar Tage neu durchsuchen -> mehrere Läufe decken alle ab
-        zz = z.marke(q.name, "zuletzt")
+        zz = z.marke(marke_name(q), "zuletzt")
         if zz and (dt.date.today() - dt.date.fromisoformat(zz)).days < erneut_nach:
             return
     print(f"→ {q.name} ({q.typ})", flush=True)
@@ -1021,7 +1034,7 @@ def sammle_quelle(http, q: Quelle, a, z: Zustand, geo, protokoll: list) -> None:
                 typ = "html"
             print(f"   erkannt: {typ} {url if gefunden else ''}")
         qq = Quelle(q.name, q.landkreis, typ, url, q.bundesland)
-        zuletzt = z.marke(q.name, "zuletzt")
+        zuletzt = z.marke(marke_name(q), "zuletzt")
         seit = a.seit
         if zuletzt:   # 14 Tage Überlapp, falls Vorlagen nachträglich ergänzt werden
             seit = max(a.seit, (dt.date.fromisoformat(zuletzt) - dt.timedelta(days=14)).isoformat())
@@ -1066,7 +1079,7 @@ def sammle_quelle(http, q: Quelle, a, z: Zustand, geo, protokoll: list) -> None:
             n += 1
             print(f"   + {b.datum or 'o. D.'} | {b.gemeinde} | {b.beschlusstyp} | {b.titel[:70]}", flush=True)
         with SPERRE:
-            z.setze(q.name, "zuletzt", dt.date.today().isoformat())
+            z.setze(marke_name(q), "zuletzt", dt.date.today().isoformat())
             z.speichern()      # nach jeder Quelle sichern: ein Abbruch (Zeitlimit) verliert nur die laufende Quelle
         d = http.diag_reset()
         info = ", ".join(f"{k}: {v}" for k, v in sorted(d.items()))
