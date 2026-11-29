@@ -27,7 +27,7 @@ AUSGABE = re.compile(r"amtsblatt|mitteilungsblatt|ausgabe|\bnr\b|kw\s?\d|20\d\d|
 ARCHIV = re.compile(r"archiv|ausgaben|jahrgang|20\d\d|vorherige|weitere", re.I)
 SKIP = re.compile(r"\.(png|jpe?g|gif|svg|css|js|ico|woff2?|zip|mp4|docx?|xlsx?)(\?|$)|mailto:|tel:", re.I)
 DATUM_URL = re.compile(r"(20\d\d)[-_./]?(0[1-9]|1[0-2])[-_./]?(0[1-9]|[12]\d|3[01])")
-MAX_PDF = 12
+MAX_PDF = 20
 MAX_ARCHIV = 6
 MAX_MB = 40
 
