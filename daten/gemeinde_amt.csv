@@ -597,29 +597,29 @@ ags,gemeinde,land,amt,amt_web
 03359039,Steinkirchen,Niedersachsen,Samtgemeinde Lühe,https://www.luehe-online.de/
 03359040,Wischhafen,Niedersachsen,Samtgemeinde Nordkehdingen,http://www.nordkehdingen.de/
 03360001,Altenmedingen,Niedersachsen,Samtgemeinde Bevensen-Ebstorf,http://www.bevensen-ebstorf.de/desktopdefault.aspx
-03360002,Bad Bevensen,Niedersachsen,Samtgemeinde Bevensen,http://www.bad-bevensen.de/
-03360003,Barum,Niedersachsen,Samtgemeinde Bevensen,http://www.bad-bevensen.de/
-03360005,Bad Bodenteich,Niedersachsen,Samtgemeinde Bodenteich,http://www.bodenteich.de/
-03360006,Ebstorf,Niedersachsen,Samtgemeinde Altes Amt Ebstorf,http://www.ebstorf.de/
+03360002,Bad Bevensen,Niedersachsen,Samtgemeinde Bevensen-Ebstorf,http://www.bevensen-ebstorf.de/desktopdefault.aspx
+03360003,Barum,Niedersachsen,Samtgemeinde Bevensen-Ebstorf,http://www.bevensen-ebstorf.de/desktopdefault.aspx
+03360005,Bad Bodenteich,Niedersachsen,Samtgemeinde Aue,http://www.samtgemeinde-aue.de/
+03360006,Ebstorf,Niedersachsen,Samtgemeinde Bevensen-Ebstorf,http://www.bevensen-ebstorf.de/desktopdefault.aspx
 03360007,Eimke,Niedersachsen,Samtgemeinde Suderburg,http://www.suderburg.de/
-03360008,Emmendorf,Niedersachsen,Samtgemeinde Bevensen,http://www.bad-bevensen.de/
+03360008,Emmendorf,Niedersachsen,Samtgemeinde Bevensen-Ebstorf,http://www.bevensen-ebstorf.de/desktopdefault.aspx
 03360009,Gerdau,Niedersachsen,Samtgemeinde Suderburg,http://www.suderburg.de/
-03360010,Hanstedt,Niedersachsen,Samtgemeinde Altes Amt Ebstorf,http://www.ebstorf.de/
-03360011,Himbergen,Niedersachsen,Samtgemeinde Bevensen,http://www.bad-bevensen.de/
-03360012,Jelmstorf,Niedersachsen,Samtgemeinde Bevensen,http://www.bad-bevensen.de/
-03360013,Lüder,Niedersachsen,Samtgemeinde Bodenteich,http://www.bodenteich.de/
+03360010,Hanstedt,Niedersachsen,Samtgemeinde Bevensen-Ebstorf,http://www.bevensen-ebstorf.de/desktopdefault.aspx
+03360011,Himbergen,Niedersachsen,Samtgemeinde Bevensen-Ebstorf,http://www.bevensen-ebstorf.de/desktopdefault.aspx
+03360012,Jelmstorf,Niedersachsen,Samtgemeinde Bevensen-Ebstorf,http://www.bevensen-ebstorf.de/desktopdefault.aspx
+03360013,Lüder,Niedersachsen,Samtgemeinde Aue,http://www.samtgemeinde-aue.de/
 03360014,Natendorf,Niedersachsen,Samtgemeinde Bevensen-Ebstorf,http://www.bevensen-ebstorf.de/desktopdefault.aspx
 03360015,Oetzen,Niedersachsen,Samtgemeinde Rosche,http://www.samtgemeinde-rosche.de/
 03360016,Rätzlingen,Niedersachsen,Samtgemeinde Rosche,http://www.samtgemeinde-rosche.de/
-03360017,Römstedt,Niedersachsen,Samtgemeinde Bevensen,http://www.bad-bevensen.de/
+03360017,Römstedt,Niedersachsen,Samtgemeinde Bevensen-Ebstorf,http://www.bevensen-ebstorf.de/desktopdefault.aspx
 03360018,Rosche,Niedersachsen,Samtgemeinde Rosche,http://www.samtgemeinde-rosche.de/
 03360019,Schwienau,Niedersachsen,Samtgemeinde Bevensen-Ebstorf,http://www.bevensen-ebstorf.de/desktopdefault.aspx
-03360020,Soltendieck,Niedersachsen,Samtgemeinde Bodenteich,http://www.bodenteich.de/
+03360020,Soltendieck,Niedersachsen,Samtgemeinde Aue,http://www.samtgemeinde-aue.de/
 03360022,Stoetze,Niedersachsen,Samtgemeinde Rosche,http://www.samtgemeinde-rosche.de/
 03360023,Suderburg,Niedersachsen,Samtgemeinde Suderburg,http://www.suderburg.de/
 03360024,Suhlendorf,Niedersachsen,Samtgemeinde Rosche,http://www.samtgemeinde-rosche.de/
-03360026,Weste,Niedersachsen,Samtgemeinde Bevensen,http://www.bad-bevensen.de/
-03360029,Wriedel,Niedersachsen,Samtgemeinde Altes Amt Ebstorf,http://www.ebstorf.de/
+03360026,Weste,Niedersachsen,Samtgemeinde Bevensen-Ebstorf,http://www.bevensen-ebstorf.de/desktopdefault.aspx
+03360029,Wriedel,Niedersachsen,Samtgemeinde Bevensen-Ebstorf,http://www.bevensen-ebstorf.de/desktopdefault.aspx
 03360030,Wrestedt,Niedersachsen,Samtgemeinde Wrestedt,http://www.wrestedt.de/
 03361002,Blender,Niedersachsen,Samtgemeinde Thedinghausen,https://www.thedinghausen.de/
 03361004,Emtinghausen,Niedersachsen,Samtgemeinde Thedinghausen,https://www.thedinghausen.de/
@@ -768,7 +768,7 @@ ags,gemeinde,land,amt,amt_web
 03462018,Westerholt,Niedersachsen,Samtgemeinde Holtriem,http://www.holtriem.de/
 04011000,Bremen,Bremen,Freie Hansestadt Bremen,https://www.bremen.de/
 04012000,Bremerhaven,Bremen,Freie Hansestadt Bremen,https://www.bremen.de/
-05120000,Remscheid,Nordrhein-Westfalen,Amt Bornefeld,
+05120000,Remscheid,Nordrhein-Westfalen,Rheinprovinz,
 05162004,Dormagen,Nordrhein-Westfalen,Rhein-Kreis Neuss,https://www.rhein-kreis-neuss.de/
 05162008,Grevenbroich,Nordrhein-Westfalen,Rhein-Kreis Neuss,https://www.rhein-kreis-neuss.de/
 05162012,Jüchen,Nordrhein-Westfalen,Rhein-Kreis Neuss,https://www.rhein-kreis-neuss.de/
@@ -777,7 +777,7 @@ ags,gemeinde,land,amt,amt_web
 05162022,Meerbusch,Nordrhein-Westfalen,Rhein-Kreis Neuss,https://www.rhein-kreis-neuss.de/
 05162024,Neuss,Nordrhein-Westfalen,Rhein-Kreis Neuss,https://www.rhein-kreis-neuss.de/
 05162028,Rommerskirchen,Nordrhein-Westfalen,Rhein-Kreis Neuss,https://www.rhein-kreis-neuss.de/
-05358024,Jülich,Nordrhein-Westfalen,Provinz Jülich-Kleve-Berg,
+05358024,Jülich,Nordrhein-Westfalen,Vereinigte Herzogtümer Jülich-Kleve-Berg,
 05382024,Königswinter,Nordrhein-Westfalen,Bürgermeisterei Königswinter,
 05562036,Waltrop,Nordrhein-Westfalen,Kurköln,
 05754028,Rheda-Wiedenbrück,Nordrhein-Westfalen,Nordrhein-Westfalen,https://www.land.nrw/
@@ -3001,7 +3001,7 @@ ags,gemeinde,land,amt,amt_web
 08118012,Eberdingen,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Vaihingen an der Enz,
 08118014,Erdmannhausen,Baden-Württemberg,Gemeindeverwaltungsverband Marbach am Neckar,
 08118015,Erligheim,Baden-Württemberg,Gemeindeverwaltungsverband Bönnigheim,
-08118016,Freudental,Baden-Württemberg,Oberamt Besigheim,
+08118016,Freudental,Baden-Württemberg,Gemeindeverwaltungsverband Besigheim,
 08118018,Gemmrigheim,Baden-Württemberg,Gemeindeverwaltungsverband Besigheim,
 08118027,Hemmingen (Württemberg),Baden-Württemberg,Gemeindeverwaltungsverband Schwieberdingen-Hemmingen,
 08118028,Hessigheim,Baden-Württemberg,Gemeindeverwaltungsverband Besigheim,
@@ -3046,7 +3046,7 @@ ags,gemeinde,land,amt,amt_web
 08125021,Eberstadt,Baden-Württemberg,Gemeindeverwaltungsverband Raum Weinsberg,
 08125024,Ellhofen,Baden-Württemberg,Gemeindeverwaltungsverband Raum Weinsberg,
 08125027,Erlenbach,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Neckarsulm,
-08125030,Flein,Baden-Württemberg,Königreich Württemberg,
+08125030,Flein,Baden-Württemberg,Gemeindeverwaltungsverband Flein-Talheim,
 08125038,Güglingen,Baden-Württemberg,Gemeindeverwaltungsverband Oberes Zabergäu,
 08125046,Ilsfeld,Baden-Württemberg,Gemeindeverwaltungsverband Schozach-Bottwartal,
 08125049,Kirchardt,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Bad Rappenau,
@@ -3263,7 +3263,7 @@ ags,gemeinde,land,amt,amt_web
 08236011,Eisingen,Baden-Württemberg,Gemeindeverwaltungsverband Kämpfelbachtal,
 08236013,Engelsbrand,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Neuenbürg,
 08236019,Friolzheim,Baden-Württemberg,Gemeindeverwaltungsverband Heckengäu,
-08236025,Heimsheim,Baden-Württemberg,Oberamt Leonberg,
+08236025,Heimsheim,Baden-Württemberg,Gemeindeverwaltungsverband Heckengäu,
 08236031,Kieselbronn,Baden-Württemberg,Gemeindeverwaltungsverband Neulingen,
 08236038,Maulbronn,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Maulbronn,
 08236039,Mönsheim,Baden-Württemberg,Gemeindeverwaltungsverband Heckengäu,
@@ -3573,12 +3573,12 @@ ags,gemeinde,land,amt,amt_web
 08425140,Balzheim,Baden-Württemberg,Gemeindeverwaltungsverband Dietenheim,
 08426001,Achstetten,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Laupheim,
 08426005,Alleshausen,Baden-Württemberg,Gemeindeverwaltungsverband Bad Buchau,
-08426006,Allmannsweiler,Baden-Württemberg,Gemeindeverwaltungsverband Bad Buchau,
+08426006,Allmannsweiler,Baden-Württemberg,Oberamt Saulgau,
 08426008,Altheim,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Riedlingen,
 08426011,Attenweiler,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Biberach an der Riß,
 08426014,Bad Schussenried,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Bad Schussenried,
 08426019,Berkheim,Baden-Württemberg,Gemeindeverwaltungsverband Illertal,
-08426020,Betzenweiler,Baden-Württemberg,Gemeindeverwaltungsverband Bad Buchau,
+08426020,Betzenweiler,Baden-Württemberg,Kanonissenstift Buchau,
 08426021,Biberach an der Riß,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Biberach an der Riß,
 08426028,Burgrieden,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Laupheim,
 08426031,Dettingen an der Iller,Baden-Württemberg,Gemeindeverwaltungsverband Illertal,
@@ -3601,7 +3601,7 @@ ags,gemeinde,land,amt,amt_web
 08426078,Moosburg,Baden-Württemberg,Gemeindeverwaltungsverband Bad Buchau,
 08426087,Ochsenhausen,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Ochsenhausen,
 08426090,Oggelshausen,Baden-Württemberg,Gemeindeverwaltungsverband Bad Buchau,
-08426097,Riedlingen,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Riedlingen,
+08426097,Riedlingen,Baden-Württemberg,Oberamt Riedlingen,
 08426100,Rot an der Rot,Baden-Württemberg,Gemeindeverwaltungsverband Rot-Tannheim,
 08426108,Schwendi,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Schwendi,
 08426109,Seekirch,Baden-Württemberg,Gemeindeverwaltungsverband Bad Buchau,
@@ -3675,7 +3675,7 @@ ags,gemeinde,land,amt,amt_web
 08437053,Hohentengen,Baden-Württemberg,Gemeindeverwaltungsverband Mengen,
 08437056,Illmensee,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Pfullendorf,
 08437059,Inzigkofen,Baden-Württemberg,Gemeindeverwaltungsverband Sigmaringen,
-08437065,Krauchenwies,Baden-Württemberg,Fürstentum Hohenzollern-Sigmaringen,
+08437065,Krauchenwies,Baden-Württemberg,Gemeindeverwaltungsverband Sigmaringen,
 08437072,Leibertingen,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Meßkirch,
 08437076,Mengen,Baden-Württemberg,Gemeindeverwaltungsverband Mengen,
 08437078,Meßkirch,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Meßkirch,
@@ -3733,7 +3733,7 @@ ags,gemeinde,land,amt,amt_web
 09571194,Rügland,Bayern,Reichskreis Franken,
 09572133,Heßdorf,Bayern,Frankreich,https://www.service-public.fr/
 09574111,Alfeld,Bayern,Landgericht Sulzbach,
-09574128,Happurg,Bayern,Landgericht Hersbruck,
+09574128,Happurg,Bayern,Pflegamt Hersbruck,
 09661000,Aschaffenburg,Bayern,Unterfranken,http://www.unterfranken.de
 09662000,Schweinfurt,Bayern,Unterfranken,http://www.unterfranken.de
 09663000,Würzburg,Bayern,Unterfranken,http://www.unterfranken.de
@@ -3759,7 +3759,7 @@ ags,gemeinde,land,amt,amt_web
 10041517,Riegelsberg,Saarland,Regionalverband Saarbrücken,https://www.regionalverband-saarbruecken.de/
 10041518,Sulzbach/Saar,Saarland,Regionalverband Saarbrücken,https://www.regionalverband-saarbruecken.de/
 10041519,Völklingen,Saarland,Regionalverband Saarbrücken,https://www.regionalverband-saarbruecken.de/
-10042999,Gemeinschaftliches deutsch-luxemburgisches Hoheitsgebiet,Saarland,Rheinland-Pfalz,https://www.rlp.de/
+10042999,Gemeinschaftliches deutsch-luxemburgisches Hoheitsgebiet,Saarland,Saarland,https://www.saarland.de/
 10045114,Homburg,Saarland,Saarland,https://www.saarland.de/
 11000000,Berlin,Berlin,Deutschland,https://verwaltung.bund.de
 12051000,Brandenburg an der Havel,Brandenburg,Brandenburg,https://www.brandenburg.de/
