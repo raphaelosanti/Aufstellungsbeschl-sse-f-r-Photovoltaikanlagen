@@ -1,38 +1,38 @@
 # RIS-Abdeckung (11494 Gemeinden)
 
-Geprüft: 11470 | noch nie geprüft: 24 | RIS-Betreiber bisher: 1023
+Geprüft: 11471 | noch nie geprüft: 23 | RIS-Betreiber bisher: 1239
 
 ## Je Bundesland
 
 | Land | Gemeinden | RIS gefunden | gesperrt | kein RIS | ungeprüft |
 |---|---:|---:|---:|---:|---:|
-| Rheinland-Pfalz | 2307 | 409 | 15 | 1878 | 5 |
-| Bayern | 2205 | 264 | 13 | 1919 | 9 |
-| Schleswig-Holstein | 1121 | 96 | 96 | 926 | 3 |
-| Baden-Württemberg | 1101 | 145 | 21 | 929 | 6 |
-| Niedersachsen | 1039 | 166 | 64 | 809 | 0 |
-| Thüringen | 908 | 27 | 0 | 880 | 1 |
-| Mecklenburg-Vorpommern | 814 | 86 | 0 | 728 | 0 |
-| Sachsen | 468 | 15 | 0 | 453 | 0 |
-| Hessen | 432 | 50 | 0 | 382 | 0 |
-| Brandenburg | 419 | 27 | 11 | 381 | 0 |
-| Nordrhein-Westfalen | 396 | 127 | 13 | 256 | 0 |
-| Sachsen-Anhalt | 227 | 33 | 2 | 192 | 0 |
-| Saarland | 53 | 5 | 12 | 36 | 0 |
-| Bremen | 2 | 1 | 0 | 1 | 0 |
-| Berlin | 1 | 0 | 0 | 1 | 0 |
-| Hamburg | 1 | 0 | 0 | 1 | 0 |
+| Rheinland-Pfalz | 2307 | 415 | 15 | 1872 | 5 |
+| Bayern | 2205 | 285 | 14 | 1897 | 9 |
+| Schleswig-Holstein | 1121 | 101 | 96 | 921 | 3 |
+| Baden-Württemberg | 1101 | 179 | 21 | 896 | 5 |
+| Niedersachsen | 1039 | 188 | 69 | 782 | 0 |
+| Thüringen | 908 | 33 | 1 | 873 | 1 |
+| Mecklenburg-Vorpommern | 814 | 91 | 0 | 723 | 0 |
+| Sachsen | 468 | 22 | 0 | 446 | 0 |
+| Hessen | 432 | 66 | 4 | 362 | 0 |
+| Brandenburg | 419 | 35 | 11 | 373 | 0 |
+| Nordrhein-Westfalen | 396 | 186 | 18 | 192 | 0 |
+| Sachsen-Anhalt | 227 | 38 | 2 | 187 | 0 |
+| Saarland | 53 | 8 | 12 | 33 | 0 |
+| Bremen | 2 | 2 | 0 | 0 | 0 |
+| Berlin | 1 | 1 | 0 | 0 | 0 |
+| Hamburg | 1 | 1 | 0 | 0 | 0 |
 
 ## Plattformen (nur bereits gefundene RIS)
 
 | Plattform | Betreiber | Gemeinden | Adapter vorhanden |
 |---|---:|---:|---|
-| SessionNet (Somacos) | 622 | 911 | ja |
-| ratsinfomanagement.net (OParl) | 164 | 225 | ja (OParl) |
+| SessionNet (Somacos) | 637 | 926 | ja |
+| Kommunalportal / more!rubin | 201 | 241 | nein |
+| ratsinfomanagement.net (OParl) | 174 | 235 | ja (OParl) |
+| sitzung-online.de | 112 | 173 | nein |
 | gremien.info (OParl) | 37 | 168 | ja (OParl) |
-| sitzung-online.de | 102 | 163 | nein |
-| Kommunalportal / more!rubin | 27 | 67 | nein |
-| OParl (sonstige) | 30 | 53 | ja (OParl) |
+| OParl (sonstige) | 37 | 60 | ja (OParl) |
 | ALLRIS (CC e-gov) | 16 | 36 | teilweise (HTML) |
 | ekom21 (OParl) | 1 | 24 | ja (OParl) |
 | ratsinfo-online.net | 11 | 20 | teilweise (auto) |
@@ -42,8 +42,8 @@ Geprüft: 11470 | noch nie geprüft: 24 | RIS-Betreiber bisher: 1023
 
 ## Adapter-Ranking (fehlend oder nur teilweise)
 
-- sitzung-online.de: 163 Gemeinden / 102 Betreiber (nein)
-- Kommunalportal / more!rubin: 67 Gemeinden / 27 Betreiber (nein)
+- Kommunalportal / more!rubin: 241 Gemeinden / 201 Betreiber (nein)
+- sitzung-online.de: 173 Gemeinden / 112 Betreiber (nein)
 - ALLRIS (CC e-gov): 36 Gemeinden / 16 Betreiber (teilweise (HTML))
 - ratsinfo-online.net: 20 Gemeinden / 11 Betreiber (teilweise (auto))
 - sdnet / Sitzungsdienst: 11 Gemeinden / 11 Betreiber (nein)
@@ -72,6 +72,7 @@ Geprüft: 11470 | noch nie geprüft: 24 | RIS-Betreiber bisher: 1023
 - staufen.ratsinfomanagement.net (1 Gemeinden)
 - stockach.ratsinfomanagement.net (1 Gemeinden)
 - wiernsheim.sitzung-online.de (1 Gemeinden)
+- augsburg.sitzung-online.de (1 Gemeinden)
 - seligenstadt.sitzung-online.de (1 Gemeinden)
 - koenigsbrunn.ratsinfomanagement.net (1 Gemeinden)
 - landsberg.sitzung-online.de (1 Gemeinden)
@@ -90,11 +91,20 @@ Geprüft: 11470 | noch nie geprüft: 24 | RIS-Betreiber bisher: 1023
 - ratsinfo-online.net/schorfheide-bi (1 Gemeinden)
 - ssl.ratsinfo-online.net (2 Gemeinden)
 - ratsinfo-online.net/zeuthen-ri (1 Gemeinden)
+- fulda.ratsinfomanagement.net (1 Gemeinden)
+- hanau.sitzung-online.de (1 Gemeinden)
+- hofheim.sitzung-online.de (1 Gemeinden)
+- marburg.sitzung-online.de (1 Gemeinden)
 - adendorf.sitzung-online.de (1 Gemeinden)
 - aerzen.sitzung-online.de (1 Gemeinden)
 - horneburg.sitzung-online.de (1 Gemeinden)
 - harsefeld.sitzung-online.de (1 Gemeinden)
 - apensen.sitzung-online.de (1 Gemeinden)
+- buxtehude.sitzung-online.de (1 Gemeinden)
+- cloppenburg.ratsinfomanagement.net (1 Gemeinden)
+- stadt-gifhorn.sitzung-online.de (1 Gemeinden)
+- langenhagen.sitzung-online.de (1 Gemeinden)
+- osnabrueck.sitzung-online.de (1 Gemeinden)
 - flecken-ottersberg.ratsinfomanagement.net (1 Gemeinden)
 - oyten.ratsinfomanagement.net (1 Gemeinden)
 - niedernwoehren.ratsinfomanagement.net (1 Gemeinden)
@@ -152,6 +162,11 @@ Geprüft: 11470 | noch nie geprüft: 24 | RIS-Betreiber bisher: 1023
 - greven.ratsinfomanagement.net (1 Gemeinden)
 - halver.ratsinfomanagement.net (1 Gemeinden)
 - heek.ratsinfomanagement.net (1 Gemeinden)
+- iserlohn.sitzung-online.de (1 Gemeinden)
+- lemgo.ratsinfomanagement.net (1 Gemeinden)
+- minden.ratsinfomanagement.net (1 Gemeinden)
+- soest.sitzung-online.de (1 Gemeinden)
+- velbert.ratsinfomanagement.net (1 Gemeinden)
 - vgdiez.sitzung-online.de/bi (1 Gemeinden)
 - vgdiez.sitzung-online.de (3 Gemeinden)
 - vg-winnweiler.sitzung-online.de/bi (4 Gemeinden)
@@ -211,5 +226,6 @@ Geprüft: 11470 | noch nie geprüft: 24 | RIS-Betreiber bisher: 1023
 - wedel.sitzung-online.de (1 Gemeinden)
 - wentorf.sitzung-online.de (1 Gemeinden)
 - abw.sitzung-online.de/bi (2 Gemeinden)
+- gera.ratsinfomanagement.net (1 Gemeinden)
 
 Hinweis: Die Plattformzahlen beruhen nur auf den bisher geprüften Gemeinden. Sie werden belastbar, sobald quellen_entdecken.py alle Länder durchlaufen hat.
