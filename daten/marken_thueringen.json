@@ -11,6 +11,9 @@
  "Allendorf": {
   "zuletzt": "2026-11-26"
  },
+ "Allendorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Alperstedt": {
   "zuletzt": "2026-11-26"
  },
@@ -31,6 +34,9 @@
  },
  "Am Ettersberg": {
   "zuletzt": "2026-11-26"
+ },
+ "Am Ettersberg|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Am Ohmberg": {
   "zuletzt": "2026-11-29"
@@ -53,6 +59,9 @@
  "Andenhausen": {
   "zuletzt": "2026-11-26"
  },
+ "Andenhausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Andisleben": {
   "zuletzt": "2026-11-26"
  },
@@ -65,8 +74,14 @@
  "Apolda": {
   "zuletzt": "2026-11-26"
  },
+ "Apolda|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Arenshausen": {
   "zuletzt": "2026-11-26"
+ },
+ "Arenshausen|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Arnstadt": {
   "zuletzt": "2026-11-29"
@@ -94,6 +109,9 @@
  },
  "Bad Berka": {
   "zuletzt": "2026-11-26"
+ },
+ "Bad Berka|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Bad Blankenburg": {
   "zuletzt": "2026-11-26"
@@ -137,6 +155,9 @@
  "Bad Tabarz": {
   "zuletzt": "2026-11-26"
  },
+ "Bad Tabarz|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Bad Tennstedt": {
   "zuletzt": "2026-11-26"
  },
@@ -161,6 +182,9 @@
  "Bechstedtstraß": {
   "zuletzt": "2026-11-26"
  },
+ "Bechstedtstraß|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Beinerstadt": {
   "zuletzt": "2026-11-26"
  },
@@ -175,6 +199,9 @@
  },
  "Berga-Wünschendorf": {
   "zuletzt": "2026-11-26"
+ },
+ "Berga-Wünschendorf|amtsblatt": {
+  "zuletzt": "2026-11-29"
  },
  "Berga/Elster": {
   "zuletzt": "2026-11-26"
@@ -552,7 +579,8 @@
   "zuletzt": "2026-11-26"
  },
  "Erfurt": {
-  "zuletzt": "2026-11-26"
+  "si_max": 87009571,
+  "zuletzt": "2026-11-29"
  },
  "Eschenbergen": {
   "zuletzt": "2026-11-26"
@@ -585,6 +613,9 @@
   "zuletzt": "2026-11-26"
  },
  "Floh-Seligenthal": {
+  "zuletzt": "2026-11-29"
+ },
+ "Floh-Seligenthal|amtsblatt": {
   "zuletzt": "2026-11-29"
  },
  "Fockendorf": {
@@ -1136,11 +1167,14 @@
  "Ilfeld": {
   "zuletzt": "2026-11-26"
  },
+ "Ilm-Kreis|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Ilm-Kreis|verwaltung": {
   "zuletzt": "2026-11-29"
  },
  "Ilmenau": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Ilmtal": {
   "zuletzt": "2026-11-26"
@@ -1325,6 +1359,9 @@
  "Kutzleben": {
   "zuletzt": "2026-11-26"
  },
+ "Kyffhäuserkreis|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Kyffhäuserkreis|verwaltung": {
   "zuletzt": "2026-11-29"
  },
@@ -1358,16 +1395,28 @@
  "Laasdorf": {
   "zuletzt": "2026-11-26"
  },
+ "Landkreis Altenburger Land|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Landkreis Altenburger Land|verwaltung": {
   "zuletzt": "2026-11-29"
  },
+ "Landkreis Eichsfeld|amtsblatt": {
+  "zuletzt": "2026-11-29"
+ },
  "Landkreis Eichsfeld|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Gotha|amtsblatt": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Gotha|verwaltung": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Greiz|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Hildburghausen|amtsblatt": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Hildburghausen|verwaltung": {
@@ -1383,6 +1432,9 @@
   "zuletzt": "2026-11-29"
  },
  "Landkreis Sonneberg|verwaltung": {
+  "zuletzt": "2026-11-29"
+ },
+ "Landkreis Sömmerda|amtsblatt": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Sömmerda|verwaltung": {
@@ -1639,7 +1691,7 @@
   "zuletzt": "2026-11-26"
  },
  "Mühlhausen/Thüringen": {
-  "zuletzt": "2026-11-26"
+  "zuletzt": "2026-11-29"
  },
  "Mülverstedt": {
   "zuletzt": "2026-11-26"
@@ -2686,7 +2738,7 @@
   "zuletzt": "2026-11-27"
  },
  "Weimar": {
-  "zuletzt": "2026-11-27"
+  "zuletzt": "2026-11-29"
  },
  "Weinbergen": {
   "zuletzt": "2026-11-27"
@@ -2842,7 +2894,9 @@
   "zuletzt": "2026-11-27"
  },
  "_nachklaeren": {
+  "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2025/bleicheroederecho_03-2025.pdf#0": "2026-11-29",
   "https://bad-sulza.de/wp-content/uploads/2026/01/6000.01_Ergebnispraesentation_20251104.pdf": "2026-11-26",
+  "https://buergerinfo.erfurt.de/vo0050.asp?__kvonr=66853": "2026-11-29",
   "https://ratsinfo.heilbad-heiligenstadt.de/bi/vo0050.php?__kvonr=2448": "2026-11-26",
   "https://ratsinfo.heilbad-heiligenstadt.de/bi/vo0050.php?__kvonr=2797": "2026-11-26",
   "https://ratsinfo.heilbad-heiligenstadt.de/bi/vo0050.php?__kvonr=2854": "2026-11-26",
@@ -2850,6 +2904,10 @@
   "https://ris.eisenach.de/bi/to0050.php?__ktonr=44899": "2026-11-26",
   "https://ris.eisenach.de/bi/to0050.php?__ktonr=54613": "2026-11-26",
   "https://ris.eisenach.de/bi/vo0050.php?__kvonr=10718": "2026-11-26",
+  "https://www.artern.de/data/seiten/247/07-2025.pdf#0": "2026-11-29",
+  "https://www.brotterode-trusetal.de/amtsblatt-archiv?file=files/inhalte/rathaus/amtsblatt/archiv/2023/amtsblatt-brotterodetrusetal-01_2023.pdf#0": "2026-11-29",
+  "https://www.geismar-eichsfeld.de/cms/uploads/amtsblatt/2025/Suedeichsfeldbote_04_2025.pdf#1": "2026-11-29",
+  "https://www.gemeinde-drei-gleichen.de/fileadmin/user_upload/1-Januar_2026.pdf#0": "2026-11-29",
   "https://www.hoerselberg-hainich.de/bekanntmachungen/index.php?modus=drucken": "2026-11-26",
   "https://www.ihk.de/erfurt/branchen/infrastruktur/laufende-bauleitplanverfahren-396730#1bf7134327e7": "2026-11-26",
   "https://www.ihk.de/erfurt/branchen/infrastruktur/laufende-bauleitplanverfahren-396730#22b4386f66c2": "2026-11-26",
@@ -2870,6 +2928,7 @@
   "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2025/bleicheroederecho_02-2025.pdf",
   "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2025/bleicheroederecho_03-2025.pdf",
   "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2025/bleicheroederecho_04-2025.pdf",
+  "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2025/bleicheroederecho_04-2025.pdf#0",
   "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2025/bleicheroederecho_05-2025.pdf",
   "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2025/bleicheroederecho_06-2025.pdf",
   "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2025/bleicheroederecho_07-2025.pdf",
@@ -2881,12 +2940,37 @@
   "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2026/bleicheroederecho_05-2026.pdf",
   "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2026/bleicheroederecho_06-2026.pdf",
   "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2026/bleicheroederecho_07-2026.pdf",
+  "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2026/bleicheroederecho_07-2026.pdf#0",
   "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2026/bleicheroederecho_08-2026.pdf",
   "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2026/bleicheroederecho_09-2026.pdf",
+  "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2026/bleicheroederecho_09-2026.pdf#0",
   "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2026/bleicheroederecho_10-2026.pdf",
   "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2026/bleicheroederecho_11-2026.pdf",
+  "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2026/bleicheroederecho_11-2026.pdf#0",
   "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2026/bleicheroederecho_12-2026.pdf",
+  "http://www.mittleres-schwarzatal.de/.cm4all/uproc.php/0/Ab-Nr01-2026_VGSt.pdf?cdp=a&_=19ba166f040",
+  "http://www.mittleres-schwarzatal.de/.cm4all/uproc.php/0/Ab-Nr02-2026_VGSt.pdf?cdp=a&_=19c325c8336",
+  "http://www.mittleres-schwarzatal.de/.cm4all/uproc.php/0/Ab-Nr03-2026_VGSt.pdf?cdp=a&_=19cc1aa8808",
+  "http://www.mittleres-schwarzatal.de/.cm4all/uproc.php/0/Ab-Nr04-2026_VGSt.pdf?cdp=a&_=19d6b7afca7",
+  "http://www.mittleres-schwarzatal.de/.cm4all/uproc.php/0/Ab-Nr04-2026_VGSt.pdf?cdp=a&_=19d6b7afca7#0",
+  "http://www.mittleres-schwarzatal.de/.cm4all/uproc.php/0/Ab-Nr05-2026_VGSt.pdf?cdp=a&_=19ddcba1d5e",
+  "http://www.mittleres-schwarzatal.de/.cm4all/uproc.php/0/Ab-Nr06-2025_VGSt.pdf?cdp=a&_=196e7fe8ca4",
+  "http://www.mittleres-schwarzatal.de/.cm4all/uproc.php/0/Ab-Nr06-2026_VGSt.pdf?cdp=a&_=19ea59af13a",
+  "http://www.mittleres-schwarzatal.de/.cm4all/uproc.php/0/Ab-Nr07-2025_VGSt.pdf?cdp=a&_=197306ffa85",
+  "http://www.mittleres-schwarzatal.de/.cm4all/uproc.php/0/Ab-Nr07-2026_VGSt.pdf?cdp=a&_=19fbca23d7e",
+  "http://www.mittleres-schwarzatal.de/.cm4all/uproc.php/0/Ab-Nr08-2025_VGSt.pdf?cdp=a&_=197f8669bf2",
+  "http://www.mittleres-schwarzatal.de/.cm4all/uproc.php/0/Ab-Nr08-2026_VGSt.pdf?cdp=a&_=19fbca285b4",
+  "http://www.mittleres-schwarzatal.de/.cm4all/uproc.php/0/Ab-Nr09-2025_VGSt.pdf?cdp=a&_=198984fe4a6",
+  "http://www.mittleres-schwarzatal.de/.cm4all/uproc.php/0/Ab-Nr09-2026_VGSt.pdf?cdp=a&_=19fdab31066",
+  "http://www.mittleres-schwarzatal.de/.cm4all/uproc.php/0/Ab-Nr10-2024-VGSt.pdf?cdp=a&_=198f54e7aad",
+  "http://www.mittleres-schwarzatal.de/.cm4all/uproc.php/0/Ab-Nr10-2026_VGSt.pdf?cdp=a&_=1a0489d4289",
+  "http://www.mittleres-schwarzatal.de/.cm4all/uproc.php/0/Ab-Nr11-2025-VGSt.pdf?cdp=a&_=199c89e9f03",
+  "http://www.mittleres-schwarzatal.de/.cm4all/uproc.php/0/Ab-Nr11-2026_VGSt.pdf?cdp=a&_=1a0fc2ec20f",
+  "http://www.mittleres-schwarzatal.de/.cm4all/uproc.php/0/Ab-Nr12-2025-VGSt.pdf?cdp=a&_=19a5d2a54b8",
+  "http://www.mittleres-schwarzatal.de/.cm4all/uproc.php/0/Ab-Nr12-2026_VGSt.pdf?cdp=a&_=1a1afde64f4",
+  "http://www.mittleres-schwarzatal.de/.cm4all/uproc.php/0/Ab-Nr13-2025-VGSt.pdf?cdp=a&_=19b8cac430c",
   "https://am-ohmberg.de/images/docs/chronik901jahre-komprimiert.pdf",
+  "https://apolda.de/fileadmin/Dateien/Dateien/Geschichte/Abschlussbericht_-_4._Thueringer_Landesgartenschau_-_Bluetezeit_Apolda_2017_web.pdf",
   "https://bad-frankenhausen.de/download/649/2025/24482/amtsblatt-nr-3-2025.pdf",
   "https://bad-frankenhausen.de/download/649/2025/24623/amtsblatt-nr-4-2025.pdf",
   "https://bad-frankenhausen.de/download/649/2025/24743/amtsblatt-nr-5-2025.pdf",
@@ -2952,6 +3036,7 @@
   "https://gemeinde-elxleben.de/component/phocadownload/category/13-amtliche-bekanntmachungen/16-offenlegung-bebauungsplan-vor-dem-steinberg-i?download=55:textliche-festsetzungen&Itemid=112",
   "https://gemeinde-elxleben.de/component/phocadownload/category/13-amtliche-bekanntmachungen/16-offenlegung-bebauungsplan-vor-dem-steinberg-i?download=56:begruendung&Itemid=112",
   "https://gemeinde-elxleben.de/component/phocadownload/category/13-amtliche-bekanntmachungen/17-bebauungsplanentwurf-zur-1-aenderung-bebauungsplan-7-94-vor-dem-steinberg?download=57:textliche-festsetzungen&Itemid=112",
+  "https://gemeinde-elxleben.de/component/phocadownload/category/13-amtliche-bekanntmachungen/17-bebauungsplanentwurf-zur-1-aenderung-bebauungsplan-7-94-vor-dem-steinberg?download=57:textliche-festsetzungen&Itemid=112#0",
   "https://gemeinde-elxleben.de/component/phocadownload/category/13-amtliche-bekanntmachungen/17-bebauungsplanentwurf-zur-1-aenderung-bebauungsplan-7-94-vor-dem-steinberg?download=58:bauplan&Itemid=112",
   "https://gemeinde-elxleben.de/component/phocadownload/category/13-amtliche-bekanntmachungen/17-bebauungsplanentwurf-zur-1-aenderung-bebauungsplan-7-94-vor-dem-steinberg?download=59:billigungs-und-auslegungsbeschluss&Itemid=112",
   "https://gemeinde-elxleben.de/component/phocadownload/category/13-amtliche-bekanntmachungen/17-bebauungsplanentwurf-zur-1-aenderung-bebauungsplan-7-94-vor-dem-steinberg?download=60:begruendung&Itemid=112",
@@ -2960,6 +3045,26 @@
   "https://gemeinde-elxleben.de/images/aktuelles/Bekanntmachung_Burgermeister_2026_291125-1.pdf",
   "https://gemeinde-elxleben.de/images/aktuelles/Kopie%20von%20Veranstaltungskalender%20003.pdf",
   "https://gemeinde-elxleben.de/images/aktuelles/Kuehle-Orte-Erfrischungskarte.pdf",
+  "https://kaltennordheim.de/media/kaltennordheim/2026/10/05qozutozhehiyrsb5ib.pdf",
+  "https://kaltennordheim.de/media/kaltennordheim/2026/10/20mymdvkmvwollbokb1a.pdf",
+  "https://kaltennordheim.de/media/kaltennordheim/2026/10/6o2cjhiemqnv8edxxhiw.pdf",
+  "https://kaltennordheim.de/media/kaltennordheim/2026/10/9efi567qwgkbcv3rzicd.pdf",
+  "https://kaltennordheim.de/media/kaltennordheim/2026/10/bl6hqxnuqwxjufzj60m9.pdf",
+  "https://kaltennordheim.de/media/kaltennordheim/2026/10/dxsve6rpgx4l8panjiak.pdf",
+  "https://kaltennordheim.de/media/kaltennordheim/2026/10/enwwsrp7dkqr72qiwn56.pdf",
+  "https://kaltennordheim.de/media/kaltennordheim/2026/10/g4rvpnpigz93rxp20blf.pdf",
+  "https://kaltennordheim.de/media/kaltennordheim/2026/10/gbiswea5w7y0hpeo4mjs.pdf",
+  "https://kaltennordheim.de/media/kaltennordheim/2026/10/jt8njcr1pllipoxvsuou.pdf",
+  "https://kaltennordheim.de/media/kaltennordheim/2026/10/kwe1tca1qt5bggehi1an.pdf",
+  "https://kaltennordheim.de/media/kaltennordheim/2026/10/qkvmgrgtps7d7iodzfdh.pdf",
+  "https://kaltennordheim.de/media/kaltennordheim/2026/10/rbycmguagtsel5vnhh52.pdf",
+  "https://kaltennordheim.de/media/kaltennordheim/2026/10/simwzd7wmgvfp7rrpdic.pdf",
+  "https://kaltennordheim.de/media/kaltennordheim/2026/10/v1s55apqamjcyf2pb8cp.pdf",
+  "https://kaltennordheim.de/media/kaltennordheim/2026/10/xfasj7njoktjxzi6svyg.pdf",
+  "https://kaltennordheim.de/media/kaltennordheim/2026/10/yw9nqnzwqbttt0cu7roi.pdf",
+  "https://kaltennordheim.de/media/kaltennordheim/2026/10/yzs3anlxmuwuqfqd1iaq.pdf",
+  "https://kaltennordheim.de/media/kaltennordheim/2026/11/28n7r7ax7s4x1n5irmjv.pdf",
+  "https://kaltennordheim.de/media/kaltennordheim/2026/11/vj4sbegxi858kywjsdlv.pdf",
   "https://mga-content.online-buerger-service.de/images/16077012/Nachrichten/Abfallkalender_2027.pdf",
   "https://mga-content.online-buerger-service.de/images/16077012/Stadtanzeiger/Stadtanzeiger_Nr._11_vom_14._November_2026.pdf",
   "https://ris.eisenach.de/bi/to0050.php?__ktonr=53841",
@@ -2984,6 +3089,26 @@
   "https://veilsdorf.de/fileadmin/GRAFIKEN_BILDER/Nr._8_2026.pdf",
   "https://veilsdorf.de/fileadmin/GRAFIKEN_BILDER/Nr._9_2026.pdf",
   "https://veilsdorf.de/fileadmin/GRAFIKEN_BILDER/Termine_Veilsdorfer_Anzeiger_2026.pdf",
+  "https://www.altenburgerland.de/sixcms/media.php/19/Grundsatzerklaerung-gegen-Gewalt.pdf",
+  "https://www.apolda.de/fileadmin/Dateien/Cross7/Startseite/Rathaus_%26_Service/Burgerservice/Amtsblatter/AB_Apolda_01_2026-1779089469.pdf",
+  "https://www.apolda.de/fileadmin/Dateien/Cross7/Startseite/Rathaus_%26_Service/Burgerservice/Amtsblatter/AB_Apolda_02_2026-1779089469.pdf",
+  "https://www.apolda.de/fileadmin/Dateien/Cross7/Startseite/Rathaus_%26_Service/Burgerservice/Amtsblatter/AB_Apolda_02_2026.pdf",
+  "https://www.apolda.de/fileadmin/Dateien/Cross7/Startseite/Rathaus_%26_Service/Burgerservice/Amtsblatter/AB_Apolda_03_2026-1779089469.pdf",
+  "https://www.apolda.de/fileadmin/Dateien/Cross7/Startseite/Rathaus_%26_Service/Burgerservice/Amtsblatter/AB_Apolda_04_2026_Sonderamtsblatt-1779358937.pdf",
+  "https://www.apolda.de/fileadmin/Dateien/Cross7/Startseite/Rathaus_%26_Service/Burgerservice/Amtsblatter/AB_Apolda_05_2026-1781793776.pdf",
+  "https://www.apolda.de/fileadmin/Dateien/Cross7/Startseite/Rathaus_%26_Service/Burgerservice/Amtsblatter/AB_Apolda_05_2026.pdf",
+  "https://www.apolda.de/fileadmin/Dateien/Cross7/Startseite/Rathaus_%26_Service/Burgerservice/Amtsblatter/AB_Apolda_06_2026-1786634122.pdf",
+  "https://www.apolda.de/fileadmin/Dateien/Cross7/Startseite/Rathaus_%26_Service/Burgerservice/Amtsblatter/AB_Apolda_06_2026-1786634190.pdf",
+  "https://www.apolda.de/fileadmin/Dateien/Cross7/Startseite/Rathaus_%26_Service/Burgerservice/Amtsblatter/AB_Apolda_07_2026-1789713621.pdf",
+  "https://www.apolda.de/fileadmin/Dateien/Cross7/Startseite/Rathaus_%26_Service/Burgerservice/Amtsblatter/AB_Apolda_07_2026.pdf",
+  "https://www.apolda.de/fileadmin/Dateien/Cross7/Startseite/Rathaus_%26_Service/Burgerservice/Amtsblatter/AB_Apolda_08_2026-1793272295.pdf",
+  "https://www.apolda.de/fileadmin/Dateien/Cross7/Startseite/Rathaus_%26_Service/Burgerservice/Amtsblatter/AB_Apolda_08_2026.pdf",
+  "https://www.apolda.de/fileadmin/Dateien/Cross7/Startseite/Rathaus_%26_Service/Burgerservice/Amtsblatter/Anzeigenauftrag_NEU.pdf",
+  "https://www.apolda.de/fileadmin/Dateien/Cross7/Startseite/Rathaus_%26_Service/Burgerservice/Amtsblatter/Archiv/AB_Apolda_01_2026.pdf",
+  "https://www.apolda.de/fileadmin/Dateien/Cross7/Startseite/Rathaus_%26_Service/Burgerservice/Amtsblatter/Archiv/AB_Apolda_03_2026-1779358850.pdf",
+  "https://www.apolda.de/fileadmin/Dateien/Cross7/Startseite/Rathaus_%26_Service/Burgerservice/Amtsblatter/Archiv/AB_Apolda_04_2026_Sonderamtsblatt-1779358851.pdf",
+  "https://www.apolda.de/fileadmin/Dateien/Cross7/Startseite/Rathaus_%26_Service/Burgerservice/Amtsblatter/Preisliste_Grossenliste_fur_Anzeigen_Amtsblatt_Stadt_Apolda_aktuell.pdf",
+  "https://www.apolda.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Amtsblatt/SonderausgabeLGS_08.pdf",
   "https://www.artern.de/data/seiten/247/05-2025.pdf",
   "https://www.artern.de/data/seiten/247/06-2025.pdf",
   "https://www.artern.de/data/seiten/247/07-2025.pdf",
@@ -2998,12 +3123,55 @@
   "https://www.artern.de/data/seiten/252/03-2026.pdf",
   "https://www.artern.de/data/seiten/252/04-2026.pdf",
   "https://www.artern.de/data/seiten/252/05-2026.pdf",
+  "https://www.artern.de/data/seiten/252/05-2026.pdf#0",
   "https://www.artern.de/data/seiten/252/06-2026.pdf",
   "https://www.artern.de/data/seiten/252/07-2026.pdf",
+  "https://www.artern.de/data/seiten/252/07-2026.pdf#0",
   "https://www.artern.de/data/seiten/252/08-2026.pdf",
   "https://www.artern.de/data/seiten/252/09-2026.pdf",
   "https://www.artern.de/data/seiten/252/10-2026.pdf",
   "https://www.artern.de/data/seiten/252/11-2026.pdf",
+  "https://www.bad-berka.de/fileadmin/media/dokumente/Rathaus/Amtsblatt/2025/Amtsblatt_Bad_Berka_07_2025.pdf",
+  "https://www.bad-berka.de/fileadmin/media/dokumente/Rathaus/Amtsblatt/2025/Amtsblatt_Bad_Berka_09_2025.pdf",
+  "https://www.bad-berka.de/fileadmin/media/dokumente/Rathaus/Amtsblatt/2025/Amtsblatt_Bad_Berka_10_2025.pdf",
+  "https://www.bad-berka.de/fileadmin/media/dokumente/Rathaus/Amtsblatt/2025/Amtsblatt_Bad_Berka_11_2025.pdf",
+  "https://www.bad-berka.de/fileadmin/media/dokumente/Rathaus/Amtsblatt/2025/Amtsblatt_Bad_Berka_12_2025.pdf",
+  "https://www.bad-berka.de/fileadmin/media/dokumente/Rathaus/Amtsblatt/2025/Amtsblatt_Bad_Berka_12_2025.pdf#0",
+  "https://www.bad-berka.de/fileadmin/media/dokumente/Rathaus/Amtsblatt/2026/Amtsblatt_Bad_Berka_10_2026.pdf",
+  "https://www.bad-berka.de/fileadmin/media/dokumente/Rathaus/Amtsblatt/2026/Amtsblatt_Bad_Berka_11_2026.pdf",
+  "https://www.bad-berka.de/fileadmin/media/dokumente/Rathaus/Amtsblatt/2026/Amtsblatt_Bad_Berka_1_2026.pdf",
+  "https://www.bad-berka.de/fileadmin/media/dokumente/Rathaus/Amtsblatt/2026/Amtsblatt_Bad_Berka_2_2026.pdf",
+  "https://www.bad-berka.de/fileadmin/media/dokumente/Rathaus/Amtsblatt/2026/Amtsblatt_Bad_Berka_3_2026.pdf",
+  "https://www.bad-berka.de/fileadmin/media/dokumente/Rathaus/Amtsblatt/2026/Amtsblatt_Bad_Berka_4_2026.pdf",
+  "https://www.bad-berka.de/fileadmin/media/dokumente/Rathaus/Amtsblatt/2026/Amtsblatt_Bad_Berka_5_2026.pdf",
+  "https://www.bad-berka.de/fileadmin/media/dokumente/Rathaus/Amtsblatt/2026/Amtsblatt_Bad_Berka_6_2026.pdf",
+  "https://www.bad-berka.de/fileadmin/media/dokumente/Rathaus/Amtsblatt/2026/Amtsblatt_Bad_Berka_7_2026.pdf",
+  "https://www.bad-berka.de/fileadmin/media/dokumente/Rathaus/Amtsblatt/2026/Amtsblatt_Bad_Berka_9_2026.pdf",
+  "https://www.bad-berka.de/fileadmin/media/dokumente/Rathaus/Amtsblatt/user_upload/1625_8_2025.pdf",
+  "https://www.bad-berka.de/fileadmin/media/dokumente/Rathaus/Amtsblatt/user_upload/1625_BadBerka_17_25_Ansicht.pdf",
+  "https://www.bad-berka.de/fileadmin/media/dokumente/Rathaus/Amtsblatt/user_upload/Amtsblatt_Bad_Berka_05_2025.pdf",
+  "https://www.bad-berka.de/fileadmin/media/dokumente/Rathaus/Amtsblatt/user_upload/Amtsblatt_Bad_Berka_06_2025.pdf",
+  "https://www.bad-berka.de/fileadmin/media/dokumente/Rathaus/Amtsblatt/user_upload/Amtsblatt_Bad_Berka_8_2026.pdf",
+  "https://www.bad-tabarz.de/fileadmin/user_upload/02_-_ENTWURF_-_FNP_2._AEnderung_-_2025-08-27.pdf",
+  "https://www.bad-tabarz.de/fileadmin/user_upload/20240911_OEffentliche_Bekanntmachung_GU_Massnahmen_Gehoelzpflege_2024_2025.pdf",
+  "https://www.bad-tabarz.de/fileadmin/user_upload/2026-06-24_KWP_Bad_Tabarz_Zwischenbericht_.pdf",
+  "https://www.bad-tabarz.de/fileadmin/user_upload/A_-_2024-07-09_-_TLVwA.pdf",
+  "https://www.bad-tabarz.de/fileadmin/user_upload/B_-_2024-06-06_-_TLLLR.pdf",
+  "https://www.bad-tabarz.de/fileadmin/user_upload/Bekanntmachungen/01_-_2024-04-30_-_VE_-_FNP_2._AEnderung.pdf",
+  "https://www.bad-tabarz.de/fileadmin/user_upload/C_-_2024-07-27_-_TLUBN.pdf",
+  "https://www.bad-tabarz.de/fileadmin/user_upload/D_-_2024-07-08_-_Kulturbund.pdf",
+  "https://www.bad-tabarz.de/fileadmin/user_upload/E_-_2024-06-26_-_LJV.pdf",
+  "https://www.bad-tabarz.de/fileadmin/user_upload/doc16802820260204145754.pdf",
+  "https://www.bad-tabarz.de/flipbook/?f=/fileadmin/user_upload/02_-_ENTWURF_-_FNP_2._AEnderung_-_2025-08-27.pdf",
+  "https://www.bad-tabarz.de/flipbook/?f=/fileadmin/user_upload/20240911_OEffentliche_Bekanntmachung_GU_Massnahmen_Gehoelzpflege_2024_2025.pdf",
+  "https://www.bad-tabarz.de/flipbook/?f=/fileadmin/user_upload/2026-06-24_KWP_Bad_Tabarz_Zwischenbericht_.pdf",
+  "https://www.bad-tabarz.de/flipbook/?f=/fileadmin/user_upload/A_-_2024-07-09_-_TLVwA.pdf",
+  "https://www.bad-tabarz.de/flipbook/?f=/fileadmin/user_upload/B_-_2024-06-06_-_TLLLR.pdf",
+  "https://www.bad-tabarz.de/flipbook/?f=/fileadmin/user_upload/Bekanntmachungen/01_-_2024-04-30_-_VE_-_FNP_2._AEnderung.pdf",
+  "https://www.bad-tabarz.de/flipbook/?f=/fileadmin/user_upload/C_-_2024-07-27_-_TLUBN.pdf",
+  "https://www.bad-tabarz.de/flipbook/?f=/fileadmin/user_upload/D_-_2024-07-08_-_Kulturbund.pdf",
+  "https://www.bad-tabarz.de/flipbook/?f=/fileadmin/user_upload/E_-_2024-06-26_-_LJV.pdf",
+  "https://www.bad-tabarz.de/flipbook/?f=/fileadmin/user_upload/doc16802820260204145754.pdf",
   "https://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2025/bleicheroederecho_01-2025.pdf",
   "https://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2025/bleicheroederecho_02-2025.pdf",
   "https://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2025/bleicheroederecho_03-2025.pdf",
@@ -3041,9 +3209,30 @@
   "https://www.brotterode-trusetal.de/amtsblatt?file=files/inhalte/rathaus/amtsblatt/2025/amtsblatt-brotterode-trusetal-april-2025.pdf",
   "https://www.brotterode-trusetal.de/amtsblatt?file=files/inhalte/rathaus/amtsblatt/2025/amtsblatt-brotterode-trusetal-dezember-2025.pdf",
   "https://www.brotterode-trusetal.de/amtsblatt?file=files/inhalte/rathaus/amtsblatt/2025/amtsblatt-brotterode-trusetal-juni-2025.pdf",
+  "https://www.brotterode-trusetal.de/amtsblatt?file=files/inhalte/rathaus/amtsblatt/2025/amtsblatt-brotterode-trusetal-juni-2025.pdf#0",
   "https://www.brotterode-trusetal.de/amtsblatt?file=files/inhalte/rathaus/amtsblatt/2026/1621_brotterodetrusetal_14_26_end.pdf",
   "https://www.brotterode-trusetal.de/amtsblatt?file=files/inhalte/rathaus/amtsblatt/2026/1621_brotterodetrusetal_40_26_end.pdf",
   "https://www.brotterode-trusetal.de/amtsblatt?file=files/inhalte/rathaus/amtsblatt/2026/amtsblatt-brotterode-trusetal-februar-2026.pdf",
+  "https://www.floh-seligenthal.de/download/228761/?tmstv=1795972515",
+  "https://www.floh-seligenthal.de/download/228765/?tmstv=1795972515",
+  "https://www.floh-seligenthal.de/download/228771/?tmstv=1795972515",
+  "https://www.floh-seligenthal.de/download/229409/?tmstv=1795972515",
+  "https://www.floh-seligenthal.de/download/230101/?tmstv=1795972515",
+  "https://www.floh-seligenthal.de/download/230181/?tmstv=1795972515",
+  "https://www.floh-seligenthal.de/download/230380/?tmstv=1795972515",
+  "https://www.floh-seligenthal.de/download/230381/?tmstv=1795972515",
+  "https://www.floh-seligenthal.de/download/230438/?tmstv=1795972515",
+  "https://www.floh-seligenthal.de/download/230489/?tmstv=1795972515",
+  "https://www.floh-seligenthal.de/download/230881/?tmstv=1795972515",
+  "https://www.floh-seligenthal.de/download/230973/?tmstv=1795972515",
+  "https://www.floh-seligenthal.de/download/231086/?tmstv=1795972515",
+  "https://www.floh-seligenthal.de/download/231134/?tmstv=1795972515",
+  "https://www.floh-seligenthal.de/download/231211/?tmstv=1795972515",
+  "https://www.floh-seligenthal.de/download/231301/?tmstv=1795972515",
+  "https://www.floh-seligenthal.de/download/231326/?tmstv=1795972515",
+  "https://www.floh-seligenthal.de/download/231350/?tmstv=1795972515",
+  "https://www.floh-seligenthal.de/download/231478/?tmstv=1795972515",
+  "https://www.floh-seligenthal.de/download/231544/?tmstv=1795972515",
   "https://www.geismar-eichsfeld.de/cms/uploads/amtsblatt/2024/Suedeichsfeldbote_12_2024.pdf",
   "https://www.geismar-eichsfeld.de/cms/uploads/amtsblatt/2025/Suedeichsfeldbote_01_2025.pdf",
   "https://www.geismar-eichsfeld.de/cms/uploads/amtsblatt/2025/Suedeichsfeldbote_02_2025.pdf",
@@ -3104,6 +3293,29 @@
   "https://www.gemeinde-niederorschel.de/_files/ugd/cb7771_d9244969b65c4d728054ea7ce200814b.pdf",
   "https://www.gemeinde-niederorschel.de/_files/ugd/cb7771_df64a1a10a1443fa942d7ea5d0178da7.pdf",
   "https://www.gemeinde-niederorschel.de/_files/ugd/cb7771_f16e550e667f46f99be0bc0c208513b7.pdf",
+  "https://www.grammetal.de/wp-content/uploads/2025/02/2025-03-08.pdf",
+  "https://www.grammetal.de/wp-content/uploads/2025/03/2021-02-13.pdf",
+  "https://www.grammetal.de/wp-content/uploads/2025/05/2025-04-12.pdf",
+  "https://www.grammetal.de/wp-content/uploads/2025/05/2025-05-10.pdf",
+  "https://www.grammetal.de/wp-content/uploads/2025/06/2025-06-14.pdf",
+  "https://www.grammetal.de/wp-content/uploads/2025/07/2025-07-12.pdf",
+  "https://www.grammetal.de/wp-content/uploads/2025/08/2025-08-09.pdf",
+  "https://www.grammetal.de/wp-content/uploads/2025/08/2025-08-09.pdf#0",
+  "https://www.grammetal.de/wp-content/uploads/2025/09/2025-09-13.pdf",
+  "https://www.grammetal.de/wp-content/uploads/2025/10/2025-10-11.pdf",
+  "https://www.grammetal.de/wp-content/uploads/2025/10/2025-10-11.pdf#0",
+  "https://www.grammetal.de/wp-content/uploads/2025/10/2025-11-08.pdf",
+  "https://www.grammetal.de/wp-content/uploads/2025/12/2025-12-13.pdf",
+  "https://www.grammetal.de/wp-content/uploads/2026/01/1690_Grammetal_01_26.pdf",
+  "https://www.grammetal.de/wp-content/uploads/2026/04/05_2026.pdf",
+  "https://www.grammetal.de/wp-content/uploads/2026/04/1690_Grammetal_15_26.pdf",
+  "https://www.grammetal.de/wp-content/uploads/2026/06/06_2026.pdf",
+  "https://www.grammetal.de/wp-content/uploads/2026/07/07_2026.pdf",
+  "https://www.grammetal.de/wp-content/uploads/2026/08/08_2026.pdf",
+  "https://www.grammetal.de/wp-content/uploads/2026/09/09_2026.pdf",
+  "https://www.grammetal.de/wp-content/uploads/2026/10/10_2026.pdf",
+  "https://www.grammetal.de/wp-content/uploads/2026/11/11_2026.pdf",
+  "https://www.grammetal.de/wp-content/uploads/2026/11/11_2026.pdf#0",
   "https://www.kyffhaeuser-land.de/images/Aktuelles/2025_GF-Stellenausschreibung.pdf",
   "https://www.kyffhaeuser-land.de/images/Aktuelles/KAT_Wasserhrte_Stand-Mai_2025_TA_Kyffhuserkreis.pdf",
   "https://www.kyffhaeuser-land.de/images/Ausschreibungen/BungalowsiedlungBadra/Badra_2026-03-04.pdf",
@@ -3115,6 +3327,66 @@
   "https://www.kyffhaeuser-land.de/images/Ausschreibungen/Caravanstellplatz_Steinthaleben/04_umweltrelevante_Stellungnahmen_frhzeitige_Beteiligung_41.pdf",
   "https://www.kyffhaeuser-land.de/images/Ausschreibungen/Caravanstellplatz_Steinthaleben/05_umweltrelevante_Stellungnahmen_formelle_Beteiligung_42.pdf",
   "https://www.kyffhaeuser-land.de/images/Ausschreibungen/Caravanstellplatz_Steinthaleben/Bekanntmachung_Genehmigung_Cravanstellplatz.pdf",
+  "https://www.kyffhaeuser.de/wp-content/uploads/2024-01-17.01.2024.pdf",
+  "https://www.kyffhaeuser.de/wp-content/uploads/2024-03-31.01.2024.pdf",
+  "https://www.kyffhaeuser.de/wp-content/uploads/2024-04-29.02.2024.pdf",
+  "https://www.kyffhaeuser.de/wp-content/uploads/2024-05-11.03.2024.pdf",
+  "https://www.kyffhaeuser.de/wp-content/uploads/2024-06_250324.pdf",
+  "https://www.kyffhaeuser.de/wp-content/uploads/2024-07_270324.pdf",
+  "https://www.kyffhaeuser.de/wp-content/uploads/amtsblatt-2024-02-22.01.2024-2.pdf",
+  "https://www.kyffhaeuser.de/wp-content/uploads/amtsblatt-22-2023-01.12.2023.pdf",
+  "https://www.kyffhaeuser.de/wp-content/uploads/pressemitteilungenamtsblatt/amtsblatt/2022-04-05.04.2022.pdf",
+  "https://www.kyffhaeuser.de/wp-content/uploads/pressemitteilungenamtsblatt/amtsblatt/2022-05-19.04.2022.pdf",
+  "https://www.kyffhaeuser.de/wp-content/uploads/pressemitteilungenamtsblatt/amtsblatt/2022-06-28.04.2022.pdf",
+  "https://www.kyffhaeuser.de/wp-content/uploads/pressemitteilungenamtsblatt/amtsblatt/2022-07-03.05.2022.pdf",
+  "https://www.kyffhaeuser.de/wp-content/uploads/pressemitteilungenamtsblatt/amtsblatt/2022-08-17.05.2022.pdf",
+  "https://www.kyffhaeuser.de/wp-content/uploads/pressemitteilungenamtsblatt/amtsblatt/2022-09-19.05.2022.pdf",
+  "https://www.kyffhaeuser.de/wp-content/uploads/pressemitteilungenamtsblatt/amtsblatt/2022-10-31.05.2022-korrektur.pdf",
+  "https://www.kyffhaeuser.de/wp-content/uploads/pressemitteilungenamtsblatt/amtsblatt/2022-11-10.06.2022-korrektur.pdf",
+  "https://www.kyffhaeuser.de/wp-content/uploads/pressemitteilungenamtsblatt/amtsblatt/2022-12-21.06.2022.pdf",
+  "https://www.kyffhaeuser.de/wp-content/uploads/pressemitteilungenamtsblatt/amtsblatt/2023-10-07.06.2023.pdf",
+  "https://www.kyffhaeuser.de/wp-content/uploads/pressemitteilungenamtsblatt/amtsblatt/2023-11-21.06.2023.pdf",
+  "https://www.kyffhaeuser.de/wp-content/uploads/pressemitteilungenamtsblatt/amtsblatt/2023-12-04.07.2023.pdf",
+  "https://www.landkreis-gotha.de/fileadmin/user_upload/AB_KW_21_LY_6.pdf",
+  "https://www.landkreis-gotha.de/fileadmin/user_upload/pdf-Dateien/amtsblatt/2612_AB_U08_4c_LY-07.pdf",
+  "https://www.landkreis-gotha.de/fileadmin/user_upload/pdf-Dateien/amtsblatt/2634_AB_LY_05.pdf",
+  "https://www.landkreis-gotha.de/fileadmin/user_upload/pdf-Dateien/amtsblatt/2634_AB_VHS-LY_04.pdf",
+  "https://www.landkreis-gotha.de/fileadmin/user_upload/pdf-Dateien/amtsblatt/AB-17-2026-4c_LY5.pdf",
+  "https://www.landkreis-gotha.de/fileadmin/user_upload/pdf-Dateien/amtsblatt/AB-24-2026-4c-LY-06.pdf",
+  "https://www.landkreis-gotha.de/fileadmin/user_upload/pdf-Dateien/amtsblatt/AB-37-2026-4c_LY_5.pdf",
+  "https://www.landkreis-gotha.de/fileadmin/user_upload/pdf-Dateien/amtsblatt/AB-39-2026-4c_LY_5.pdf",
+  "https://www.landkreis-gotha.de/fileadmin/user_upload/pdf-Dateien/amtsblatt/AB-42-2026-4c.pdf",
+  "https://www.landkreis-gotha.de/fileadmin/user_upload/pdf-Dateien/amtsblatt/AB-44-2026-4c_LY_06.pdf",
+  "https://www.landkreis-gotha.de/fileadmin/user_upload/pdf-Dateien/amtsblatt/AB-45-2025-4c-LY6.pdf",
+  "https://www.landkreis-gotha.de/fileadmin/user_upload/pdf-Dateien/amtsblatt/AB-46-2026-4c_LY05.pdf",
+  "https://www.landkreis-gotha.de/fileadmin/user_upload/pdf-Dateien/amtsblatt/AB_090726.pdf",
+  "https://www.landkreis-gotha.de/fileadmin/user_upload/pdf-Dateien/amtsblatt/AB_KW_04_26-korrigiert.pdf",
+  "https://www.landkreis-gotha.de/fileadmin/user_upload/pdf-Dateien/amtsblatt/AB_KW_07-LY05.pdf",
+  "https://www.landkreis-gotha.de/fileadmin/user_upload/pdf-Dateien/amtsblatt/AB_KW_10-LY-05.pdf",
+  "https://www.landkreis-gotha.de/fileadmin/user_upload/pdf-Dateien/amtsblatt/AB_KW_14_2026-LY-05.pdf",
+  "https://www.landkreis-gotha.de/fileadmin/user_upload/pdf-Dateien/amtsblatt/AB_KW_31_-_LY06.pdf",
+  "https://www.landkreis-gotha.de/fileadmin/user_upload/pdf-Dateien/amtsblatt/AB_KW_49-LY07.pdf",
+  "https://www.landkreis-gotha.de/fileadmin/user_upload/pdf-Dateien/amtsblatt/VHS-KW-04-LY4.pdf",
+  "https://www.landkreis-hildburghausen.de/media/custom/2902_7611_1.PDF?1764768068&NavID=2902.104",
+  "https://www.landkreis-hildburghausen.de/media/custom/2902_7625_1.PDF?1765781100&NavID=2902.104",
+  "https://www.landkreis-hildburghausen.de/media/custom/2902_7655_1.PDF?1767860976",
+  "https://www.landkreis-hildburghausen.de/media/custom/2902_7664_1.PDF?1768208368&NavID=2902.104",
+  "https://www.landkreis-hildburghausen.de/media/custom/2902_7714_1.PDF?1770098210&NavID=2902.104",
+  "https://www.landkreis-hildburghausen.de/media/custom/2902_7736_1.PDF?1770793767&NavID=2902.104",
+  "https://www.landkreis-hildburghausen.de/media/custom/2902_7760_1.PDF?1772001302&NavID=2902.104",
+  "https://www.landkreis-hildburghausen.de/media/custom/2902_7811_1.PDF?1773234356&NavID=2902.104",
+  "https://www.landkreis-hildburghausen.de/media/custom/2902_7842_1.PDF?1775544530&NavID=2902.104",
+  "https://www.landkreis-hildburghausen.de/media/custom/2902_7886_1.PDF?1776322356&NavID=2902.104",
+  "https://www.landkreis-hildburghausen.de/media/custom/2902_7914_1.PDF?1777525790&NavID=2902.104",
+  "https://www.landkreis-hildburghausen.de/media/custom/2902_7945_1.PDF?1779352378&NavID=2902.104",
+  "https://www.landkreis-hildburghausen.de/media/custom/2902_7959_1.PDF?1780576212&NavID=2902.104",
+  "https://www.landkreis-hildburghausen.de/media/custom/2902_7984_1.PDF?1781846108&NavID=2902.104",
+  "https://www.landkreis-hildburghausen.de/media/custom/2902_7992_1.PDF?1782803319&NavID=2902.104",
+  "https://www.landkreis-hildburghausen.de/media/custom/2902_8020_1.PDF?1784616841&NavID=2902.104",
+  "https://www.landkreis-hildburghausen.de/media/custom/2902_8048_1.PDF?1786090049&NavID=2902.104",
+  "https://www.landkreis-hildburghausen.de/media/custom/2902_8078_1.PDF?1787636185&NavID=2902.104",
+  "https://www.landkreis-hildburghausen.de/media/custom/2902_8105_1.PDF?1789643565&NavID=2902.104",
+  "https://www.landkreis-hildburghausen.de/media/custom/2902_8224_1.PDF?1793712179&NavID=2902.104",
   "https://www.langenwetzendorf.de/bilder/1457159023-1574232966-113.pdf",
   "https://www.langenwetzendorf.de/bilder/1457159023-1795607412-Veranstaltungskalender_2026.pdf",
   "https://www.langenwetzendorf.de/bilder/1457159023/1457159023-1458648735-L_0114.pdf",
@@ -3135,6 +3407,28 @@
   "https://www.langenwetzendorf.de/bilder/1457159023/1457159023-1458648943-L_0215.pdf",
   "https://www.langenwetzendorf.de/bilder/1457159023/1457159023-1460041587-Antrag_Firmenverzeichnis.pdf",
   "https://www.langenwetzendorf.de/bilder/1457159023/1457159023-1792078905-L_1026.pdf",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/05/2026_AB17.pdf",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/05/2026_AB17.pdf#0",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/07/AB292026.pdf",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/08/AB302026.pdf",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/08/AB312026.pdf",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/08/AB322026.pdf",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/08/AB332026.pdf",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/08/AB342026.pdf",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/08/AB342026.pdf#0",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/09/AB352026.pdf",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/09/AB362026.pdf",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/09/AB372026.pdf",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/09/AB382026.pdf",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/10/AB392026.pdf",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/10/AB402026.pdf",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/10/AB412026.pdf",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/10/AB422026.pdf",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/11/AB432026.pdf",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/11/AB442026.pdf",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/11/AB452026_.pdf",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/11/AB462026.pdf",
+  "https://www.lra-soemmerda.de/wp-content/uploads/2026/11/Redaktionsrichtlinien-Amtsblatt.pdf",
   "https://www.nottertal-heilingerhoehen.de/downloads-kategorie/amtsblatt/",
   "https://www.nottertal-heilingerhoehen.de/wp-content/uploads/2021/07/Amtsblattrichtlinie_2021.pdf",
   "https://www.nottertal-heilingerhoehen.de/wp-content/uploads/2021/07/Vordruck-Urheberrechte.pdf",
@@ -3174,6 +3468,7 @@
   "https://www.rossleben-wiehe.de/data/seiten/184/Amtsbote06-2021.pdf",
   "https://www.rossleben-wiehe.de/data/seiten/184/Amtsbote07-2021.pdf",
   "https://www.rossleben-wiehe.de/data/seiten/184/Amtsbote08-2021.pdf",
+  "https://www.sondershausen.de/amtsblatt.html?file=files/sondershausen.de/downloads/Heimatecho/2026/SHE%208_2026_August_ONLINE-gesiegelt.pdf",
   "https://www.stadtbadkoestritz.de/wp-content/uploads/2025/01/2501-Bad-Koestritz-Web.pdf",
   "https://www.stadtbadkoestritz.de/wp-content/uploads/2025/05/2505-Bad-Koestritz-Web-1.pdf",
   "https://www.stadtbadkoestritz.de/wp-content/uploads/2025/08/2508-Bad-Koestritz-Web.pdf",
@@ -3193,6 +3488,27 @@
   "https://www.stadtbadkoestritz.de/wp-content/uploads/2026/08/Bad-Koestritz-2608-Web.pdf",
   "https://www.stadtbadkoestritz.de/wp-content/uploads/2026/09/Bad-Koestritz-2609-web.pdf",
   "https://www.stadtbadkoestritz.de/wp-content/uploads/2026/10/Bad-Koestritz-2610-Web.pdf",
-  "https://www.stadtbadkoestritz.de/wp-content/uploads/2026/11/Bad-Koestritz-2611-Web.pdf"
+  "https://www.stadtbadkoestritz.de/wp-content/uploads/2026/11/Bad-Koestritz-2611-Web.pdf",
+  "https://www.vg-hanstein-rusteberg.de/fileadmin/Dateiablage/PDF/Hansteinkurier/2022/Kurier_02_2025_web.pdf",
+  "https://www.vg-hanstein-rusteberg.de/fileadmin/Dateiablage/PDF/Hansteinkurier/2022/Kurier_03_2025_web.pdf",
+  "https://www.vg-hanstein-rusteberg.de/fileadmin/Dateiablage/PDF/Hansteinkurier/2022/Kurier_05_2025_web.pdf",
+  "https://www.vg-hanstein-rusteberg.de/fileadmin/Dateiablage/PDF/Hansteinkurier/2022/Kurier_06_2025_web.pdf",
+  "https://www.vg-hanstein-rusteberg.de/fileadmin/Dateiablage/PDF/Hansteinkurier/2022/Kurier_3_2026_web.pdf",
+  "https://www.vg-hanstein-rusteberg.de/fileadmin/Dateiablage/PDF/Hansteinkurier/2022/Kurier_5_2026_web.pdf",
+  "https://www.vg-hanstein-rusteberg.de/fileadmin/Dateiablage/PDF/Hansteinkurier/2022/Kurier_6_2026_web.pdf",
+  "https://www.vg-hanstein-rusteberg.de/fileadmin/Dateiablage/PDF/Hansteinkurier/Kurier_01_2025_web.pdf",
+  "https://www.vg-hanstein-rusteberg.de/fileadmin/Dateiablage/PDF/Hansteinkurier/Kurier_02_2026_web.pdf",
+  "https://www.vg-hanstein-rusteberg.de/fileadmin/Dateiablage/PDF/Hansteinkurier/Kurier_04_2025_web.pdf",
+  "https://www.vg-hanstein-rusteberg.de/fileadmin/Dateiablage/PDF/Hansteinkurier/Kurier_07_2025_web.pdf",
+  "https://www.vg-hanstein-rusteberg.de/fileadmin/Dateiablage/PDF/Hansteinkurier/Kurier_08_2025.pdf",
+  "https://www.vg-hanstein-rusteberg.de/fileadmin/Dateiablage/PDF/Hansteinkurier/Kurier_08_2026_web.pdf",
+  "https://www.vg-hanstein-rusteberg.de/fileadmin/Dateiablage/PDF/Hansteinkurier/Kurier_09_2025.pdf",
+  "https://www.vg-hanstein-rusteberg.de/fileadmin/Dateiablage/PDF/Hansteinkurier/Kurier_09_2026_web.pdf",
+  "https://www.vg-hanstein-rusteberg.de/fileadmin/Dateiablage/PDF/Hansteinkurier/Kurier_10_2026_web.pdf",
+  "https://www.vg-hanstein-rusteberg.de/fileadmin/Dateiablage/PDF/Hansteinkurier/Kurier_11_2026_web.pdf",
+  "https://www.vg-hanstein-rusteberg.de/fileadmin/Dateiablage/PDF/Hansteinkurier/Kurier_1_2026_web.pdf",
+  "https://www.vg-hanstein-rusteberg.de/fileadmin/Dateiablage/PDF/Hansteinkurier/Kurier_4_2026_web.pdf",
+  "https://www.vg-hanstein-rusteberg.de/fileadmin/Dateiablage/PDF/Hansteinkurier/Kurier_7_2026_NEU.pdf",
+  "https://www.wasungen.de/fileadmin/Dateien_Redakteure/Rathaus_und_Verwaltung/Amtsblatt/Amtsblatt_Wasungen_01_2026.pdf"
  ]
 }
