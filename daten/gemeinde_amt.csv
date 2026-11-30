@@ -750,7 +750,7 @@ ags,gemeinde,land,amt,amt_web
 03459030,Quakenbrück,Niedersachsen,Samtgemeinde Artland,https://www.artland.de/
 03459031,Rieste,Niedersachsen,Samtgemeinde Bersenbrück,https://www.bersenbrueck.de/
 03459032,Voltlage,Niedersachsen,Samtgemeinde Neuenkirchen,https://www.neuenkirchen-os.de/
-03459033,Wallenhorst,Niedersachsen,Département de l’Ems-Supérieur,
+03459033,Wallenhorst,Niedersachsen,Fürstbistum Osnabrück,
 03462001,Blomberg,Niedersachsen,Samtgemeinde Holtriem,http://www.holtriem.de/
 03462002,Dunum,Niedersachsen,Samtgemeinde Esens,https://www.samtgemeinde-esens.de/
 03462003,Esens,Niedersachsen,Samtgemeinde Esens,https://www.samtgemeinde-esens.de/
@@ -768,7 +768,7 @@ ags,gemeinde,land,amt,amt_web
 03462018,Westerholt,Niedersachsen,Samtgemeinde Holtriem,http://www.holtriem.de/
 04011000,Bremen,Bremen,Freie Hansestadt Bremen,https://www.bremen.de/
 04012000,Bremerhaven,Bremen,Freie Hansestadt Bremen,https://www.bremen.de/
-05120000,Remscheid,Nordrhein-Westfalen,Amt Bornefeld,
+05120000,Remscheid,Nordrhein-Westfalen,Rheinprovinz,
 05162004,Dormagen,Nordrhein-Westfalen,Rhein-Kreis Neuss,https://www.rhein-kreis-neuss.de/
 05162008,Grevenbroich,Nordrhein-Westfalen,Rhein-Kreis Neuss,https://www.rhein-kreis-neuss.de/
 05162012,Jüchen,Nordrhein-Westfalen,Rhein-Kreis Neuss,https://www.rhein-kreis-neuss.de/
@@ -777,7 +777,7 @@ ags,gemeinde,land,amt,amt_web
 05162022,Meerbusch,Nordrhein-Westfalen,Rhein-Kreis Neuss,https://www.rhein-kreis-neuss.de/
 05162024,Neuss,Nordrhein-Westfalen,Rhein-Kreis Neuss,https://www.rhein-kreis-neuss.de/
 05162028,Rommerskirchen,Nordrhein-Westfalen,Rhein-Kreis Neuss,https://www.rhein-kreis-neuss.de/
-05358024,Jülich,Nordrhein-Westfalen,Provinz Jülich-Kleve-Berg,
+05358024,Jülich,Nordrhein-Westfalen,Vereinigte Herzogtümer Jülich-Kleve-Berg,
 05382024,Königswinter,Nordrhein-Westfalen,Bürgermeisterei Königswinter,
 05562036,Waltrop,Nordrhein-Westfalen,Kurköln,
 05754028,Rheda-Wiedenbrück,Nordrhein-Westfalen,Nordrhein-Westfalen,https://www.land.nrw/
@@ -786,10 +786,9 @@ ags,gemeinde,land,amt,amt_web
 05978028,Schwerte,Nordrhein-Westfalen,Nordrhein-Westfalen,https://www.land.nrw/
 06432010,Groß-Umstadt,Hessen,Hessen,https://hessen.de/
 06435019,Maintal,Hessen,Hessen,https://hessen.de/
-06439008,Idstein,Hessen,Nassau-Usingen,
+06439008,Idstein,Hessen,Herzogtum Nassau,
 06532006,Dillenburg,Hessen,Amt Dillenburg,
 06611000,Kassel,Hessen,Provinz Niederhessen,
-06631023,Tann (Rhön),Hessen,Reichskreis Franken,
 06633016,Liebenau,Hessen,Königreich Westphalen,
 07000999,Gemeinschaftliches deutsch-luxemburgisches Hoheitsgebiet,Rheinland-Pfalz,Rheinland-Pfalz,https://www.rlp.de/
 07111000,Koblenz,Rheinland-Pfalz,Rheinland-Pfalz,https://www.rlp.de/
@@ -1060,7 +1059,7 @@ ags,gemeinde,land,amt,amt_web
 07133093,Schweppenhausen,Rheinland-Pfalz,Verbandsgemeinde Langenlonsheim-Stromberg,https://www.langenlonsheim-stromberg.de/
 07133094,Seesbach,Rheinland-Pfalz,Verbandsgemeinde Nahe-Glan,https://vg-nahe-glan.de/
 07133095,Seibersbach,Rheinland-Pfalz,Verbandsgemeinde Langenlonsheim-Stromberg,https://www.langenlonsheim-stromberg.de/
-07133096,Simmertal,Rheinland-Pfalz,Verbandsgemeinde Kirn-Land,https://www.kirn-land.de/
+07133096,Simmertal,Rheinland-Pfalz,Verbandsgemeinde Kirner Land,https://www.kirner-land.de/
 07133098,Sommerloch,Rheinland-Pfalz,Verbandsgemeinde Rüdesheim,https://www.vg-ruedesheim.de/
 07133099,Spabrücken,Rheinland-Pfalz,Verbandsgemeinde Rüdesheim,https://www.vg-ruedesheim.de/
 07133100,Spall,Rheinland-Pfalz,Verbandsgemeinde Rüdesheim,https://www.vg-ruedesheim.de/
@@ -1882,7 +1881,7 @@ ags,gemeinde,land,amt,amt_web
 07231062,Hupperath,Rheinland-Pfalz,Verbandsgemeinde Wittlich-Land,http://www.vg-wittlich-land.de
 07231064,Immert,Rheinland-Pfalz,Verbandsgemeinde Thalfang am Erbeskopf,http://www.vg-thalfang.de/
 07231065,Karl,Rheinland-Pfalz,Verbandsgemeinde Wittlich-Land,http://www.vg-wittlich-land.de
-07231066,Kesten,Rheinland-Pfalz,Verbandsgemeinde Bernkastel-Kues,https://www.bernkastel-kues.de
+07231066,Kesten,Rheinland-Pfalz,Rheinland-Pfalz,https://www.rlp.de/
 07231069,Klausen,Rheinland-Pfalz,Verbandsgemeinde Wittlich-Land,http://www.vg-wittlich-land.de
 07231070,Kleinich,Rheinland-Pfalz,Verbandsgemeinde Bernkastel-Kues,https://www.bernkastel-kues.de
 07231071,Kommen,Rheinland-Pfalz,Verbandsgemeinde Bernkastel-Kues,https://www.bernkastel-kues.de
@@ -1898,7 +1897,7 @@ ags,gemeinde,land,amt,amt_web
 07231083,Merschbach,Rheinland-Pfalz,Verbandsgemeinde Thalfang am Erbeskopf,http://www.vg-thalfang.de/
 07231085,Minderlittgen,Rheinland-Pfalz,Verbandsgemeinde Wittlich-Land,http://www.vg-wittlich-land.de
 07231087,Monzelfeld,Rheinland-Pfalz,Verbandsgemeinde Bernkastel-Kues,https://www.bernkastel-kues.de
-07231090,Mülheim an der Mosel,Rheinland-Pfalz,Verbandsgemeinde Bernkastel-Kues,https://www.bernkastel-kues.de
+07231090,Mülheim an der Mosel,Rheinland-Pfalz,Rheinland-Pfalz,https://www.rlp.de/
 07231091,Musweiler,Rheinland-Pfalz,Verbandsgemeinde Wittlich-Land,http://www.vg-wittlich-land.de
 07231092,Neumagen-Dhron,Rheinland-Pfalz,Verbandsgemeinde Bernkastel-Kues,https://www.bernkastel-kues.de
 07231093,Neunkirchen,Rheinland-Pfalz,Verbandsgemeinde Thalfang am Erbeskopf,http://www.vg-thalfang.de/
@@ -1930,128 +1929,128 @@ ags,gemeinde,land,amt,amt_web
 07231204,Heidenburg,Rheinland-Pfalz,Verbandsgemeinde Thalfang am Erbeskopf,http://www.vg-thalfang.de/
 07231503,Landscheid,Rheinland-Pfalz,Verbandsgemeinde Wittlich-Land,http://www.vg-wittlich-land.de
 07231504,Niersbach,Rheinland-Pfalz,Verbandsgemeinde Wittlich-Land,http://www.vg-wittlich-land.de
-07232001,Affler,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232001,Affler,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232002,Alsdorf,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
-07232003,Altscheid,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232003,Altscheid,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232004,Ammeldingen an der Our,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
-07232005,Ammeldingen bei Neuerburg,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232005,Ammeldingen bei Neuerburg,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232006,Auw an der Kyll,Rheinland-Pfalz,Verbandsgemeinde Speicher,http://www.vg-speicher.de/
-07232007,Badem,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232007,Badem,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232008,Bauler,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232009,Baustert,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232010,Beilingen,Rheinland-Pfalz,Verbandsgemeinde Speicher,http://www.vg-speicher.de/
-07232011,Berkoth,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232011,Berkoth,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232012,Berscheid,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232013,Bettingen,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232014,Bickendorf,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232015,Biersdorf am See,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
-07232016,Biesdorf,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232017,Birtlingen,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232016,Biesdorf,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
+07232017,Birtlingen,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232018,Bitburg,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232019,Bollendorf,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232019,Bollendorf,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232020,Brecht,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232021,,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232022,Burg,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232024,Dahlem,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
-07232025,Dauwelshausen,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232025,Dauwelshausen,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232026,Dockendorf,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232027,Dudeldorf,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232028,Echternacherbrück,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232029,Echtershausen,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232030,Ehlenz,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
-07232031,Emmelbaum,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232031,Emmelbaum,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232032,Enzen,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232033,Ernzen,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232034,Eßlingen,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232035,Etteldorf,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
-07232036,Feilsdorf,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232036,Feilsdorf,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232037,Ferschweiler,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
-07232038,Fischbach-Oberraden,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232038,Fischbach-Oberraden,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232039,Fließem,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
-07232040,Geichlingen,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232040,Geichlingen,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232041,Gemünd,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232042,Gentingen,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
-07232043,Gindorf,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232044,Gondorf,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232043,Gindorf,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
+07232044,Gondorf,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232045,Halsdorf,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232046,Hamm,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
-07232047,Heilbach,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232047,Heilbach,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232048,Heilenbach,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
-07232049,Herbstmühle,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232050,Herforst,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232049,Herbstmühle,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
+07232050,Herforst,Rheinland-Pfalz,Verbandsgemeinde Speicher,http://www.vg-speicher.de/
 07232053,Holsthum,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
-07232054,Hommerdingen,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232054,Hommerdingen,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232055,Hosten,Rheinland-Pfalz,Verbandsgemeinde Speicher,http://www.vg-speicher.de/
-07232056,Hütten,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232056,Hütten,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232057,Hütterscheid,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232058,Hüttingen an der Kyll,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
-07232059,Hüttingen bei Lahr,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232060,Idenheim,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232059,Hüttingen bei Lahr,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
+07232060,Idenheim,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232061,Idesheim,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232062,Ingendorf,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232063,Irrel,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
-07232064,Karlshausen,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232065,Kaschenbach,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232064,Karlshausen,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
+07232065,Kaschenbach,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232066,Keppeshausen,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
-07232067,Körperich,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232068,Koxhausen,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232069,Kruchten,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232067,Körperich,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
+07232068,Koxhausen,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
+07232069,Kruchten,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232070,Kyllburg,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232071,Kyllburgweiler,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232072,Lahr,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232073,Leimbach,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232071,Kyllburgweiler,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
+07232072,Lahr,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
+07232073,Leimbach,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232074,Ließem,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232075,Malberg,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232076,Malbergweich,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232077,Meckel,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
-07232078,Menningen,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232079,Messerich,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232080,Mettendorf,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232081,Metterich,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232078,Menningen,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
+07232079,Messerich,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
+07232080,Mettendorf,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
+07232081,Metterich,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232082,Minden,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
-07232083,Mülbach,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232084,Muxerath,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232085,Nasingen,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232083,Mülbach,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
+07232084,Muxerath,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
+07232085,Nasingen,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232086,Nattenheim,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232087,Neidenbach,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
-07232088,Neuerburg,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232088,Neuerburg,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232090,Niederraden,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
-07232091,Niederstedem,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232091,Niederstedem,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232092,Niederweiler,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232093,Niederweis,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
-07232094,Niehl,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232094,Niehl,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232095,Nusbaum,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
-07232097,Oberstedem,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232097,Oberstedem,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232098,Oberweiler,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
-07232099,Oberweis,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232099,Oberweis,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232100,Olsdorf,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
-07232101,Orsfeld,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232101,Orsfeld,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232102,Utscheid,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232103,Peffingen,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
-07232104,Philippsheim,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232104,Philippsheim,Rheinland-Pfalz,Verbandsgemeinde Speicher,http://www.vg-speicher.de/
 07232105,Pickließem,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232106,Plascheid,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232107,Preist,Rheinland-Pfalz,Verbandsgemeinde Speicher,http://www.vg-speicher.de/
 07232108,Prümzurlay,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
-07232109,Rittersdorf,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232110,Rodershausen,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232111,Röhl,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232109,Rittersdorf,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
+07232110,Rodershausen,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
+07232111,Röhl,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232112,Roth an der Our,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232113,Sankt Thomas,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232114,Schankweiler,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
-07232115,Scharfbillig,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232116,Scheitenkorb,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232117,Scheuern,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232115,Scharfbillig,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
+07232116,Scheitenkorb,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
+07232117,Scheuern,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232118,Schleid,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232119,Seffern,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
-07232120,Sefferweich,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232120,Sefferweich,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232121,Sevenig bei Neuerburg,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232122,Sinspelt,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232123,Speicher,Rheinland-Pfalz,Verbandsgemeinde Speicher,http://www.vg-speicher.de/
 07232124,Stockem,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232125,Sülm,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232126,Trimport,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
-07232127,Übereisenbach,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232127,Übereisenbach,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232128,Uppershausen,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232129,Usch,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232130,Waldhof-Falkenstein,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
@@ -2061,49 +2060,49 @@ ags,gemeinde,land,amt,amt_web
 07232134,Wiersdorf,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232135,Wilsecker,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232137,Wolsfeld,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
-07232138,Zweifelscheid,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232138,Zweifelscheid,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232201,Arzfeld,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
-07232202,Auw bei Prüm,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232202,Auw bei Prüm,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232203,Balesfeld,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
-07232206,Bleialf,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232207,Brandscheid,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232208,Buchet,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232206,Bleialf,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
+07232207,Brandscheid,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
+07232208,Buchet,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232209,Büdesheim,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
 07232210,Burbach,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232211,Dackscheid,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232212,Dahnen,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232213,Daleiden,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232214,Dasburg,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
-07232216,Dingdorf,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232216,Dingdorf,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232217,Eilscheid,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232218,Eisenach,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07232220,Eschfeld,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232221,Euscheid,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
-07232222,Feuerscheid,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232223,Fleringen,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232224,Giesdorf,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232222,Feuerscheid,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
+07232223,Fleringen,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
+07232224,Giesdorf,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232225,Gilzem,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
-07232226,Weinsheim,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232227,Gondenbrett,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232226,Weinsheim,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
+07232227,Gondenbrett,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232228,Gransdorf,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232229,Großkampenberg,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
-07232230,Großlangenfeld,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232231,Habscheid,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232230,Großlangenfeld,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
+07232231,Habscheid,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232233,Hargarten,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232234,Harspelt,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
-07232236,Heckhuscheid,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232238,Heisdorf,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232236,Heckhuscheid,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
+07232238,Heisdorf,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232240,Herzfeld,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232245,Irrhausen,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232246,Jucken,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232247,Kesfeld,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232248,Kickeshausen,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232249,Kinzenburg,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
-07232250,Kleinlangenfeld,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232250,Kleinlangenfeld,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232253,Krautscheid,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232254,Lambertsberg,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232255,Lascheid,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
-07232256,Lasel,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232256,Lasel,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232258,Lauperath,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232259,Leidenborn,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232260,Lichtenborn,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
@@ -2111,59 +2110,59 @@ ags,gemeinde,land,amt,amt_web
 07232262,Lünebach,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232263,Lützkampen,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232264,Manderscheid,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
-07232265,Masthorn,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232266,Matzerath,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232265,Masthorn,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
+07232266,Matzerath,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232267,Mauel,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232270,Merlscheid,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
-07232271,Mützenich,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232272,Neuendorf,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232271,Mützenich,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
+07232272,Neuendorf,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232273,Neuheilenbach,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
-07232276,Niederlauch,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232276,Niederlauch,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232277,Niederpierscheid,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
-07232279,Nimshuscheid,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232280,Nimsreuland,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232279,Nimshuscheid,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
+07232280,Nimsreuland,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232282,Oberkail,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
-07232283,Oberlascheid,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232284,Oberlauch,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232283,Oberlascheid,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
+07232284,Oberlauch,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232285,Oberpierscheid,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232287,Olmscheid,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
-07232288,Olzheim,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232288,Olzheim,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232289,Orenhofen,Rheinland-Pfalz,Verbandsgemeinde Speicher,http://www.vg-speicher.de/
-07232290,Orlenbach,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232290,Orlenbach,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232291,Pintesfeld,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
-07232292,Pittenbach,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232292,Pittenbach,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232293,Plütscheid,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232294,Preischeid,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
-07232295,Pronsfeld,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232295,Pronsfeld,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232296,Prüm,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
 07232297,Reiff,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232298,Reipeldingen,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
-07232300,Rommersheim,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232300,Rommersheim,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232301,Roscheid,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
-07232302,Roth bei Prüm,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232304,Schönecken,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232305,Schwirzheim,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232306,Seinsfeld,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232307,Seiwerath,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232308,Sellerich,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232302,Roth bei Prüm,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
+07232304,Schönecken,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
+07232305,Schwirzheim,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
+07232306,Seinsfeld,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
+07232307,Seiwerath,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
+07232308,Sellerich,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232309,Sengerich,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232310,Sevenig,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232311,Spangdahlem,Rheinland-Pfalz,Verbandsgemeinde Speicher,http://www.vg-speicher.de/
-07232313,Steinborn,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232313,Steinborn,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232315,Strickscheid,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
-07232318,Wallersheim,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232320,Watzerath,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232321,Wawern,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232318,Wallersheim,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
+07232320,Watzerath,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
+07232321,Wawern,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232322,Waxweiler,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
-07232327,Winringen,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232328,Winterscheid,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
-07232329,Winterspelt,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232327,Winringen,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
+07232328,Winterscheid,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
+07232329,Winterspelt,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232331,Zendscheid,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
-07232332,Hersdorf,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232332,Hersdorf,Rheinland-Pfalz,Verbandsgemeinde Prüm,https://www.pruem.de
 07232333,Üttfeld,Rheinland-Pfalz,Verbandsgemeinde Arzfeld,http://www.vg-arzfeld.de/
 07232501,Wißmannsdorf,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
 07232502,Brimingen,Rheinland-Pfalz,Verbandsgemeinde Bitburger Land,https://www.bitburgerland.de/
-07232503,Obergeckler,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,https://www.bitburg-pruem.de/
+07232503,Obergeckler,Rheinland-Pfalz,Verbandsgemeinde Südeifel,https://www.vg-suedeifel.de
 07233003,Beinhausen,Rheinland-Pfalz,Verbandsgemeinde Kelberg,http://www.vgv-kelberg.de/
 07233006,Betteldorf,Rheinland-Pfalz,Verbandsgemeinde Daun,https://www.daun.de/
 07233008,Bleckhausen,Rheinland-Pfalz,Verbandsgemeinde Daun,https://www.daun.de/
@@ -2542,11 +2541,11 @@ ags,gemeinde,land,amt,amt_web
 07333502,Rockenhausen,Rheinland-Pfalz,Verbandsgemeinde Rockenhausen,http://www.rockenhausen.de/
 07333503,Winnweiler,Rheinland-Pfalz,Verbandsgemeinde Winnweiler,http://www.winnweiler-vg.de/
 07334001,Bellheim,Rheinland-Pfalz,Verbandsgemeinde Bellheim,http://www.bellheim.de/
-07334002,Berg (Pfalz),Rheinland-Pfalz,Verbandsgemeinde Hagenbach,http://www.vg-hagenbach.de/
+07334002,Berg (Pfalz),Rheinland-Pfalz,Verbandsgemeinde Kandel,https://www.vg-kandel.de/
 07334004,Erlenbach bei Kandel,Rheinland-Pfalz,Verbandsgemeinde Kandel,https://www.vg-kandel.de/
 07334005,Freckenfeld,Rheinland-Pfalz,Verbandsgemeinde Kandel,https://www.vg-kandel.de/
 07334006,Freisbach,Rheinland-Pfalz,Verbandsgemeinde Lingenfeld,http://www.vg-lingenfeld.de/
-07334008,Hagenbach,Rheinland-Pfalz,Verbandsgemeinde Hagenbach,http://www.vg-hagenbach.de/
+07334008,Hagenbach,Rheinland-Pfalz,Verbandsgemeinde Kandel,https://www.vg-kandel.de/
 07334009,Hatzenbühl,Rheinland-Pfalz,Verbandsgemeinde Jockgrim,https://www.vg-jockgrim.de/
 07334011,Hördt,Rheinland-Pfalz,Verbandsgemeinde Rülzheim,http://www.ruelzheim.de/
 07334012,Jockgrim,Rheinland-Pfalz,Verbandsgemeinde Jockgrim,https://www.vg-jockgrim.de/
@@ -2575,7 +2574,7 @@ ags,gemeinde,land,amt,amt_web
 07335009,Frankelbach,Rheinland-Pfalz,Verbandsgemeinde Otterbach-Otterberg,http://www.otterbach-otterberg.de
 07335010,Frankenstein,Rheinland-Pfalz,Verbandsgemeinde Enkenbach-Alsenborn,http://www.enkenbach-alsenborn.de
 07335013,Heiligenmoschel,Rheinland-Pfalz,Verbandsgemeinde Otterbach-Otterberg,http://www.otterbach-otterberg.de
-07335014,Hirschhorn/Pfalz,Rheinland-Pfalz,Verbandsgemeinde Otterbach-Otterberg,http://www.otterbach-otterberg.de
+07335014,Hirschhorn/Pfalz,Rheinland-Pfalz,Rheinland-Pfalz,https://www.rlp.de/
 07335015,Hochspeyer,Rheinland-Pfalz,Verbandsgemeinde Enkenbach-Alsenborn,http://www.enkenbach-alsenborn.de
 07335016,Hütschenhausen,Rheinland-Pfalz,Verbandsgemeinde Ramstein-Miesenbach,http://www.ramstein-miesenbach.de/
 07335017,Katzweiler,Rheinland-Pfalz,Verbandsgemeinde Otterbach-Otterberg,http://www.otterbach-otterberg.de
@@ -3001,7 +3000,7 @@ ags,gemeinde,land,amt,amt_web
 08118012,Eberdingen,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Vaihingen an der Enz,
 08118014,Erdmannhausen,Baden-Württemberg,Gemeindeverwaltungsverband Marbach am Neckar,
 08118015,Erligheim,Baden-Württemberg,Gemeindeverwaltungsverband Bönnigheim,
-08118016,Freudental,Baden-Württemberg,Gemeindeverwaltungsverband Besigheim,
+08118016,Freudental,Baden-Württemberg,Oberamt Besigheim,
 08118018,Gemmrigheim,Baden-Württemberg,Gemeindeverwaltungsverband Besigheim,
 08118027,Hemmingen (Württemberg),Baden-Württemberg,Gemeindeverwaltungsverband Schwieberdingen-Hemmingen,
 08118028,Hessigheim,Baden-Württemberg,Gemeindeverwaltungsverband Besigheim,
@@ -3046,7 +3045,7 @@ ags,gemeinde,land,amt,amt_web
 08125021,Eberstadt,Baden-Württemberg,Gemeindeverwaltungsverband Raum Weinsberg,
 08125024,Ellhofen,Baden-Württemberg,Gemeindeverwaltungsverband Raum Weinsberg,
 08125027,Erlenbach,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Neckarsulm,
-08125030,Flein,Baden-Württemberg,Gemeindeverwaltungsverband Flein-Talheim,
+08125030,Flein,Baden-Württemberg,Königreich Württemberg,
 08125038,Güglingen,Baden-Württemberg,Gemeindeverwaltungsverband Oberes Zabergäu,
 08125046,Ilsfeld,Baden-Württemberg,Gemeindeverwaltungsverband Schozach-Bottwartal,
 08125049,Kirchardt,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Bad Rappenau,
@@ -3291,7 +3290,7 @@ ags,gemeinde,land,amt,amt_web
 08237061,Schopfloch,Baden-Württemberg,Gemeindeverwaltungsverband Dornstetten,
 08237072,Wörnersberg,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Pfalzgrafenweiler,
 08237074,Waldachtal,Baden-Württemberg,Gemeindeverwaltungsverband Dornstetten,
-08311000,Freiburg im Breisgau,Baden-Württemberg,Baden,
+08311000,Freiburg im Breisgau,Baden-Württemberg,Oberamt Breisgau,
 08315003,Au,Baden-Württemberg,Verwaltungsgemeinschaft Hexental,https://www.merzhausen.de/de/Rathaus/Verwaltungsgemeinschaft
 08315007,Badenweiler,Baden-Württemberg,Gemeindeverwaltungsverband Müllheim-Badenweiler,
 08315008,Ballrechten-Dottingen,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Heitersheim,
@@ -3578,7 +3577,7 @@ ags,gemeinde,land,amt,amt_web
 08426011,Attenweiler,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Biberach an der Riß,
 08426014,Bad Schussenried,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Bad Schussenried,
 08426019,Berkheim,Baden-Württemberg,Gemeindeverwaltungsverband Illertal,
-08426020,Betzenweiler,Baden-Württemberg,Kanonissenstift Buchau,
+08426020,Betzenweiler,Baden-Württemberg,Oberamt Riedlingen,
 08426021,Biberach an der Riß,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Biberach an der Riß,
 08426028,Burgrieden,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Laupheim,
 08426031,Dettingen an der Iller,Baden-Württemberg,Gemeindeverwaltungsverband Illertal,
@@ -3675,7 +3674,7 @@ ags,gemeinde,land,amt,amt_web
 08437053,Hohentengen,Baden-Württemberg,Gemeindeverwaltungsverband Mengen,
 08437056,Illmensee,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Pfullendorf,
 08437059,Inzigkofen,Baden-Württemberg,Gemeindeverwaltungsverband Sigmaringen,
-08437065,Krauchenwies,Baden-Württemberg,Hohenzollernsche Lande,
+08437065,Krauchenwies,Baden-Württemberg,Fürstentum Hohenzollern-Sigmaringen,
 08437072,Leibertingen,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Meßkirch,
 08437076,Mengen,Baden-Württemberg,Gemeindeverwaltungsverband Mengen,
 08437078,Meßkirch,Baden-Württemberg,Vereinbarte Verwaltungsgemeinschaft Meßkirch,
