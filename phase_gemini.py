@@ -65,14 +65,12 @@ def gemini_json(text: str, takt: Takt) -> dict | None:
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         raise SystemExit("GEMINI_API_KEY ist nicht gesetzt.")
-    model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     body = {"contents": [{"parts": [{"text": pv.GEMINI_PROMPT + text[:30000]}]}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0}}
     for versuch in range(5):
         takt.warte()
         try:
-            r = requests.post(url, params={"key": key}, json=body, timeout=90)
+            r = pv.gemini_antwort(body, key)
             if r.status_code == 429:
                 if re.search(r"per ?day|daily|PerDay", r.text, re.I) and versuch >= 1:
                     raise Kontingent(r.text[:200])
@@ -82,6 +80,8 @@ def gemini_json(text: str, takt: Takt) -> dict | None:
             return json.loads(r.json()["candidates"][0]["content"]["parts"][0]["text"])
         except Kontingent:
             raise
+        except RuntimeError as e:                       # kein Modell erreichbar: sinnlos weiterzumachen, nichts wird als erledigt markiert
+            raise Kontingent(str(e)) from e
         except Exception as e:  # noqa: BLE001
             if versuch == 4:
                 print(f"   ! Gemini-Fehler: {e}", file=sys.stderr)
@@ -145,7 +145,7 @@ def bearbeite_land(land: str, a, http, takt, ende: float, zaehler: dict) -> None
     for b in beschluesse:
         if b.beschlusstyp != "Unklar" or not (b.link or b.dokument_link):
             continue
-        zuletzt = z.marke("_gemini", b.schluessel or b.link)
+        zuletzt = z.marke("_gemini2", b.schluessel or b.link)
         if zuletzt and (heute - dt.date.fromisoformat(zuletzt)).days < NEU_TAGE:
             continue
         todo.append(b)
@@ -183,9 +183,9 @@ def bearbeite_land(land: str, a, http, takt, ende: float, zaehler: dict) -> None
         ergebnis = list(pool.map(arbeit, todo))
     for b, e in zip(todo, ergebnis):
         zaehler[e] = zaehler.get(e, 0) + 1
-        if e == "zeit":
-            continue                                    # nicht bearbeitet: beim nächsten Start wieder dran
-        z.setze("_gemini", b.schluessel or b.link, heute.isoformat())
+        if e in ("zeit", "fehler"):
+            continue                                    # nicht bearbeitet bzw. Aufruf gescheitert: beim nächsten Start wieder dran
+        z.setze("_gemini2", b.schluessel or b.link, heute.isoformat())
         if e == "irrelevant":
             verworfen.append(b)
             z.verwirf(b.schluessel or b.link)
