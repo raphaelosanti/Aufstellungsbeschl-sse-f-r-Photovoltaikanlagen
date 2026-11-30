@@ -75,6 +75,8 @@ def eltern() -> list[dict]:
         print(f"   {land}: {len(zeilen)} übergeordnete Stellen mit Homepage")
         for r in zeilen:
             n = r["name"]["value"]
+            if ist_fremd(n):
+                continue
             if re.search(r"(?i)^(landkreis|kreis|region|städteregion)\b|kreis$|^regierungsbezirk|^bezirk", n):
                 art = "Landkreis"
             elif re.search(r"(?i)amt|verbandsgemeinde|samtgemeinde|verwaltungsgemeinschaft|verwaltungsverband|gemeindeverband", n):
@@ -82,6 +84,62 @@ def eltern() -> list[dict]:
             else:
                 art = "Verband/Kreis"
             out.append({"name": n, "url": r["web"]["value"], "land": land, "art": art})
+    return out
+
+
+FREMD = re.compile(r"^(deutschland|frankreich|dänemark|polen|tschechien|niederlande|österreich|schweiz|belgien|luxemburg|"
+                   r"département\b.*|woiwodschaft\b.*|provinz\b.*)$", re.I)
+
+
+def ist_fremd(name: str) -> bool:
+    """Bundesländer, Nachbarstaaten und ausländische Gebietskörperschaften sind keine Stellen für Bauleitplanung.
+    (Grenzgemeinden haben in Wikidata teils ein Land oder einen Staat als P131-Eltern.)"""
+    return bool(FREMD.match(name.strip())) or name.strip() in BUNDESLAENDER
+
+
+LANDESPLANUNG_SUCHE = [
+    "Regionaler Planungsverband", "Regionale Planungsgemeinschaft", "Planungsverband", "Planungsregion", "Regionalverband",
+    "Regionalverbund", "Regierung von", "Regierung der", "Regierungspräsidium", "Bezirksregierung", "Landesdirektion",
+    "Landesverwaltungsamt", "Amt für Raumordnung", "Landesplanung", "Regionale Planungsstelle", "Raumordnung",
+]
+LANDESPLANUNG_NAME = re.compile(r"(?i)planungs|regierung|landesdirektion|landesverwaltungsamt|raumordnung|landesplanung|"
+                                r"regionalverband|regionalverbund|regionalplan")
+
+
+def landesplanung() -> list[dict]:
+    """Regierungen/Bezirksregierungen, Landesplanungsbehörden und Regionale Planungsverbände.
+    Sie geben landesplanerische Beurteilungen und Stellungnahmen zu Freiflächen-PV-Bauleitplänen ab und veröffentlichen
+    sie teils mit Gemeindename und Datum, auch wenn die kleine Gemeinde selbst nichts online stellt.
+    Gesucht wird über die Wikidata-Namenssuche (EntitySearch), damit keine Klassenbezeichnung stimmen muss;
+    das Land kommt aus P131 (Verwaltungsgliederung)."""
+    laender = " ".join(f'"{k}"@de' for k in BUNDESLAENDER)
+    out, gesehen = [], set()
+    for term in LANDESPLANUNG_SUCHE:
+        q = f"""
+        SELECT DISTINCT ?item ?name ?web ?ln WHERE {{
+          SERVICE wikibase:mwapi {{
+            bd:serviceParam wikibase:endpoint "www.wikidata.org" ;
+                            wikibase:api "EntitySearch" ;
+                            mwapi:search "{term}" ;
+                            mwapi:language "de" .
+            ?item wikibase:apiOutputItem mwapi:item .
+          }}
+          ?item wdt:P856 ?web .
+          ?item rdfs:label ?name . FILTER(LANG(?name) = "de")
+          VALUES ?ln {{ {laender} }}
+          ?l rdfs:label ?ln .
+          ?item wdt:P131* ?l .
+        }}"""
+        zeilen = sparql(q)
+        neu = 0
+        for r in zeilen:
+            n = r["name"]["value"]
+            if r["item"]["value"] in gesehen or not LANDESPLANUNG_NAME.search(n) or ist_fremd(n):
+                continue
+            gesehen.add(r["item"]["value"])
+            out.append({"name": n, "url": r["web"]["value"], "land": r["ln"]["value"], "art": "Landesplanung"})
+            neu += 1
+        print(f"   Landesplanung «{term}»: {len(zeilen)} Treffer, {neu} neu")
     return out
 
 
@@ -126,6 +184,9 @@ def main() -> None:
     v = verbaende()
     print(f"Gemeindeverbände/Planungsverbände mit Homepage: {len(v)}  ({dict(Counter(x['art'] for x in v))})")
     gefunden += v
+    lp = landesplanung()
+    print(f"Regierungen, Landesplanung, Regionale Planungsverbände mit Homepage: {len(lp)}  ({dict(Counter(x['land'] for x in lp))})")
+    gefunden += lp
 
     zeilen, gesehen = [], set()
     for g in gefunden:
@@ -134,6 +195,8 @@ def main() -> None:
             continue
         gesehen.add(h)
         hinweis = ("Landkreis: Bauleitplanung/Beteiligung der Träger öffentlicher Belange" if g["art"] in ("Landkreis", "Verband/Kreis")
+                   else "Landesplanung: landesplanerische Beurteilungen, Raumordnung und Stellungnahmen zu Bauleitplänen"
+                   if g["art"] == "Landesplanung"
                    else "Planungsverband: Verfahren und Stellungnahmen" if g["art"] == "Planungsverband"
                    else "Amt/Verbandsgemeinde: Bekanntmachungen der Mitgliedsgemeinden")
         zeilen.append({"name": g["name"], "landkreis": "",   # leer: die Gemeinde wird im Text gesucht, nicht über den Landkreis eingegrenzt
