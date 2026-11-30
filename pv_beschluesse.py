@@ -158,6 +158,7 @@ class Beschluss:
     extraktion: str = "heuristik"   # heuristik | gemini
     projekt_id: str = ""
     bundesland: str = "Brandenburg"
+    quelle_art: str = ""            # Art der Quelle (sessionnet, oparl, homepage, amtsblatt, verwaltung, portal ...): zeigt, welcher Weg Treffer bringt
     ortsteil: str = ""              # Ortsteil/Gemarkung aus dem Text (für Geocoding)
     lat: float | None = None        # Breitengrad (WGS84)
     lon: float | None = None        # Längengrad (WGS84)
@@ -690,7 +691,7 @@ def extrahiere_heuristisch(roh: dict, q: Quelle) -> Beschluss:
     ortsteil = ortsteil_aus_text(roh["titel"]) or ortsteil_aus_text(text[:6000])
 
     return Beschluss(
-        quelle=q.name, landkreis=q.landkreis,
+        quelle=q.name, landkreis=q.landkreis, quelle_art=q.liste or q.typ,
         gemeinde=gm.group(2).strip() if gm else roh.get("body_name", q.name),
         datum=roh["datum"], titel=roh["titel"][:300],
         beschlusstyp=typ or "Unklar", negativ=bool(NEGATIV_RE.search(t_low[:5000])),
