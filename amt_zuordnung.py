@@ -21,6 +21,7 @@ import argparse
 import csv
 import datetime as dt
 import json
+import threading
 import os
 import re
 import sys
@@ -131,6 +132,9 @@ def ris_suche(http: pv.Http, start: str):
         return None
 
 
+speicher_sperre = threading.Lock()
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--gemeinden", default=os.path.join("daten", "gemeinden.csv"))
@@ -145,6 +149,7 @@ def main() -> int:
     ap.add_argument("--diagnose", default=os.path.join("entdeckung", "luecken_diagnose"))
     ap.add_argument("--max-minuten", type=float, default=80)
     ap.add_argument("--frist", type=float, default=150.0)
+    ap.add_argument("--nachfrist", type=float, default=300.0, help="Sekunden nach Budgetende, dann Notausgang (speichern und beenden)")
     a = ap.parse_args()
 
     http = pv.Http(pause=0.7)
@@ -225,6 +230,27 @@ def main() -> int:
     ende_gem = start_zeit + a.max_minuten * 60 * 0.6  # die Gemeinde-Suche darf nur 60 %, Rest für Amt-RIS und Landkreise
     neu = erg = 0
     diagnosen: list[dict] = []
+    alle = {r["url"]: r for r in qe.lade_csv(a.alle)}
+
+    def speichern() -> None:
+        """Schreibt alle Ergebnisse. Wird nach jeder Phase und vom Notausgang aufgerufen; ein abgebrochener Lauf verliert nichts."""
+        with speicher_sperre:
+            qe.schreibe_csv(a.alle, qe.QUELLEN_FELDER, sorted(alle.values(), key=lambda x: (x["bundesland"], x["name"])))
+            qe.schreibe_csv(a.out, qe.QUELLEN_FELDER, sorted(rows.values(), key=lambda x: (x["bundesland"], x["name"])))
+            diagnose_schreiben(list(diagnosen), a.diagnose)
+            with open(a.geprueft, "w", encoding="utf-8") as f:
+                json.dump(geprueft, f, ensure_ascii=False, sort_keys=True)
+
+    def notausgang() -> None:
+        # Hängt ein Abruf (z. B. ein Server, der nie antwortet), wartet ThreadPoolExecutor ewig. Nach Ablauf des Budgets plus
+        # Nachfrist (5 Minuten) wird gespeichert und beendet, damit Actions den Lauf nicht nach 100 Minuten ohne Ergebnis abbricht.
+        time.sleep(max(0, ende + a.nachfrist - time.time()))
+        print("Notausgang: Budget überschritten, Ergebnisse werden gespeichert und der Lauf beendet.", flush=True)
+        try:
+            speichern()
+        finally:
+            os._exit(0)
+    threading.Thread(target=notausgang, daemon=True).start()
     with ThreadPoolExecutor(max_workers=a.parallel) as pool:
         for von in range(0, len(luecken), a.parallel * 4):
             if time.time() > ende_gem:
@@ -248,6 +274,7 @@ def main() -> int:
                                  "bundesland": r["land"], "hinweis": "Amtsblatt/Bekanntmachungen als PDF; Lücken-Suche; " + zusatz}
                     neu += 1
                 print(f"{r['land']} / {r['gemeinde']} → {url}", flush=True)
+    speichern()
     # --- Amt-/VG-RIS: für jedes Amt, zu dem Lücken-Gemeinden gehören, nach einem RIS suchen --------------------
     amt_gemeinden: dict[str, dict] = {}
     for r in luecken:
@@ -255,11 +282,12 @@ def main() -> int:
         if x.get("amt_web"):
             e = amt_gemeinden.setdefault(x["amt_web"], {"amt": x["amt"], "land": r["land"], "landkreis": r["landkreis"], "gem": []})
             e["gem"].append(r["gemeinde"])
-    alle = {r["url"]: r for r in qe.lade_csv(a.alle)}
     bekannt = {qe.norm_basis(u) for u in alle}
     amt_ris = 0
     if time.time() < ende:
         def amt_pruefen(item):
+            if time.time() > ende:
+                return item, None
             http.frist_setzen(a.frist)
             try:
                 return item, ris_suche(http, item[0])
@@ -280,7 +308,7 @@ def main() -> int:
                              "hinweis": "Amt-RIS (Lücken-Suche); " + "; ".join(info["gem"][:40])}
                 amt_ris += 1
                 print(f"Amt-RIS: {info['amt']} → {typ} {url}", flush=True)
-        qe.schreibe_csv(a.alle, qe.QUELLEN_FELDER, sorted(alle.values(), key=lambda x: (x["bundesland"], x["name"])))
+    speichern()
     print(f"{amt_ris} neue RIS bei Ämtern/Verbandsgemeinden → {a.alle}")
 
     # --- Amtsblätter der Landkreise, in denen Lücken liegen (z. B. Baugenehmigungen im Kreisamtsblatt) ---------------
@@ -290,6 +318,8 @@ def main() -> int:
     lk_neu = 0
     if kreise and time.time() < ende:
         def kreis_pruefen(v):
+            if time.time() > ende:
+                return v, None
             http.frist_setzen(a.frist)
             try:
                 return v, finde(http, v["url"])[0]
@@ -306,11 +336,8 @@ def main() -> int:
                     print(f"Landkreis-Amtsblatt: {v['name']} → {url}", flush=True)
     print(f"{lk_neu} neue Landkreis-Amtsblätter")
 
-    qe.schreibe_csv(a.out, qe.QUELLEN_FELDER, sorted(rows.values(), key=lambda x: (x["bundesland"], x["name"])))
+    speichern()
     print(f"\n{erg} Gemeinden geprüft, {neu} neue Amtsblatt-Quellen → {a.out}")
-    diagnose_schreiben(diagnosen, a.diagnose)
-    with open(a.geprueft, "w", encoding="utf-8") as f:
-        json.dump(geprueft, f, ensure_ascii=False, sort_keys=True)
     return 0
 
 

@@ -720,17 +720,42 @@ TEXT:
 """
 
 
+# Gemini-Modelle werden abgelöst (2.5 Flash gab im Lauf vom 30.11.2026 für den Schlüssel 404). Reihenfolge der Versuche;
+# GEMINI_MODEL (Umgebungsvariable) steht an erster Stelle. Das erste Modell, das nicht 404 liefert, wird für den Lauf gemerkt.
+GEMINI_MODELLE = ["gemini-flash-latest", "gemini-3.5-flash", "gemini-3.1-flash-lite", "gemini-2.5-flash"]
+_GEMINI_AKTIV: list[str] = []
+_GEMINI_SPERRE = threading.Lock()
+
+
+def gemini_antwort(body: dict, key: str):
+    """POST an generateContent mit Modell-Ausweichliste. Gibt die requests-Antwort zurück (auch bei 429 und anderen Fehlern);
+    nur 404 führt zum nächsten Modell. Sind alle Modelle 404, wird RuntimeError ausgelöst."""
+    with _GEMINI_SPERRE:
+        modelle = list(_GEMINI_AKTIV) or ([os.environ["GEMINI_MODEL"]] if os.environ.get("GEMINI_MODEL") else []) + GEMINI_MODELLE
+    letzte = None
+    for m in modelle:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
+        r = requests.post(url, params={"key": key}, json=body, timeout=90)
+        if r.status_code == 404:
+            letzte = r
+            continue
+        with _GEMINI_SPERRE:
+            if _GEMINI_AKTIV != [m]:
+                _GEMINI_AKTIV[:] = [m]
+                print(f"   Gemini-Modell: {m}", flush=True)
+        return r
+    raise RuntimeError(f"Kein Gemini-Modell erreichbar (404 für {', '.join(modelle)}): {letzte.text[:150] if letzte is not None else ''}")
+
+
 def extrahiere_gemini(roh: dict, q: Quelle, basis: Beschluss) -> Beschluss | None:
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         raise SystemExit("GEMINI_API_KEY ist nicht gesetzt.")
-    model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     body = {"contents": [{"parts": [{"text": GEMINI_PROMPT + roh["text"][:30000]}]}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0}}
     for versuch in range(3):
         try:
-            r = requests.post(url, params={"key": key}, json=body, timeout=90)
+            r = gemini_antwort(body, key)
             r.raise_for_status()
             j = json.loads(r.json()["candidates"][0]["content"]["parts"][0]["text"])
             break
