@@ -850,7 +850,9 @@ def phase_fuer(ev: list) -> str:
 def schreibe_excel(beschluesse: list[Beschluss], quellen: list[Quelle], pfad: str,
                    protokoll: list[tuple[str, str, int]]) -> None:
     from openpyxl import Workbook
-    from openpyxl.cell.cell import ILLEGAL_CHARACTERS_RE
+    # openpyxl entfernt nur Steuerzeichen; U+FFFE/U+FFFF und einzelne Surrogate (aus PDF-Text) sind in XML ebenfalls ungültig
+    # und machen die Datei unlesbar (ParseError beim Lesen in pv_geojson.py, Lauf 29.11.2026)
+    ILLEGAL_CHARACTERS_RE = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f\ufffe\uffff\ud800-\udfff]")
     from openpyxl.styles import Alignment, Font, PatternFill
     from openpyxl.utils import get_column_letter
     from openpyxl.worksheet.worksheet import Worksheet
