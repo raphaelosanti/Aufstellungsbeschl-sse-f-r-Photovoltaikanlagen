@@ -46,6 +46,6 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add entdeckung/luecken_sonde.md entdeckung/luecken_sonde.csv
+          git add entdeckung/luecken_sonde.md entdeckung/luecken_sonde.csv entdeckung/luecken_sonde_seiten.csv
           git commit -m "Lücken-Sonde Bayern/Rheinland-Pfalz" || echo "nichts zu committen"
           for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break || sleep 5; done
