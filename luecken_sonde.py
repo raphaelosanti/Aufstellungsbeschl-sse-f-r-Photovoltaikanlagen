@@ -33,6 +33,7 @@ import requests
 
 import pv_beschluesse as pv
 import pv_homepage as ph
+from pv_amtsblatt import fenster
 
 WAF = re.compile(r"cloudflare|just a moment|access denied|captcha|akamai|incapsula|sucuri|request blocked|bot", re.I)
 
@@ -43,6 +44,8 @@ class LogHttp(pv.Http):
     def __init__(self, **kw):
         super().__init__(**kw)
         self.log: list[tuple[str, str, int, bool]] = []
+        self.seiten: list[tuple[str, str, bool]] = []   # (url, Inhalt, ist_pdf) für die Textanalyse, begrenzt
+        self._pdfs = 0
 
     def get(self, url, binary=False, cache=True, **kw):
         try:
@@ -53,6 +56,11 @@ class LogHttp(pv.Http):
             raise
         pv_treffer = (not binary) and isinstance(r, str) and bool(pv.PV_RE.search(r))
         self.log.append((url, "ok", len(r), pv_treffer))
+        if pv_treffer and sum(1 for x in self.seiten if not x[2]) < 12:
+            self.seiten.append((url, r, False))
+        elif binary and isinstance(r, bytes) and r[:4] == b"%PDF" and self._pdfs < 6:
+            self._pdfs += 1
+            self.seiten.append((url, r, True))
         return r
 
 
@@ -81,6 +89,52 @@ def probe(web: str) -> dict:
     return out
 
 
+SUCHECHO = re.compile(r"photovoltaik\+bebauungsplan|photovoltaik%20bebauungsplan|searchterm=photovoltaik|[?&](s|q|query|searchword)=photovoltaik", re.I)
+
+
+def schnipsel(text: str, n: int = 360) -> str:
+    m = pv.PV_RE.search(text)
+    if not m:
+        return ""
+    a = max(0, m.start() - n // 2)
+    return re.sub(r"\s+", " ", text[a:a + n]).strip()
+
+
+def seiten_analyse(http: "LogHttp", start: str, uebernommen: set[str] = frozenset()) -> list[dict]:
+    """Warum wurde eine Seite mit PV-Wörtern nicht übernommen? Gleiche Regeln wie der Crawler, aber mit Begründung je Seite."""
+    from bs4 import BeautifulSoup
+    out = []
+    for url, inhalt, ist_pdf in http.seiten:
+        link_zahl = 0
+        if ist_pdf:
+            try:
+                text = pv.pdf_text(inhalt)
+            except Exception:  # noqa: BLE001
+                text = ""
+        else:
+            text = pv.html_text(inhalt)
+            link_zahl = len(BeautifulSoup(inhalt, "html.parser").find_all("a"))
+        if url in uebernommen:
+            grund = "übernommen (Treffer)"
+        elif SUCHECHO.search(url):
+            grund = "Suchergebnisliste (Suchwort steht selbst auf der Seite)"
+        elif not pv.PV_RE.search(text):
+            grund = "PV-Wort nur in Navigation/Markup, nicht im Text"
+        elif url.rstrip("/") == start.rstrip("/"):
+            grund = "Startseite (vom Crawler übersprungen)"
+        elif link_zahl > 40:
+            grund = f"Übersichtsseite mit {link_zahl} Links (vom Crawler übersprungen)"
+        elif pv.PLANUNG_RE.search(text) is None:
+            grund = "PV im Text, aber kein Planungsbezug (Bebauungsplan, Satzung, ...)"
+        elif fenster(text):
+            grund = "Textfenster erkannt: hätte ein Treffer sein müssen"
+        else:
+            grund = "PV und Planung im Text, aber nicht nah beieinander oder ohne Bekanntmachung/Beschluss-Wort"
+        out.append({"url": url, "pdf": "ja" if ist_pdf else "", "grund": grund, "links": link_zahl, "text_laenge": len(text),
+                    "schnipsel": schnipsel(text)})
+    return out
+
+
 def untersuche(r: dict, frist: float) -> dict:
     web = r["web"].strip()
     res = {"gruppe": r["gruppe"], "land": r["land"], "gemeinde": r["gemeinde"], "mw": r.get("mw", ""), "web": web}
@@ -105,12 +159,15 @@ def untersuche(r: dict, frist: float) -> dict:
     res.update(seiten_ok=len(ok), seiten_fehler=sum(fehler.values()), fehlerarten="; ".join(f"{k}×{v}" for k, v in fehler.most_common(4)),
                pv_seiten=len(pv_seiten), pv_urls=" | ".join(pv_seiten[:4]), vorlagen=len(items),
                titel=" | ".join(i["titel"][:60] for i in items[:3]))
+    res["seiten_detail"] = seiten_analyse(http, web, {i["link"] for i in items}) if ok else []
     if not ok:
         res["ergebnis"] = "robots_verboten" if res.get("probe_robots") == "verboten" else "nicht_erreichbar"
     elif items:
         res["ergebnis"] = "treffer"
-    elif pv_seiten:
-        res["ergebnis"] = "PV_gesehen_nichts_extrahiert"
+    elif pv_seiten or res["seiten_detail"]:
+        echt = [d for d in res["seiten_detail"] if not d["grund"].startswith(("PV-Wort nur", "Suchergebnisliste", "übernommen"))]
+        res["ergebnis"] = "PV_gesehen_nichts_extrahiert" if echt else "PV_nur_Navigation_oder_Suchecho"
+        res["pv_echt"] = len(echt)
     else:
         res["ergebnis"] = "kein_PV_auf_gecrawlten_seiten"
     return res
@@ -138,22 +195,28 @@ def auswahl(a) -> list[dict]:
 def bericht(rows: list[dict], pfad: str) -> None:
     felder = ["gruppe", "land", "gemeinde", "mw", "web", "ergebnis", "probe_status", "probe_final", "probe_server", "probe_waf",
               "probe_robots", "probe_fehler", "seiten_ok", "seiten_fehler", "fehlerarten", "pv_seiten", "pv_urls", "vorlagen",
-              "titel", "zeitlimit", "crawler_fehler"]
+              "titel", "zeitlimit", "crawler_fehler", "pv_echt"]
     with open(pfad + ".csv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=felder, extrasaction="ignore")
         w.writeheader()
         w.writerows(rows)
+    seiten = [{"gruppe": r["gruppe"], "land": r["land"], "gemeinde": r["gemeinde"], **d} for r in rows for d in r.get("seiten_detail", [])]
+    with open(pfad + "_seiten.csv", "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["gruppe", "land", "gemeinde", "url", "pdf", "grund", "links", "text_laenge", "schnipsel"],
+                           extrasaction="ignore")
+        w.writeheader()
+        w.writerows(seiten)
     z = [f"# Lücken-Sonde ({time.strftime('%d.%m.%Y')}, {len(rows)} Gemeinden)", "",
          "Echter Homepage-Crawler, Seite für Seite protokolliert. Zeigt, ob das Problem Erreichbarkeit, Crawl-Tiefe oder Auswertung ist.", ""]
     for land in sorted({r["land"] for r in rows}):
         sub = [r for r in rows if r["land"] == land]
-        z += [f"## {land}", "", "| Gruppe | Gemeinden | treffer | PV gesehen, nichts extrahiert | kein PV auf Seiten | nicht erreichbar | robots verboten |",
+        z += [f"## {land}", "", "| Gruppe | Gemeinden | treffer | PV im Text, nichts übernommen | kein PV auf Seiten | nicht erreichbar | robots verboten |",
               "|---|---:|---:|---:|---:|---:|---:|"]
         for g in ("Lücke (groß)", "Lücke (zufällig)", "Kontrolle (Treffer)"):
             s = [r for r in sub if r["gruppe"] == g]
             if s:
                 c = Counter(r["ergebnis"] for r in s)
-                z.append(f"| {g} | {len(s)} | {c['treffer']} | {c['PV_gesehen_nichts_extrahiert']} | {c['kein_PV_auf_gecrawlten_seiten']} | "
+                z.append(f"| {g} | {len(s)} | {c['treffer']} | {c['PV_gesehen_nichts_extrahiert']} | {c['kein_PV_auf_gecrawlten_seiten'] + c['PV_nur_Navigation_oder_Suchecho']} | "
                          f"{c['nicht_erreichbar']} | {c['robots_verboten']} |")
         ne = [r for r in sub if r["ergebnis"] == "nicht_erreichbar"]
         if ne:
@@ -162,9 +225,17 @@ def bericht(rows: list[dict], pfad: str) -> None:
                               + (" / robots " + r["probe_robots"] if r.get("probe_robots") not in ("erlaubt", "") else "") for r in ne)
             z += [f"| {k} | {v} |" for k, v in ursache.most_common()]
         gs = [r for r in sub if r["ergebnis"] == "PV_gesehen_nichts_extrahiert"]
-        if gs:
-            z += ["", f"PV-Wörter gesehen, aber nichts übernommen ({len(gs)}), Beispiele:", ""]
-            z += [f"- {r['gemeinde']}: {r['pv_urls'].split(' | ')[0]}" for r in gs[:8]]
+        nav = [r for r in sub if r["ergebnis"] == "PV_nur_Navigation_oder_Suchecho"]
+        z += ["", f"- Gemeinden mit PV im echten Seitentext, aber ohne Treffer: {len(gs)}",
+              f"- Gemeinden, bei denen das PV-Wort nur in Navigation oder im Suchecho stand (früher fälschlich als \"PV gesehen\" gezählt): {len(nav)}"]
+        sd = [d for d in seiten if d["land"] == land]
+        if sd:
+            z += ["", "Warum Seiten mit PV-Wort nicht übernommen wurden (Seiten, nicht Gemeinden):", "", "| Grund | Seiten |", "|---|---:|"]
+            z += [f"| {k} | {v} |" for k, v in Counter(d["grund"] for d in sd).most_common()]
+            bsp = [d for d in sd if d["grund"].startswith(("Textfenster", "PV und Planung", "Übersichtsseite", "Startseite")) and d["schnipsel"]]
+            z += ["", f"Textbeispiele (Gemeinde, Grund, Ausschnitt um das PV-Wort), {min(len(bsp), 12)} von {len(bsp)}:", ""]
+            for d in bsp[:12]:
+                z.append(f"- {d['gemeinde']} ({d['grund'][:40]}): {d['url'][:110]}\n  > {d['schnipsel']}")
         z.append("")
     s = [r for r in rows if r.get("seiten_ok") not in (None, "")]
     for g in ("Lücke (groß)", "Lücke (zufällig)", "Kontrolle (Treffer)"):
