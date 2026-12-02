@@ -1,7 +1,7 @@
 {
  "Ahlsdorf": {
-  "si_max": 8430,
-  "zuletzt": "2026-11-30"
+  "si_max": 8429,
+  "zuletzt": "2026-12-02"
  },
  "Aken": {
   "zuletzt": "2026-11-27"
@@ -10,7 +10,7 @@
   "zuletzt": "2026-11-27"
  },
  "Aken|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Aland": {
   "zuletzt": "2026-11-27"
@@ -19,13 +19,13 @@
   "zuletzt": "2026-11-30"
  },
  "Allstedt|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Alsleben": {
   "zuletzt": "2026-11-30"
  },
  "Alsleben (Saale)|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Altenhausen": {
   "zuletzt": "2026-11-27"
@@ -37,7 +37,7 @@
   "zuletzt": "2026-11-30"
  },
  "Altmärkische Höhe|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Altmärkische Wische": {
   "zuletzt": "2026-11-27"
@@ -46,7 +46,7 @@
   "zuletzt": "2026-11-27"
  },
  "Am Großen Bruch|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "An der Poststraße": {
   "zuletzt": "2026-11-27"
@@ -55,26 +55,26 @@
   "zuletzt": "2026-11-30"
  },
  "Angern|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Annaburg": {
   "zuletzt": "2026-11-30"
  },
  "Annaburg|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Apenburg-Winterfeld": {
   "zuletzt": "2026-11-30"
  },
  "Apenburg-Winterfeld|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Arendsee": {
   "zuletzt": "2026-11-27"
  },
  "Arneburg": {
-  "si_max": 6603,
-  "zuletzt": "2026-11-30"
+  "si_max": 6605,
+  "zuletzt": "2026-12-02"
  },
  "Arnstein": {
   "zuletzt": "2026-11-30"
@@ -83,7 +83,7 @@
   "zuletzt": "2026-11-30"
  },
  "Aschersleben|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Ausleben": {
   "zuletzt": "2026-11-27"
@@ -100,6 +100,9 @@
  "Bad Schmiedeberg": {
   "zuletzt": "2026-11-27"
  },
+ "Bad Schmiedeberg|amtsblatt": {
+  "zuletzt": "2026-12-02"
+ },
  "Bad Suderode": {
   "zuletzt": "2026-11-27"
  },
@@ -107,25 +110,25 @@
   "zuletzt": "2026-11-27"
  },
  "Ballenstedt|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Barby": {
   "zuletzt": "2026-11-27"
  },
  "Barby|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Barleben": {
   "zuletzt": "2026-11-30"
  },
  "Barleben|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Barnstädt": {
   "zuletzt": "2026-11-27"
  },
  "Barnstädt|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Beendorf": {
   "zuletzt": "2026-11-27"
@@ -140,35 +143,38 @@
   "zuletzt": "2026-11-30"
  },
  "Bernburg (Saale)|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Biederitz": {
   "zuletzt": "2026-11-27"
  },
  "Biederitz|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Bismark": {
   "zuletzt": "2026-11-30"
  },
  "Bitterfeld-Wolfen": {
   "si_max": 4496,
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Blankenburg": {
   "zuletzt": "2026-11-27"
  },
  "Blankenburg|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Borne": {
   "zuletzt": "2026-11-27"
+ },
+ "Borne|amtsblatt": {
+  "zuletzt": "2026-12-02"
  },
  "Braunsbedra": {
   "zuletzt": "2026-11-30"
  },
  "Braunsbedra|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Brücken-Hackpfüffel": {
   "zuletzt": "2026-11-27"
@@ -177,14 +183,14 @@
   "zuletzt": "2026-11-27"
  },
  "Burgenlandkreis|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Burgenlandkreis|verwaltung": {
   "zuletzt": "2026-11-29"
  },
  "Burgstall": {
   "si_max": 6334,
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Börde-Hakel": {
   "zuletzt": "2026-11-30"
@@ -196,7 +202,7 @@
   "zuletzt": "2026-11-27"
  },
  "Bördeland|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Bülstringen": {
   "zuletzt": "2026-11-27"
@@ -205,13 +211,13 @@
   "zuletzt": "2026-11-30"
  },
  "Calbe (Saale)|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Calvörde": {
   "zuletzt": "2026-11-30"
  },
  "Calvörde|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Colbitz": {
   "zuletzt": "2026-11-30"
@@ -221,19 +227,19 @@
  },
  "Dessau-Roßlau": {
   "si_max": 10241,
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Diesdorf": {
   "zuletzt": "2026-11-30"
  },
  "Diesdorf|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Ditfurt": {
   "zuletzt": "2026-11-30"
  },
  "Ditfurt|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Droyßig": {
   "zuletzt": "2026-11-27"
@@ -250,17 +256,20 @@
  "Egeln": {
   "zuletzt": "2026-11-27"
  },
+ "Egeln|amtsblatt": {
+  "zuletzt": "2026-12-02"
+ },
  "Eilsleben": {
   "zuletzt": "2026-11-30"
  },
  "Eilsleben|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Eisleben": {
   "zuletzt": "2026-11-30"
  },
  "Eisleben|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Elsteraue": {
   "zuletzt": "2026-11-27"
@@ -275,7 +284,7 @@
   "zuletzt": "2026-11-30"
  },
  "Falkenstein/Harz|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Farnstädt": {
   "zuletzt": "2026-11-27"
@@ -296,16 +305,19 @@
   "zuletzt": "2026-11-30"
  },
  "Gardelegen|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Genthin": {
   "zuletzt": "2026-11-27"
+ },
+ "Genthin|amtsblatt": {
+  "zuletzt": "2026-12-02"
  },
  "Gerbstedt": {
   "zuletzt": "2026-11-30"
  },
  "Gerbstedt|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Gernrode": {
   "zuletzt": "2026-11-27"
@@ -317,7 +329,7 @@
   "zuletzt": "2026-11-27"
  },
  "Gommern|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Goseck": {
   "zuletzt": "2026-11-27"
@@ -329,7 +341,7 @@
   "zuletzt": "2026-11-27"
  },
  "Gräfenhainichen|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Gröningen": {
   "zuletzt": "2026-11-27"
@@ -341,29 +353,32 @@
   "zuletzt": "2026-11-30"
  },
  "Güsten|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Halberstadt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Haldensleben": {
   "zuletzt": "2026-11-30"
  },
  "Halle (Saale)": {
   "si_max": 22030,
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Harbke": {
   "zuletzt": "2026-11-30"
  },
  "Harbke|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Harsleben": {
   "zuletzt": "2026-11-30"
  },
  "Harzgerode": {
   "zuletzt": "2026-11-27"
+ },
+ "Harzgerode|amtsblatt": {
+  "zuletzt": "2026-12-02"
  },
  "Havelberg": {
   "zuletzt": "2026-11-27"
@@ -378,13 +393,13 @@
   "zuletzt": "2026-11-27"
  },
  "Hettstedt|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Hohe Börde": {
   "zuletzt": "2026-11-30"
  },
  "Hohe Börde|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Hohenmölsen": {
   "zuletzt": "2026-11-27"
@@ -393,23 +408,26 @@
   "zuletzt": "2026-11-30"
  },
  "Huy|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Hötensleben": {
   "zuletzt": "2026-11-27"
+ },
+ "Hötensleben|amtsblatt": {
+  "zuletzt": "2026-12-02"
  },
  "Ilberstedt": {
   "zuletzt": "2026-11-27"
  },
  "Ilsenburg": {
   "si_max": 2823,
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Ingersleben": {
   "zuletzt": "2026-11-30"
  },
  "Ingersleben|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Jessen": {
   "zuletzt": "2026-11-30"
@@ -427,7 +445,7 @@
   "zuletzt": "2026-11-30"
  },
  "Kalbe (Milde)|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Kamern": {
   "zuletzt": "2026-11-27"
@@ -442,7 +460,7 @@
   "zuletzt": "2026-11-27"
  },
  "Kemberg|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Klietz": {
   "zuletzt": "2026-11-27"
@@ -451,7 +469,7 @@
   "zuletzt": "2026-11-30"
  },
  "Klötze|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Kretzschau": {
   "zuletzt": "2026-11-27"
@@ -462,35 +480,38 @@
  "Kuhfelde": {
   "zuletzt": "2026-11-27"
  },
+ "Kuhfelde|amtsblatt": {
+  "zuletzt": "2026-12-02"
+ },
  "Könnern": {
   "zuletzt": "2026-11-30"
  },
  "Könnern|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Köthen": {
   "zuletzt": "2026-11-30"
  },
  "Köthen (Anhalt)|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Landesverwaltungsamt, Referat 501 Kultur, Landesfachstelle für öffentliche Bibliotheken|verwaltung": {
   "zuletzt": "2026-11-30"
  },
  "Landkreis Anhalt-Bitterfeld|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Landkreis Anhalt-Bitterfeld|verwaltung": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Börde|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Landkreis Börde|verwaltung": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Harz|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Landkreis Harz|verwaltung": {
   "zuletzt": "2026-11-29"
@@ -502,13 +523,13 @@
   "zuletzt": "2026-11-29"
  },
  "Landkreis Stendal|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Landkreis Stendal|verwaltung": {
   "zuletzt": "2026-11-29"
  },
  "Landkreis Wittenberg|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Landkreis Wittenberg|verwaltung": {
   "zuletzt": "2026-11-29"
@@ -517,7 +538,7 @@
   "zuletzt": "2026-11-27"
  },
  "Landsberg|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Lanitz-Hassel-Tal": {
   "zuletzt": "2026-11-27"
@@ -529,28 +550,28 @@
   "zuletzt": "2026-11-30"
  },
  "Leuna|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Loitsche-Heinrichsberg": {
   "zuletzt": "2026-11-30"
  },
  "Loitsche-Heinrichsberg|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Lutherstadt Wittenberg": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Lützen": {
   "zuletzt": "2026-11-30"
  },
  "Magdeburg": {
-  "zuletzt": "2026-11-29"
+  "zuletzt": "2026-12-02"
  },
  "Mansfeld": {
   "zuletzt": "2026-11-30"
  },
  "Mansfeld|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Meineweh": {
   "zuletzt": "2026-11-27"
@@ -559,7 +580,7 @@
   "zuletzt": "2026-11-30"
  },
  "Merseburg|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Mertendorf": {
   "zuletzt": "2026-11-27"
@@ -571,20 +592,23 @@
   "zuletzt": "2026-11-27"
  },
  "Muldestausee|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Möckern": {
   "zuletzt": "2026-11-30"
  },
  "Möckern|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Möser": {
   "si_max": 2213,
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Mücheln": {
   "zuletzt": "2026-11-27"
+ },
+ "Mücheln|amtsblatt": {
+  "zuletzt": "2026-12-02"
  },
  "Mühlanger": {
   "zuletzt": "2026-11-27"
@@ -604,21 +628,24 @@
  "Niedere Börde": {
   "zuletzt": "2026-11-27"
  },
+ "Niedere Börde|amtsblatt": {
+  "zuletzt": "2026-12-02"
+ },
  "Nienburg": {
   "zuletzt": "2026-11-30"
  },
  "Nienburg (Saale)|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Nordharz": {
-  "si_max": 190,
-  "zuletzt": "2026-11-30"
+  "si_max": 191,
+  "zuletzt": "2026-12-02"
  },
  "Oberharz am Brocken": {
   "zuletzt": "2026-11-27"
  },
  "Oberharz am Brocken|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Obhausen": {
   "zuletzt": "2026-11-27"
@@ -627,13 +654,13 @@
   "zuletzt": "2026-11-27"
  },
  "Oebisfelde-Weferlingen|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Oranienbaum-Wörlitz": {
   "zuletzt": "2026-11-30"
  },
  "Oranienbaum-Wörlitz|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Oschersleben": {
   "zuletzt": "2026-11-30"
@@ -642,13 +669,13 @@
   "zuletzt": "2026-11-27"
  },
  "Oschersleben (Bode)|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Osterburg": {
   "zuletzt": "2026-11-30"
  },
  "Osterburg (Altmark)|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Osterfeld": {
   "zuletzt": "2026-11-27"
@@ -657,37 +684,37 @@
   "zuletzt": "2026-11-30"
  },
  "Osternienburger Land|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Osterwieck": {
   "zuletzt": "2026-11-27"
  },
  "Osterwieck|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Petersberg": {
   "zuletzt": "2026-11-30"
  },
  "Petersberg|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Plötzkau": {
   "zuletzt": "2026-11-27"
  },
  "Portal Beteiligung Sachsen-Anhalt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Quedlinburg": {
   "zuletzt": "2026-11-30"
  },
  "Quedlinburg|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Querfurt": {
   "zuletzt": "2026-11-30"
  },
  "Querfurt|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Raguhn-Jeßnitz": {
   "zuletzt": "2026-11-27"
@@ -705,7 +732,7 @@
   "zuletzt": "2026-11-29"
  },
  "Salzlandkreis|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Salzlandkreis|verwaltung": {
   "zuletzt": "2026-11-29"
@@ -714,7 +741,7 @@
   "zuletzt": "2026-11-30"
  },
  "Salzwedel|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Sandau": {
   "zuletzt": "2026-11-27"
@@ -723,13 +750,13 @@
   "zuletzt": "2026-11-30"
  },
  "Sandersdorf-Brehna|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Schkopau": {
   "zuletzt": "2026-11-27"
  },
  "Schkopau|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Schnaudertal": {
   "zuletzt": "2026-11-27"
@@ -738,7 +765,7 @@
   "zuletzt": "2026-11-27"
  },
  "Schraplau": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Schwanebeck": {
   "zuletzt": "2026-11-30"
@@ -750,10 +777,13 @@
   "zuletzt": "2026-11-27"
  },
  "Schönebeck|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Schönhausen (Elbe)": {
   "zuletzt": "2026-11-27"
+ },
+ "Schönhausen (Elbe)|amtsblatt": {
+  "zuletzt": "2026-12-02"
  },
  "Seegebiet Mansfelder Land": {
   "zuletzt": "2026-11-27"
@@ -765,7 +795,7 @@
   "zuletzt": "2026-11-30"
  },
  "Seeland|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Selke-Aue": {
   "zuletzt": "2026-11-27"
@@ -773,27 +803,30 @@
  "Sommersdorf": {
   "zuletzt": "2026-11-27"
  },
+ "Sommersdorf|amtsblatt": {
+  "zuletzt": "2026-12-02"
+ },
  "Staßfurt": {
   "zuletzt": "2026-11-30"
  },
  "Stendal": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Stendal|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Stößen": {
   "zuletzt": "2026-11-27"
  },
  "Südharz": {
   "si_max": 113392,
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Sülzetal": {
   "zuletzt": "2026-11-30"
  },
  "Sülzetal|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Süplingen": {
   "zuletzt": "2026-11-27"
@@ -802,7 +835,7 @@
   "zuletzt": "2026-11-30"
  },
  "Tangerhütte|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Tangermünde": {
   "zuletzt": "2026-11-30"
@@ -811,7 +844,7 @@
   "zuletzt": "2026-11-30"
  },
  "Teuchern|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Teutschenthal": {
   "zuletzt": "2026-11-30"
@@ -886,13 +919,13 @@
   "zuletzt": "2026-11-30"
  },
  "Völpke|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Wallhausen": {
   "zuletzt": "2026-11-30"
  },
  "Wallhausen|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Wallstawe": {
   "zuletzt": "2026-11-27"
@@ -904,13 +937,13 @@
   "zuletzt": "2026-11-30"
  },
  "Wefensleben|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Wegeleben": {
   "zuletzt": "2026-11-27"
  },
  "Weißenfels": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Wendemark": {
   "zuletzt": "2026-11-27"
@@ -919,7 +952,7 @@
   "zuletzt": "2026-11-27"
  },
  "Wernigerode|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Wethau": {
   "zuletzt": "2026-11-27"
@@ -931,32 +964,32 @@
   "zuletzt": "2026-11-30"
  },
  "Wettin-Löbejün|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Wimmelburg": {
   "zuletzt": "2026-11-27"
  },
  "Wittenberg|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Wolmirsleben": {
   "zuletzt": "2026-11-27"
  },
  "Wolmirstedt": {
   "si_max": 3941,
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Wust-Fischbeck": {
   "zuletzt": "2026-11-30"
  },
  "Wust-Fischbeck|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Zahna-Elster": {
   "zuletzt": "2026-11-30"
  },
  "Zahna-Elster|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Zehrental": {
   "zuletzt": "2026-11-27"
@@ -965,13 +998,13 @@
   "zuletzt": "2026-11-27"
  },
  "Zeitz|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Zerbst/Anhalt": {
   "zuletzt": "2026-11-30"
  },
  "Zerbst/Anhalt|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "Zielitz": {
   "zuletzt": "2026-11-27"
@@ -980,7 +1013,7 @@
   "zuletzt": "2026-11-30"
  },
  "Zörbig|amtsblatt": {
-  "zuletzt": "2026-11-30"
+  "zuletzt": "2026-12-02"
  },
  "_gemini": {
   "https://ratsinfo.bitterfeld-wolfen.de/vo0050.asp?__kvonr=4862": "2026-11-30",
@@ -1039,6 +1072,8 @@
   "https://www.arneburg-goldbeck.de/wp-content/uploads/2025/04/Leitlinie_PV_Wind_20250210.pdf": "2026-11-29",
   "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0079.pdf": "2026-11-27",
   "https://www.harzgerode.de/rechtsgrundlagen/1/satzungen.html?modus=drucken": "2026-11-27",
+  "https://www.obere-aller.de/bekanntmachung/51001/gemeinde-voelpke-bebauungsplan-sondergebiet-photovoltaikanlagen-ehem.-sket-gelaende-vorentwurf-planzeichnung?modus=drucken": "2026-12-02",
+  "https://www.obere-aller.de/bekanntmachung/63418/4.-aenderung-flaechennutzungsplan-der-verbgem-obere-aller-im-bereich-des-bebauungsplans-sondergebiet-photovoltaikanlagen-waldkoppel-in-wefensleben?modus=drucken": "2026-12-02",
   "https://www.oscherslebenbode.de/media/custom/2962_4448_1.PDF?1780297628#1": "2026-11-29",
   "https://www.stadt-genthin.de/seite/359294/bekanntmachungen.html?modus=drucken": "2026-11-27",
   "https://www.stadt-kemberg.de/fileadmin/user_upload/2_buerger/Bekanntmachungen/2026/FNP_Schleesen_2._AEnderung_foermliche_OEffentlichkeitsbeteiligung/06_SN_ALFF_2025_12_09.pdf#0": "2026-11-30",
@@ -1073,6 +1108,11 @@
   "https://stadtoberharz.de/downloads/kinderbetreuung/Masernschutzimpfung-Informationsblatt.pdf",
   "https://stadtoberharz.de/downloads/kinderbetreuung/Schulsanierung.pdf",
   "https://stadtoberharz.de/wp-content/uploads/2025/06/hasselfelde.pdf",
+  "https://www.aschersleben.de/output/download.php?fid=3666.2679.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.2782.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.2789.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.2823.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.2844.1..PDF",
   "https://www.aschersleben.de/output/download.php?fid=3666.2850.1..PDF",
   "https://www.aschersleben.de/output/download.php?fid=3666.2866.1..PDF",
   "https://www.aschersleben.de/output/download.php?fid=3666.2914.1..PDF",
@@ -1113,16 +1153,47 @@
   "https://www.aschersleben.de/output/download.php?fid=3666.3471.1..PDF",
   "https://www.aschersleben.de/output/download.php?fid=3666.3497.1..PDF",
   "https://www.aschersleben.de/output/download.php?fid=3666.3513.1..PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3531.1.PDF",
+  "https://www.aschersleben.de/output/download.php?fid=3666.3546.1.PDF",
+  "https://www.ballenstedt.de/rathaus-und-buergerservice/bekanntmachungen/files/ausfertigung_gem._genehmigung_badeborn_1_10.000__1_.pdf",
+  "https://www.ballenstedt.de/rathaus-und-buergerservice/bekanntmachungen/files/ausfertigung_gem._genehmigung_radisleben_1_10.000.pdf",
+  "https://www.ballenstedt.de/rathaus-und-buergerservice/bekanntmachungen/files/ausfertigung_genehmig_ballenstedt_sued_1_10.000.pdf",
   "https://www.ballenstedt.de/rathaus-und-buergerservice/bekanntmachungen/files/begruendung_ausfertigung_gem._beschluss_20.12.2018.pdf",
   "https://www.ballenstedt.de/rathaus-und-buergerservice/bekanntmachungen/files/begruendung_entwurf_februar_2024_1.pdf",
+  "https://www.ballenstedt.de/rathaus-und-buergerservice/bekanntmachungen/files/fnp_stadt_ballenstedt_begruendung_ausfertigung_gem._genehmigung_v._12.06.2026__1_.pdf",
   "https://www.ballenstedt.de/rathaus-und-buergerservice/bekanntmachungen/files/stellungnahmen_23_24_1.pdf",
   "https://www.ballenstedt.de/rathaus-und-buergerservice/bekanntmachungen/files/zusammenfassende_erklaerung.pdf",
+  "https://www.ballenstedt.de/rathaus-und-buergerservice/bekanntmachungen/files/zusammenfassende_erklaerung_fnp.pdf",
+  "https://www.bernburg.de/de/datei/download/id/38308,1088/amtl._bekanntmachung_1._nd._bp_3_95.pdf",
+  "https://www.bernburg.de/de/datei/download/id/38310,1088/amtl._bekanntmachung_aufstell.bs_bp_105.pdf",
+  "https://www.bernburg.de/de/datei/download/id/38313,1088/amtl._bekanntmachung_ve_bp_100.pdf",
+  "https://www.bernburg.de/de/datei/download/id/40994,1088/amtliche_bekanntmachung_4._nd._bp_57_satzungsbeschluss.pdf",
+  "https://www.bernburg.de/de/datei/download/id/50293,1088/fnp_vg_bbg_11ae_amtliche_bekanntmachung_vorentwurf.pdf",
+  "https://www.bernburg.de/de/datei/download/id/50294,1088/fnp_vg_bbg_9ae_amtliche_bekanntmachung_entwurf.pdf",
+  "https://www.bernburg.de/de/datei/download/id/50296,1088/b_plan_99_amtliche_bekanntmachung_entwurf.pdf",
+  "https://www.bernburg.de/de/datei/download/id/50875,1088/bp_003_95_01ae_bek_zusammenfassung_b_plan_begr_ndung_.pdf",
+  "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2024/2024-09_SWB_JA_2023.pdf",
+  "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2024/2024-10_BTB_Nachtrag_WP2024.pdf",
+  "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2024/2024-11_BekJA2023BWG.pdf",
+  "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2024/2024-11_BekJA2023Wobau.pdf",
+  "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2024/2024-11_Bek_JR2015.pdf",
+  "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2024/2024-12_Bek_BPlan_BoerneckerStrasse.pdf",
+  "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2024/2024-12_Bek_Kurtaxsatzung.pdf",
+  "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2024/2024-12_Bek_Laermaktionsplan.pdf",
+  "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2025/2025-01_Bek_WP2025_BTB.pdf",
+  "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2025/2025-01_GewaesserschauUHV.pdf",
+  "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2025/2025-02_Friedhofsgebuehrenordnung_Heimburg.pdf",
+  "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2025/2025-02_Friedhofsordnung_Heimburg.pdf",
   "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2025/2025-10-07_BekJA2024_BWG.pdf",
   "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2025/2025-10-07_BekStrTimm.pdf",
   "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2025/2025-10-23_BTB_JA2024_BekBeschl.pdf",
   "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2025/2025-10-23_BTB_JA2024_Pruefnericht.pdf",
   "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2025/2025-10-23_BTB_JA2024_SRBeschl.pdf",
   "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2025/2025-11-17_Stadtelternrat.pdf",
+  "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2025/2025-12_BekBPlanBoeStr.pdf",
+  "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2025/2025-12_BekBPlanBoeStrUebersichtsplan.pdf",
+  "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2025/2025-12_BekFruezOEBet_BPlanAHBSt.pdf",
+  "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2025/2025-12_BekFruezOEBet_BPlanAHBStUebersichtsplan.pdf",
   "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2026/14715_Blankenburg_Blankenburger_Tourismusbetrieb_PB_2025_endgueltig_signiert.pdf",
   "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2026/2026-01-08_BekVorentwAHBSStr.pdf",
   "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2026/2026-01-25_BekFestsHundeStZwSt2026.pdf",
@@ -1137,6 +1208,7 @@
   "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2026/2026-03_Beteiligungsbericht2024.pdf",
   "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2026/2026-03_HZ0079_Gebietskarte_4_Aendbeschl.pdf",
   "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2026/2026-03_HZ0079_Verz_Flst_zum_4_Aendbeschl.pdf",
+  "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2026/2026-03_KartierungLebensraeumeBiotope.pdf",
   "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2026/2026-06-29_Bek_AufstellBeschlBPlan25-26.pdf",
   "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2026/2026-06-29_Bek_SatzVeraendSpBPlan25-26.pdf",
   "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2026/2026-06_AllgVerfBluetenfest2026.pdf",
@@ -1150,6 +1222,9 @@
   "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2026/Beschluss_2026_214.pdf",
   "https://www.blankenburg.de/fileadmin/user_upload/Bekanntmachungen/2026/NEU_19_08_-_Bekanntmachung_Jahresabschluss_2024_Blankenburger_Tourismusbetrieb.pdf",
   "https://www.blankenburg.de/fileadmin/user_upload/Rathaus/Satzungen/Allgemeines__Rat_und_Verwaltung/1._Nachtragshaushaltssatzung_zur_Haushaltssatzung_der_Stadt_Blankenburg__Harz__fuer_das_Haushaltsjahr_2026.pdf",
+  "https://www.blankenburg.de/fileadmin/user_upload/wirtschaft/bebauungsplaene/BauleitplaeneInAufstellung/2024_Pferderei/BPlan_Pferderei_Bekanntmachung_Vorentwurf.pdf",
+  "https://www.blankenburg.de/fileadmin/user_upload/wirtschaft/bebauungsplaene/BauleitplaeneInAufstellung/2025_Abrundungssatzung/2025_AbrundungsS_Bek.pdf",
+  "https://www.blankenburg.de/fileadmin/user_upload/wirtschaft/bebauungsplaene/BauleitplaeneInAufstellung/2025_Harzer-Mineralquelle/OEffentliche_Bekanntmachung_LK_Harz_-_Harzer_Mineralquelle_Blankenburg_GmbH.pdf",
   "https://www.blankenburg.de/rathaus/downloads/amtsblatt/",
   "https://www.blankenburg.de/rathaus/downloads/amtsblatt/2023/",
   "https://www.blankenburg.de/rathaus/downloads/amtsblatt/2024/",
@@ -1157,6 +1232,32 @@
   "https://www.blankenburg.de/rathaus/downloads/amtsblatt/2026/",
   "https://www.blankenburg.de/rathaus/downloads/amtsblatt/2027/",
   "https://www.blankenburg.de/rathaus/downloads/bekanntmachungen/",
+  "https://www.braunsbedra.de/datei/anzeigen/id/46779,1243/informationen_der_landeswahlleiterin_zur_bundestagswahl_2025_briefwahl.pdf",
+  "https://www.braunsbedra.de/datei/anzeigen/id/46804,1243/amtsblatt_nr.07_2025.pdf",
+  "https://www.braunsbedra.de/datei/anzeigen/id/46878,1243/information_briefwahl_ffnungszeiten_2025.pdf",
+  "https://www.braunsbedra.de/datei/anzeigen/id/46983,1243/amtsblatt_nr.14_2025.pdf",
+  "https://www.braunsbedra.de/datei/anzeigen/id/47010,1243/informationen_briefwahl_f_r_geiseltalboten.pdf",
+  "https://www.burgenlandkreis.de/de/datei/anzeigen/id/76631,1069/kreisarchivsatzung_blk.pdf",
+  "https://www.burgenlandkreis.de/de/datei/anzeigen/id/76632,1069/verwaltungskostensatzung_blk.pdf",
+  "https://www.burgenlandkreis.de/de/datei/anzeigen/id/76633,1069/benutzungsantrag.pdf",
+  "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0358.pdf",
+  "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0359.pdf",
+  "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0360.pdf",
+  "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0361.pdf",
+  "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0362.pdf",
+  "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0363.pdf",
+  "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0364.pdf",
+  "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0365.pdf",
+  "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0366.pdf",
+  "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0367.pdf",
+  "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0368.pdf",
+  "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0370.pdf",
+  "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0371.pdf",
+  "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0372.pdf",
+  "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0373.pdf",
+  "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0374.pdf",
+  "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0375.pdf",
+  "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0376.pdf",
   "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0377.pdf",
   "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0378.pdf",
   "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0379.pdf",
@@ -1197,6 +1298,18 @@
   "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0414.pdf",
   "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0415.pdf",
   "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0416.pdf",
+  "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0417.pdf",
+  "https://www.gem-boerdeland.de/pdf/bekanntmachungen/0418.pdf",
+  "https://www.gemeinde-schkopau.de/de/datei/download/id/22884,42/f_rderrichtlinie_kultur_anlage_4.pdf",
+  "https://www.gemeinde-schkopau.de/de/datei/download/id/23055,42/_nderung_und_erg_nzung_zur_betreuungsvereinbarung_hort.pdf",
+  "https://www.gemeinde-schkopau.de/de/datei/download/id/23056,42/_nderung_und_erg_nzung_zur_betreuungsvereinbarung_kita.pdf",
+  "https://www.gemeinde-schkopau.de/de/datei/download/id/23057,42/voranmeldung_hort.pdf",
+  "https://www.gemeinde-schkopau.de/de/datei/download/id/23058,42/voranmeldung_kita.pdf",
+  "https://www.gemeinde-schkopau.de/de/datei/download/id/23129,42/antrag_baumf_llgenehmigung.pdf",
+  "https://www.gemeinde-schkopau.de/de/datei/download/id/23130,42/brennholzbestellung.pdf",
+  "https://www.gemeinde-schkopau.de/de/datei/download/id/23236,42/antrag_sondernutzung_ffentlicher_verkehrsraum.pdf",
+  "https://www.gemeinde-schkopau.de/de/datei/download/id/23237,42/antrag_verl_ngerung_sondernutzung_ffentlicher_verkehrsraum.pdf",
+  "https://www.gemeinde-schkopau.de/de/datei/download/id/23238,42/anzeige_havarie.pdf",
   "https://www.graefenhainichen.de/fileadmin/user_upload/stadt_graefenhainichen/beschluesse_und_bekanntmachungen/20261012_oeffentl_bekanntm_bbp_16_1aend_ve_hp.pdf",
   "https://www.graefenhainichen.de/fileadmin/user_upload/stadt_graefenhainichen/beschluesse_und_bekanntmachungen/20261112_oeffentliche_bekanntmachung_3aend_gestaltungssatzung_zw_hp.pdf",
   "https://www.graefenhainichen.de/fileadmin/user_upload/stadt_graefenhainichen/beschluesse_und_bekanntmachungen/aktualisierung_beschreibender_daten_des_liegenschaftskatasters.pdf",
@@ -1234,6 +1347,36 @@
   "https://www.leuna.de/de/datei/download/id/91378,42/32_11_09_2026.dox.pdf",
   "https://www.leuna.de/de/datei/download/id/91379,42/33_22_09_2026.dox.pdf",
   "https://www.mansfeld.eu/rechtsgrundlagen/satzungen/52096/bauleitplaene?modus=drucken",
+  "https://www.merseburg.de/de/datei/download/id/144246,1055/30_2026.pdf",
+  "https://www.merseburg.de/de/datei/download/id/144513,1055/31_2026.pdf",
+  "https://www.merseburg.de/de/datei/download/id/144605,1055/32_2026.pdf",
+  "https://www.merseburg.de/de/datei/download/id/144965,1055/33_2026.pdf",
+  "https://www.merseburg.de/de/datei/download/id/146310,1055/34_2026.pdf",
+  "https://www.merseburg.de/de/datei/download/id/146591,1055/35_2026.pdf",
+  "https://www.merseburg.de/de/datei/download/id/146885,1055/36_2026.pdf",
+  "https://www.merseburg.de/de/datei/download/id/147096,1055/37_2026.pdf",
+  "https://www.merseburg.de/de/datei/download/id/147346,1055/38_2026.pdf",
+  "https://www.merseburg.de/de/datei/download/id/147503,1055/39_2026.pdf",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_1734_1.PDF?1627634860",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_1757_1.PDF?1631188352",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_1793_1.PDF?1633683264",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_1800_1.PDF?1635233218",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_1802_1.PDF?1635507880",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_1805_1.PDF?1636968660",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_1806_1.PDF?1636968762",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_1807_1.PDF?1636969144",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_1809_1.PDF?1637320475",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_1810_1.PDF?1637320891",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_1811_1.PDF?1637321090",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_1814_1.PDF?1637922789",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_1815_1.PDF?1637923472",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_1834_1.PDF?1638881676",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_1837_1.PDF?1639660778",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_1865_1.PDF?1643284360",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_1869_1.PDF?1643732114",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_1899_1.PDF?1644913634",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_1900_1.PDF?1644913768",
+  "https://www.oranienbaum-woerlitz.de/media/custom/3069_1938_1.PDF?1647242626",
   "https://www.oranienbaum-woerlitz.de/media/custom/3069_1946_1.PDF?1648709185",
   "https://www.oranienbaum-woerlitz.de/media/custom/3069_1949_1.PDF?1648710472",
   "https://www.oranienbaum-woerlitz.de/media/custom/3069_1966_1.PDF?1649942355",
@@ -1291,22 +1434,35 @@
   "https://www.osterburg.de/fileadmin/Download/Wohnen_Leben/ELSA-Praesentation_Sicherheitsbefragtung-Osterburg_BKA_2025-03.pdf",
   "https://www.osterburg.de/fileadmin/Download/Wohnen_Leben/Folien-Ergebnisse-Sicherheitsbefragung-Osterburg_Hochschule-Stendal_2025-03.pdf",
   "https://www.osterburg.de/fileadmin/Download/Wohnen_Leben/Gesamt-Ergebnisse-Sicherheitsbefragung-Osterburg_Hochschule-Stendal_2025-02.pdf",
+  "https://www.saale-wipper.de/de/datei/anzeigen/id/17982,1324/saale_wipper_bote_05_2026.pdf",
+  "https://www.saale-wipper.de/de/datei/anzeigen/id/18355,1324/saale_wipper_bote_06_2026.pdf",
+  "https://www.saale-wipper.de/de/datei/anzeigen/id/18613,1324/saale_wipper_bote_07_2026.pdf",
+  "https://www.saale-wipper.de/de/datei/anzeigen/id/18844,1324/saale_wipper_bote_08_2026.pdf",
+  "https://www.saale-wipper.de/de/datei/anzeigen/id/19024,1324/saale_wipper_bote_09_2026.pdf",
+  "https://www.saale-wipper.de/de/datei/anzeigen/id/19225,1324/saale_wipper_bote_10_2026.pdf",
   "https://www.salzwedel.de/media/rss/Bekanntmachungen.xml",
+  "https://www.schoenebeck.de/de/datei/anzeigen/id/106321,1274/amtsblatt1vom09.01.2026.pdf",
+  "https://www.schoenebeck.de/de/datei/anzeigen/id/106567,1274/amtsblatt2vom13.01.2026.pdf",
+  "https://www.schoenebeck.de/de/datei/anzeigen/id/107633,1274/amtsblatt3vom22.01.2026.pdf",
+  "https://www.schoenebeck.de/de/datei/anzeigen/id/108134,1274/amtsblatt4vom03.02.2026.pdf",
   "https://www.schoenebeck.de/de/datei/anzeigen/id/115135,1274/amtsblatt15vom12.06.2026.pdf",
   "https://www.schoenebeck.de/de/datei/anzeigen/id/115541,1274/amtsblatt16vom19.06.2026.pdf",
   "https://www.schoenebeck.de/de/datei/anzeigen/id/116022,1274/amtsblatt17vom26.06.2026.pdf",
   "https://www.schoenebeck.de/de/datei/anzeigen/id/116670,1274/amtsblatt18vom10.07.2026.pdf",
+  "https://www.stadt-kemberg.de/fileadmin/Bekanntmachungen/2022/Beschreibung_Ausstellungsprojekt_Radis.pdf",
   "https://www.stadt-kemberg.de/fileadmin/Bekanntmachungen/2022/Gehwegerneuerung__Eutzsch.pdf",
   "https://www.stadt-kemberg.de/fileadmin/Bekanntmachungen/2024/2_amtl._Dr._ALFF_WB4115.pdf",
   "https://www.stadt-kemberg.de/fileadmin/Bekanntmachungen/2025.01.30_BekanntmachungHomepage_B.pdf",
   "https://www.stadt-kemberg.de/fileadmin/Bekanntmachungen/2025.09.30_Bekanntmachung_Homepage_RW.pdf",
   "https://www.stadt-kemberg.de/fileadmin/Bekanntmachungen/Bekanntmachung-Homepage.pdf",
+  "https://www.stadt-kemberg.de/fileadmin/Bekanntmachungen/Bekanntmachung_DigitalPakt.pdf",
   "https://www.stadt-kemberg.de/fileadmin/Bekanntmachungen/Bekanntmachung_zum_Laermaktionsplanes_nach_Beschlussfassung.pdf",
   "https://www.stadt-kemberg.de/fileadmin/Bekanntmachungen/Beschreibung_Hompage_SW.pdf",
   "https://www.stadt-kemberg.de/fileadmin/Bekanntmachungen/Deichschau_Herbst_2023.pdf",
   "https://www.stadt-kemberg.de/fileadmin/Bekanntmachungen/Gewaeserschau_UHV_Mulde_2023.pdf",
   "https://www.stadt-kemberg.de/fileadmin/Bekanntmachungen/Grabenschau_UHV_Flaeming-Elbaue_Herbst_2023.pdf",
   "https://www.stadt-kemberg.de/fileadmin/Bekanntmachungen/Kemberg_Laermaktionsplan_4.Stufe_Veroeffentlichungsexemplar.pdf",
+  "https://www.stadt-kemberg.de/fileadmin/user_upload/0_startseite/28.04.2020_Stadtwald_ELER_Foerderprogramm__.pdf",
   "https://www.stadt-kemberg.de/fileadmin/user_upload/2_buerger/Bekanntmachungen/2023/Bekanntmachung_Schoeffen_gesucht.pdf",
   "https://www.stadt-kemberg.de/fileadmin/user_upload/2_buerger/Bekanntmachungen/2024/Projektbeschreibung_FFW_Radis.pdf",
   "https://www.stadt-kemberg.de/fileadmin/user_upload/2_buerger/Bekanntmachungen/2025.02.06_Bekanntmachung_Homepage_R.pdf",
@@ -1335,8 +1491,18 @@
   "https://www.stadt-kemberg.de/fileadmin/user_upload/2_buerger/Bekanntmachungen/2026/Schleesen_1_BP_OEB/05_Anl_Auszug_Festpunktinformationssystem.pdf",
   "https://www.stadt-kemberg.de/fileadmin/user_upload/2_buerger/Bekanntmachungen/2026/Schleesen_1_BP_OEB/BP_Solarpark_Schleesen_I_Bekm_foermliche_Beteiligung__005_.pdf",
   "https://www.stadt-kemberg.de/fileadmin/user_upload/2_buerger/Bekanntmachungen/2026/Schleesen_1_BP_OEB/SN_gesammelt.pdf",
+  "https://www.stadt-kemberg.de/fileadmin/user_upload/2_buerger/Bekanntmachungen/2_Amtl._Bekannt-_Planf.verf._L_129_Radweg_Bergwitz.pdf",
+  "https://www.stadt-kemberg.de/fileadmin/user_upload/2_buerger/Bekanntmachungen/Beschreibung_Modernisierung_und_Neubeschaffung_der_IT_Infrastruktur.pdf",
+  "https://www.stadt-kemberg.de/fileadmin/user_upload/2_buerger/Bekanntmachungen/Formular_zur_Buergerbeteiligung.pdf",
   "https://www.stadt-kemberg.de/fileadmin/user_upload/2_buerger/Bekanntmachungen/Homepage_Kulturgut_Radis_1_.pdf",
+  "https://www.stadt-kemberg.de/fileadmin/user_upload/2_buerger/Bekanntmachungen/_Bekanntm_2.OEffentlichkeitsbeteiligung_Nicht-Durchfuehrung_Laermkartierung.pdf",
   "https://www.stadt-kemberg.de/fileadmin/user_upload/5_news/Schoeffe_Bewerbungsformular_2023.pdf",
+  "https://www.stadt-kemberg.de/fileadmin/user_upload/Bekanntm._-_Radweg_Bergwitz.pdf",
+  "https://www.stadt-kemberg.de/fileadmin/user_upload/Massnahmebeschreibung_Aussenanlagen_GS_Dabrun.pdf",
+  "https://www.stadt-kemberg.de/fileadmin/user_upload/Sanierung_AErztehaus_Kemberg.pdf",
+  "https://www.stadt-landsberg.de/de/datei/download/id/22146,42/amtsblatt_nr._05_vom_13._mai_2026.pdf",
+  "https://www.stadt-landsberg.de/de/datei/download/id/22150,42/amtsblatt_nr._10_vom_09._september_2026.pdf",
+  "https://www.stadt-landsberg.de/de/datei/download/id/27136,42/amtsblatt_nr._13_vom_25._november_2026.pdf",
   "https://www.stadt-oebisfelde-weferlingen.de/de/datei/anzeigen/id/35101,1096/2026_07_28_bekanntmachung_zulassung_wahlvorschlaege.pdf",
   "https://www.stadt-oebisfelde-weferlingen.de/de/datei/anzeigen/id/35102,1096/bekanntmachung_wahlbekanntmachung_ltw_2026.pdf",
   "https://www.stadt-oebisfelde-weferlingen.de/de/datei/anzeigen/id/35103,1096/bekanntmachung_einsichtnahme_w_hlerverzeichnis_ltw_2026.pdf",
@@ -1384,38 +1550,55 @@
   "https://www.vg-flechtingen.de/_Resources/Persistent/0/d/1/2/0d12f87bbca9758796619e656797ee9cc8094735/Bekanntmachung%20der%20zugelassenen%20Bewerber%20zur%20B%C3%BCrgermeisterwahl%20in%20der%20Gemeinde%20Beendorf.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/1/7/b/8/17b86c11512ea622c84e6c318b1fde5c26d523fe/%C3%96ffentliche%20Bekanntmachung%20Verbandsschau%20Unterhaltungsverband%20Aller%20im%20Zeitraum%20vom%2002.06.%20-%2025.06.2026.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/1/8/8/5/1885e8916fd220f167ba6786d0684dfd2759e7db/%C3%96ffentliche%20Bekanntmachung%20-%20Schlussfeststellung%20Bodenordnung%20Uhrsleben%20Ortslage%20Verf.-Kennung%20OK0005%20v.%2022.01.2024.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/1/f/4/8/1f4805eb8bc96613fb21ef38ee0963a976436196/%C3%96ffentliche%20Bekanntmachung%20Haushaltssatzung%20Calv%C3%B6rde%20f%C3%BCr%20das%20Haushaltsjahr%202026.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/2/0/8/e/208e141eb579c7f7b0382094170486d7768f01f4/Bekanntmachung%20des%20endg%C3%BCltigen%20Wahlergebnisses%20und%20der%20gew%C3%A4hlten%20Bewerber%20f%C3%BCr%20die%20Wahl%20des%20Gemeinderates%20Altenhausen.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/2/1/c/3/21c3f9804fcf050bcf543d2b06226db9595e7139/Bekanntmachung%20der%20Entlastung%20des%20B%C3%BCrgermeisters%20der%20Gemeinde%20Calv%C3%B6rde%20f%C3%BCr%20das%20Hausahltsjahr%202023.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/2/3/a/3/23a3409f112d5f1735e9a45d9ce5405eb890dbcc/Bekanntmachung%20der%20Entlastung%20des%20B%C3%BCrgermeisters%20der%20Gemeinde%20Altenhausen%20f%C3%BCr%20das%20Hausahltsjahr%202023.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/2/3/a/f/23af891410080e9e071651cfd4b83eec2019ee20/%C3%96ffentliche%20Bekanntmachung-%20Satzung%20zur%20Verleihung%20von%20Ehrenb%C3%BCrgerrechten%20usw.%20der%20Gemeinde%20Calv%C3%B6rde%20v.%2026.06.2025.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/2/7/8/3/2783614494dc28dfd752969e9adac48d9105b78f/Beschlussblatt%20Hebesatzung%202026%20Gemeinde%20Altenhausen%20-Bekanntmachung.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/2/8/c/5/28c5825ad99bacf31fc4fcda04ec4e61984f0ac4/%C3%96ffentliche%20Bekanntmachung%20Entlastung%20VGBM%20und%20Best%C3%A4tigung%20Jahresabschluss%202022.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/3/4/e/a/34ea1db7c8dea9bafb711abf64c95ba9aab10a51/Bekanntmachung%20des%20endg%C3%BCltigen%20Wahlergebnisses%20und%20der%20gew%C3%A4hlten%20Bewerber%20f%C3%BCr%20die%20Wahl%20des%20Gemeinderates%20Flechtingen.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/3/5/1/2/3512d706922e0aba0fe98070808f1db956979f48/%C3%96ffentliche%20Bekanntmachung%20der%20Erschlie%C3%9Fungsbeitragssatzung%20der%20Gemeinde%20Altenhausen.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/3/6/c/8/36c8ea71753e87e54630d2de6ed5e39df52b11c8/Wahlbekanntmachung%20Landtagswahl%202026.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/3/7/9/b/379b98655d0bf134c71997fcfad2ce248f439dda/Bekanntmachung%20der%20Haushaltssatzung%202025%20der%20Gemeinde%20Calv%C3%B6rde.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/3/d/6/4/3d64c9853935f000938f84592da1ece70fbcf606/Wahlbekanntmachung%20B%C3%BCrgermeisterwahl%202026.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/4/3/4/c/434cdc0427ba17b622ac3c4ad68be1192a0e62a0/Bekanntmachung%20des%20Beschlusses%20%C3%BCber%20die%20Best%C3%A4tigung%20der%20Jahresrechnung%202021%20der%20Verbandsgemeinde%20Flechtingen.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/4/d/2/f/4d2fb9e32a99cf3feeeed668a54e023068c3b7c7/%C3%96ffentliche%20Bekanntmachung%2013.%20%C3%84nderungssatzung%20der%20Verbandsgemeinde%20Flechtingen%20zur%20Umlage%20der%20Verbandsbeitr%C3%A4ge%20der%20Unterhaltungsverb%C3%A4nde.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/4/d/c/2/4dc2cb99e828be1f5c089f2c4b73e3d5f6155cbb/Bekanntmachung%20des%20endg%C3%BCltigen%20Wahlergebnisses%20und%20der%20gew%C3%A4hlten%20Bewerber%20f%C3%BCr%20die%20Wahl%20des%20Gemeinderates%20B%C3%BClstringen.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/4/e/8/0/4e808f7a986e4a370cbce8799d25b02ec06a5423/Bekanntmachung%20des%20Gemeindewahlleiters%20und%20dessen%20Stellvertreterin%20zur%20Erg%C3%A4nzungswahl%20des%20Gemeinderates%20in%20der%20Gemeinde%20Erxleben.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/4/e/d/b/4edbc9925fd0071a3204cd225b485561950e48cd/Bekanntmachung%20Wahlergebnis%20B%C3%BCrgermeisterwahl%20Erxleben.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/5/1/b/3/51b33612aca0c1713e8e2dc0fdbe73e3fab1fe47/%C3%96ffentliche%20Bekanntmachung%20Satzung%20%C3%BCber%20die%20Festsetzung%20der%20Realsteuerhebes%C3%A4tze%20der%20Gemeinde%20Calv%C3%B6rde.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/5/4/2/e/542e7c2d864d6fb33787de489eefbee13a6edc95/Bekanntmachung%20der%20Satzung%20%C3%BCber%20das%20Wahlverfahren%20der%20Elternvertretungen%20in%20der%20VG%20Flechtingen.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/5/8/d/0/58d09b7de1aebda61a5b16cdeeb1f42dc7668ee0/Bekanntmachung%20des%20Gemeindewahlleiters%20und%20des%20Stellvertreters%20f%C3%BCr%20die%20Wahl%20des%20B%C3%BCrgermeisters%20in%20der%20Gem.%20Erxleben.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/5/c/7/5/5c754b01f90664f7cd0e56170179047a29f5c048/Bekanntmachung%20ALFF%20Salzwedel%20v.%2023.06.2026_Bodenordnungsverf.%20Potzehne-Parleib-vorzeitige%20Ausf%C3%BChrungsanordnung%20611%20B10.02.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/5/d/6/5/5d65e328d5457bb04fee06662e1b9e0ce7172a1d/%C3%96ffentliche%20Bekanntmachung%20der%20Sitzung%20des%20Hauptausschusses%20des%20VGR%20am%2028.05.2024.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/6/1/7/c/617c3712a15d2476f0936c43e9a760ec6c4f96fd/Bekanntmachung%20Sitzung%20Gemeindewahlausschuss.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/6/7/5/1/6751f9304f865a6dea9affdba707a64a05bce23c/%C3%96ffentliche%20Bekanntmachung%20-%20Stra%C3%9Fenreinigungssatzung%20Altenhausen.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/6/7/d/9/67d9451bdb50d6fc76b1971831c90d74ff4141d2/1.%20%C3%84nderungssatzung%20%C3%BCber%20die%20Erhebung%20von%20Geb%C3%BChren%20f%C3%BCr%20die%20Benutzung%20der%20Obdachlosenunterkunft.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/7/9/0/e/790e741253f4a2abc7130e6e25dd48b4e5933ae8/Bekanntmachung%20des%20endg%C3%BCltigen%20Wahlergebnisses%20und%20der%20gew%C3%A4hlten%20Bewerber%20f%C3%BCr%20die%20Wahl%20des%20Gemeinderates%20Calv%C3%B6rde.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/7/9/7/e/797ed3f8c98cdbdda85264cfea10b8b7228afd92/Bekanntmachung%20des%20entg%C3%BCltigen%20Wahlergebnisses%20und%20der%20gew%C3%A4hlten%20Bewerber%20f%C3%BCr%20die%20Wahl%20des%20Gemeinderates%20Erxleben.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/7/b/5/c/7b5c2441faf3ca266f86dd827bfbc0520be23bcd/Bekanntmachung%20%C3%BCber%20das%20Recht%20auf%20Einsicht%20in%20das%20W%C3%A4hlerverzeichnis%20und%20die%20Erteilung%20von%20Wahlscheinen%20f%C3%BCr%20die%20Bundestagswahl%202025.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/7/e/d/6/7ed6b24389276704cd2b70909fed54ae0bd47bdc/%C3%96ffentliche%20Bekanntmachung%20der%2011.%20%C3%84nderungssatzung%20der%20VG%20Flechtingen%20zur%20Umlage%20der%20Verbandsbeitr%C3%A4ge%20der%20Unterhaltungsverb%C3%A4nde.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/8/7/5/2/8752c858828a985b30b6f2b4f22fbfe5589043b1/Bekanntmachung%20der%20Entlastung%20des%20B%C3%BCrgermeisters%20der%20Gemeinde%20Calv%C3%B6rde%20f%C3%BCr%20das%20Haushaltsjahr%202022.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/8/7/d/e/87def8fe438f19b9c222e629423b794139626b62/Wahlbekanntmachung%20f%C3%BCr%20die%20Wahl%20zum%2021.%20Deutschen%20Bundestag%20am%2023.02.2025.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/8/b/b/3/8bb3029538acca55de53071d9e5289ca22449f75/Bekanntmachung%20der%20zugelassenen%20Bewerber%20f%C3%BCr%20die%20B%C3%BCrgermeisterwahl%20in%20der%20Gemeinde%20Erxleben.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/9/2/0/2/9202a5d9c094122b7f3db98a456c07a048df9df4/Bekanntmachung%20des%20Gemeindewahlleiters%20und%20dessen%20Stellvertreters%20f%C3%BCr%20die%20Wahl%20des%20B%C3%BCrgermeisters%20der%20Gem.%20Beendorf.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/9/8/5/1/98516baf996a6097c8b14d7254e9cb07f4f29311/Stellenausschreigung%20Gemeinde%20Erxleben.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/9/e/4/6/9e46b1859c510b6a31a9a7f00db90a5503643d76/%C3%96ffentliche%20Bekanntmachung%20-%20M%C3%B6glichkeit%20der%20Einrichtung%20von%20%C3%9Cbermittlungssperren%20nach%20dem%20Bundesmeldegesetz%20.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/a/4/4/3/a4432bbfe3fa25c8fd85158ab9163551f5d59e2a/Bekanntmachung%20Best%C3%A4tigung%20der%20Jahresrechnung%202019%20und%20Entlastung%202019.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/a/7/6/a/a76af0f2349a7a1abbe06a7b8609bfe69307d16f/Wahlbekanntmachung%20f%C3%BCr%20die%20Wahl%20des%20Landrates.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/a/9/f/8/a9f8bc70591f6ca3415da7886aa2fd1b28b23a97/%C3%96ffentliche%20Bekanntmachung%20der%20Sitzung%20des%20Verbandsgemeinderates%20Flechtingen%20am%2026.03.2024.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/a/a/d/4/aad4ebbfdddae447f52d17cd245cb9b9e97dfd45/Bekanntmachung%20ALFF%20Halberstadt%20v.%2027.02.2026_Schlussfeststellung%20beschleun.%20Zusammenlegungsverfahr.%20Gruenes%20Band%20-%20Allertal%20GRB%20029_.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/a/b/9/1/ab9114d2b0e0b996e696087d1093e74410aee44f/ALFF%20Wanzleben%20-%20%C3%96ffentliche%20Bekanntmachung%20vom%2022.08.2024%20Flurbereinigungsverfahren%20Rottmersleben-Olbe%20Verf.-Nr.%20BK%200012.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/a/f/4/d/af4d787313b1b3d59df95b3648d425560d61d8a2/%C3%96ffentliche%20Bekanntmachung_Sperren.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/b/1/f/a/b1fa1216d4e7b6da0ac1cded78c33bdc5c4d6d8e/Bekanntmachung%20des%20endg%C3%BCltigen%20Wahlergebnisses%20und%20der%20gew%C3%A4hlten%20Bewerber%20f%C3%BCr%20die%20Wahl%20des%20Gemeinderates%20Beendorf.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/b/4/5/d/b45dbda82c5977b22f3fd086f0c809a4d22c2f5c/Bekanntmachung%20der%20Entlastung%20des%20B%C3%BCrgermeisters%20der%20Gemeinde%20Altenhausen%20f%C3%BCr%20das%20Haushaltsjahr%202024.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/b/6/b/b/b6bb82eea8647ac71e070aed697f60c9e3cf6969/%C3%96ffentliche%20Bekanntmachung%20Benutzungs-%20und%20Entgeltordnung%20der%20Gemeinde%20Calv%C3%B6rde.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/b/8/4/f/b84f5a3b2b56c0f22df39a10c37ddc8ae71b1817/Bekanntmachung%20des%20endg%C3%BCltigen%20Wahlergebnisses%20und%20der%20gew%C3%A4hlten%20Bewerber%20f%C3%BCr%20die%20Wahl%20des%20Verbandsgemeinderates.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/b/b/5/8/bb58a280fc555eacf68adb68128643ba99bcac15/%C3%96ffentliche%20Bekanntmachung%2014.%20%C3%84nderungssatzung%20der%20Verbandsgemeinde%20Flechtingen%20zur%20Umlage%20der%20Verbandsbeitr%C3%A4ge%20der%20Unterhaltungsverb%C3%A4nde.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/b/c/4/c/bc4c4aa6d7361ec95c59c0671f4be21559fa7db6/Bekanntmachung%20des%20endg%C3%BCltigen%20Wahlergebnisses%20und%20der%20gew%C3%A4hlten%20Bewerber%20f%C3%BCr%20die%20Wahl%20des%20Gemeinderates%20Ingersleben.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/c/1/1/7/c1175bb3fa0b17325501786f274fd65d81462e0b/Ivenrode_Allgemeinverf%C3%BCgung_Einziehung%20gem.%20%C2%A78%20Abs.%204%20StrG%20LSA_Stra%C3%9FeAm%20Teich.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/c/4/1/1/c4114740cc6fa7d1cf72e294831fa98e861427ed/1.%20%C3%84nderungssatzung%20der%20Satzung%20%C3%BCber%20die%20Benutzung%20der%20Obdachlosenunterkunft.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/c/4/d/7/c4d73c1aec4ec0cb6cda1a209cffee3bf263cb7e/%C3%96ffentliche%20Bekanntmachung%20-%20Widmungsverf%C3%BCgung%20Hauptstra%C3%9Fe%2C%20Kl%C3%BCden%20v.%2023.03.2026.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/c/8/0/3/c8039b36c87ef5d83d817a4c50d9e585eb0072a2/ALFF%20Wanzleben%20-%20%C3%96ffentliche%20Bekanntmachung%203.%20%C3%84nderungsanordnung%20vom%2026.08.2024%20Verf.-Nr.%2027%20BK%207008%20OU%20Wedringen%20B71n.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/c/9/1/f/c91f97634969e6d5a3fa15aa590b1e271f980eff/Wahlbekanntmachung%20B%C3%BCrgermeisterwahl%20Beendorf.pdf",
@@ -1429,7 +1612,16 @@
   "https://www.vg-flechtingen.de/_Resources/Persistent/e/3/c/f/e3cf575032cde7acf669ea16404865b805ba478c/Haushaltssatzung%20-%20nach%20Beitrittsbeschluss%20gesiegelt.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/e/9/2/0/e920781fc54b4c15563ced490b6500a0ac3a0127/Wahlbekanntmachung%20Gemeinde%20Erxleben.pdf",
   "https://www.vg-flechtingen.de/_Resources/Persistent/e/9/c/a/e9ca2d7c1baef6fe4e8550e66b0efee6f6bd090e/Oeff.%20Bekanntm.%201.%20%C3%84nderungssatzung%20v.%2022.09.2026%20zur%20HS%20VG%20Flechtingen%20v.%2029.10.2024.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/e/f/1/6/ef16a286cd5445e28d31defd7946a874469e320f/Ivenrode_Ank%C3%BCndigung%20einer%20Einziehung%20gem.%20%C2%A78%20Abs.%204%20StrG%20LSA_Stra%C3%9Fe%20am%20Teich.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/f/b/d/8/fbd86d7232d6f7c51f315adaafec59cbf2e0c0b3/%C3%96ffentliche%20Bekanntmachung%20Satzung%20%C3%BCber%20die%20Festsetzung%20der%20Hebes%C3%A4tze%20f%C3%BCr%20die%20Grund-%20und%20Gewerbesteuer.pdf",
+  "https://www.vg-flechtingen.de/_Resources/Persistent/f/f/0/c/ff0c1650ac7a69534b96da2ff00a9060d288ab23/Bekanntmachung%20der%20Entlastung%20des%20B%C3%BCrgermeisters%20der%20Gemeinde%20Altenhausen%20f%C3%BCr%20das%20Haushaltsjahr%202022.pdf",
   "https://www.wernigerode.de/media/custom/3792_2226_1.PDF?1761120582",
+  "https://www.westlicheboerde.de/media/custom/2991_4239_1.PDF?1719589198",
+  "https://www.westlicheboerde.de/media/custom/2991_4241_1.PDF?1719589221",
+  "https://www.westlicheboerde.de/media/custom/2991_4242_1.PDF?1719589221",
+  "https://www.westlicheboerde.de/media/custom/2991_4243_1.PDF?1719589221",
+  "https://www.westlicheboerde.de/media/custom/2991_4426_1.PDF?1724427503",
+  "https://www.westlicheboerde.de/media/custom/2991_4434_1.PDF?1724828284",
   "https://www.westlicheboerde.de/media/custom/2991_4479_1.PDF?1726657356",
   "https://www.westlicheboerde.de/media/custom/2991_4531_1.PDF?1729156099",
   "https://www.westlicheboerde.de/media/custom/2991_4544_1.PDF?1729759303",
@@ -1470,6 +1662,7 @@
   "https://www.westlicheboerde.de/media/custom/2991_6187_1.PDF?1795611131",
   "https://www.westlicheboerde.de/media/custom/2991_6188_1.PDF?1795611131",
   "https://www.westlicheboerde.de/media/custom/2991_6189_1.PDF?1796027620",
+  "https://www.westlicheboerde.de/media/custom/2991_6196_1.PDF?1796116972",
   "https://www.wittenberg.de/downloads/datei/MDliNTkzMjEyYjE5M2IxNUVZTm8zOFBWNFhFcTZIY0hQdUloZVgzdWZMTWFjSCtkcTFXT2xrZmh3ZzFPVHdMdStORm94M1o4WXlUZGs4RnNXeWcrVkRNN2ZUM0syQko0aWRPWm9vUzBla20yWWdaR1pZcXdLdUdtNDdiS1Q1YVl6OUVMdjdaUGVWSDcyN3hpVXVBejhSK042VE85TGFFUFg4M0RRZz09",
   "https://www.wittenberg.de/downloads/datei/MjAyYmY2MDFmZTU4MTIzYW4yam15cXNFWmtLbkxITXVwL010a3JBbm5qQjFGNmJ5RCtoaEU2SjJkRTZ2a09DWHEwc2FYREIvcytKYnhQSGN5MndGM2VJUXhmTlVKeVJXYzJTaW5mTDE5V2RJaUJ4cXNCTnFsdTEveWY1KzU2MnhVbWswSWkrUmpjeGE4b0wv",
   "https://www.wittenberg.de/downloads/datei/MjgxZTdhZDVlMTBjN2UwYnNNQjQ5UmhnMG1sWXVaUGhGOGh2d0FpN3hKOHVkU2d0WEY4azNoOWRrWnJXa3k0N0M3QVdSejRqS093bys4eGZNSm9zS1NwaHZWZXlobHQ2b1B2ODhCK1R3bmNtNHFSdThLNjJXVVVQWkdlMlhGbnE3SERkRzJiZ0ZsYlNsU3NQ",
