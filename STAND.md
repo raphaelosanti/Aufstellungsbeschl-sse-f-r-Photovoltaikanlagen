@@ -1,118 +1,120 @@
-# Stand des PV-Beschlussregisters (01.12.2026)
+# Stand des PV-Beschlussregisters (02.12.2026)
 
 Diese Datei wird nach jedem Lauf automatisch erzeugt (`stand_bericht.py`). Konzept und Ablauf stehen in `KONZEPT.md`, der Verlauf in `daten/verlauf.csv`, das Protokoll in `daten/ereignisse.csv`.
 
 ## Kennzahlen
 
-- **Projekte:** 3574 (+288 seit 2026-11-30)
-- **davon mit Aufstellungsbeschluss:** 1521 (+111 seit 2026-11-30)
-- **Phase noch unklar:** 1029 Projekte (+88 seit 2026-11-30); 1309 Beschlüsse mit unklarem Typ (+15 seit 2026-11-30)
-- **Beschlüsse insgesamt:** 6113 (+347 seit 2026-11-30)
-- **Quellen nach Art:** homepage 10165, amtsblatt 4582, sessionnet 630, auto 519, oparl 162, html 28, ihk 19, portal 10, bremen 1
-- **Quellen:** 16116 angebunden, davon 15174 schon abgefragt, 6974 in den letzten 2 Tagen; letzter Abruf 2026-12-01
+- **Projekte:** 3685 (+111 seit 2026-12-01)
+- **davon mit Aufstellungsbeschluss:** 1558 (+37 seit 2026-12-01)
+- **Phase noch unklar:** 1074 Projekte (+45 seit 2026-12-01); 1335 Beschlüsse mit unklarem Typ (+26 seit 2026-12-01)
+- **Beschlüsse insgesamt:** 6283 (+170 seit 2026-12-01)
+- **Quellen nach Art:** homepage 10165, amtsblatt 4730, sessionnet 630, auto 519, oparl 162, html 28, ihk 19, portal 10, bremen 1
+- **Quellen:** 16264 angebunden, davon 15617 schon abgefragt, 6466 in den letzten 2 Tagen; letzter Abruf 2026-12-02
 - **Gemeinden:** 11494 bekannt, 11471 geprüft (1651 mit RIS, 9237 ohne erkanntes RIS, 320 ohne Homepage, 263 gesperrt), 23 noch nie geprüft
 
 ## Trefferquote gegenüber der Erwartung (MaStR)
 
-Erwartung: 2339 Gemeinden mit Freiflächen-PV ab 1 MW, im MaStR seit 2021 registriert (mindestens 2827 Parks). Wo ein Park gebaut oder geplant wird, gab es meist einen Bebauungsplan und damit einen Aufstellungsbeschluss. Das ist eine Näherung, kein Soll.
+Erwartung: 2352 Gemeinden mit Freiflächen-PV ab 1 MW, im MaStR seit 2021 registriert (mindestens 2848 Parks). Wo ein Park gebaut oder geplant wird, gab es meist einen Bebauungsplan und damit einen Aufstellungsbeschluss. Das ist eine Näherung, kein Soll.
 
 | Maß | Wert | Bedeutung |
 |---|---|---|
-| Gesamt-Trefferquote | 622 von 2339 = 26.6 % | Gemeinden mit MaStR-Freiflächenpark, für die das Register ein Projekt hat |
-| Erreichbarkeit | 916 von 2339 = 39.2 % | Gemeinden, deren RIS angebunden ist (Treffer oder nicht) |
-| Trefferquote bei erreichbarer Quelle | 622 von 916 = 67.9 % | Wo wir suchen können: wie oft finden wir etwas? |
-| Register-Gemeinden außerhalb der MaStR-Liste | 1007 von 1629 | Gemeinden mit Projekt im Register, aber ohne MaStR-Freiflächenpark ab 1 MW: Frühphase, noch nicht registriert (der eigentliche Mehrwert) oder Namensabgleich |
+| Gesamt-Trefferquote | 642 von 2352 = 27.3 % | Gemeinden mit MaStR-Freiflächenpark, für die das Register ein Projekt hat |
+| Erreichbarkeit | 938 von 2352 = 39.9 % | Gemeinden, deren RIS angebunden ist (Treffer oder nicht) |
+| Trefferquote bei erreichbarer Quelle | 642 von 938 = 68.4 % | Wo wir suchen können: wie oft finden wir etwas? |
+| Register-Gemeinden außerhalb der MaStR-Liste | 1044 von 1686 | Gemeinden mit Projekt im Register, aber ohne MaStR-Freiflächenpark ab 1 MW: Frühphase, noch nicht registriert (der eigentliche Mehrwert) oder Namensabgleich |
 
-Gesamt = Erreichbarkeit × Trefferquote bei Quelle (39.2 % × 67.9 %). Der Verlust liegt also vor allem bei der Erreichbarkeit, nicht beim Filter.
+Gesamt = Erreichbarkeit × Trefferquote bei Quelle (39.9 % × 68.4 %). Der Verlust liegt also vor allem bei der Erreichbarkeit, nicht beim Filter.
 
-**Grobe Hochrechnung:** Wären alle 2339 Gemeinden erreichbar und die Trefferquote bliebe bei 67.9 %, ergäbe das etwa 1588 Gemeinden mit Projekt (heute 622). Die Quote ist vermutlich zu niedrig angesetzt: Aufstellungsbeschlüsse vor 2022 sind nicht erfasst, und privilegierte Anlagen haben keinen Beschluss. Andererseits sind Projekte, die noch nicht im MaStR stehen (genau die Frühphase), in der Erwartung gar nicht enthalten. Die wahre Zahl liegt also eher darüber.
+**Grobe Hochrechnung:** Wären alle 2352 Gemeinden erreichbar und die Trefferquote bliebe bei 68.4 %, ergäbe das etwa 1610 Gemeinden mit Projekt (heute 642). Die Quote ist vermutlich zu niedrig angesetzt: Aufstellungsbeschlüsse vor 2022 sind nicht erfasst, und privilegierte Anlagen haben keinen Beschluss. Andererseits sind Projekte, die noch nicht im MaStR stehen (genau die Frühphase), in der Erwartung gar nicht enthalten. Die wahre Zahl liegt also eher darüber.
 
 Je Bundesland (MaStR-Gemeinden):
 
 | Land | MaStR-Gemeinden | im Register | Quelle ohne Treffer | kein RIS | ungeprüft | sonstige | Treffer | erreichbar |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Baden-Württemberg | 236 | 98 | 18 | 112 | 1 | 7 | 41.5 % | 49.2 % |
-| Bayern | 830 | 225 | 88 | 491 | 5 | 21 | 27.1 % | 37.7 % |
+| Baden-Württemberg | 237 | 99 | 18 | 112 | 1 | 7 | 41.8 % | 49.4 % |
+| Bayern | 835 | 239 | 89 | 481 | 5 | 21 | 28.6 % | 39.3 % |
 | Berlin | 1 | 0 | 1 | 0 | 0 | 0 | 0.0 % | 100.0 % |
 | Brandenburg | 132 | 47 | 6 | 77 | 0 | 2 | 35.6 % | 40.2 % |
 | Hamburg | 1 | 0 | 1 | 0 | 0 | 0 | 0.0 % | 100.0 % |
 | Hessen | 96 | 28 | 10 | 57 | 0 | 1 | 29.2 % | 39.6 % |
 | Mecklenburg-Vorpommern | 147 | 29 | 13 | 104 | 0 | 1 | 19.7 % | 28.6 % |
-| Niedersachsen | 152 | 43 | 26 | 72 | 0 | 11 | 28.3 % | 45.4 % |
-| Nordrhein-Westfalen | 140 | 25 | 67 | 44 | 0 | 4 | 17.9 % | 65.7 % |
-| Rheinland-Pfalz | 173 | 41 | 22 | 110 | 0 | 0 | 23.7 % | 36.4 % |
+| Niedersachsen | 153 | 43 | 27 | 72 | 0 | 11 | 28.1 % | 45.8 % |
+| Nordrhein-Westfalen | 142 | 26 | 67 | 45 | 0 | 4 | 18.3 % | 65.5 % |
+| Rheinland-Pfalz | 175 | 42 | 22 | 111 | 0 | 0 | 24.0 % | 36.6 % |
 | Saarland | 24 | 4 | 5 | 13 | 0 | 2 | 16.7 % | 37.5 % |
 | Sachsen | 89 | 21 | 9 | 59 | 0 | 0 | 23.6 % | 33.7 % |
-| Sachsen-Anhalt | 97 | 19 | 7 | 71 | 0 | 0 | 19.6 % | 26.8 % |
-| Schleswig-Holstein | 142 | 21 | 13 | 94 | 0 | 14 | 14.8 % | 23.9 % |
-| Thüringen | 79 | 21 | 8 | 49 | 0 | 1 | 26.6 % | 36.7 % |
+| Sachsen-Anhalt | 98 | 20 | 7 | 71 | 0 | 0 | 20.4 % | 27.6 % |
+| Schleswig-Holstein | 143 | 22 | 13 | 94 | 0 | 14 | 15.4 % | 24.5 % |
+| Thüringen | 79 | 22 | 8 | 48 | 0 | 1 | 27.8 % | 38.0 % |
 
 ## Je Bundesland
 
 | Land | Quellen | Gemeinden | RIS | kein RIS | ungeprüft | Projekte | mit Aufst.-Beschl. | Frühphase | Auslegung/Abwägung | Satzung | Unklar |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Baden-Württemberg | 1994 | 1101 | 179 | 894 | 5 | 541 | 231 | 211 | 125 | 60 | 145 |
-| Bayern | 3492 | 2205 | 285 | 1723 | 9 | 935 | 421 | 433 | 141 | 88 | 273 |
+| Bayern | 3492 | 2205 | 285 | 1723 | 9 | 1004 | 442 | 453 | 149 | 95 | 307 |
 | Berlin | 14 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Brandenburg | 622 | 419 | 35 | 367 | 0 | 247 | 97 | 82 | 72 | 28 | 65 |
+| Brandenburg | 622 | 419 | 35 | 367 | 0 | 254 | 100 | 82 | 76 | 29 | 67 |
 | Bremen | 6 | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Hamburg | 9 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Hessen | 1216 | 432 | 66 | 356 | 0 | 134 | 62 | 59 | 32 | 11 | 32 |
-| Mecklenburg-Vorpommern | 888 | 814 | 91 | 688 | 0 | 138 | 77 | 77 | 31 | 16 | 14 |
-| Niedersachsen | 1365 | 1039 | 188 | 733 | 0 | 415 | 201 | 194 | 56 | 44 | 121 |
-| Nordrhein-Westfalen | 640 | 396 | 186 | 192 | 0 | 199 | 81 | 73 | 38 | 26 | 62 |
-| Rheinland-Pfalz | 2365 | 2307 | 415 | 1869 | 5 | 510 | 175 | 178 | 86 | 47 | 199 |
+| Hessen | 1216 | 432 | 66 | 356 | 0 | 135 | 62 | 59 | 32 | 11 | 33 |
+| Mecklenburg-Vorpommern | 888 | 814 | 91 | 688 | 0 | 142 | 78 | 78 | 32 | 16 | 16 |
+| Niedersachsen | 1369 | 1039 | 188 | 733 | 0 | 417 | 202 | 194 | 56 | 46 | 121 |
+| Nordrhein-Westfalen | 640 | 396 | 186 | 192 | 0 | 199 | 81 | 73 | 39 | 26 | 61 |
+| Rheinland-Pfalz | 2378 | 2307 | 415 | 1869 | 5 | 515 | 175 | 178 | 88 | 47 | 202 |
 | Saarland | 95 | 53 | 8 | 32 | 0 | 9 | 2 | 5 | 2 | 1 | 1 |
-| Sachsen | 762 | 468 | 22 | 434 | 0 | 113 | 34 | 36 | 37 | 10 | 30 |
-| Sachsen-Anhalt | 310 | 227 | 38 | 185 | 0 | 105 | 53 | 42 | 20 | 17 | 26 |
-| Schleswig-Holstein | 1287 | 1121 | 101 | 917 | 3 | 111 | 37 | 40 | 36 | 6 | 29 |
-| Thüringen | 1051 | 908 | 33 | 847 | 1 | 117 | 50 | 51 | 27 | 7 | 32 |
-| **Gesamt** | **16116** | **11494** | **1651** | **9237** | **23** | **3574** | **1521** | **1481** | **703** | **361** | **1029** |
+| Sachsen | 805 | 468 | 22 | 434 | 0 | 121 | 36 | 37 | 38 | 10 | 36 |
+| Sachsen-Anhalt | 321 | 227 | 38 | 185 | 0 | 106 | 53 | 42 | 20 | 17 | 27 |
+| Schleswig-Holstein | 1317 | 1121 | 101 | 917 | 3 | 119 | 41 | 45 | 38 | 6 | 30 |
+| Thüringen | 1098 | 908 | 33 | 847 | 1 | 123 | 55 | 57 | 28 | 10 | 28 |
+| **Gesamt** | **16264** | **11494** | **1651** | **9237** | **23** | **3685** | **1558** | **1514** | **723** | **374** | **1074** |
 
 ## Was zuletzt passiert ist
 
-- 2026-12-01 · neues Projekt · Fockendorf (Thüringen): Pleißenaue (Phase: Unklar)
-- 2026-12-01 · neues Projekt · Bad Frankenhausen/Kyffhäuser (Thüringen): Bad Frankenhausen/Kyffhäuser (Phase: Unklar)
-- 2026-12-01 · neues Projekt · Sömmerda (Thüringen): Photovoltaik-Freifl ächenan-
-lage Frohndorf (Phase: Frühphase)
-- 2026-12-01 · neues Projekt · Kölleda (Thüringen): PV An der Eisenbahn + Batteriespeicher (Phase: Frühphase)
-- 2026-12-01 · neues Projekt · Föritz (Thüringen): RaiBa Bürgersolarpark Mitwitz (Phase: Frühphase)
-- 2026-12-01 · neues Projekt · Judenbach (Thüringen): Neuerrichtung Kinderspielplatz Heu-
-bisch am Standort Vorstadt (Phase: Unklar)
-- 2026-12-01 · neues Projekt · Leinefelde-Worbis (Thüringen): Sachlichen Teilplans Energie (Phase: Unklar)
-- 2026-12-01 · neues Projekt · Henneberg (Thüringen): Sondergebiet für die Nutzung von Solarenergie (Photovoltaik) (Phase: Auslegung/Abwägung)
-- 2026-12-01 · neues Projekt · Lehesten (Thüringen): Lehesten (Phase: Unklar)
-- 2026-12-01 · neues Projekt · Föritz (Thüringen): Solarpark mit Energiespeicher Liebau (Phase: Frühphase)
-- 2026-12-01 · neues Projekt · Brunnhartshausen (Thüringen): Photovoltaik-Freiflächenanlage (Phase: Auslegung/Abwägung)
-- 2026-12-01 · neues Projekt · Henneberg (Thüringen): Einfacher Bebauungsplan Nr. 43
-Defertshäuser Weg, Stadt Meiningen (Phase: Frühphase)
-- 2026-12-01 · neues Projekt · Kölleda (Thüringen): Bahnhofsviertel (Phase: Unklar)
-- 2026-12-01 · neues Projekt · Weida (Thüringen): PV-FFA Schüptitz – Ortsrand Süd (Phase: Auslegung/Abwägung)
-- 2026-12-01 · neues Projekt · Günthersleben-Wechmar (Thüringen): Karl-Marx-Straße (Phase: Unklar)
-- 2026-12-01 · neues Projekt · Hohenfelden (Thüringen): Hohenfelden (Phase: Unklar)
-- 2026-12-01 · neues Projekt · Schleusegrund (Thüringen): Installation einer 
-PV-Anlage mit Stromspeicher am Terrassenbad Schönbrunn (Phase: Unklar)
-- 2026-12-01 · neues Projekt · Meiningen (Thüringen): Sondergebiet für die Nutzung von Solarenergie (Photovoltaik) (Phase: Auslegung/Abwägung)
-- 2026-12-01 · neues Projekt · Ködderitzsch (Thüringen): Sicherheit Aller (Phase: Unklar)
-- 2026-12-01 · neues Projekt · Sonnenstein (Thüringen): Auf dem Scherenberg (Phase: Auslegung/Abwägung)
-- 2026-12-01 · neues Projekt · Weida (Thüringen): Windenergie und Sicherung des Kulturerbes (Phase: Unklar)
-- 2026-12-01 · neues Projekt · Probstzella (Thüringen): Erweiterung und Instandsetzung 
-Feuerwehrgerätehaus Lehesten - Los 6 Stahlbau und Tore (Phase: Unklar)
-- 2026-12-01 · neues Projekt · Gräfenthal (Thüringen): Solarpark Gräfenthal Deponie (Phase: Frühphase)
-- 2026-12-01 · neues Projekt · Diedorf (Thüringen): Teilsanierung 
-des ehem. Bahnhofsgebäudes in Dermbach (Phase: Auslegung/Abwägung)
-- 2026-12-01 · neues Projekt · Kölleda (Thüringen): geerntet (Phase: Unklar)
-- 2026-12-01 · neues Projekt · Ponitz (Thüringen): Potenzialanalyse für 
-Freiflächen-Photovoltaikanlagen (Phase: Auslegung/Abwägung)
-- 2026-12-01 · neues Projekt · Kleinneuhausen (Thüringen): Bürgersolarpark Kleinneuhausen (Phase: Frühphase)
-- 2026-12-01 · neues Projekt · Sonnenstein (Thüringen): Eichsfelder Kessel (Phase: Auslegung/Abwägung)
-- 2026-12-01 · neues Projekt · Rastenberg (Thüringen): Meiselblick (Phase: Unklar)
-- 2026-12-01 · neues Projekt · Ködderitzsch (Thüringen): Am Bach (Phase: Unklar)
+- 2026-12-02 · neues Projekt · Südeichsfeld (Thüringen): PV Freiflächenanlage Katharinenberg (Phase: Frühphase)
+- 2026-12-02 · neues Projekt · Uder (Thüringen): Errichtung Anlage für Pferdesport (Phase: Frühphase)
+- 2026-12-02 · neues Projekt · Großneuhausen (Thüringen): Am Stadtpark (Phase: Unklar)
+- 2026-12-02 · neues Projekt · Kölleda (Thüringen): Am Stadtpark (Phase: Frühphase)
+- 2026-12-02 · neues Projekt · Brunnhartshausen (Thüringen): Diedorfer Hauptstraße (Phase: Unklar)
+- 2026-12-02 · neues Projekt · Langenwetzendorf (Thüringen): Wertbau (Phase: Auslegung/Abwägung)
+- 2026-12-02 · Phase geändert · Leinefelde-Worbis (Thüringen): Sachlichen Teilplans Energie: Unklar → Frühphase
+- 2026-12-02 · Phase geändert · Kölleda (Thüringen): Bahnhofsviertel: Unklar → Auslegung/Abwägung
+- 2026-12-02 · Phase geändert · Hohenfelden (Thüringen): Um-
+bau und Nutzungsänderung eines Wohnhauses zur Freien Talschule 
+Tonndorf hier: Tektur zum Bauantrag AZ 20210491: Unklar → Satzung/rechtskräftig
+- 2026-12-02 · Phase geändert · Kölleda (Thüringen): geerntet: Unklar → Satzung/rechtskräftig
+- 2026-12-02 · Phase geändert · Rastenberg (Thüringen): Meiselblick: Unklar → Frühphase
+- 2026-12-02 · Aufstellungsbeschluss erkannt · Rastenberg (Thüringen): Meiselblick, Beschluss vom 2024-12-24
+- 2026-12-02 · Phase geändert · Neuhaus-Schierschnitz (Thüringen): Solarpark Zedersdorf: Unklar → Frühphase
+- 2026-12-02 · Aufstellungsbeschluss erkannt · Neuhaus-Schierschnitz (Thüringen): Solarpark Zedersdorf, Beschluss vom 2024-04-22
+- 2026-12-02 · Phase geändert · Kölleda (Thüringen): An der Eisenbahn, Flur 5: Auslegung/Abwägung → Satzung/rechtskräftig
+- 2026-12-02 · neues Projekt · Bernburg (Sachsen-Anhalt): Sondergebiet für Photovoltaikanlagen, Alte Ziegelei an 
+der Grönaer Landstraße (Phase: Unklar)
+- 2026-12-02 · neues Projekt · Wilsdruff (Sachsen): Lebendige Zentren (Phase: Unklar)
+- 2026-12-02 · neues Projekt · Pirna (Sachsen): Der Fall Wag-
+ner (Phase: Unklar)
+- 2026-12-02 · neues Projekt · Oberwiera (Sachsen): Solarpark	
+Oberwiera (Phase: Auslegung/Abwägung)
+- 2026-12-02 · neues Projekt · Oberwiera (Sachsen): Hauptstraße	16	a (Phase: Unklar)
+- 2026-12-02 · neues Projekt · Oberwiera (Sachsen): Oberwiera (Phase: Unklar)
+- 2026-12-02 · neues Projekt · Jahnsdorf/Erzgeb. (Sachsen): Agri-Photovoltaikanlage (Phase: Unklar)
+- 2026-12-02 · neues Projekt · Bad Düben (Sachsen): Pumptrack- und Dirtanlage Bad Düben (Phase: Unklar)
+- 2026-12-02 · neues Projekt · Doberschau-Gaußig (Sachsen): Solarpark Zockauer Straße (Phase: Frühphase)
+- 2026-12-02 · Aufstellungsbeschluss erkannt · Bad Düben (Sachsen): PV-Freiflächenanlage Brösen, Beschluss vom unbekanntem Datum
+- 2026-12-02 · Aufstellungsbeschluss erkannt · Raschau-Markersbach (Sachsen): Sondergebiet Photovoltaik Raschau-Markers-
+bach, Beschluss vom unbekanntem Datum
+- 2026-12-02 · neues Projekt · Delve (Schleswig-Holstein): Nordergeest (Phase: Frühphase)
+- 2026-12-02 · neues Projekt · Fedderingen (Schleswig-Holstein): Eiderschleife (Phase: Auslegung/Abwägung)
+- 2026-12-02 · neues Projekt · Neversdorf (Schleswig-Holstein): Neversdorf (Phase: Unklar)
+- 2026-12-02 · neues Projekt · Linden (Schleswig-Holstein): Soll die Gemeinde 
+Linden das Vorhaben von zusätzlich bis zu vier Windkraftanla-
+gen weiter verfolgen? (Phase: Frühphase)
 
 ## Verlauf
 
 | Datum | Projekte | mit Aufst.-Beschl. | Unklar | Beschlüsse | Quellen abgefragt | Gemeinden geprüft | MaStR im Register |
 |---|---:|---:|---:|---:|---:|---:|---:|
+| 2026-12-02 | 3685 | 1558 | 1074 | 6283 | 15617 | 11471 | 642 |
 | 2026-12-01 | 3574 | 1521 | 1029 | 6113 | 15174 | 11471 | 622 |
 | 2026-11-30 | 3286 | 1410 | 941 | 5766 | 14722 | 11471 | 558 |
 | 2026-11-29 | 3267 | 1354 | 1028 | 5914 | 14037 | 11471 | 558 |
@@ -123,8 +125,8 @@ Freiflächen-Photovoltaikanlagen (Phase: Auslegung/Abwägung)
 
 ## Offene Hebel (Zahlen von heute)
 
-- 294 MaStR-Gemeinden haben ein angebundenes RIS, aber keinen Treffer: Filter, Zeitraum (ab 2022) und Adapter prüfen.
-- 1353 MaStR-Gemeinden ohne erkanntes RIS: Homepage-Crawler (`quellen_homepage.csv`) und Amt-Zuordnung.
+- 296 MaStR-Gemeinden haben ein angebundenes RIS, aber keinen Treffer: Filter, Zeitraum (ab 2022) und Adapter prüfen.
+- 1344 MaStR-Gemeinden ohne erkanntes RIS: Homepage-Crawler (`quellen_homepage.csv`) und Amt-Zuordnung.
 - 6 MaStR-Gemeinden noch nie geprüft: Quellensuche läuft täglich weiter.
 - 23 Gemeinden insgesamt noch nie geprüft.
-- 1029 Projekte mit unklarer Phase: Schritt „Phase nachklären“ (Detailseiten/PDFs).
+- 1074 Projekte mit unklarer Phase: Schritt „Phase nachklären“ (Detailseiten/PDFs).

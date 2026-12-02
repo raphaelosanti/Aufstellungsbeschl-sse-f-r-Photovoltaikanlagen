@@ -3261,17 +3261,17 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "SOLARPARK KURZLIPSDORF",
+    "Name": "SolarparkKurzlipsdorf",
     "Project_ID": "PV-BB-0095",
     "Operator": "AFB Agrar GmbH",
     "Element": "Solar Park",
     "Type": "Dach-PV",
-    "Status": "Ruhend",
+    "Status": "In Planung",
     "Aufstellungsbeschluss": true,
     "Aufstellungsbeschluss_Date": "2024-02-07",
     "Phase": "Frühphase",
-    "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": "2024-02-07",
+    "Last_Decision": "Frühzeitige Beteiligung",
+    "Last_Decision_Date": "2033-12-31",
     "First_Decision_Date": "2024-02-07",
     "Municipality": "Niedergörsdorf",
     "District": "Teltow-Fläming",
@@ -3280,7 +3280,8 @@
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Ortsteil/Gemarkung",
     "Source_Links": [
-     "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/bauleitplanung/rechtskraeftige_bauleitplaene/flaechennutzungsplaene/3_fnp_solarpark_kurzlipsdoerf/2_3_FNP_Begruendung_Umweltbereicht_02-2024.pdf"
+     "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/bauleitplanung/rechtskraeftige_bauleitplaene/flaechennutzungsplaene/3_fnp_solarpark_kurzlipsdoerf/2_3_FNP_Begruendung_Umweltbereicht_02-2024.pdf",
+     "https://www.gemeinde-niedergoersdorf.de/fileadmin/daten/buergerservice/amtsblatt/2023/amtsblatt_0523.pdf"
     ]
    },
    "geometry": {
@@ -5303,7 +5304,7 @@
     "Element": "Solar Park",
     "Type": "Freifläche",
     "Status": "Abgelehnt",
-    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss": true,
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Satzung/rechtskräftig",
     "Last_Decision": "Inkrafttreten/Bekanntmachung",
@@ -5312,7 +5313,7 @@
     "Municipality": "Nauen",
     "District": "Havelland",
     "State": "Brandenburg",
-    "Area_ha": null,
+    "Area_ha": 32.0,
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Ortsteil/Gemarkung",
     "Source_Links": [
@@ -5320,7 +5321,8 @@
      "https://www.nauen.de/media/8611/nauen2512_neu1.pdf",
      "https://www.nauen.de/media/8031/nauen2444_versand.pdf",
      "https://www.nauen.de/media/5423/nauen2244.pdf",
-     "https://www.nauen.de/media/5193/nauen2229.pdf"
+     "https://www.nauen.de/media/5193/nauen2229.pdf",
+     "https://www.nauen.de/media/4110/nauen2120.pdf"
     ]
    },
    "geometry": {
@@ -5402,7 +5404,7 @@
    "properties": {
     "Name": "Solarpark Sallgast",
     "Project_ID": "PV-BB-0173",
-    "Operator": "N/A",
+    "Operator": "LAURAG AG",
     "Element": "Solar Park",
     "Type": "Freifläche",
     "Status": "Ruhend",
@@ -5415,11 +5417,12 @@
     "Municipality": "Sallgast",
     "District": "Elbe-Elster",
     "State": "Brandenburg",
-    "Area_ha": null,
-    "Added Capacity": "N/A MVA",
+    "Area_ha": 43.74,
+    "Added Capacity": "30 MVA",
     "Location_Accuracy": "Ortsteil/Gemarkung",
     "Source_Links": [
      "https://www.amt-kleine-elster.de/media/amtsblatt_massen_juli_2024.pdf",
+     "https://www.amt-kleine-elster.de/media/05_b-plan_umweltbericht_solarpark_sallgast_final.pdf",
      "https://www.amt-kleine-elster.de/media/amtsblatt_massen_oktober_2025.pdf"
     ]
    },
@@ -8128,14 +8131,14 @@
    "properties": {
     "Name": "Stadtservice und Energiepark Neuruppin",
     "Project_ID": "PV-BB-0276",
-    "Operator": "Tourismusforum Neuruppin GmbH",
+    "Operator": "Tourismus-Service BürgerBahnhof GmbH",
     "Element": "Solar Park",
     "Type": "N/A",
     "Status": "In Planung",
-    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss": true,
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Auslegung/Abwägung",
-    "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
+    "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": null,
     "First_Decision_Date": null,
     "Municipality": "Neuruppin",
@@ -8145,7 +8148,8 @@
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Ortsteil/Gemarkung",
     "Source_Links": [
-     "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2021-2022/Amtsblatt_21_5.pdf"
+     "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2021-2022/Amtsblatt_21_5.pdf",
+     "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2017-2018/Amtsblatt_18_01.pdf"
     ]
    },
    "geometry": {
@@ -8384,6 +8388,238 @@
     "coordinates": [
      12.966666666,
      52.333333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Wohnbebauung Chausseestraße im \nOT Freiwalde",
+    "Project_ID": "PV-BB-0284",
+    "Operator": "Plan GmbH & Co. \nKG",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Bersteland",
+    "District": "Dahme-Spreewald",
+    "State": "Brandenburg",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.unterspreewald.de/city_info/display/dokument/show.cfm?region_id=5&id=998"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.74456,
+     51.96449
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Autobahn Ziesar",
+    "Project_ID": "PV-BB-0285",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Ziesar",
+    "District": "Potsdam-Mittelmark",
+    "State": "Brandenburg",
+    "Area_ha": 4.45,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.amt-ziesar.de/dokumente/115/Solarpark-an-der-Autobahn/859/Stellungnahme-LfU-06102020"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.32922,
+     52.28256
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Am Flachsbruch",
+    "Project_ID": "PV-BB-0286",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Brandenburg an der Havel",
+    "District": null,
+    "State": "Brandenburg",
+    "Area_ha": 400.0,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.stadt-brandenburg.de/fileadmin/pdf/10/Buero_SVV/Amtsblatt/2025/Amtsblatt_15_25.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.64497,
+     52.41893
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Errichtung einer automatisierten Fahrradabstellanlage auf \ndem Rathausplatz in Hennigsdorf",
+    "Project_ID": "PV-BB-0287",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Dach-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Hennigsdorf",
+    "District": "Kreis Oranienburg",
+    "State": "Brandenburg",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.hennigsdorf.de/media/custom/3590_41_1.PDF?1633588423"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.203611111,
+     52.637777777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Tietzow",
+    "Project_ID": "PV-BB-0288",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Nauen",
+    "District": "Havelland",
+    "State": "Brandenburg",
+    "Area_ha": 20.0,
+    "Added Capacity": "24 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.nauen.de/media/4991/nauen2219.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.93365,
+     52.71248
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Groß Behnitz Nord",
+    "Project_ID": "PV-BB-0289",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Nauen",
+    "District": "Havelland",
+    "State": "Brandenburg",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.nauen.de/media/3879/nauen2103.pdf",
+     "https://www.nauen.de/media/3065/nauen2021.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.87374,
+     52.60701
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Schwanebeck-Nord",
+    "Project_ID": "PV-BB-0290",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Genehmigt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Satzung/rechtskräftig",
+    "Last_Decision": "Inkrafttreten/Bekanntmachung",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Nauen",
+    "District": "Havelland",
+    "State": "Brandenburg",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.nauen.de/media/3325/nauen2027.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.79255,
+     52.57291
     ]
    }
   },
@@ -30451,6 +30687,7 @@
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Gemeinde",
     "Source_Links": [
+     "http://www.ellgau.de/images/bilder_dokumente_rathaus_service/dokumente_bekanntmachungen/pv-240221-8913-bebauungsplan-solarpark-ellgau-03-sap-buero-schlumprecht-001.pdf",
      "http://www.ellgau.de/images/bilder_dokumente_rathaus_service/dokumente_bauleitplanung/bauleitplanung-freiflaechen-pv-anlage-buero-schlumprecht.pdf"
     ]
    },
@@ -30636,10 +30873,10 @@
     "Operator": "R Ingenieure GmbH",
     "Element": "Solar Park",
     "Type": "Freifläche",
-    "Status": "Ruhend",
+    "Status": "Genehmigt",
     "Aufstellungsbeschluss": true,
     "Aufstellungsbeschluss_Date": "2024-02-21",
-    "Phase": "Frühphase",
+    "Phase": "Satzung/rechtskräftig",
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2024-02-21",
     "First_Decision_Date": "2024-02-21",
@@ -30650,6 +30887,10 @@
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Ortsteil/Gemarkung",
     "Source_Links": [
+     "http://www.ellgau.de/images/bilder_dokumente_rathaus_service/dokumente_bekanntmachungen/pv-3-aenderung-fplan-solarpark-ellgau-01-begruendung-umweltbericht-001.pdf",
+     "http://www.ellgau.de/images/bilder_dokumente_rathaus_service/dokumente_bekanntmachungen/pv-3-aenderung-fplan-solarpark-ellgau-02-planfassung-001.pdf",
+     "http://www.ellgau.de/images/bilder_dokumente_rathaus_service/dokumente_bekanntmachungen/pv-240221-8913-bebauungsplan-solarpark-ellgau-01-begruendung-umweltbericht-001.pdf",
+     "http://www.ellgau.de/images/bilder_dokumente_rathaus_service/dokumente_bekanntmachungen/pv-240221-8913-bebauungsplan-solarpark-ellgau-02-planfassung-001-textteil.pdf",
      "http://www.ellgau.de/images/bilder_dokumente_rathaus_service/dokumente_bauleitplanung/bauleitplanung-freiflaechen-pv-anlage-begruendung-mit-umweltbericht.pdf"
     ]
    },
@@ -31211,18 +31452,20 @@
     "Type": "Freifläche",
     "Status": "In Planung",
     "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": "2024-06-10",
+    "Aufstellungsbeschluss_Date": "2023-04-03",
     "Phase": "Frühphase",
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2026-03-02",
-    "First_Decision_Date": "2024-06-10",
+    "First_Decision_Date": "2023-04-03",
     "Municipality": "Illesheim",
     "District": "Neustadt an der Aisch-Bad Windsheim",
     "State": "Bayern",
     "Area_ha": 30.0,
     "Added Capacity": "400 MVA",
-    "Location_Accuracy": "Gemeinde",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
     "Source_Links": [
+     "https://www.burgbernheim.de/tools/downloads/?archiv=278&cb=1796089255175",
+     "https://www.burgbernheim.de/tools/downloads/?archiv=4&cb=1796089255175",
      "http://www.illesheim.de/fileadmin/Dokumente/Bauleitplanverfahren/Solarpark_Illesheim_Nord/2026-04-27_Zusammenfassende_Erkl%C3%A4rung_1._FNP-%C3%84nderung_Illesheim.pdf",
      "http://www.illesheim.de/fileadmin/Dokumente/Bauleitplanverfahren/Solarpark_Illesheim_Nord/2026-03-02_Begr%C3%BCndung_FNP_1._%C3%84nd_Illesheim_f%C3%BCr_VBP_Nr._9_Solarpark_Illesheim-Nord.pdf"
     ]
@@ -31230,8 +31473,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     10.383333333,
-     49.466666666
+     10.38165,
+     49.4802
     ]
    }
   },
@@ -31513,18 +31756,19 @@
     "Type": "Freifläche",
     "Status": "Ruhend",
     "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": "2024-08-01",
+    "Aufstellungsbeschluss_Date": "2024-01-01",
     "Phase": "Frühphase",
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2024-08-01",
-    "First_Decision_Date": "2024-08-01",
+    "First_Decision_Date": "2023-10-25",
     "Municipality": "Babenhausen",
     "District": "Unterallgäu",
     "State": "Bayern",
-    "Area_ha": null,
+    "Area_ha": 317.0,
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Ortsteil/Gemarkung",
     "Source_Links": [
+     "https://babenhausen-schwaben.de/fileadmin/Babenhausen/Mitteilungsblatt/Amts-_und_Mitteilungsblatt_Ausgabe_Nr.12_2023.pdf",
      "https://babenhausen-schwaben.de/fileadmin/Babenhausen/Baumassnahmen/K5/Artenschutzgutachten_Photovoltaik_Babenhausen-Klosterneuren.pdf",
      "http://www.babenhausen-schwaben.de/fileadmin/Babenhausen/Baumassnahmen/K5/Artenschutzgutachten_Photovoltaik_Babenhausen-Klosterneuren.pdf"
     ]
@@ -32549,6 +32793,7 @@
     "Source_Links": [
      "http://www.bichl.de/fileadmin/Dateien/Dateien/Bekanntmachungen/2025/250818_BPL_PV_Klaeranlage_290725.pdf",
      "http://www.bichl.de/fileadmin/Dateien/Dateien/Bekanntmachungen/2025/250818_BK_erneute_Auslegung_Freiflaechen_PV-Anlage_Klaeranlage.pdf",
+     "http://www.bichl.de/fileadmin/Dateien/Dateien/Bekanntmachungen/2025/BPL_PV_Klaeranlage_UB_270525.pdf",
      "http://www.bichl.de/fileadmin/Dateien/Dateien/Bekanntmachungen/2025/250818_BPL_PV_Klaeranlage_Begruendung_290725.pdf"
     ]
    },
@@ -33373,26 +33618,27 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "AGRI-PHOTOVOLTAIKANLAGE EISINGEN",
+    "Name": "Photovoltaikanlage Eisingen",
     "Project_ID": "PV-BY-0258",
-    "Operator": "Bachmann Artenschutz GmbH",
+    "Operator": "Anumar \nGmbH",
     "Element": "Solar Park",
-    "Type": "Agri-PV",
+    "Type": "Freifläche",
     "Status": "In Planung",
-    "Aufstellungsbeschluss": false,
-    "Aufstellungsbeschluss_Date": null,
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-06-18",
     "Phase": "Auslegung/Abwägung",
-    "Last_Decision": "Abwägungsbeschluss",
-    "Last_Decision_Date": "2026-05-05",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-06-18",
     "First_Decision_Date": "2026-05-05",
     "Municipality": "Eisingen",
     "District": "Würzburg",
     "State": "Bayern",
     "Area_ha": 10.3,
-    "Added Capacity": "N/A MVA",
+    "Added Capacity": "15 MVA",
     "Location_Accuracy": "Ortsteil/Gemarkung",
     "Source_Links": [
-     "https://eisingen.de/wp-content/uploads/Freiflaechen-PV-Eisingen-Umweltbericht-Anlage-2_Teil-C-Begruendung-UB-05-05-2026.pdf"
+     "https://eisingen.de/wp-content/uploads/Freiflaechen-PV-Eisingen-Umweltbericht-Anlage-2_Teil-C-Begruendung-UB-05-05-2026.pdf",
+     "https://eisingen.de/wp-content/uploads/Mitteilungsblatt-2026-07-24.pdf"
     ]
    },
    "geometry": {
@@ -33889,7 +34135,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Auslegung/Abwägung",
     "Last_Decision": "Abwägungsbeschluss",
-    "Last_Decision_Date": "2026-10-22",
+    "Last_Decision_Date": "2026-10-27",
     "First_Decision_Date": "2026-10-22",
     "Municipality": "Megesheim",
     "District": "Donau-Ries",
@@ -33898,7 +34144,8 @@
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Gemeinde",
     "Source_Links": [
-     "https://www.vg-oettingen.de/fileadmin/verwaltungsgemeinschaft_oettingen/Dateien/Amtsblaetter/073_2026_Megesheim_FNP_und_vBP_Solarpark_Megesheim_Ullberg_2._AEnderung_Genehmigung.pdf"
+     "https://www.vg-oettingen.de/fileadmin/verwaltungsgemeinschaft_oettingen/Dateien/Amtsblaetter/073_2026_Megesheim_FNP_und_vBP_Solarpark_Megesheim_Ullberg_2._AEnderung_Genehmigung.pdf",
+     "https://www.vg-oettingen.de/fileadmin/verwaltungsgemeinschaft_oettingen/Dateien/Amtsblaetter/078_2026_vBP-SP_Megesheim_Ullberg-Satzungsbeschluss.pdf"
     ]
    },
    "geometry": {
@@ -33931,7 +34178,9 @@
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Gemeinde",
     "Source_Links": [
+     "https://www.vg-oettingen.de/fileadmin/verwaltungsgemeinschaft_oettingen/Dateien/Amtsblaetter/075_2026_Hainsfarth__FNP_und_vBP_Solarpark_Hainsfarth_Sued_5._AEndrung_Genehmigung.pdf",
      "https://www.vg-oettingen.de/fileadmin/verwaltungsgemeinschaft_oettingen/Dateien/Amtsblaetter/074_2026_Hainsfarth_FNP_und_vBP_Solarpark_Hainsfarth_Nord_2__4._AEnderung_Genehmigung.pdf",
+     "https://www.vg-oettingen.de/fileadmin/verwaltungsgemeinschaft_oettingen/Dateien/Amtsblaetter/077_2026_Hainsfarth_vBP_Solarpark_Hainsfarth_Nord_2__Satzungsbeschluss_Eintritt_Rechtskraft.pdf",
      "https://www.vg-oettingen.de/fileadmin/verwaltungsgemeinschaft_oettingen/Dateien/Amtsblaetter/076_2026_Hainsfarth_vBP_Solarpark_Hainsfarth_Sued__Satzungsbeschluss_Eintritt_Rechtskraft.pdf"
     ]
    },
@@ -40756,6 +41005,7 @@
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Ortsteil/Gemarkung",
     "Source_Links": [
+     "https://www.burgbernheim.de/tools/downloads/?archiv=5&cb=1796089255175",
      "https://marktbergel.de/wp-content/uploads/2023/12/2024-09-10-Mitteilungsblatt.pdf"
     ]
    },
@@ -45623,22 +45873,22 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "Solarpark Bronnamberger Weg-Hühnerbichel",
+    "Name": "Solarpark Bronnamberger Weg / Hühnerbichel",
     "Project_ID": "PV-BY-0789",
     "Operator": "Projekte GmbH",
     "Element": "Solar Park",
-    "Type": "Freifläche",
+    "Type": "Agri-PV",
     "Status": "Abgelehnt",
     "Aufstellungsbeschluss": true,
     "Aufstellungsbeschluss_Date": "2024-09-01",
     "Phase": "Auslegung/Abwägung",
     "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": "2026-08-07",
+    "Last_Decision_Date": "2026-12-07",
     "First_Decision_Date": null,
     "Municipality": "Zirndorf",
     "District": "Fürth",
     "State": "Bayern",
-    "Area_ha": 3.5,
+    "Area_ha": 3.9,
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Ortsteil/Gemarkung",
     "Source_Links": [
@@ -45647,7 +45897,9 @@
      "https://sitzung.zirndorf.de/bi/vo0050.asp?__kvonr=11842",
      "https://sitzung.zirndorf.de/bi/getfile.asp?id=90007&type=do",
      "https://buergerinfo-oberasbach.digitalfabrix.de/vo0050.asp?__kvonr=18362",
-     "https://buergerinfo-oberasbach.digitalfabrix.de/getfile.asp?id=80074&type=do"
+     "https://buergerinfo-oberasbach.digitalfabrix.de/getfile.asp?id=80074&type=do",
+     "https://buergerinfo-stadt-stein.digitalfabrix.de/vo0050.asp?__kvonr=5099",
+     "https://buergerinfo-stadt-stein.digitalfabrix.de/getfile.asp?id=54221&type=do"
     ]
    },
    "geometry": {
@@ -46353,26 +46605,27 @@
     "Type": "Agri-PV",
     "Status": "In Planung",
     "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": "2026-11-26",
+    "Aufstellungsbeschluss_Date": "2026-11-03",
     "Phase": "Frühphase",
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2026-11-26",
-    "First_Decision_Date": "2026-11-26",
+    "First_Decision_Date": "2026-11-03",
     "Municipality": "Heldenstein",
-    "District": null,
+    "District": "Mühldorf am Inn",
     "State": "Bayern",
     "Area_ha": null,
     "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Gemeinde",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
     "Source_Links": [
+     "https://www.heldenstein.de/wp-content/uploads/2026/11/2026_11_24-Bekanntmachung-foermliche-Beteiligung-3-II-1.pdf",
      "https://by.beteiligung.diplanung.de/verfahren/f828ec0a-6a72-463d-8320-414cb1523d67/public/detail"
     ]
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     12.366666666,
-     48.25
+     12.36275,
+     48.24074
     ]
    }
   },
@@ -46973,7 +47226,7 @@
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Gemeinde",
     "Source_Links": [
-     "http://www.taennesberg.de/aktuelles/bekanntmachungen/fileadmin/user_upload/PDF_Tbg/Bekanntmachungen/2025/2025_Bekanntmachung_Markt_Taennesberg.pdf",
+     "http://www.leuchtenberg.de/rathaus-buerger/bekanntmachungen/fileadmin/user_upload/PDF_Lbg/Bekanntmachungen/2025/2025_Bekanntmachung_Markt_Leuchtenberg__1_.pdf",
      "http://www.leuchtenberg.de/rathaus-buerger/bekanntmachungen/fileadmin/user_upload/PDF_Lbg/Bauleitplanung/Energiepark-Wittschau/2022-05-24_BEK_Aufstellungsbeschluss_Energiepark-Wittschau_mU.pdf",
      "http://www.leuchtenberg.de/rathaus-buerger/bekanntmachungen/fileadmin/user_upload/PDF_Lbg/Bauleitplanung/Energiepark-Wittschau/02_Foermliche-Beteiligung/2.3_Blendgutachten_Wittschau_SolPEG20220809.pdf",
      "http://www.leuchtenberg.de/rathaus-buerger/bekanntmachungen/fileadmin/user_upload/PDF_Lbg/Bauleitplanung/Sonnenpark_Wittschau/2022-08-24_BEK_zur_Auslegung_OEffentlichkeit_Sonnenpark-Wittschau_mU.pdf",
@@ -51805,39 +52058,6 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "Photovoltaik-Anlage Flur-\nNr. 513, Gemarkung Herretshofen",
-    "Project_ID": "PV-BY-0995",
-    "Operator": "Ambulante Krankenpflege  \nBabenhausen GmbH",
-    "Element": "Solar Park",
-    "Type": "N/A",
-    "Status": "Abgelehnt",
-    "Aufstellungsbeschluss": false,
-    "Aufstellungsbeschluss_Date": null,
-    "Phase": "Unklar",
-    "Last_Decision": "Frühzeitige Beteiligung",
-    "Last_Decision_Date": null,
-    "First_Decision_Date": null,
-    "Municipality": "Babenhausen",
-    "District": "Unterallgäu",
-    "State": "Bayern",
-    "Area_ha": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Gemeinde",
-    "Source_Links": [
-     "http://www.babenhausen-schwaben.de/fileadmin/Verwaltungsgemeinschaft/Mitteilungsblatt/Amtsblatt_0821.pdf"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     10.2533,
-     48.142769444
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "Name": "PV-BY-0996",
     "Project_ID": "PV-BY-0996",
     "Operator": "N/A",
@@ -52371,6 +52591,2255 @@
     "coordinates": [
      11.005,
      49.5925
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Am Mühlbach",
+    "Project_ID": "PV-BY-1017",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2023-01-01",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2023-01-01",
+    "First_Decision_Date": "2023-01-01",
+    "Municipality": "Babenhausen",
+    "District": "Unterallgäu",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://babenhausen-schwaben.de/fileadmin/Babenhausen/Mitteilungsblatt/Amts-_und_Mitteilungsblatt_Ausgabe_Nr.12_2023.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.2533,
+     48.142769444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Rotes Ross",
+    "Project_ID": "PV-BY-1018",
+    "Operator": "Karl Schmidt GmbH",
+    "Element": "Solar Park",
+    "Type": "Dach-PV",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2023-06-01",
+    "Phase": "Frühphase",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2024-03-07",
+    "First_Decision_Date": "2023-06-01",
+    "Municipality": "Marktbergel",
+    "District": "Neustadt an der Aisch-Bad Windsheim",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.burgbernheim.de/tools/downloads/?archiv=11&cb=1796089255175",
+     "https://www.burgbernheim.de/tools/downloads/?archiv=4&cb=1796089255175"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.36355,
+     49.44156
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Sondergebiet Freiflächenphotovoltaikanlage \nKirchhaslach",
+    "Project_ID": "PV-BY-1019",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2023-07-27",
+    "First_Decision_Date": "2023-07-27",
+    "Municipality": "Babenhausen",
+    "District": "Unterallgäu",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://babenhausen-schwaben.de/fileadmin/Babenhausen/Mitteilungsblatt/Amts_und_Mitteilungsblatt_Ausgabe_Nr._08_2023.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.2533,
+     48.142769444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Gewerbegebiet Nord-West",
+    "Project_ID": "PV-BY-1020",
+    "Operator": "Projektentwicklung mbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Genehmigt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Satzung/rechtskräftig",
+    "Last_Decision": "Satzungsbeschluss",
+    "Last_Decision_Date": "2023-09-13",
+    "First_Decision_Date": "2023-09-13",
+    "Municipality": "Benningen",
+    "District": "Unterallgäu",
+    "State": "Bayern",
+    "Area_ha": 2.21,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.benningen-allgaeu.de/de/rathaus/bauplanung/Entwurf_BP_Gewerbegebiet_Nord-West_20231108/02_231108_6664_E_Satzung_Begruendung.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.2095,
+     47.9671
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Benninger Ried",
+    "Project_ID": "PV-BY-1021",
+    "Operator": "Projektentwicklung mbH",
+    "Element": "Solar Park",
+    "Type": "Dach-PV",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2023-09-13",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2023-09-13",
+    "First_Decision_Date": "2023-09-13",
+    "Municipality": "Benningen",
+    "District": "Unterallgäu",
+    "State": "Bayern",
+    "Area_ha": 2.21,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.benningen-allgaeu.de/de/rathaus/bauplanung/Entwurf_BP_Gewerbegebiet_Nord-West_20231108/04_BP-GE-Nord-West_UB_Entwurf.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.2095,
+     47.9671
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-BY-1022",
+    "Project_ID": "PV-BY-1022",
+    "Operator": "Karl Schmidt GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2023-11-06",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2023-11-06",
+    "First_Decision_Date": "2023-11-06",
+    "Municipality": "Illesheim",
+    "District": "Neustadt an der Aisch-Bad Windsheim",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.burgbernheim.de/tools/downloads/?archiv=1&cb=1796089255175"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.38165,
+     49.4802
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Am Nutzgraben",
+    "Project_ID": "PV-BY-1023",
+    "Operator": "Büro GMP Geotechnik GmbH & Co.KG",
+    "Element": "Solar Park",
+    "Type": "N/A",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
+    "Last_Decision_Date": "2023-11-09",
+    "First_Decision_Date": "2023-11-09",
+    "Municipality": "Marktbergel",
+    "District": "Neustadt an der Aisch-Bad Windsheim",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.burgbernheim.de/tools/downloads/?archiv=1&cb=1796089255175"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.36355,
+     49.44156
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solar-\npark Ickelheim",
+    "Project_ID": "PV-BY-1024",
+    "Operator": "Schor Energie KG",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2023-12-21",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2023-12-21",
+    "First_Decision_Date": "2023-12-21",
+    "Municipality": "Burgbernheim",
+    "District": "Neustadt an der Aisch-Bad Windsheim",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.burgbernheim.de/tools/downloads/?archiv=2&cb=1796089255175"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.32385,
+     49.45103
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Der gute Hirte",
+    "Project_ID": "PV-BY-1025",
+    "Operator": "Lohse GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2024-02-05",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2024-02-05",
+    "First_Decision_Date": "2024-02-05",
+    "Municipality": "Illesheim",
+    "District": "Neustadt an der Aisch-Bad Windsheim",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.burgbernheim.de/tools/downloads/?archiv=2&cb=1796089255175"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.383333333,
+     49.466666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Hohen Bühl",
+    "Project_ID": "PV-BY-1026",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "N/A",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2024-02-07",
+    "First_Decision_Date": "2024-02-07",
+    "Municipality": "Erlabrunn",
+    "District": "Würzburg",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "http://www.gemeinde-erlabrunn.de/images/downloads/erlabrunn-infoblatt-202504.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.82272,
+     49.9028
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Datenschutzrechtli-\nche Informationspflichten im Bauleitplanverfahren",
+    "Project_ID": "PV-BY-1027",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
+    "Last_Decision_Date": "2024-03-06",
+    "First_Decision_Date": "2024-03-06",
+    "Municipality": "Ellgau",
+    "District": "Augsburg",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.ellgau.de/images/bilder_dokumente_rathaus_service/dokumente_bekanntmachungen/pv-bekanntmachung-oeffentliche-auslegung-bplan.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.866666666,
+     48.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Illesheim-Nord",
+    "Project_ID": "PV-BY-1028",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2024-08-01",
+    "First_Decision_Date": "2024-08-01",
+    "Municipality": "Marktbergel",
+    "District": "Neustadt an der Aisch-Bad Windsheim",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.burgbernheim.de/tools/downloads/?archiv=5&cb=1796089255175"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.36355,
+     49.44156
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Sondergebiet Solarpark Illesheim Nord",
+    "Project_ID": "PV-BY-1029",
+    "Operator": "Wodniak Biogas GmbH & Co. KG",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2024-10-14",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-03-02",
+    "First_Decision_Date": "2024-10-14",
+    "Municipality": "Illesheim",
+    "District": "Neustadt an der Aisch-Bad Windsheim",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.burgbernheim.de/tools/downloads/?archiv=97&cb=1796089255175",
+     "https://www.burgbernheim.de/tools/downloads/?archiv=261&cb=1796089255175"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.41118,
+     49.45893
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Photovoltaikanlage – Kamm-Weihermann",
+    "Project_ID": "PV-BY-1030",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "N/A",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision_Date": "2024-10-31",
+    "First_Decision_Date": null,
+    "Municipality": "Feuchtwangen",
+    "District": "Ansbach",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.feuchtwangen.de/wp-content/uploads/2025/11/MB_FEU_2025-22_WEB.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.316666666,
+     49.166666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Am Weiden-\nacker II, BA 02",
+    "Project_ID": "PV-BY-1031",
+    "Operator": "Primus Solar GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision_Date": "2024-12-05",
+    "First_Decision_Date": "2024-12-05",
+    "Municipality": "Feilitzsch",
+    "District": "Hof",
+    "State": "Bayern",
+    "Area_ha": 25.09,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "http://www.feilitzsch.de/fileadmin/user_upload/feilitzsch/mitteilungsbl%C3%A4tter/Feilitzsch_Ausgabe_M%C3%A4rz_2025.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.90455,
+     50.3607
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Jagdhaus Maxlruh Eicherloh",
+    "Project_ID": "PV-BY-1032",
+    "Operator": "Solarpark Hirschau GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2024-12-06",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2024-12-06",
+    "First_Decision_Date": "2024-12-06",
+    "Municipality": "Finsing",
+    "District": "Erding",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.finsing.de/fileadmin/Finsing/Mitteilungsblatt/2024/2024-12-06_KW_49.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.833333333,
+     48.216666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Regenbogen",
+    "Project_ID": "PV-BY-1033",
+    "Operator": "H Umwelt GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Genehmigt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Satzung/rechtskräftig",
+    "Last_Decision": "Satzungsbeschluss",
+    "Last_Decision_Date": "2024-12-17",
+    "First_Decision_Date": "2024-12-17",
+    "Municipality": "Gallmersgarten",
+    "District": "Neustadt an der Aisch-Bad Windsheim",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.burgbernheim.de/tools/downloads/?archiv=134&cb=1796089255175"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.26263,
+     49.45205
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Quartiersentwicklung Berg-\nheim-Ost",
+    "Project_ID": "PV-BY-1034",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Dach-PV",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-02-17",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-02-17",
+    "First_Decision_Date": "2025-02-17",
+    "Municipality": "Bergheim",
+    "District": "Neuburg-Schrobenhausen",
+    "State": "Bayern",
+    "Area_ha": 2.4,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://gemeinde-bergheim.de/wp-content/uploads/2026/03/gbl_be_2026_03.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.25738,
+     48.7606
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Kinderhaus",
+    "Project_ID": "PV-BY-1035",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2025-02-28",
+    "First_Decision_Date": "2025-02-28",
+    "Municipality": "Ascha",
+    "District": "Straubing-Bogen",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.vg-mitterfels.de/download/3136/?tmstv=1740648350"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.633333333,
+     49.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Gewerbegebiet Schwebheim Mitte",
+    "Project_ID": "PV-BY-1036",
+    "Operator": "Bürgerenergie Marktbergel eG",
+    "Element": "Solar Park",
+    "Type": "Dach-PV",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Frühzeitige Beteiligung",
+    "Last_Decision_Date": "2025-03-20",
+    "First_Decision_Date": "2025-03-20",
+    "Municipality": "Marktbergel",
+    "District": "Neustadt an der Aisch-Bad Windsheim",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.burgbernheim.de/tools/downloads/?archiv=171&cb=1796089255175"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.366666666,
+     49.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "redt \nnet gscheart daher",
+    "Project_ID": "PV-BY-1037",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2025-03-24",
+    "First_Decision_Date": "2025-03-24",
+    "Municipality": "Bergheim",
+    "District": "Neuburg-Schrobenhausen",
+    "State": "Bayern",
+    "Area_ha": 9.68,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://gemeinde-bergheim.de/wp-content/uploads/2026/01/gbl_be_2025_04.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.25738,
+     48.7606
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "SO Solarpark Mietzing",
+    "Project_ID": "PV-BY-1038",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-04-03",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-10-23",
+    "First_Decision_Date": "2025-04-03",
+    "Municipality": "Deggendorf",
+    "District": "Deggendorf",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.deggendorf.de/media/deg-media/_dokumente/stadt-deggendorf-amtsblatt-03-3.pdf",
+     "https://www.deggendorf.de/media/deg-media/_dokumente/stadt-deggendorf-amtsblatt_2025_08.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.96068,
+     48.84085
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Fläche für die Landwirtschaft",
+    "Project_ID": "PV-BY-1039",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2025-08-28",
+    "First_Decision_Date": "2025-08-28",
+    "Municipality": "Feilitzsch",
+    "District": "Hof",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "http://www.feilitzsch.de/fileadmin/user_upload/feilitzsch/mitteilungsbl%C3%A4tter/Feilitzsch_Ausgabe_Oktober_2025.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.90455,
+     50.3607
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "SONDERGEBIET (SO)   \nFREIFLÄCHEN-PHOTOVOLTAIKANLAGE - \nAM WÖLLANDANGER IIII",
+    "Project_ID": "PV-BY-1040",
+    "Operator": "BD Solarpark GmbH & Co. KG",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-09-11",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-09-11",
+    "First_Decision_Date": "2025-09-11",
+    "Municipality": "Burglengenfeld",
+    "District": "Schwandorf",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.burglengenfeld.de/fileadmin/Stadt_Burglengenfeld/Dateien/Bekanntmachungen/Woellandanger_III/2025_09_11__613-1__T_BPL1_PV_Woelland_ERW.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.04452,
+     49.20379
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BEERBACH-WEST",
+    "Project_ID": "PV-BY-1041",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Moor-PV",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision_Date": "2025-10-14",
+    "First_Decision_Date": "2025-10-14",
+    "Municipality": "Abenberg",
+    "District": "Roth",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.abenberg.de/fileadmin/Website_2025/Dateien/Mitteilungsblatt/2025/Mauersegler_November_2025.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.961944444,
+     49.240555555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Gewerbegebiet Seebach",
+    "Project_ID": "PV-BY-1042",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-10-23",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-10-23",
+    "First_Decision_Date": "2025-10-23",
+    "Municipality": "Deggendorf",
+    "District": "Deggendorf",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.deggendorf.de/media/deg-media/_dokumente/stadt-deggendorf-amtsblatt_2025_08.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.964444444,
+     48.835277777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-Anlagen, die in Form von Dachziegeln verbaut werden, sind entspre-\nchend der Sätze 1 und 2 zulässig.",
+    "Project_ID": "PV-BY-1043",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "N/A",
+    "Status": "Genehmigt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Satzung/rechtskräftig",
+    "Last_Decision": "Inkrafttreten/Bekanntmachung",
+    "Last_Decision_Date": "2025-11-11",
+    "First_Decision_Date": "2025-11-11",
+    "Municipality": "Margetshöchheim",
+    "District": "Würzburg",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.gemeinde-erlabrunn.de/images/downloads/erlabrunn-infoblatt-202606.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.85,
+     49.833333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Frankens Mehrregion-IKZ",
+    "Project_ID": "PV-BY-1044",
+    "Operator": "Ihre\nLINUS WITTICH Medien KG",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Genehmigt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Satzung/rechtskräftig",
+    "Last_Decision": "Inkrafttreten/Bekanntmachung",
+    "Last_Decision_Date": "2025-11-28",
+    "First_Decision_Date": "2025-11-28",
+    "Municipality": "Dietersheim",
+    "District": "Neustadt an der Aisch-Bad Windsheim",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "16 MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.dietersheim.de/fileadmin/Gemeinde_Dietersheim/Unsere_Gemeinde/Mitteilungsblatt_Dietersheim_23_2025.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.54,
+     49.5575
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Weidenhofen",
+    "Project_ID": "PV-BY-1045",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-01-30",
+    "First_Decision_Date": "2026-01-30",
+    "Municipality": "Ascha",
+    "District": "Straubing-Bogen",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.vg-mitterfels.de/download/3856/?tmstv=1770028070"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.633333333,
+     49.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Warum habe ich das nicht schon früher gemacht?",
+    "Project_ID": "PV-BY-1046",
+    "Operator": "Wind & Sonne \nGmbH & Co. KG",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-01-30",
+    "First_Decision_Date": "2026-01-30",
+    "Municipality": "Gallmersgarten",
+    "District": "Neustadt an der Aisch-Bad Windsheim",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.burgbernheim.de/tools/downloads/?archiv=223&cb=1796089255175"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.26667,
+     49.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Bautur-\nbo",
+    "Project_ID": "PV-BY-1047",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-03-31",
+    "First_Decision_Date": "2026-03-31",
+    "Municipality": "Gerolsbach",
+    "District": "Pfaffenhofen an der Ilm",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://gerolsbach.de/_Resources/Persistent/a/f/5/0/af50dc148b60600514622be289f72f2e15a885a6/05%20Mai%202026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.33866,
+     48.45824
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-BY-1048",
+    "Project_ID": "PV-BY-1048",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-04-23",
+    "First_Decision_Date": "2026-04-23",
+    "Municipality": "Neunkirchen",
+    "District": "Miltenberg",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.eichenbuehl.de/amtsblatt?file=files/Buergstadt/Amtsblatt/Amtsblatt%202026/Amtsblatt%202026-10.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.399444444,
+     49.706944444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Duftende Alltagshelfer \n– tauche ein in die Welt der ätherischen Öle",
+    "Project_ID": "PV-BY-1049",
+    "Operator": "GUT Hassberge mbH",
+    "Element": "Solar Park",
+    "Type": "Dach-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-04-30",
+    "First_Decision_Date": "2026-04-30",
+    "Municipality": "Ebelsbach",
+    "District": "Haßberge",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://vg-ebelsbach.de/fileadmin/PDF/vg/mitteilungsblatt_2026/03-2026_MB-Ebelsbach.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.683333333,
+     49.983333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Photovoltaik, Speicher & Co – ihr \neffizientes Zusammenspiel im Eigenheim",
+    "Project_ID": "PV-BY-1050",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-05-15",
+    "First_Decision_Date": "2026-05-15",
+    "Municipality": "Breitenbrunn",
+    "District": "Unterallgäu",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.breitenbrunn-schwaben.de/app/download/5820099666/Mitteilungsblatt+Gde+Breitenbrunn+12052026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.383333333,
+     48.133333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Digitalen Zwilling",
+    "Project_ID": "PV-BY-1051",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Agri-PV",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-06-22",
+    "First_Decision_Date": "2026-06-22",
+    "Municipality": "Bergheim",
+    "District": "Neuburg-Schrobenhausen",
+    "State": "Bayern",
+    "Area_ha": 6.7,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://gemeinde-bergheim.de/wp-content/uploads/2026/10/Mitteilungsblatt_10_2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.25738,
+     48.7606
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-BY-1052",
+    "Project_ID": "PV-BY-1052",
+    "Operator": "Anumar GmbH",
+    "Element": "Solar Park",
+    "Type": "Agri-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-06-26",
+    "First_Decision_Date": "2026-06-26",
+    "Municipality": "Waldbrunn",
+    "District": "Würzburg",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://eisingen.de/wp-content/uploads/Mitteilungsblatt-2026-06-26.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.80361,
+     49.75861
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarenergie vom eigenen \nDach",
+    "Project_ID": "PV-BY-1053",
+    "Operator": "0\nSE",
+    "Element": "Solar Park",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-08-15",
+    "First_Decision_Date": "2026-08-15",
+    "Municipality": "Glashütten",
+    "District": "Fürstentum Bayreuth",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "http://www.glashuetten.de/fileadmin/Mistelgau/Mitteilungsblatt/Mitteilungsblatt/2026.08_August.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.4487,
+     49.88739
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Gewerbegebiet Jollinger Feld",
+    "Project_ID": "PV-BY-1054",
+    "Operator": "Beuth-Verlag GmbH",
+    "Element": "Solar Park",
+    "Type": "Dach-PV",
+    "Status": "Genehmigt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Satzung/rechtskräftig",
+    "Last_Decision": "Satzungsbeschluss",
+    "Last_Decision_Date": "2026-09-22",
+    "First_Decision_Date": "2026-09-22",
+    "Municipality": "Bad Endorf",
+    "District": "Rosenheim",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://bad-endorf.de/bad-endorf.de/buerger-und-rathaus/aktuelles/neuigkeiten/amtliche-bekanntmachungen/2026/20260922-begruendung-bebauungsplan-jollinger-feld-nr.-43-4.-aenderung.pdf",
+     "https://bad-endorf.de/bad-endorf.de/buerger-und-rathaus/aktuelles/neuigkeiten/amtliche-bekanntmachungen/2026/20260922-plan-bebauungsplan-jollinger-feld-nr.-43-4.-aenderung.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.3,
+     47.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Fake News",
+    "Project_ID": "PV-BY-1055",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-10-05",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-10-05",
+    "First_Decision_Date": "2026-10-05",
+    "Municipality": "Offingen",
+    "District": "Günzburg",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://gundremmingen.de/wp-content/uploads/sites/4/2026/10/Offingen-KW-40.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3625,
+     48.485833333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Gundremmingen",
+    "Project_ID": "PV-BY-1057",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
+    "Last_Decision_Date": "2026-10-11",
+    "First_Decision_Date": "2026-10-11",
+    "Municipality": "Gundremmingen",
+    "District": "Günzburg",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://gundremmingen.de/wp-content/uploads/sites/4/2026/10/Offingen-KW-41.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.4,
+     48.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark an \nder St 2025 Süd",
+    "Project_ID": "PV-BY-1058",
+    "Operator": "Altstetter-Druck GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-10-23",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-10-23",
+    "First_Decision_Date": "2026-10-23",
+    "Municipality": "Offingen",
+    "District": "Günzburg",
+    "State": "Bayern",
+    "Area_ha": 12.83,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://gundremmingen.de/wp-content/uploads/sites/4/2026/10/Offingen-KW-43.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.38963,
+     48.48089
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Geretsried-Süd",
+    "Project_ID": "PV-BY-1059",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision_Date": "2026-11-17",
+    "First_Decision_Date": "2026-11-17",
+    "Municipality": "Geretsried",
+    "District": "Bad Tölz-Wolfratshausen",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.geretsried.de/user_uploads/de/bauen-verkehr-umwelt/bauleitplanung/bebauungsplaene/bp-157-Rechtskraft/Vorhabenbezogener-Bebauungsplan-Nr.-157----Solarpark-Geretsried-Sued-----Rechtskraft-Bekanntmachung.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.466666666,
+     47.866666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Dorfgemeinschaft",
+    "Project_ID": "PV-BY-1060",
+    "Operator": "BayernGrund GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Genehmigt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Satzung/rechtskräftig",
+    "Last_Decision": "Satzungsbeschluss",
+    "Last_Decision_Date": "2026-12-09",
+    "First_Decision_Date": "2026-12-09",
+    "Municipality": "Cadolzburg",
+    "District": "Fürth",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo.cadolzburg.de/vo0050.asp?__kvonr=15187",
+     "https://buergerinfo.cadolzburg.de/getfile.asp?id=97292&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.85708,
+     49.46022
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Östlicher Birkenweg",
+    "Project_ID": "PV-BY-1061",
+    "Operator": "Fa. Pannach Messtechnik GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Inkrafttreten/Bekanntmachung",
+    "Last_Decision_Date": "2026-12-31",
+    "First_Decision_Date": "2026-12-31",
+    "Municipality": "Reichenberg",
+    "District": "Würzburg",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://markt-reichenberg.de/wp-content/uploads/2024/02/ausgabe-574_web.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.918333333,
+     49.731666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-BY-1062",
+    "Project_ID": "PV-BY-1062",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2056-12-31",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2056-12-31",
+    "First_Decision_Date": "2056-12-31",
+    "Municipality": "Mindelstetten",
+    "District": "Eichstätt",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.mindelstetten.de/wp-content/uploads/Vorhabensbezogener-Bebauungs-und-Gruenordungsplan-Photovoltaikanlage-Bellerberg.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.65,
+     48.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Bayerischer Wald",
+    "Project_ID": "PV-BY-1063",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Böbrach",
+    "District": "Regen",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.boebrach.de/wp-content/uploads/2021/07/P2105077_259123_2.1_Bplan-1000_Solarpark_Boebrach_West.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.03469,
+     49.05621
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-BY-1064",
+    "Project_ID": "PV-BY-1064",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Dinkelscherben",
+    "District": "Augsburg",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.dinkelscherben.info/images/dokumente/Oeffentlich/Bauleitplanung/Bebauungsplaene (im Verfahren)/61 Freiflaechenphotovoltaikanlage-Ried-FlNr86/Auslegung Par 3 Abs 2 BauGB/P1187_20230927_VEP_PV-FFA Ried_�bersichtskarte_Entwurf.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.583333333,
+     48.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Sondergebiet Erweiterung Solarpark Deponie Brunn",
+    "Project_ID": "PV-BY-1065",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Geisenfeld",
+    "District": "Pfaffenhofen an der Ilm",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.geisenfeld.de/suche/index.php?suchbegriff=Photovoltaik+Bebauungsplan&modus=drucken"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.6117,
+     48.684
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Freiflächen-Photovoltaikanlage westlich des Gemeindeteils Mauern",
+    "Project_ID": "PV-BY-1066",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Grafrath",
+    "District": "Fürstenfeldbruck",
+    "State": "Bayern",
+    "Area_ha": 25.0,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.vg-grafrath.de/gemeinde-grafrath/bauleitplanung/freiflaechen-photovoltaikanlage-mauern/praesentation-infoveranstaltung-23.-juni-2025.pdf?cid=15a"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.1652,
+     48.11757
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-BY-1067",
+    "Project_ID": "PV-BY-1067",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Langenaltheim",
+    "District": "Weißenburg-Gunzenhausen",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.langenaltheim.eu/index.php/index.php/bekanntmachungen-detailseite/index.php/index.php/bekanntmachungen-detailseite/Solarparks.html?file=files/doc/Steigfeld-II_Satzung_19072022.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.933333333,
+     48.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Verantwortungsarten",
+    "Project_ID": "PV-BY-1068",
+    "Operator": "Mindelstetten\nBachmann Artenschutz GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Mindelstetten",
+    "District": "Eichstätt",
+    "State": "Bayern",
+    "Area_ha": 5.6,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.mindelstetten.de/wp-content/uploads/SO_Solarpark_Hiendorf_I_-saP-1.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.65,
+     48.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Neuenmarkt",
+    "Project_ID": "PV-BY-1069",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Neuenmarkt",
+    "District": "Kulmbach",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.neuenmarkt.de/wp-content/uploads/2024/10/DSCHGV-zum-Bauleitplanverfahren.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.584166666,
+     50.093888888
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-BY-1070",
+    "Project_ID": "PV-BY-1070",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Priesendorf",
+    "District": "Bamberg",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.priesendorf.de/gemeinde-priesendorf/impressum-service/fileadmin/Dateien/Gemeinde_Priesendorf/Dateien/Bauen_und_Umwelt/Bauleitplanverfahren_PV_III_Auslegung_und_fr%C3%BChzeitige_Bekanntmachung/BBP_Solarpark_Priesendorf_III_UB-Entwurf_24_06_25.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.712170837,
+     49.907607913
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-BY-1071",
+    "Project_ID": "PV-BY-1071",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Thierstein",
+    "District": "Wunsiedel i. Fichtelgebirge",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.thierstein.de/seite/689597/bauleitplanung-markt-thierstein.html?modus=drucken"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.1025,
+     50.106666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Bekanntmachung zur frühzeitigen Unterrichtung der Öffentlichkeit zum vorhabenbezogenBebauungsplan",
+    "Project_ID": "PV-BY-1072",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Frühzeitige Beteiligung",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Trunkelsberg",
+    "District": "Unterallgäu",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.trunkelsberg.de/bauleitplanung/ansicht/1832/bekanntmachung-zur-fruehzeitigen-unterrichtung-der-oeffentlichkeit-zum-vorhabenbezogenbebauungsplan-solar-und-e-tankstelle-sowie-aenderung-des-flaechennutzungsplanes-in-diesem-bereich.html?modus=drucken"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.216666666,
+     48.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Raiba Bürgersolarpark Löhlein",
+    "Project_ID": "PV-BY-1073",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Küps",
+    "District": "Kronach",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "3.5 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.kueps.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Service/Mitteilungsblatt/2021/25-2021_korr.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.28189,
+     50.17453
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Diawoider",
+    "Project_ID": "PV-BY-1074",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Wurmsham",
+    "District": "Landshut",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.vg-velden.de/files/AutoBackupDB/feelgood/VERWALTUNG_VG/Gmoa-Blattl/2021-02.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.333333333,
+     48.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Mümo",
+    "Project_ID": "PV-BY-1075",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Lohkirchen",
+    "District": "Mühldorf am Inn",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.oberbergkirchen.de/wp-content/uploads/2023/04/MB-05-2023.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.45,
+     48.316666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "nearly zero-energy buildings",
+    "Project_ID": "PV-BY-1076",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Dach-PV",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Rattenberg",
+    "District": "Straubing-Bogen",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.rattenberg.de/_Resources/Persistent/e/2/3/d/e23d933d86daba64e2453de57b9fa2ee184434a3/107_Juni_19.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.751111111,
+     49.0875
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Erneuerbare \nEnergien",
+    "Project_ID": "PV-BY-1077",
+    "Operator": "Auktor Ingenieur GmbH",
+    "Element": "Solar Park",
+    "Type": "Agri-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Höchberg",
+    "District": "Würzburg",
+    "State": "Bayern",
+    "Area_ha": 2.4,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://markt-reichenberg.de/wp-content/uploads/2025/10/ausgabe-592_web.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.97,
+     49.69889
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Photovoltaik-Anlage Flur-\nNr. 513, Gemarkung Herretshofen",
+    "Project_ID": "PV-BY-1078",
+    "Operator": "Ambulante Krankenpflege  \nBabenhausen GmbH",
+    "Element": "Solar Park",
+    "Type": "N/A",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Frühzeitige Beteiligung",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Babenhausen",
+    "District": "Unterallgäu",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://babenhausen-schwaben.de/fileadmin/Verwaltungsgemeinschaft/Mitteilungsblatt/Amtsblatt_0821.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.2533,
+     48.142769444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-BY-1079",
+    "Project_ID": "PV-BY-1079",
+    "Operator": "Gemeinde\nLEW Verteil Netz \nGmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Burggen",
+    "District": "Weilheim-Schongau",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.burggen.de/fileadmin/Gemeinden/Burggen/Bilder/Gemeinde/Mitteilungsblatt/2017/Gemeindebrief_12_2017.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.816666666,
+     47.783333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Marktanreizprogramm Solarthermie",
+    "Project_ID": "PV-BY-1080",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Finsing",
+    "District": "Erding",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.buchambuchrain.de/wp-content/uploads/2023/03/Endfassung-Klimaschutzkonzept.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.833333333,
+     48.216666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Projekt grüne Hausnummer",
+    "Project_ID": "PV-BY-1081",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Ebersberg",
+    "District": "Ebersberg",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.ebersberg.de/fileadmin/Ebersberg/Dateien/Energie_Klima_Umwelt/2020_02_Broschuere_Runder_Tisch_Energiewende_Ebersberg.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.966666666,
+     48.083333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-BY-1082",
+    "Project_ID": "PV-BY-1082",
+    "Operator": "Bürgerenergie \n Marktbergel eG",
+    "Element": "Solar Park",
+    "Type": "Dach-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Marktbergel",
+    "District": "Neustadt an der Aisch-Bad Windsheim",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.burgbernheim.de/tools/downloads/?archiv=11&cb=1796089255175"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.366666666,
+     49.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "lauwar-\nmem Nahwärmenetz",
+    "Project_ID": "PV-BY-1083",
+    "Operator": "Isny Marketing GmbH",
+    "Element": "Solar Park",
+    "Type": "Agri-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Burgthann",
+    "District": "Nürnberger Land",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://burgthann.de/download/ad6ai4bhc7d43dsg36au8pn85ot/MB_214.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.31763,
+     49.35626
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-Freiflächenanlage Vorrathing für die Errichtung einer Agri-PV",
+    "Project_ID": "PV-BY-1084",
+    "Operator": "TenneT TSO GmbH",
+    "Element": "Solar Park",
+    "Type": "Agri-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Erlbach",
+    "District": "Altötting",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.erlbach.de/dokumente/bekanntmachung-ueber-die-aufhebung-der-beschluesse-fuer-die-bauleitplanung-erste-aenderung-des-bebauungsplanes-nr-11-pv-freiflaechenanlage-vorrathing-fuer-die-errichtung-einer-agri-pv/"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.783333333,
+     48.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-BY-1085",
+    "Project_ID": "PV-BY-1085",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Dach-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Margetshöchheim",
+    "District": "Würzburg",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.gemeinde-erlabrunn.de/images/downloads/erlabrunn-infoblatt-202612.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.85,
+     49.833333333
     ]
    }
   },
@@ -56634,6 +59103,39 @@
     "coordinates": [
      9.745033333,
      50.901797222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Sinai II und III",
+    "Project_ID": "PV-HE-0176",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Dach-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Bad Soden am Taunus",
+    "District": "Main-Taunus-Kreis",
+    "State": "Hessen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.bad-soden.de/pdfs/newsletter/newsletter-2025/bad-soden-am-taunus-aktuell-vom-24.-oktober-2025.pdf?cid=x0x"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.499722222,
+     50.142430555
     ]
    }
   },
@@ -61198,7 +63700,7 @@
     "Phase": "Frühphase",
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2026-04-27",
-    "First_Decision_Date": "2026-04-27",
+    "First_Decision_Date": null,
     "Municipality": "Schwaan",
     "District": null,
     "State": "Mecklenburg-Vorpommern",
@@ -61206,6 +63708,7 @@
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Gemeinde",
     "Source_Links": [
+     "https://www.schwaan.de/wp-content/uploads/FNP_Stadt-Schwaan_6.Aenderung_Umweltbericht.pdf",
      "https://www.schwaan.de/wp-content/uploads/Umweltbericht_inkl.-Anlagen_2026-04-27.pdf"
     ]
    },
@@ -61481,6 +63984,138 @@
     "coordinates": [
      13.3,
      53.483333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Photovoltaikanlage Stolpe",
+    "Project_ID": "PV-MV-0153",
+    "Operator": "4 \n2. BESCHREIBUNG DES SCHUTZGEBIETES UND SE",
+    "Element": "Solar Park",
+    "Type": "Agri-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Stolpe an der Peene",
+    "District": null,
+    "State": "Mecklenburg-Vorpommern",
+    "Area_ha": 974.0,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://amt-anklam-land.de/wp-content/uploads/2026/06/2026-05-15-vB-Plan-Nr.-3-Photovoltaikanlage-Stolpe-Entwurf-Vertraeglichkeitsuntersuchung-Vogelschutzgebiet.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.566666666,
+     53.866666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Sarnow – Hermannshof",
+    "Project_ID": "PV-MV-0154",
+    "Operator": "Aufgabenstellung \nDie Agrargesellschaft Sarnow mbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Sarnow",
+    "District": null,
+    "State": "Mecklenburg-Vorpommern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://amt-anklam-land.de/wp-content/uploads/2026/05/2023-08-08-B-Plan-Nr.-4-Solarpark-Sarnow-Hermannshof-Artenschutzrechtlicher-Fachbeitrag.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.6284985,
+     53.7502892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-MV-0155",
+    "Project_ID": "PV-MV-0155",
+    "Operator": "ENERTRAG SE",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Lübs",
+    "District": null,
+    "State": "Mecklenburg-Vorpommern",
+    "Area_ha": 116.0,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/aktuelles/amtsblatt/2023/Ausgabe-05-2023.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.883333333,
+     53.733333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Alteichen bei Christiansberg",
+    "Project_ID": "PV-MV-0156",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Ahlbeck",
+    "District": null,
+    "State": "Mecklenburg-Vorpommern",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/aktuelles/amtsblatt/2025/Ausgabe-12-2025_.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.183333333,
+     53.666666666
     ]
    }
   },
@@ -63117,12 +65752,12 @@
     "Operator": "N/A",
     "Element": "Solar Park",
     "Type": "Freifläche",
-    "Status": "In Planung",
+    "Status": "Genehmigt",
     "Aufstellungsbeschluss": true,
     "Aufstellungsbeschluss_Date": "2023-04-05",
-    "Phase": "Frühphase",
-    "Last_Decision": "Frühzeitige Beteiligung",
-    "Last_Decision_Date": "2026-10-06",
+    "Phase": "Satzung/rechtskräftig",
+    "Last_Decision": "Satzungsbeschluss",
+    "Last_Decision_Date": "2026-12-09",
     "First_Decision_Date": "2023-04-05",
     "Municipality": "Lohne",
     "District": "Vechta",
@@ -63141,7 +65776,9 @@
      "https://www.ratsinfo-lohne.de/bi/getfile.asp?id=69955&type=do",
      "https://www.ratsinfo-lohne.de/bi/vo0050.asp?__kvonr=6531&voselect=1808",
      "https://www.ratsinfo-lohne.de/bi/getfile.asp?id=70996&type=do",
-     "https://www.ratsinfo-lohne.de/bi/vo0050.asp?__kvonr=6531"
+     "https://www.ratsinfo-lohne.de/bi/vo0050.asp?__kvonr=6531",
+     "https://www.ratsinfo-lohne.de/bi/vo0050.asp?__kvonr=6549",
+     "https://www.ratsinfo-lohne.de/bi/getfile.asp?id=71200&type=do"
     ]
    },
    "geometry": {
@@ -74523,6 +77160,72 @@
   {
    "type": "Feature",
    "properties": {
+    "Name": "Östlich des Resedaweges",
+    "Project_ID": "PV-NI-0468",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Genehmigt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Satzung/rechtskräftig",
+    "Last_Decision": "Satzungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Lingen",
+    "District": "Emsland",
+    "State": "Niedersachsen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.lingen.de/pdf_files/ab-2024/elektronisches-amtsblatt-lingen-nr-26-vom-15112025_13772_2.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.34703,
+     52.51838
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Im Rehr – Erweiterung",
+    "Project_ID": "PV-NI-0469",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Dach-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Wittorf",
+    "District": "Lüneburg",
+    "State": "Niedersachsen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://gemeinde-wittorf.de/wp-content/uploads/Umweltbezogene-Stellungnahmen.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.383333333,
+     53.333333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Name": "Am Hainkamp",
     "Project_ID": "PV-NW-0001",
     "Operator": "Planung \nDie Friedensfördernde Energie-Genossenschaft Herford eG",
@@ -81051,8 +83754,8 @@
     "Status": "In Planung",
     "Aufstellungsbeschluss": false,
     "Aufstellungsbeschluss_Date": null,
-    "Phase": "Unklar",
-    "Last_Decision": "Unklar",
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Abwägungsbeschluss",
     "Last_Decision_Date": null,
     "First_Decision_Date": null,
     "Municipality": "Monschau",
@@ -97887,8 +100590,8 @@
     "Status": "In Planung",
     "Aufstellungsbeschluss": false,
     "Aufstellungsbeschluss_Date": null,
-    "Phase": "Unklar",
-    "Last_Decision": "Unklar",
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Abwägungsbeschluss",
     "Last_Decision_Date": "2028-01-01",
     "First_Decision_Date": "2028-01-01",
     "Municipality": "Bad Dürkheim",
@@ -97973,6 +100676,172 @@
     "coordinates": [
      7.813888888,
      49.730833333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-RP-0532",
+    "Project_ID": "PV-RP-0532",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-11-26",
+    "First_Decision_Date": "2026-11-26",
+    "Municipality": "Weinolsheim",
+    "District": "Verbandsgemeinde Rhein-Selz",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://rhein-selz.gremien.info/oparl/paper/4342611100032",
+     "https://rhein-selz.gremien.info/api.php?document_type_id=4&submission_id=4342611100032&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.272777777,
+     49.815555555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Waldspielplatz auf dem Petrisberg",
+    "Project_ID": "PV-RP-0533",
+    "Operator": "Unternehmensgründung Solarpark \nMetzenberg GmbH & Co. KG",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-11-23",
+    "First_Decision_Date": "2026-11-23",
+    "Municipality": "Trier",
+    "District": null,
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.trier.de/media/www.trier.de/org/med_4038/19617_amtsblatttrier_nr55_01122026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.63935,
+     49.75565
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Projektantrag",
+    "Project_ID": "PV-RP-0534",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Dach-PV",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Kaiserslautern",
+    "District": null,
+    "State": "Rheinland-Pfalz",
+    "Area_ha": 265.0,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.kaiserslautern.de/mb/presse/pdf/amtsblatt_260220.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.768888888,
+     49.444722222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Klima-\nschutzbasierte Wirtschaftsförderungsstrategie 2020",
+    "Project_ID": "PV-RP-0535",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Dach-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Kaiserslautern",
+    "District": null,
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.kaiserslautern.de/mb/themen/umwelt/klima/klimaschutzkonzept_kl.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.768888888,
+     49.444722222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Stecker-Solar-Simu-\nlator",
+    "Project_ID": "PV-RP-0536",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Wöllstein",
+    "District": "Alzey-Worms",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.woellstein.de/buergerservice/nachrichtenblatt/2024/2024-38-19092024.pdf?cid=81g"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.960833333,
+     49.814444444
     ]
    }
   },
@@ -101390,6 +104259,270 @@
   {
    "type": "Feature",
    "properties": {
+    "Name": "Uns Dörpshuus",
+    "Project_ID": "PV-SH-0117",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-07-07",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-07-07",
+    "First_Decision_Date": "2025-07-07",
+    "Municipality": "Süderdorf",
+    "District": "Kreis Dithmarschen",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.amt-eider.de/fileadmin/download/Aktuelles/Amtsbl%C3%A4tter/2026/Informationsblatt_Amt_Eider_Ausgabe_20-2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.15081,
+     54.25533
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Neuaufstellung Ortsteil Hägen",
+    "Project_ID": "PV-SH-0118",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-03-11",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-03-11",
+    "First_Decision_Date": "2026-03-11",
+    "Municipality": "Süderheistedt",
+    "District": "Kreis Dithmarschen",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.amt-eider.de/fileadmin/download/Aktuelles/Amtsbl%C3%A4tter/2026/Informationsblatt_Amt_Eider_Ausgabe_23-2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.20569,
+     54.23005
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Am Heideweg",
+    "Project_ID": "PV-SH-0119",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Agri-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
+    "Last_Decision_Date": "2026-03-30",
+    "First_Decision_Date": "2026-03-30",
+    "Municipality": "Hennstedt",
+    "District": "Kreis Dithmarschen",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.amt-eider.de/fileadmin/download/Aktuelles/Amtsbl%C3%A4tter/2026/Informationsblatt_Amt_Eider_Ausgabe_13-2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.16204,
+     54.28585
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Freiflächenphotovoltaikanlage",
+    "Project_ID": "PV-SH-0120",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-07-01",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-07-01",
+    "First_Decision_Date": "2026-07-01",
+    "Municipality": "Hennstedt",
+    "District": "Kreis Dithmarschen",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.amt-eider.de/fileadmin/download/Aktuelles/Amtsbl%C3%A4tter/2026/Informationsblatt_Amt_Eider_Ausgabe_23-2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.166666666,
+     54.266666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Soll die Gemeinde \nLinden das Vorhaben von zusätzlich bis zu vier Windkraftanla-\ngen weiter verfolgen?",
+    "Project_ID": "PV-SH-0121",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-07-13",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-07-13",
+    "First_Decision_Date": "2026-07-13",
+    "Municipality": "Linden",
+    "District": "Kreis Dithmarschen",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.amt-eider.de/fileadmin/download/Aktuelles/Amtsbl%C3%A4tter/2026/Informationsblatt_Amt_Eider_Ausgabe_18-2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.184166666,
+     54.254166666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-SH-0122",
+    "Project_ID": "PV-SH-0122",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-08-10",
+    "First_Decision_Date": "2026-08-10",
+    "Municipality": "Neversdorf",
+    "District": "Kreis Segeberg",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.amt-leezen.de/fileadmin/Dateien/_Bekanntmachungen/Neversdorf/Bekanntmachung_Gemeindevertretung_Neversdorf_10.08.2026_-_Bereitstellungstag_31.07.2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.287777777,
+     53.866388888
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Eiderschleife",
+    "Project_ID": "PV-SH-0123",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
+    "Last_Decision_Date": "2026-09-14",
+    "First_Decision_Date": "2026-09-14",
+    "Municipality": "Fedderingen",
+    "District": "Kreis Dithmarschen",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.amt-eider.de/fileadmin/download/Aktuelles/Amtsbl%C3%A4tter/2026/Informationsblatt_Amt_Eider_Ausgabe_24-2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.133333333,
+     54.283333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Nordergeest",
+    "Project_ID": "PV-SH-0124",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Agri-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Frühzeitige Beteiligung",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Delve",
+    "District": "Kreis Dithmarschen",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.amt-eider.de/fileadmin/download/Aktuelles/Amtsbl%C3%A4tter/2026/Informationsblatt_Amt_Eider_Ausgabe_13-2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.253611111,
+     54.305277777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Name": "SOLARPARK AUF DER SCHEIB",
     "Project_ID": "PV-SL-0001",
     "Operator": "N/A",
@@ -102020,7 +105153,7 @@
     "Aufstellungsbeschluss_Date": "2024-02-08",
     "Phase": "Auslegung/Abwägung",
     "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
-    "Last_Decision_Date": "2026-11-05",
+    "Last_Decision_Date": "2026-11-19",
     "First_Decision_Date": "2024-02-08",
     "Municipality": "Doberschütz",
     "District": "Nordsachsen",
@@ -102033,7 +105166,8 @@
      "https://www.doberschuetz.eu/dob/buergerservice/aktuelle-Bauleitplanverfahren/Entwurf-B-Plan-Photovoltaik-Doberschuetz-Sued/umweltbezogene-Stellungnahmen.pdf",
      "https://www.doberschuetz.eu/dob/buergerservice/aktuelle-Bauleitplanverfahren/Entwurf-B-Plan-Photovoltaik-Doberschuetz-Sued/vBP_Entwurf_Begruendung.pdf",
      "https://www.doberschuetz.eu/dob/buergerservice/aktuelle-Bauleitplanverfahren/Entwurf-B-Plan-Photovoltaik-Doberschuetz-Sued/Bekanntmachung-erneute-Offenlage-B-Plan.pdf",
-     "https://www.doberschuetz.eu/dob/bekanntmachung/veroeffentlichungen/Amtsblaetter-2026/Amtsblatt-19-11-2026.pdf"
+     "https://www.doberschuetz.eu/dob/bekanntmachung/veroeffentlichungen/Amtsblaetter-2026/Amtsblatt-19-11-2026.pdf",
+     "https://www.doberschuetz.eu/dob/bekanntmachung/veroeffentlichungen/Amtsblaetter-2026/Amtsblatt-19-11-2026-Korrektur.pdf"
     ]
    },
    "geometry": {
@@ -103448,31 +106582,32 @@
    "properties": {
     "Name": "Sondergebiet Photovoltaik  \nRaschau-Markersbach",
     "Project_ID": "PV-SN-0078",
-    "Operator": "N/A",
+    "Operator": "A. Graupner GmbH",
     "Element": "Solar Park",
     "Type": "Freifläche",
     "Status": "Ruhend",
-    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss": true,
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Auslegung/Abwägung",
     "Last_Decision": "Abwägungsbeschluss",
     "Last_Decision_Date": "2025-05-03",
-    "First_Decision_Date": "2025-05-03",
+    "First_Decision_Date": null,
     "Municipality": "Raschau-Markersbach",
     "District": "Erzgebirgskreis",
     "State": "Sachsen",
     "Area_ha": null,
     "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Gemeinde",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
     "Source_Links": [
+     "https://www.raschau-markersbach.de/fileadmin/user_upload/Januar2023.pdf",
      "https://www.raschau-markersbach.de/fileadmin/user_upload/2025_03.pdf"
     ]
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     12.871388888,
-     50.532222222
+     12.85788,
+     50.53604
     ]
    }
   },
@@ -105338,14 +108473,14 @@
    "properties": {
     "Name": "PV-Freiflächenanlage Brösen",
     "Project_ID": "PV-SN-0170",
-    "Operator": "Malermeister Zeidler GmbH",
+    "Operator": "Büro Knoblich GmbH",
     "Element": "Solar Park",
     "Type": "Freifläche",
     "Status": "In Planung",
-    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss": true,
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Auslegung/Abwägung",
-    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision": "Unklar",
     "Last_Decision_Date": null,
     "First_Decision_Date": null,
     "Municipality": "Bad Düben",
@@ -105355,7 +108490,9 @@
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Ortsteil/Gemarkung",
     "Source_Links": [
-     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2025/Amtsblatt_Nr._5_vom_12.03.2025.pdf"
+     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2025/Amtsblatt_Nr._5_vom_12.03.2025.pdf",
+     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2024/Amtsblatt_Nr._4_vom_28.2.2024.pdf",
+     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2024/Amtsblatt_Nr._6_vom_27.3.2024.pdf"
     ]
    },
    "geometry": {
@@ -105429,6 +108566,270 @@
     "coordinates": [
      13.533333333,
      51.083333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Zockauer Straße",
+    "Project_ID": "PV-SN-0173",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Frühzeitige Beteiligung",
+    "Last_Decision_Date": "2026-12-07",
+    "First_Decision_Date": "2026-12-07",
+    "Municipality": "Doberschau-Gaußig",
+    "District": null,
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.bauleitplanung.sachsen.de/portal/bplan/beteiligung/themen"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.357222222,
+     51.141666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Pumptrack- und Dirtanlage Bad Düben",
+    "Project_ID": "PV-SN-0174",
+    "Operator": "Kurbetriebsgesellschaft Dübener Heide mbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Bad Düben",
+    "District": "Nordsachsen",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2024/Amtsblatt_Nr._5_vom_13.3.2024.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.55686,
+     51.57163
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Agri-Photovoltaikanlage",
+    "Project_ID": "PV-SN-0175",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Agri-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Jahnsdorf/Erzgeb.",
+    "District": "Erzgebirgskreis",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.jahnsdorf-erzgeb.de/fileadmin/user_upload/PV_Jahnsdorf_nach_Genehmigung.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.854444444,
+     50.745555555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-SN-0176",
+    "Project_ID": "PV-SN-0176",
+    "Operator": "Wowa\tGmbH\t&\t\nCo.KG",
+    "Element": "Solar Park",
+    "Type": "Dach-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Oberwiera",
+    "District": "Zwickau",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.gemeindeoberwiera.de/wp-content/uploads/2022/05/WTN-04_2022.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.54617,
+     50.89578
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Hauptstraße\t16\ta",
+    "Project_ID": "PV-SN-0177",
+    "Operator": "THERM\tGmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Oberwiera",
+    "District": "Zwickau",
+    "State": "Sachsen",
+    "Area_ha": 20.0,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.gemeindeoberwiera.de/wp-content/uploads/2022/05/WTN-04_2022.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.54617,
+     50.89578
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark\t\nOberwiera",
+    "Project_ID": "PV-SN-0178",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Oberwiera",
+    "District": "Zwickau",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.gemeindeoberwiera.de/wp-content/uploads/2022/05/WTN-04_2022.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.537222222,
+     50.891388888
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Der Fall Wag-\nner",
+    "Project_ID": "PV-SN-0179",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Pirna",
+    "District": "Sächsische Schweiz-Osterzgebirge",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.pirna.de/fileadmin/user_upload/1_Stadtinfo/1-4-presse/1-4-1-amtsblatt/2025/anzeiger-amtsblatt-pirna-2025_ausgabe-11.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.91694,
+     51.00027
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Lebendige Zentren",
+    "Project_ID": "PV-SN-0180",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Dach-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Wilsdruff",
+    "District": "Sächsische Schweiz-Osterzgebirge",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.wilsdruff.de/media/4784"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.538333333,
+     51.052222222
     ]
    }
   },
@@ -109108,6 +112509,39 @@
   {
    "type": "Feature",
    "properties": {
+    "Name": "Sondergebiet für Photovoltaikanlagen, Alte Ziegelei an \nder Grönaer Landstraße",
+    "Project_ID": "PV-ST-0108",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Bernburg",
+    "District": "Salzlandkreis",
+    "State": "Sachsen-Anhalt",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.bernburg.de/de/datei/download/id/50296,1088/b_plan_99_amtliche_bekanntmachung_entwurf.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.733333333,
+     51.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Name": "ehemaligen Umspannwerk Ost",
     "Project_ID": "PV-TH-0001",
     "Operator": "N/A",
@@ -111547,13 +114981,13 @@
     "Operator": "DB Netz AG",
     "Element": "Solar Park",
     "Type": "Freifläche",
-    "Status": "Ruhend",
+    "Status": "Genehmigt",
     "Aufstellungsbeschluss": false,
     "Aufstellungsbeschluss_Date": null,
-    "Phase": "Auslegung/Abwägung",
+    "Phase": "Satzung/rechtskräftig",
     "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
     "Last_Decision_Date": "2023-10-30",
-    "First_Decision_Date": "2023-09-19",
+    "First_Decision_Date": null,
     "Municipality": "Kölleda",
     "District": "Sömmerda",
     "State": "Thüringen",
@@ -111561,6 +114995,8 @@
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Ortsteil/Gemarkung",
     "Source_Links": [
+     "https://www.koelleda.de/data/seiten/354/1700Koelleda21724.pdf",
+     "https://www.koelleda.de/data/seiten/354/1700KoelledaEND23024.pdf",
      "https://vgem-koelleda.de/wp-content/uploads/2026/01/10_2023-CA-Nachruf-nachtraeglich-noch-angepasst.pdf"
     ]
    },
@@ -111610,14 +115046,14 @@
    "properties": {
     "Name": "Solarpark Zedersdorf",
     "Project_ID": "PV-TH-0090",
-    "Operator": "N/A",
+    "Operator": "D. R. Bau & Immobilien GmbH",
     "Element": "Solar Park",
     "Type": "Freifläche",
     "Status": "Ruhend",
-    "Aufstellungsbeschluss": false,
-    "Aufstellungsbeschluss_Date": null,
-    "Phase": "Unklar",
-    "Last_Decision": "Unklar",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2024-04-22",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2024-04-22",
     "First_Decision_Date": "2024-04-22",
     "Municipality": "Neuhaus-Schierschnitz",
@@ -111643,7 +115079,7 @@
    "properties": {
     "Name": "Photovoltaikanlage Drachenschwanz",
     "Project_ID": "PV-TH-0091",
-    "Operator": "N/A",
+    "Operator": "Energie AG",
     "Element": "Solar Park",
     "Type": "N/A",
     "Status": "Ruhend",
@@ -111652,7 +115088,7 @@
     "Phase": "Frühphase",
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2024-09-23",
-    "First_Decision_Date": "2024-09-23",
+    "First_Decision_Date": null,
     "Municipality": "Weißensee",
     "District": "Sömmerda",
     "State": "Thüringen",
@@ -111660,6 +115096,7 @@
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Gemeinde",
     "Source_Links": [
+     "https://www.weissensee.de/wp-content/uploads/10-2024.pdf",
      "https://www.weissensee.de/wp-content/uploads/06-2025.pdf"
     ]
    },
@@ -111845,10 +115282,10 @@
     "Element": "Solar Park",
     "Type": "Agri-PV",
     "Status": "Ruhend",
-    "Aufstellungsbeschluss": false,
-    "Aufstellungsbeschluss_Date": null,
-    "Phase": "Unklar",
-    "Last_Decision": "Unklar",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2024-12-24",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2024-12-24",
     "First_Decision_Date": "2024-12-24",
     "Municipality": "Rastenberg",
@@ -111973,20 +115410,20 @@
    "properties": {
     "Name": "geerntet",
     "Project_ID": "PV-TH-0101",
-    "Operator": "N/A",
+    "Operator": "110\nBundesweite Notrufnummer 116 117\nBeWA mbH",
     "Element": "Solar Park",
     "Type": "Freifläche",
-    "Status": "Ruhend",
+    "Status": "Genehmigt",
     "Aufstellungsbeschluss": false,
     "Aufstellungsbeschluss_Date": null,
-    "Phase": "Unklar",
-    "Last_Decision": "Unklar",
+    "Phase": "Satzung/rechtskräftig",
+    "Last_Decision": "Inkrafttreten/Bekanntmachung",
     "Last_Decision_Date": "2025-06-03",
     "First_Decision_Date": "2025-06-03",
     "Municipality": "Kölleda",
     "District": "Sömmerda",
     "State": "Thüringen",
-    "Area_ha": null,
+    "Area_ha": 2.79,
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Gemeinde",
     "Source_Links": [
@@ -112268,16 +115705,16 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "PV-TH-0110",
+    "Name": "Um-\nbau und Nutzungsänderung eines Wohnhauses zur Freien Talschule \nTonndorf hier: Tektur zum Bauantrag AZ 20210491",
     "Project_ID": "PV-TH-0110",
-    "Operator": "N/A",
+    "Operator": "Zuhause.\nTelefonische Beratung & Hausbesuche \nAG",
     "Element": "Solar Park",
     "Type": "Agri-PV",
-    "Status": "In Planung",
+    "Status": "Genehmigt",
     "Aufstellungsbeschluss": false,
     "Aufstellungsbeschluss_Date": null,
-    "Phase": "Unklar",
-    "Last_Decision": "Unklar",
+    "Phase": "Satzung/rechtskräftig",
+    "Last_Decision": "Inkrafttreten/Bekanntmachung",
     "Last_Decision_Date": "2025-11-27",
     "First_Decision_Date": "2025-11-27",
     "Municipality": "Hohenfelden",
@@ -112345,7 +115782,7 @@
     "Phase": "Auslegung/Abwägung",
     "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
     "Last_Decision_Date": "2026-04-17",
-    "First_Decision_Date": "2025-12-24",
+    "First_Decision_Date": null,
     "Municipality": "Weida",
     "District": "Greiz",
     "State": "Thüringen",
@@ -112353,6 +115790,7 @@
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Gemeinde",
     "Source_Links": [
+     "https://www.weida.de/fileadmin/Website/Dateien/Amtsblatt/2025/Weidaer_Amtsblatt_663.pdf",
      "https://www.weida.de/fileadmin/Website/Dateien/Amtsblatt/2025/Weidaer_Amtsblatt_671.pdf",
      "https://www.weida.de/fileadmin/Website/Dateien/Amtsblatt/2026/Weidaer_Amtsblatt_674.pdf"
     ]
@@ -112370,16 +115808,16 @@
    "properties": {
     "Name": "Bahnhofsviertel",
     "Project_ID": "PV-TH-0113",
-    "Operator": "N/A",
+    "Operator": "ABZ Nutzfahrzeuge GmbH",
     "Element": "Solar Park",
-    "Type": "N/A",
+    "Type": "Freifläche",
     "Status": "Abgelehnt",
     "Aufstellungsbeschluss": false,
     "Aufstellungsbeschluss_Date": null,
-    "Phase": "Unklar",
+    "Phase": "Auslegung/Abwägung",
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2026-01-01",
-    "First_Decision_Date": "2026-01-01",
+    "First_Decision_Date": null,
     "Municipality": "Kölleda",
     "District": "Sömmerda",
     "State": "Thüringen",
@@ -112387,6 +115825,7 @@
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Ortsteil/Gemarkung",
     "Source_Links": [
+     "https://www.koelleda.de/data/seiten/354/1700Koelleda22224.pdf",
      "https://vgem-koelleda.de/wp-content/uploads/2026/07/06_2026-CA.pdf"
     ]
    },
@@ -112575,8 +116014,8 @@
     "Status": "In Planung",
     "Aufstellungsbeschluss": false,
     "Aufstellungsbeschluss_Date": null,
-    "Phase": "Unklar",
-    "Last_Decision": "Unklar",
+    "Phase": "Frühphase",
+    "Last_Decision": "Frühzeitige Beteiligung",
     "Last_Decision_Date": "2026-06-15",
     "First_Decision_Date": "2026-06-15",
     "Municipality": "Leinefelde-Worbis",
@@ -112792,6 +116231,204 @@
     "coordinates": [
      12.466666666,
      51.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Wertbau",
+    "Project_ID": "PV-TH-0126",
+    "Operator": "Allgemeiner Anzeiger GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Langenwetzendorf",
+    "District": "Greiz",
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.langenwetzendorf.de/bilder/1457159023/1457159023-1516870480-L_0118.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.098055555,
+     50.676944444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Diedorfer Hauptstraße",
+    "Project_ID": "PV-TH-0127",
+    "Operator": "NDM Beteiligung GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Brunnhartshausen",
+    "District": "Dermbach",
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.dermbach.de/fileadmin/user_upload/Gemeinde/Amtsblatt/2024/Amtsblatt_Mai_2024.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.12472,
+     50.6617
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Am Stadtpark",
+    "Project_ID": "PV-TH-0128",
+    "Operator": "BLG Projekt GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Kölleda",
+    "District": "Sömmerda",
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.koelleda.de/data/seiten/354/Koelleda0224.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.25781,
+     51.23256
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Am Stadtpark",
+    "Project_ID": "PV-TH-0129",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Großneuhausen",
+    "District": "Sömmerda",
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.koelleda.de/data/seiten/354/0324-vom-28032024.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.285298,
+     51.160823
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Errichtung Anlage für Pferdesport",
+    "Project_ID": "PV-TH-0130",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Uder",
+    "District": "Eichsfeld",
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.lg-uder.de/fileadmin/user_upload/2025_29.04_BK_Einladung_oeS_GR_Uder.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.01667,
+     51.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV Freiflächenanlage Katharinenberg",
+    "Project_ID": "PV-TH-0131",
+    "Operator": "Rechnungen\nUG",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Südeichsfeld",
+    "District": "Unstrut-Hainich-Kreis",
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://lg-suedeichsfeld.de/wp-content/uploads/2025/11/Amtsblatt-Jahrgang-9-Nr.12-vom-23.12.2023.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3194,
+     51.1639
     ]
    }
   }
