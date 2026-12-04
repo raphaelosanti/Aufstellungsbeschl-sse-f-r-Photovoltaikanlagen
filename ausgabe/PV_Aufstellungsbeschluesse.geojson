@@ -1992,7 +1992,7 @@
    "properties": {
     "Name": "Solarpark Atterwasch",
     "Project_ID": "PV-BB-0128",
-    "Operator": "N/A",
+    "Operator": "Wótšowaš, Gemeinde\nSchenkendöbern,LandkreisSpree-Neiße\nErstelltimAuftragvon\nSolaria Deutschland GmbH",
     "Element": "Solar Park",
     "Type": "Freifläche",
     "Status": "In Planung",
@@ -2000,16 +2000,17 @@
     "Aufstellungsbeschluss_Date": "2026-11-30",
     "Phase": "Frühphase",
     "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": "2026-11-30",
+    "Last_Decision_Date": "2026-12-18",
     "First_Decision_Date": "2026-11-30",
     "Municipality": "Schenkendöbern",
     "District": null,
     "State": "Brandenburg",
-    "Area_ha": 22.0,
+    "Area_ha": 2.0,
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Gemeinde",
     "Source_Links": [
-     "https://bb.beteiligung.diplanung.de/verfahren/fb10da9d-b9e6-48a3-902c-ea53e761510c/public/detail"
+     "https://bb.beteiligung.diplanung.de/verfahren/fb10da9d-b9e6-48a3-902c-ea53e761510c/public/detail",
+     "https://bb.beteiligung.diplanung.de/verfahren/schenkendoebern-bbp38-sp-atterwasch/public/detail"
     ]
    },
    "geometry": {
@@ -2162,10 +2163,10 @@
     "Operator": "Tourismusforum Neuruppin GmbH",
     "Element": "Solar Park",
     "Type": "Freifläche",
-    "Status": "Ruhend",
+    "Status": "Genehmigt",
     "Aufstellungsbeschluss": true,
     "Aufstellungsbeschluss_Date": "2022-05-09",
-    "Phase": "Auslegung/Abwägung",
+    "Phase": "Satzung/rechtskräftig",
     "Last_Decision": "Abwägungsbeschluss",
     "Last_Decision_Date": "2024-04-16",
     "First_Decision_Date": null,
@@ -2178,6 +2179,7 @@
     "Source_Links": [
      "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2023-2024/Amtsblatt_23_05.pdf",
      "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2021-2022/Neuruppin_22_03.pdf",
+     "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2013_2014/Amtsblatt_13_02.pdf",
      "https://www.neuruppin.de/fileadmin/dateien/Verwaltung_und_Politik/Amtsblatt/2023-2024/Amtsblatt_24_05.pdf"
     ]
    },
@@ -3600,6 +3602,105 @@
     "coordinates": [
      13.25226,
      52.99867
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Kienitzer Weg / An den zwei Teichen",
+    "Project_ID": "PV-BB-0299",
+    "Operator": "EnBW Solar GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-12-04",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-12-04",
+    "First_Decision_Date": "2026-12-04",
+    "Municipality": "Rangsdorf",
+    "District": null,
+    "State": "Brandenburg",
+    "Area_ha": 54.0,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://bb.beteiligung.diplanung.de/verfahren/gm24-vew/public/detail"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.433055555,
+     52.283055555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Ehemaliges Sägewerkgelände/Dr.-Kurt-Schuma-\ncher-Str./Am Wolfsbusch Süd/Friedensstraße Ost",
+    "Project_ID": "PV-BB-0302",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Dach-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Oranienburg",
+    "District": "Oberhavel",
+    "State": "Brandenburg",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://oranienburg.de/media/custom/2967_305_1.PDF?1524562800"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.236944444,
+     52.754444444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "SolarLokal",
+    "Project_ID": "PV-BB-0304",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Seddiner See",
+    "District": "Potsdam-Mittelmark",
+    "State": "Brandenburg",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.seddiner-see.de/storage/Dokumente/Amtsblatt/Seddi0444.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.000888888,
+     52.287166666
     ]
    }
   },
@@ -27737,6 +27838,72 @@
   {
    "type": "Feature",
    "properties": {
+    "Name": "Drachenholl und Diemelaue",
+    "Project_ID": "PV-HE-0177",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Dach-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Diemelstadt",
+    "District": "Waldeck-Frankenberg",
+    "State": "Hessen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.diemelstadt.de/buergerservice/verwaltung/amtliche-bekanntmachungen/bauleitplanung-der-stadt-diemelstadt-2/teil-c-umweltbericht-bplan-nr-43-diemeltal-entwurf-261203.pdf?cid=bjk"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.98,
+     51.46
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Mergbach II",
+    "Project_ID": "PV-HE-0178",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Reichelsheim",
+    "District": "Odenwaldkreis",
+    "State": "Hessen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.reichelsheim.de/rathaus-politik/politische-gremien/einladungen-protokolle/protokolle-gemeindevertretung-2023/top-5-begruendung-zur-2.-aenderung-des-bebauungsplanes-mergbach-ii-satzungsfassung-01.02.2023.pdf?cid=71y"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.839583333,
+     49.714861111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Name": "Solarpark Pritzier",
     "Project_ID": "PV-MV-0004",
     "Operator": "ENERTRAG SE",
@@ -37424,6 +37591,40 @@
   {
    "type": "Feature",
    "properties": {
+    "Name": "Freiflächen-PV Legehennenstall Welink Laar",
+    "Project_ID": "PV-NI-0472",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Agri-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-11-24",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-11-24",
+    "First_Decision_Date": "2026-11-24",
+    "Municipality": "Laar",
+    "District": "Grafschaft Bentheim",
+    "State": "Niedersachsen",
+    "Area_ha": 16.0,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://emlichheim.gremien.info/oparl/paper/262411100309",
+     "https://emlichheim.gremien.info/api.php?document_type_id=4&submission_id=262411100309&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.733055555,
+     52.616666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Name": "Am Hainkamp",
     "Project_ID": "PV-NW-0001",
     "Operator": "Planung \nDie Friedensfördernde Energie-Genossenschaft Herford eG",
@@ -37798,7 +37999,7 @@
     "Aufstellungsbeschluss_Date": "2023-06-01",
     "Phase": "Satzung/rechtskräftig",
     "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
-    "Last_Decision_Date": "2026-10-07",
+    "Last_Decision_Date": "2026-12-04",
     "First_Decision_Date": "2023-06-01",
     "Municipality": "Goch",
     "District": "Kreis Kleve",
@@ -37814,7 +38015,8 @@
      "https://ris.goch.de/vorgang/?__=UGhVM0hpd2NXNFdFcExjZXQHbwaKe9iAqX2PYwdseUI",
      "https://ris.goch.de/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZVyKj-cw59JsRNt9V0CYPzQC5gBgPc3o_mlw1q-NS1k_/Beschlussdrucksache_80-2025.pdf",
      "https://ris.goch.de/vorgang/?__=UGhVM0hpd2NXNFdFcExjZbeT4_SudONFqikDp472MK4",
-     "https://ris.goch.de/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZdYQCpe4DbHvWab0uHeGNIZxL15KlTy4hR5LgWzwt0Pw/Beschlussdrucksache_144-2026.pdf"
+     "https://ris.goch.de/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZdYQCpe4DbHvWab0uHeGNIZxL15KlTy4hR5LgWzwt0Pw/Beschlussdrucksache_144-2026.pdf",
+     "https://www.ihk.de/niederrhein/meine-ihk/beteiligungsportal/planverfahren-goch-fnp-aenderung-128-7257800"
     ]
    },
    "geometry": {
@@ -40317,6 +40519,39 @@
     "coordinates": [
      6.65,
      50.433055555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV-NW-0232",
+    "Project_ID": "PV-NW-0232",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Herne",
+    "District": "Regierungsbezirk Arnsberg",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": 8.8,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.herne.de/PDF/Amtsblatt/amtsblatt_21_2025_bf_ua.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.21897,
+     51.54258
     ]
    }
   },
@@ -46207,6 +46442,39 @@
   {
    "type": "Feature",
    "properties": {
+    "Name": "Sondergebiet Freiflächen-Photovoltaikanlage Im Bremig",
+    "Project_ID": "PV-RP-0542",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-12-04",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-12-04",
+    "First_Decision_Date": "2026-12-04",
+    "Municipality": "Böbingen",
+    "District": null,
+    "State": "Rheinland-Pfalz",
+    "Area_ha": 4.5,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.ihk.de/pfalz/servicemarken/beteiligungsportal/beteiligungen/neuer-inhalt6-teilfortsch-d-flaechennutzungsplans-og-boebingen-7255138"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.23667,
+     49.28444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Name": "Photovoltaik-Freiflächenanlage Büchen-Dorf",
     "Project_ID": "PV-SH-0001",
     "Operator": "Lunaco GmbH",
@@ -47612,6 +47880,39 @@
   {
    "type": "Feature",
    "properties": {
+    "Name": "Einfügens",
+    "Project_ID": "PV-SH-0125",
+    "Operator": "Lutzhorner Landstraße, LAIRM\nCONSULT GmbH",
+    "Element": "Solar Park",
+    "Type": "Dach-PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Barmstedt",
+    "District": "Kreis Pinneberg",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.barmstedt.de/fileadmin/bilder/Stadt_Barmstedt/FBIV/B-Plan_Nr._81_der_Stadt_Barmstedt_fuer_das_Gebiet_westlich_der__Lutzhorner_Landstrasse__und_suedlich_der_Strasse__Knueppeldamm_/03_Begruendung.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.766666666,
+     53.783333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Name": "Agri-PV-Park \nHeinzelberg",
     "Project_ID": "PV-SL-0002",
     "Operator": "N/A",
@@ -48670,12 +48971,12 @@
     "Project_ID": "PV-SN-0144",
     "Operator": "Haustechnik Bad Düben GmbH",
     "Element": "Solar Park",
-    "Type": "Freifläche",
-    "Status": "In Planung",
+    "Type": "Dach-PV",
+    "Status": "Genehmigt",
     "Aufstellungsbeschluss": true,
     "Aufstellungsbeschluss_Date": null,
-    "Phase": "Frühphase",
-    "Last_Decision": "Unklar",
+    "Phase": "Satzung/rechtskräftig",
+    "Last_Decision": "Inkrafttreten/Bekanntmachung",
     "Last_Decision_Date": null,
     "First_Decision_Date": null,
     "Municipality": "Bad Düben",
@@ -48686,7 +48987,8 @@
     "Location_Accuracy": "Ortsteil/Gemarkung",
     "Source_Links": [
      "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2026/Amtsblatt_Nr._5_vom_11.03.2026.pdf",
-     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2026/Amtsblatt_Nr._7_vom_15.04.2026.pdf"
+     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2026/Amtsblatt_Nr._7_vom_15.04.2026.pdf",
+     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2023/Amtsblatt_Nr._22_vom_15.11.2023.pdf"
     ]
    },
    "geometry": {
@@ -48842,13 +49144,13 @@
     "Aufstellungsbeschluss": true,
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Auslegung/Abwägung",
-    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision": "Unklar",
     "Last_Decision_Date": null,
     "First_Decision_Date": null,
     "Municipality": "Bad Düben",
     "District": "Nordsachsen",
     "State": "Sachsen",
-    "Area_ha": 24.0,
+    "Area_ha": 1.7,
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Ortsteil/Gemarkung",
     "Source_Links": [
@@ -48858,7 +49160,8 @@
      "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2024/Amtsblatt_Nr._16_vom14.8.2024.pdf",
      "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2024/Amtsblatt_Nr._18_vom_11.9.2024.pdf",
      "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2024/Amtsblatt_Nr_21_vom_30.10.2024.pdf",
-     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2023/Amtsblatt_Nr._7_vom_19.4.2023.pdf"
+     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2023/Amtsblatt_Nr._7_vom_19.4.2023.pdf",
+     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2023/Amtsblatt.pdf"
     ]
    },
    "geometry": {
@@ -48932,6 +49235,39 @@
     "coordinates": [
      12.54617,
      50.89578
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Schöne",
+    "Project_ID": "PV-SN-0184",
+    "Operator": "Büro Knoblich GmbH",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Bad Düben",
+    "District": "Nordsachsen",
+    "State": "Sachsen",
+    "Area_ha": 24.0,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2023/Amtsblatt.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.52947,
+     51.58182
     ]
    }
   },
@@ -52727,6 +53063,39 @@
     "coordinates": [
      10.0721,
      51.36243
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Photovoltaikfreiflächenanlage \nSeebergen",
+    "Project_ID": "PV-TH-0135",
+    "Operator": "N/A",
+    "Element": "Solar Park",
+    "Type": "Freifläche",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2039-12-31",
+    "Phase": "Frühphase",
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2039-12-31",
+    "First_Decision_Date": "2039-12-31",
+    "Municipality": "Drei Gleichen",
+    "District": "Gotha",
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.gemeinde-drei-gleichen.de/fileadmin/user_upload/12-Dezember_2019.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7992,
+     50.92077
     ]
    }
   }
