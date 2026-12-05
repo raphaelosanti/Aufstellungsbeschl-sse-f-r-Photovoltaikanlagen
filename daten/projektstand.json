@@ -1075,6 +1075,30 @@
 "aufstellung": false,
 "phase": "Unklar"
 },
+"PV-BB-0306": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BB-0307": {
+"aufstellung": false,
+"phase": "Auslegung/Abwägung"
+},
+"PV-BB-0308": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BB-0309": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BB-0310": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BB-0311": {
+"aufstellung": false,
+"phase": "Unklar"
+},
 "PV-BW-0001": {
 "aufstellung": false,
 "phase": "Unklar"
@@ -3251,14 +3275,6 @@
 "aufstellung": false,
 "phase": "Satzung/rechtskräftig"
 },
-"PV-BW-0573": {
-"aufstellung": true,
-"phase": "Auslegung/Abwägung"
-},
-"PV-BW-0574": {
-"aufstellung": true,
-"phase": "Frühphase"
-},
 "PV-BW-0575": {
 "aufstellung": false,
 "phase": "Auslegung/Abwägung"
@@ -3314,6 +3330,58 @@
 "PV-BW-0588": {
 "aufstellung": true,
 "phase": "Frühphase"
+},
+"PV-BW-0589": {
+"aufstellung": false,
+"phase": "Auslegung/Abwägung"
+},
+"PV-BW-0590": {
+"aufstellung": true,
+"phase": "Auslegung/Abwägung"
+},
+"PV-BW-0591": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BW-0592": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BW-0593": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BW-0594": {
+"aufstellung": false,
+"phase": "Frühphase"
+},
+"PV-BW-0595": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BW-0596": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BW-0597": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BW-0598": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BW-0599": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BW-0600": {
+"aufstellung": false,
+"phase": "Satzung/rechtskräftig"
+},
+"PV-BW-0601": {
+"aufstellung": false,
+"phase": "Unklar"
 },
 "PV-BY-0001": {
 "aufstellung": true,
@@ -3828,7 +3896,7 @@
 "phase": "Frühphase"
 },
 "PV-BY-0144": {
-"aufstellung": false,
+"aufstellung": true,
 "phase": "Auslegung/Abwägung"
 },
 "PV-BY-0145": {
@@ -4145,7 +4213,7 @@
 },
 "PV-BY-0236": {
 "aufstellung": false,
-"phase": "Unklar"
+"phase": "Frühphase"
 },
 "PV-BY-0237": {
 "aufstellung": true,
@@ -5495,18 +5563,6 @@
 "aufstellung": false,
 "phase": "Unklar"
 },
-"PV-BY-0619": {
-"aufstellung": false,
-"phase": "Frühphase"
-},
-"PV-BY-0620": {
-"aufstellung": false,
-"phase": "Frühphase"
-},
-"PV-BY-0621": {
-"aufstellung": false,
-"phase": "Unklar"
-},
 "PV-BY-0623": {
 "aufstellung": true,
 "phase": "Frühphase"
@@ -5853,7 +5909,7 @@
 },
 "PV-BY-0711": {
 "aufstellung": false,
-"phase": "Unklar"
+"phase": "Satzung/rechtskräftig"
 },
 "PV-BY-0712": {
 "aufstellung": false,
@@ -5896,7 +5952,7 @@
 "phase": "Unklar"
 },
 "PV-BY-0723": {
-"aufstellung": false,
+"aufstellung": true,
 "phase": "Frühphase"
 },
 "PV-BY-0724": {
@@ -6687,10 +6743,6 @@
 "aufstellung": false,
 "phase": "Satzung/rechtskräftig"
 },
-"PV-BY-0925": {
-"aufstellung": true,
-"phase": "Frühphase"
-},
 "PV-BY-0926": {
 "aufstellung": true,
 "phase": "Frühphase"
@@ -7055,10 +7107,6 @@
 "aufstellung": true,
 "phase": "Frühphase"
 },
-"PV-BY-1018": {
-"aufstellung": true,
-"phase": "Frühphase"
-},
 "PV-BY-1019": {
 "aufstellung": false,
 "phase": "Unklar"
@@ -7071,22 +7119,6 @@
 "aufstellung": true,
 "phase": "Frühphase"
 },
-"PV-BY-1022": {
-"aufstellung": true,
-"phase": "Frühphase"
-},
-"PV-BY-1023": {
-"aufstellung": false,
-"phase": "Auslegung/Abwägung"
-},
-"PV-BY-1024": {
-"aufstellung": true,
-"phase": "Frühphase"
-},
-"PV-BY-1025": {
-"aufstellung": true,
-"phase": "Frühphase"
-},
 "PV-BY-1026": {
 "aufstellung": false,
 "phase": "Unklar"
@@ -7094,14 +7126,6 @@
 "PV-BY-1027": {
 "aufstellung": false,
 "phase": "Auslegung/Abwägung"
-},
-"PV-BY-1028": {
-"aufstellung": false,
-"phase": "Unklar"
-},
-"PV-BY-1029": {
-"aufstellung": true,
-"phase": "Frühphase"
 },
 "PV-BY-1030": {
 "aufstellung": true,
@@ -7115,10 +7139,6 @@
 "aufstellung": true,
 "phase": "Frühphase"
 },
-"PV-BY-1033": {
-"aufstellung": false,
-"phase": "Satzung/rechtskräftig"
-},
 "PV-BY-1034": {
 "aufstellung": true,
 "phase": "Frühphase"
@@ -7126,10 +7146,6 @@
 "PV-BY-1035": {
 "aufstellung": false,
 "phase": "Unklar"
-},
-"PV-BY-1036": {
-"aufstellung": false,
-"phase": "Frühphase"
 },
 "PV-BY-1037": {
 "aufstellung": false,
@@ -7164,10 +7180,6 @@
 "phase": "Satzung/rechtskräftig"
 },
 "PV-BY-1045": {
-"aufstellung": false,
-"phase": "Unklar"
-},
-"PV-BY-1046": {
 "aufstellung": false,
 "phase": "Unklar"
 },
@@ -7303,15 +7315,7 @@
 "aufstellung": false,
 "phase": "Unklar"
 },
-"PV-BY-1080": {
-"aufstellung": false,
-"phase": "Unklar"
-},
 "PV-BY-1081": {
-"aufstellung": false,
-"phase": "Unklar"
-},
-"PV-BY-1082": {
 "aufstellung": false,
 "phase": "Unklar"
 },
@@ -7330,6 +7334,354 @@
 "PV-BY-1086": {
 "aufstellung": true,
 "phase": "Frühphase"
+},
+"PV-BY-1087": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1088": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1089": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1090": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1091": {
+"aufstellung": false,
+"phase": "Auslegung/Abwägung"
+},
+"PV-BY-1092": {
+"aufstellung": false,
+"phase": "Auslegung/Abwägung"
+},
+"PV-BY-1093": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1094": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1095": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1096": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1097": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1098": {
+"aufstellung": false,
+"phase": "Auslegung/Abwägung"
+},
+"PV-BY-1099": {
+"aufstellung": false,
+"phase": "Auslegung/Abwägung"
+},
+"PV-BY-1100": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1101": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1102": {
+"aufstellung": false,
+"phase": "Frühphase"
+},
+"PV-BY-1103": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1104": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1105": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1106": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1107": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1108": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1109": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1110": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1111": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1112": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1113": {
+"aufstellung": false,
+"phase": "Satzung/rechtskräftig"
+},
+"PV-BY-1114": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1115": {
+"aufstellung": false,
+"phase": "Frühphase"
+},
+"PV-BY-1116": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1117": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1118": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1119": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1120": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1121": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1122": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1123": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1124": {
+"aufstellung": false,
+"phase": "Satzung/rechtskräftig"
+},
+"PV-BY-1125": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1126": {
+"aufstellung": false,
+"phase": "Frühphase"
+},
+"PV-BY-1127": {
+"aufstellung": false,
+"phase": "Auslegung/Abwägung"
+},
+"PV-BY-1128": {
+"aufstellung": false,
+"phase": "Frühphase"
+},
+"PV-BY-1129": {
+"aufstellung": false,
+"phase": "Frühphase"
+},
+"PV-BY-1130": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1131": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1132": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1133": {
+"aufstellung": false,
+"phase": "Satzung/rechtskräftig"
+},
+"PV-BY-1134": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1135": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1136": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1137": {
+"aufstellung": false,
+"phase": "Satzung/rechtskräftig"
+},
+"PV-BY-1138": {
+"aufstellung": false,
+"phase": "Satzung/rechtskräftig"
+},
+"PV-BY-1139": {
+"aufstellung": true,
+"phase": "Satzung/rechtskräftig"
+},
+"PV-BY-1140": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1141": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1142": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1143": {
+"aufstellung": false,
+"phase": "Auslegung/Abwägung"
+},
+"PV-BY-1144": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1145": {
+"aufstellung": false,
+"phase": "Auslegung/Abwägung"
+},
+"PV-BY-1146": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1147": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1148": {
+"aufstellung": false,
+"phase": "Auslegung/Abwägung"
+},
+"PV-BY-1149": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1150": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1151": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1152": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1153": {
+"aufstellung": false,
+"phase": "Satzung/rechtskräftig"
+},
+"PV-BY-1154": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1155": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1156": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1157": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1158": {
+"aufstellung": false,
+"phase": "Auslegung/Abwägung"
+},
+"PV-BY-1159": {
+"aufstellung": false,
+"phase": "Frühphase"
+},
+"PV-BY-1160": {
+"aufstellung": false,
+"phase": "Frühphase"
+},
+"PV-BY-1161": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1162": {
+"aufstellung": false,
+"phase": "Frühphase"
+},
+"PV-BY-1163": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1164": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1165": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1166": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1167": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1168": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-BY-1169": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1170": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1171": {
+"aufstellung": false,
+"phase": "Frühphase"
+},
+"PV-BY-1172": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-BY-1173": {
+"aufstellung": false,
+"phase": "Unklar"
 },
 "PV-HE-0001": {
 "aufstellung": false,
@@ -7876,6 +8228,14 @@
 "phase": "Frühphase"
 },
 "PV-HE-0178": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-HE-0179": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-HE-0180": {
 "aufstellung": true,
 "phase": "Frühphase"
 },
@@ -8453,7 +8813,19 @@
 },
 "PV-MV-0158": {
 "aufstellung": false,
-"phase": "Unklar"
+"phase": "Auslegung/Abwägung"
+},
+"PV-MV-0159": {
+"aufstellung": false,
+"phase": "Auslegung/Abwägung"
+},
+"PV-MV-0160": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"PV-MV-0161": {
+"aufstellung": true,
+"phase": "Frühphase"
 },
 "PV-NI-0001": {
 "aufstellung": true,
@@ -10951,6 +11323,18 @@
 "aufstellung": true,
 "phase": "Frühphase"
 },
+"PV-NW-0233": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-NW-0234": {
+"aufstellung": false,
+"phase": "Auslegung/Abwägung"
+},
+"PV-NW-0235": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
 "PV-RP-0001": {
 "aufstellung": true,
 "phase": "Frühphase"
@@ -13037,9 +13421,13 @@
 },
 "PV-RP-0543": {
 "aufstellung": false,
-"phase": "Unklar"
+"phase": "Auslegung/Abwägung"
 },
 "PV-RP-0544": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"PV-RP-0545": {
 "aufstellung": false,
 "phase": "Unklar"
 },
@@ -13563,6 +13951,10 @@
 "aufstellung": false,
 "phase": "Satzung/rechtskräftig"
 },
+"PV-SL-0014": {
+"aufstellung": false,
+"phase": "Auslegung/Abwägung"
+},
 "PV-SN-0001": {
 "aufstellung": false,
 "phase": "Unklar"
@@ -14068,6 +14460,10 @@
 "phase": "Auslegung/Abwägung"
 },
 "PV-SN-0186": {
+"aufstellung": false,
+"phase": "Satzung/rechtskräftig"
+},
+"PV-SN-0187": {
 "aufstellung": false,
 "phase": "Unklar"
 },
@@ -15010,5 +15406,9 @@
 "PV-TH-0137": {
 "aufstellung": false,
 "phase": "Auslegung/Abwägung"
+},
+"PV-TH-0138": {
+"aufstellung": true,
+"phase": "Frühphase"
 }
 }
