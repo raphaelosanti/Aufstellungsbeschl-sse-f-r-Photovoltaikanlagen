@@ -22,8 +22,8 @@ Ausgabe (Ordner entdeckung/):
   mastr_bericht.md      Zusammenfassung je Bundesland und Kategorie
 
 Aufruf:
-  python mastr_abgleich.py --db ~/.open-MaStR/data/sqlite/open-mastr.db
-  python mastr_abgleich.py --csv solar.csv        # Testmodus
+  python src/mastr_abgleich.py --db ~/.open-MaStR/data/sqlite/open-mastr.db
+  python src/mastr_abgleich.py --csv solar.csv        # Testmodus
 """
 from __future__ import annotations
 

@@ -11,7 +11,7 @@ wird er verworfen (und nicht erneut gesammelt). Ist Gemini unsicher, bleibt der 
 Gratis-Kontingente sind knapp: Anfragen laufen mit fester Rate (--pro-minute), bei 429 wird gewartet, ist das Tageskontingent
 erschöpft, endet der Lauf sauber. Jeder Eintrag wird nur einmal je 90 Tage bearbeitet; der nächste Start macht weiter.
 
-Aufruf:  python phase_gemini.py [--land Bayern] [--max-minuten 150] [--pro-minute 8] [--parallel 4] [--probe]
+Aufruf:  python src/phase_gemini.py [--land Bayern] [--max-minuten 150] [--pro-minute 8] [--parallel 4] [--probe]
 Benötigt die Umgebungsvariable GEMINI_API_KEY.
 """
 from __future__ import annotations

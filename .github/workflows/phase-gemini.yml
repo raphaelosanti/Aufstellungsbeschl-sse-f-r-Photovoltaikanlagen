@@ -42,7 +42,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PV_KONTAKT: ${{ vars.PV_KONTAKT }}
         run: |
-          python phase_gemini.py --land "${{ inputs.land }}" --probe "${{ inputs.probe }}" \
+          python src/phase_gemini.py --land "${{ inputs.land }}" --probe "${{ inputs.probe }}" \
             --pro-minute "${{ inputs.pro_minute }}" --max-minuten 150 --parallel 4
       - name: Ergebnis committen
         if: always()

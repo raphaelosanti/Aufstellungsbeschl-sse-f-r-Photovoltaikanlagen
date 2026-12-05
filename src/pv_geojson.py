@@ -7,8 +7,8 @@ das Netzausbauplan-GeoJSON (Stromnetz Hamburg) an: Name, Operator, Element, Type
 damit beide Dateien in derselben Auswertung nebeneinander verwendet werden können.
 
 Aufruf:
-    python pv_geojson.py ausgabe/PV_Beschluesse_Gesamt.xlsx ausgabe/PV_Beschluesse.geojson
-    python pv_geojson.py ausgabe/PV_Beschluesse_Gesamt.xlsx ausgabe/PV_Aufstellungsbeschluesse.geojson --nur-aufstellung
+    python src/pv_geojson.py ausgabe/PV_Beschluesse_Gesamt.xlsx ausgabe/PV_Beschluesse.geojson
+    python src/pv_geojson.py ausgabe/PV_Beschluesse_Gesamt.xlsx ausgabe/PV_Aufstellungsbeschluesse.geojson --nur-aufstellung
 """
 from __future__ import annotations
 

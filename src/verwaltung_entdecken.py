@@ -12,7 +12,7 @@ Ausgabe: quellen_verwaltung.csv (gleiches Format wie quellen_homepage.csv).
   * Landkreise/kreisfreie Städte: über den Kreisschlüssel (P439 mit 5 Stellen), Land aus den ersten zwei Ziffern
   * Gemeindeverbände und Planungsverbände: über die Klasse (P31) mit deutscher Bezeichnung, Land über P131+
 
-Aufruf:  python verwaltung_entdecken.py
+Aufruf:  python src/verwaltung_entdecken.py
 Das Protokoll nennt die Zahl der Treffer je Art; liefert eine Abfrage nichts, steht das dort (kein Abbruch).
 """
 from __future__ import annotations

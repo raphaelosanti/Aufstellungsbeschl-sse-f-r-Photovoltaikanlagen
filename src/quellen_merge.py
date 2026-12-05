@@ -8,7 +8,7 @@ Dieses Skript übernimmt aus jedem Shard ausschließlich die Zeilen des eigenen 
 und lässt alles andere (andere Länder, manuelle Zeilen) unverändert.
 
 Aufruf:
-    python quellen_merge.py --shards shards --laender "Brandenburg=brandenburg" "Bayern=bayern" ...
+    python src/quellen_merge.py --shards shards --laender "Brandenburg=brandenburg" "Bayern=bayern" ...
 """
 from __future__ import annotations
 

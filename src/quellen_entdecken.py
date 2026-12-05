@@ -14,9 +14,9 @@ Was sich gegenüber v1 ändert:
  * Mehrere Bundesländer: --land alle (Reihenfolge: Brandenburg zuerst).
 
 Aufruf:
-    python quellen_entdecken.py --land Brandenburg --budget 50      # Test
-    python quellen_entdecken.py --land alle --budget 300            # alle Länder, schrittweise
-    python quellen_entdecken.py --nur-gemeinden                     # nur Tabelle/Koordinaten aktualisieren
+    python src/quellen_entdecken.py --land Brandenburg --budget 50      # Test
+    python src/quellen_entdecken.py --land alle --budget 300            # alle Länder, schrittweise
+    python src/quellen_entdecken.py --nur-gemeinden                     # nur Tabelle/Koordinaten aktualisieren
 """
 from __future__ import annotations
 

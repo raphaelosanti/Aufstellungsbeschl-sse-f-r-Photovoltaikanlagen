@@ -83,7 +83,7 @@ jobs:
         run: |
           EXTRA=""
           if [ "${{ inputs.kein_ris_erneut }}" = "true" ]; then EXTRA="--kein-ris-erneut"; fi
-          python quellen_entdecken.py \
+          python src/quellen_entdecken.py \
             --land "${{ matrix.land }}" \
             --budget ${{ inputs.budget || '700' }} --parallel 8 --max-minuten 280 $EXTRA
       - name: Ergebnis dieses Landes ablegen
@@ -131,9 +131,9 @@ jobs:
           done
           LAENDER=$(python3 -c "import json,os; print('\n'.join(x['land']+'='+x['slug'] for x in json.loads(os.environ['MATRIX'])['include']))")
           mapfile -t ARGS <<< "$LAENDER"
-          python quellen_merge.py --shards shards --laender "${ARGS[@]}"
+          python src/quellen_merge.py --shards shards --laender "${ARGS[@]}"
       - name: Abdeckung und Plattform-Ranking auswerten
-        run: python ris_betreiber.py
+        run: python src/ris_betreiber.py
       - name: Ergebnis committen
         run: |
           git config user.name "github-actions"

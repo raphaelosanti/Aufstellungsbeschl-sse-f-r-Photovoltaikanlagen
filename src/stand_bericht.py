@@ -10,7 +10,7 @@ Liest nur Dateien des Repos (daten/, quellen_*.csv, entdeckung/mastr_gemeinden.c
   daten/ereignisse.csv     Protokoll: neue Projekte, erkannte Aufstellungsbeschlüsse, Phasenwechsel
   daten/projektstand.json  letzter bekannter Stand je Projekt (Vergleichsbasis für die Ereignisse)
 
-Aufruf (am Ende jedes Laufs):  python stand_bericht.py
+Aufruf (am Ende jedes Laufs):  python src/stand_bericht.py
 Beim ersten Aufruf werden vorhandene Projekte nur als Ausgangsstand übernommen, nicht als Ereignis gemeldet.
 
 Trefferquote: Die Erwartung kommt aus dem Marktstammdatenregister (MaStR): Gemeinden mit Freiflächen-PV ab 1 MW,

@@ -14,8 +14,8 @@ Schreibt:
   entdeckung/abdeckung.md    Bericht (Länderübersicht, Plattformen, Adapter-Ranking)
 
 Aufruf:
-    python ris_betreiber.py
-    python ris_betreiber.py --gemeinden daten/gemeinden.csv --quellen quellen_alle.csv
+    python src/ris_betreiber.py
+    python src/ris_betreiber.py --gemeinden daten/gemeinden.csv --quellen quellen_alle.csv
 Nur Standardbibliothek, kein Netzwerkzugriff.
 """
 from __future__ import annotations
