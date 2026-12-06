@@ -1,7 +1,7 @@
 name: Amt-Zuordnung und Lücken-Suche
 
 # Ordnet Gemeinden ihrem Amt / ihrer Verbandsgemeinde zu (Wikidata) und sucht für die MaStR-Lücken
-# (entdeckung/mastr_luecken.csv) gezielt die Amtsblatt-/Bekanntmachungsseiten, auch beim Amt. Ergänzt quellen_amtsblatt.csv.
+# (entdeckung/mastr_luecken.csv) gezielt die Amtsblatt-/Bekanntmachungsseiten, auch beim Amt. Ergänzt quellen/amtsblatt.csv.
 
 on:
   workflow_dispatch:
@@ -35,6 +35,6 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add quellen_alle.csv quellen_amtsblatt.csv daten/gemeinde_amt.csv daten/luecken_geprueft.json entdeckung/luecken_diagnose.csv entdeckung/luecken_diagnose.md
+          git add quellen/alle.csv quellen/amtsblatt.csv daten/gemeinde_amt.csv daten/luecken_geprueft.json entdeckung/luecken_diagnose.csv entdeckung/luecken_diagnose.md
           git commit -m "Amt-Zuordnung und Amtsblatt-Quellen für MaStR-Lücken" || echo "nichts zu committen"
           for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break || sleep 5; done

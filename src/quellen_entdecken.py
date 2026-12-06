@@ -23,7 +23,7 @@ Quellen-Entdeckung für das PV-Beschlussregister (v2, inkrementell)
 ==================================================================
 
 Was sich gegenüber v1 ändert:
- * Ergebnis wird direkt in die Master-Liste quellen_alle.csv eingemischt (kein Hand-Kopieren mehr);
+ * Ergebnis wird direkt in die Master-Liste quellen/alle.csv eingemischt (kein Hand-Kopieren mehr);
    bestehende/manuelle Zeilen bleiben erhalten (auch auskommentierte "# ..."-Zeilen).
  * daten/gemeinden.csv = Gemeinde-Tabelle mit Koordinaten (Wikidata P625) UND Prüfstatus je Gemeinde.
    Daraus bezieht pv_hilfen.py die Koordinaten (kein Nominatim-Zwang mehr).
@@ -293,15 +293,15 @@ def homepage_liste(tab: dict, laender: list[str], pfad: str) -> None:
 def main_entdecken() -> int:
     ap = argparse.ArgumentParser(description=_DOC_entdecken, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--land", nargs="+", default=["Brandenburg"], choices=sorted(BUNDESLAENDER) + ["alle"])
-    ap.add_argument("--quellen", default="quellen_alle.csv", help="Master-Liste (wird fortgeschrieben)")
-    ap.add_argument("--seed", default="quellen_brandenburg.csv", help="wird einmalig übernommen, falls Master fehlt")
+    ap.add_argument("--quellen", default="quellen/alle.csv", help="Master-Liste (wird fortgeschrieben)")
+    ap.add_argument("--seed", default="quellen/brandenburg.csv", help="wird einmalig übernommen, falls Master fehlt")
     ap.add_argument("--gemeinden", default=os.path.join("daten", "gemeinden.csv"))
     ap.add_argument("--budget", type=int, default=0, help="max. neu geprüfte Gemeinden pro Lauf (0 = alle)")
     ap.add_argument("--recheck-tage", type=int, default=90, help="ohne RIS gefundene Gemeinden erst nach X Tagen erneut")
     ap.add_argument("--raten", action="store_true", help="auch typische Subdomains/Pfade probieren")
     ap.add_argument("--kein-ris-erneut", action="store_true",
                     help="Gemeinden mit Status kein_ris unabhängig vom Alter erneut prüfen (nach Erkennungs-Verbesserung)")
-    ap.add_argument("--homepage-quellen", default="quellen_homepage.csv",
+    ap.add_argument("--homepage-quellen", default="quellen/homepage.csv",
                     help="Liste der Gemeinden ohne RIS, deren Homepage nach Bekanntmachungen durchsucht wird")
     ap.add_argument("--nur-gemeinden", action="store_true", help="nur Gemeindetabelle (Koordinaten) aktualisieren")
     ap.add_argument("--pause", type=float, default=0.7)
@@ -452,7 +452,7 @@ def main_entdecken() -> int:
 # Führt die Ergebnisse der parallelen Länder-Läufe (quellen-entdecken.yml) zusammen.
 #
 # Jeder Länder-Job startet vom Stand im Repo, arbeitet NUR sein Bundesland ab und liefert seine
-# beiden Dateien (quellen_alle.csv, daten/gemeinden.csv) als Artefakt ab:  <shards>/<slug>/...
+# beiden Dateien (quellen/alle.csv, daten/gemeinden.csv) als Artefakt ab:  <shards>/<slug>/...
 # Dieses Skript übernimmt aus jedem Shard ausschließlich die Zeilen des eigenen Bundeslands
 # und lässt alles andere (andere Länder, manuelle Zeilen) unverändert.
 #
@@ -468,9 +468,9 @@ def main_merge() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--shards", default="shards")
     ap.add_argument("--laender", nargs="+", required=True, help='"Bundesland=slug" je Land, das gelaufen ist')
-    ap.add_argument("--quellen", default="quellen_alle.csv")
+    ap.add_argument("--quellen", default="quellen/alle.csv")
     ap.add_argument("--gemeinden", default=os.path.join("daten", "gemeinden.csv"))
-    ap.add_argument("--homepage", default="quellen_homepage.csv")
+    ap.add_argument("--homepage", default="quellen/homepage.csv")
     a = ap.parse_args()
 
     quellen = [{k: (r.get(k) or "") for k in QUELLEN_FELDER} for r in lade_csv(a.quellen)]
@@ -514,7 +514,7 @@ def main_merge() -> int:
 # RIS-Betreiber-Auswertung für das PV-Beschlussregister
 # =====================================================
 #
-# Liest daten/gemeinden.csv (und quellen_alle.csv) und beantwortet:
+# Liest daten/gemeinden.csv (und quellen/alle.csv) und beantwortet:
 #   * Welche Plattform (SessionNet, ALLRIS, ratsinfo-online.net, ...) steckt hinter dem RIS?
 #   * Wie viele Gemeinden teilen sich denselben Betreiber (Amt, Verbandsgemeinde, Dienstleister)?
 #   * Wo sind die Lücken (nicht geprüft / kein RIS / gesperrt) je Bundesland?
@@ -526,7 +526,7 @@ def main_merge() -> int:
 #
 # Aufruf:
 #     python src/quellen_entdecken.py ris
-#     python src/quellen_entdecken.py ris --gemeinden daten/gemeinden.csv --quellen quellen_alle.csv
+#     python src/quellen_entdecken.py ris --gemeinden daten/gemeinden.csv --quellen quellen/alle.csv
 # Nur Standardbibliothek, kein Netzwerkzugriff.
 
 #!/usr/bin/env python3
@@ -579,7 +579,7 @@ def lade(pfad: str) -> list[dict]:
 def main_ris() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--gemeinden", default="daten/gemeinden.csv")
-    ap.add_argument("--quellen", default="quellen_alle.csv")
+    ap.add_argument("--quellen", default="quellen/alle.csv")
     ap.add_argument("--out", default="entdeckung")
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
@@ -661,7 +661,7 @@ def main_ris() -> int:
 
 # Befehl hessen: Verzeichnis Bebauungsplaene im Verfahren (Hessen)
 _DOC_hessen = """
-Hessen: Verzeichnis "Bebauungspläne im Verfahren"  ->  quellen_verzeichnis.csv  (typ = "homepage")
+Hessen: Verzeichnis "Bebauungspläne im Verfahren"  ->  quellen/verzeichnis.csv  (typ = "homepage")
 =================================================================================================
 
 bauleitplanung.hessen.de führt je Gemeinde (alphabetisch, A bis Z) Links zu "Bebauungsplan im Verfahren" auf die Seiten
@@ -702,7 +702,7 @@ def parse_seite(html: str, basis: str) -> tuple[list[tuple[str, str]], list[str]
 
 def main_hessen() -> int:
     ap = argparse.ArgumentParser(description=_DOC_hessen, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--out", default="quellen_verzeichnis.csv")
+    ap.add_argument("--out", default="quellen/verzeichnis.csv")
     ap.add_argument("--pause", type=float, default=1.0)
     a = ap.parse_args()
     import pv_beschluesse as pv
@@ -735,7 +735,7 @@ def main_hessen() -> int:
 
 # Befehl amtsblatt: Amtsblatt-Seiten der Gemeinden finden
 _DOC_amtsblatt = """
-Amtsblatt-Seiten der Gemeinden finden  ->  quellen_amtsblatt.csv  (typ = "amtsblatt")
+Amtsblatt-Seiten der Gemeinden finden  ->  quellen/amtsblatt.csv  (typ = "amtsblatt")
 =====================================================================================
 
 Für Gemeinden ohne RIS (oder mit durch robots.txt gesperrtem RIS) wird die Startseite abgerufen und nach einem Link
@@ -786,7 +786,7 @@ def beste_verlinkung(html: str, basis: str) -> str | None:
 def main_amtsblatt() -> int:
     ap = argparse.ArgumentParser(description=_DOC_amtsblatt, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--gemeinden", default=os.path.join("daten", "gemeinden.csv"))
-    ap.add_argument("--out", default="quellen_amtsblatt.csv")
+    ap.add_argument("--out", default="quellen/amtsblatt.csv")
     ap.add_argument("--stand", default=os.path.join("daten", "amtsblatt_geprueft.json"))
     ap.add_argument("--land", nargs="+", default=["alle"])
     ap.add_argument("--budget", type=int, default=2000)
@@ -848,7 +848,7 @@ def main_amtsblatt() -> int:
 # führen oft Listen der Bauleitplanverfahren ihrer Gemeinden. Diese Stellen werden hier aus Wikidata geholt
 # und für den Homepage-Crawler (adapter.py) als eigene Quellen angelegt.
 #
-# Ausgabe: quellen_verwaltung.csv (gleiches Format wie quellen_homepage.csv).
+# Ausgabe: quellen/verwaltung.csv (gleiches Format wie quellen/homepage.csv).
 #   * Landkreise/kreisfreie Städte: über den Kreisschlüssel (P439 mit 5 Stellen), Land aus den ersten zwei Ziffern
 #   * Gemeindeverbände und Planungsverbände: über die Klasse (P31) mit deutscher Bezeichnung, Land über P131+
 #
@@ -871,7 +871,7 @@ KLASSEN = [
     "Regionaler Planungsverband", "Regionale Planungsgemeinschaft", "Planungsverband", "Planungsregion",
     "Regionalverband",
 ]
-ANDERE_LISTEN = ("quellen_homepage.csv", "quellen_verzeichnis.csv", "quellen_ihk.csv", "quellen_amtsblatt.csv")
+ANDERE_LISTEN = ("quellen/homepage.csv", "quellen/verzeichnis.csv", "quellen/ihk.csv", "quellen/amtsblatt.csv")
 
 
 def sparql(query: str) -> list[dict]:
@@ -1000,11 +1000,11 @@ def host(url: str) -> str:
 
 def main_verwaltung() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out", default="quellen_verwaltung.csv")
+    ap.add_argument("--out", default="quellen/verwaltung.csv")
     a = ap.parse_args()
 
     bekannt = set()
-    for f in ANDERE_LISTEN + ("quellen_alle.csv",):
+    for f in ANDERE_LISTEN + ("quellen/alle.csv",):
         if os.path.exists(f):
             with open(f, encoding="utf-8", newline="") as fh:
                 bekannt |= {host(r["url"]) for r in csv.DictReader(fh) if r.get("url")}

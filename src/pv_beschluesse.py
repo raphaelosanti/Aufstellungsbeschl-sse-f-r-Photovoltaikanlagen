@@ -9,16 +9,16 @@ ergänzt Koordinaten (Längen-/Breitengrad) und schreibt eine Excel-Datei mit de
 Tabellen "Projekte" und "Beschluesse".
 
 Neu in v2:
-  * Bestand liegt in daten/ (beschluesse_<land>.jsonl + marken_<land>.json) und wird committet.
+  * Bestand liegt in daten/ (beschluesse/<land>.jsonl + marken/<land>.json) und wird committet.
     Ein Lauf verarbeitet nur Neues (bekannte Vorlagen und verworfene werden übersprungen,
     SessionNet geht nur bis zur Marke des letzten Laufs zurück).
   * Koordinaten über lokale Tabellen (daten/gemeinden.csv aus quellen_entdecken.py + GeoNames),
     Nominatim nur optional (--nominatim). Fehlschläge werden mit Grund geloggt.
-  * Quellenliste quellen_alle.csv (wird von quellen_entdecken.py fortgeschrieben), Filter --land.
+  * Quellenliste quellen/alle.csv (wird von quellen_entdecken.py fortgeschrieben), Filter --land.
   * --nur-export baut ein Excel aus dem Bestand ALLER Länder.
 
 Aufruf:
-    python src/pv_beschluesse.py --quellen quellen_alle.csv --land Brandenburg --seit 2023-01-01
+    python src/pv_beschluesse.py --quellen quellen/alle.csv --land Brandenburg --seit 2023-01-01
     python src/pv_beschluesse.py --llm gemini            # GEMINI_API_KEY setzen
     python src/pv_beschluesse.py --nur-export --out PV_Beschluesse_Gesamt.xlsx
     python src/pv_beschluesse.py --kein-geocode          # ohne Koordinaten
@@ -1151,7 +1151,7 @@ def sammle_quelle(http, q: Quelle, a, z: Zustand, geo, protokoll: list) -> None:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--quellen", default="quellen_alle.csv")
+    ap.add_argument("--quellen", default="quellen/alle.csv")
     ap.add_argument("--land", nargs="+", help="nur Quellen dieser Bundesländer (Standard: alle in der Liste)")
     ap.add_argument("--seit", default="2022-01-01", help="nur Vorlagen ab diesem Datum (YYYY-MM-DD)")
     ap.add_argument("--llm", choices=["keins", "gemini"], default="keins")

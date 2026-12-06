@@ -342,8 +342,10 @@ class Zustand:
     def __init__(self, verzeichnis: str, land: str):
         os.makedirs(verzeichnis, exist_ok=True)
         s = _slug(land)
-        self.pfad = os.path.join(verzeichnis, f"beschluesse_{s}.jsonl")
-        self.marken_pfad = os.path.join(verzeichnis, f"marken_{s}.json")
+        self.pfad = os.path.join(verzeichnis, "beschluesse", f"{s}.jsonl")
+        self.marken_pfad = os.path.join(verzeichnis, "marken", f"{s}.json")
+        os.makedirs(os.path.dirname(self.pfad), exist_ok=True)
+        os.makedirs(os.path.dirname(self.marken_pfad), exist_ok=True)
         self.eintraege: dict[str, dict] = {}
         self.marken: dict[str, dict] = {}
         self.neu = 0
@@ -417,7 +419,7 @@ class Zustand:
     @staticmethod
     def alle_laender(verzeichnis: str) -> list[dict]:
         out = []
-        for p in sorted(glob.glob(os.path.join(verzeichnis, "beschluesse_*.jsonl"))):
+        for p in sorted(glob.glob(os.path.join(verzeichnis, "beschluesse", "*.jsonl"))):
             with open(p, encoding="utf-8") as f:
                 out += [json.loads(z) for z in f if z.strip()]
         return out

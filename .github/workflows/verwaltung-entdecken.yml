@@ -1,6 +1,6 @@
 name: Landkreise, Ämter und Planungsverbände finden
 
-# Legt quellen_verwaltung.csv an (Landkreise, Ämter/Verbandsgemeinden/Verwaltungsgemeinschaften, Regionale
+# Legt quellen/verwaltung.csv an (Landkreise, Ämter/Verbandsgemeinden/Verwaltungsgemeinschaften, Regionale
 # Planungsverbände aus Wikidata). Das Register liest sie mit dem Homepage-Crawler. Läuft wöchentlich, die Liste ändert sich selten.
 
 on:
@@ -35,6 +35,6 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add quellen_verwaltung.csv 2>/dev/null || true
+          git add quellen/verwaltung.csv 2>/dev/null || true
           git commit -m "Quellen: Landkreise, Ämter und Planungsverbände aktualisiert" || echo "nichts zu committen"
           for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break || sleep 5; done

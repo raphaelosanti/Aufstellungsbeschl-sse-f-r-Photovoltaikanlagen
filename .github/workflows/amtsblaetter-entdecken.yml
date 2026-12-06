@@ -1,8 +1,8 @@
 name: Amtsblätter und Hessen-Verzeichnis finden
 
 # Täglich, nach der Quellensuche. Ergänzt zwei Quellenlisten:
-#  - quellen_amtsblatt.csv: Amtsblatt-/Bekanntmachungsseiten der Gemeinden ohne RIS (Adapter adapter.py)
-#  - quellen_verzeichnis.csv: Seiten "Bebauungsplan im Verfahren" aus bauleitplanung.hessen.de (Homepage-Crawler)
+#  - quellen/amtsblatt.csv: Amtsblatt-/Bekanntmachungsseiten der Gemeinden ohne RIS (Adapter adapter.py)
+#  - quellen/verzeichnis.csv: Seiten "Bebauungsplan im Verfahren" aus bauleitplanung.hessen.de (Homepage-Crawler)
 
 on:
   schedule:
@@ -47,6 +47,6 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add quellen_verzeichnis.csv quellen_amtsblatt.csv daten/amtsblatt_geprueft.json 2>/dev/null || true
+          git add quellen/verzeichnis.csv quellen/amtsblatt.csv daten/amtsblatt_geprueft.json 2>/dev/null || true
           git commit -m "Amtsblatt- und Verzeichnis-Quellen aktualisiert" || echo "nichts zu committen"
           for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break || sleep 5; done

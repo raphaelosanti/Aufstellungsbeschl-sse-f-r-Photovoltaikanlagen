@@ -136,7 +136,7 @@ def phase_fuer(typen: set[str]) -> str:
 
 def lade_beschluesse(daten: str) -> list[dict]:
     out = []
-    for f in sorted(glob.glob(os.path.join(daten, "beschluesse_*.jsonl"))):
+    for f in sorted(glob.glob(os.path.join(daten, "beschluesse", "*.jsonl"))):
         with open(f, encoding="utf-8") as fh:
             for zeile in fh:
                 zeile = zeile.strip()
@@ -213,16 +213,16 @@ def main_stand() -> int:
     beschluesse = lade_beschluesse(a.daten)
     proj = projekte_aus(beschluesse)
     gem = lade_csv(os.path.join(a.daten, "gemeinden.csv"))
-    quellen = lade_csv("quellen_alle.csv")
+    quellen = lade_csv("quellen/alle.csv")
     homepage = []                                  # alle weiteren Quellenlisten (Homepage, Hessen-Verzeichnis, IHK, Amtsblatt)
-    for f in ("quellen_homepage.csv", "quellen_verzeichnis.csv", "quellen_ihk.csv", "quellen_amtsblatt.csv", "quellen_verwaltung.csv"):
+    for f in ("quellen/homepage.csv", "quellen/verzeichnis.csv", "quellen/ihk.csv", "quellen/amtsblatt.csv", "quellen/verwaltung.csv"):
         homepage += lade_csv(f)
     nach_typ = Counter((q.get("typ") or "?") for q in quellen + homepage)
     mastr = lade_csv(a.mastr)
 
     # --- Quellen: wann zuletzt gelaufen, wie viele Treffer ------------------------------------------
     zuletzt: dict[tuple[str, str], str] = {}
-    for f in glob.glob(os.path.join(a.daten, "marken_*.json")):
+    for f in glob.glob(os.path.join(a.daten, "marken", "*.json")):
         try:
             m = json.load(open(f, encoding="utf-8"))
         except (OSError, ValueError):
@@ -397,7 +397,7 @@ def main_stand() -> int:
     md += ["", "## Offene Hebel (Zahlen von heute)", "",
            f"- {kat['Quelle ohne Treffer']} MaStR-Gemeinden haben ein angebundenes RIS, aber keinen Treffer: Filter, "
            f"Zeitraum (ab 2022) und Adapter prüfen.",
-           f"- {kat['kein RIS']} MaStR-Gemeinden ohne erkanntes RIS: Homepage-Crawler (`quellen_homepage.csv`) und "
+           f"- {kat['kein RIS']} MaStR-Gemeinden ohne erkanntes RIS: Homepage-Crawler (`quellen/homepage.csv`) und "
            f"Amt-Zuordnung.",
            f"- {kat['ungeprüft']} MaStR-Gemeinden noch nie geprüft: Quellensuche läuft täglich weiter.",
            f"- {gz['ungeprüft']} Gemeinden insgesamt noch nie geprüft.",

@@ -27,7 +27,7 @@ from urllib.parse import urljoin, urlparse
 #   1. holt die Einwohnerzahlen aus Wikidata (daten/einwohner.csv),
 #   2. prüft für alle kreisfreien Städte und alle Gemeinden ab --ab Einwohnern ohne erkanntes RIS zusätzlich
 #      stadtnamenbasierte Adressen (ratsinfo.<stadt>.de, <stadt>.more-rubin1.de, ratsinfomanagement.net, …),
-#   3. trägt Funde in quellen_alle.csv und daten/gemeinden.csv ein,
+#   3. trägt Funde in quellen/alle.csv und daten/gemeinden.csv ein,
 #   4. schreibt entdeckung/staedte_bericht.md: was gefunden wurde und welche Städte weiter fehlen
 #      (mit Hinweis auf erreichbare, aber nicht erkannte Systeme zur manuellen Prüfung).
 
@@ -120,7 +120,7 @@ def main_staedte() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--ab", type=int, default=20000, help="Mindestgröße (Einwohner); kreisfreie Städte immer")
     ap.add_argument("--gemeinden", default=os.path.join("daten", "gemeinden.csv"))
-    ap.add_argument("--quellen", default="quellen_alle.csv")
+    ap.add_argument("--quellen", default="quellen/alle.csv")
     ap.add_argument("--einwohner", default=os.path.join("daten", "einwohner.csv"))
     ap.add_argument("--bericht", default=os.path.join("entdeckung", "staedte_bericht.md"))
     ap.add_argument("--parallel", type=int, default=8)
@@ -254,7 +254,7 @@ def main_staedte() -> int:
 #   2. sucht für die Lücken-Gemeinden (entdeckung/mastr_luecken.csv, Status kein_ris, noch keine Amtsblatt-Quelle)
 #      die Amtsblatt-/Bekanntmachungsseite auf der Gemeinde-Seite, deren Hauptseite UND der Seite des Amts,
 #      jeweils auch eine Ebene tiefer (Menüpunkte wie Rathaus/Bekanntmachungen/Aktuelles),
-#   3. trägt Funde in quellen_amtsblatt.csv ein (eine Amtsblatt-Seite gilt für alle Mitgliedsgemeinden; sie stehen im Hinweis,
+#   3. trägt Funde in quellen/amtsblatt.csv ein (eine Amtsblatt-Seite gilt für alle Mitgliedsgemeinden; sie stehen im Hinweis,
 #      damit die Lücken-Priorität greift).
 
 #!/usr/bin/env python3
@@ -366,8 +366,8 @@ def main_amt_zuordnung() -> int:
     ap.add_argument("--gemeinden", default=os.path.join("daten", "gemeinden.csv"))
     ap.add_argument("--luecken", default=os.path.join("entdeckung", "mastr_luecken.csv"))
     ap.add_argument("--zuordnung", default=os.path.join("daten", "gemeinde_amt.csv"))
-    ap.add_argument("--out", default="quellen_amtsblatt.csv")
-    ap.add_argument("--alle", default="quellen_alle.csv")
+    ap.add_argument("--out", default="quellen/amtsblatt.csv")
+    ap.add_argument("--alle", default="quellen/alle.csv")
     ap.add_argument("--bereich", choices=["luecken", "alle"], default="alle",
                     help="luecken: nur MaStR-Lücken; alle: zusätzlich alle übrigen Gemeinden ohne RIS und Amtsblatt-Quelle")
     ap.add_argument("--geprueft", default=os.path.join("daten", "luecken_geprueft.json"))
@@ -539,7 +539,7 @@ def main_amt_zuordnung() -> int:
 
     # --- Amtsblätter der Landkreise, in denen Lücken liegen (z. B. Baugenehmigungen im Kreisamtsblatt) ---------------
     lk_namen = {(norm_(r["landkreis"]), r["land"]) for r in luecken if r["landkreis"]}
-    kreise = [v for v in qe.lade_csv("quellen_verwaltung.csv") if v["hinweis"].startswith("Landkreis")
+    kreise = [v for v in qe.lade_csv("quellen/verwaltung.csv") if v["hinweis"].startswith("Landkreis")
               and any(k[1] == v["bundesland"] and k[0] and k[0] in norm_(v["name"]) for k in lk_namen)]
     lk_neu = 0
     if kreise and time.time() < ende:

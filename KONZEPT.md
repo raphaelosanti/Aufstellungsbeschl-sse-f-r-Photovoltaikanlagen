@@ -19,8 +19,8 @@ Ratsinformationssysteme (RIS) der Gemeinden, Ämter und Verbandsgemeinden. Darau
 Das Landesportal bauleitplanung.brandenburg.de verbietet automatisierten Zugriff und wird nicht abgefragt. robots.txt wird überall beachtet, pro Server gilt 1 Sekunde Pause.
 
 ## Ablauf
-1. `quellen_entdecken.py` findet je Gemeinde das RIS (Basis: `daten/gemeinden.csv`, 11.493 Gemeinden mit Koordinaten aus Wikidata) und schreibt `quellen_alle.csv`. Läuft sonntags über GitHub Actions, Budget 400 Gemeinden pro Lauf.
-2. `pv_beschluesse.py` ruft pro Bundesland die Quellen ab, filtert nach PV-Stichwörtern, extrahiert Gemeinde, Fläche, Leistung und Entwickler (Regeln oder Gemini) und ergänzt Koordinaten. Der Bestand liegt in `daten/beschluesse_<land>.jsonl`, es wird nur Neues verarbeitet. Läuft montags.
+1. `quellen_entdecken.py` findet je Gemeinde das RIS (Basis: `daten/gemeinden.csv`, 11.493 Gemeinden mit Koordinaten aus Wikidata) und schreibt `quellen/alle.csv`. Läuft sonntags über GitHub Actions, Budget 400 Gemeinden pro Lauf.
+2. `pv_beschluesse.py` ruft pro Bundesland die Quellen ab, filtert nach PV-Stichwörtern, extrahiert Gemeinde, Fläche, Leistung und Entwickler (Regeln oder Gemini) und ergänzt Koordinaten. Der Bestand liegt in `daten/beschluesse/<land>.jsonl`, es wird nur Neues verarbeitet. Läuft montags.
 3. Der Export fasst alle Länder zusammen: `ausgabe/PV_Beschluesse_Gesamt.xlsx` mit den Tabellen Projekte, Beschluesse, Quellen und Legende.
 4. `archiv/sonden/portale_sonde.py` (archiviert, siehe `archiv/README.md`) untersuchte die Portale aus `portale.csv` und schrieb `portale_bericht.md`. Der zugehörige Adapter (`typ = portal`) steckt in `src/adapter.py`.
 5. `quellen_entdecken.py` wertet die Abdeckung aus: Plattformen, Betreiber, Lücken je Land und Adapter-Ranking (`entdeckung/abdeckung.md`, `entdeckung/betreiber.csv`).
@@ -35,10 +35,10 @@ Das Landesportal bauleitplanung.brandenburg.de verbietet automatisierten Zugriff
 - Für ratsinfo-online.net und ALLRIS gibt es nur Teilunterstützung, für sitzung-online.de und sdnet keinen Adapter.
 
 ## Weitere Bausteine (Stand November 2026)
-- `adapter.py`: Bekanntmachungen auf der Homepage für Gemeinden ohne RIS (`quellen_homepage.csv`, `quellen_mastr.csv`).
+- `adapter.py`: Bekanntmachungen auf der Homepage für Gemeinden ohne RIS (`quellen/homepage.csv`, `quellen_mastr.csv`).
 - `pv_hilfen.py`: öffnet Detailseiten und PDFs, wenn der Beschlusstyp „Unklar“ ist.
 - `mastr_abgleich.py`: vergleicht mit dem Marktstammdatenregister (Abdeckungs-Kontrolle, nicht Quelle).
-- `adapter.py` und `quellen_ihk.csv`: Planverfahrenslisten der IHKs (Träger öffentlicher Belange) als Sammelquelle über viele Gemeinden, auch in Thüringen, MV, Sachsen, Brandenburg.
+- `adapter.py` und `quellen/ihk.csv`: Planverfahrenslisten der IHKs (Träger öffentlicher Belange) als Sammelquelle über viele Gemeinden, auch in Thüringen, MV, Sachsen, Brandenburg.
 - `adapter.py`, `quellen_entdecken.py`: Amtsblatt-PDFs der Gemeinden ohne RIS, Textfenster um PV-Fundstellen.
 - `quellen_entdecken.py`: Verzeichnis "Bebauungsplan im Verfahren" von bauleitplanung.hessen.de als Linkliste für den Homepage-Crawler.
 - `ausgabe.py`: erzeugt `STAND.md`, `daten/verlauf.csv`, `daten/ereignisse.csv` nach jedem Lauf.

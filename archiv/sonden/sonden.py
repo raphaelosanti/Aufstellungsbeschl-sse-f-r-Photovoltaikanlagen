@@ -384,7 +384,7 @@ HINT = re.compile(r"kalender|recherche|suche|vorlage|sitzung|gremi|beschl|tageso
 
 def main_rubin() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--quellen", default="quellen_alle.csv")
+    ap.add_argument("--quellen", default="quellen/alle.csv")
     ap.add_argument("--aus", default=os.path.join("entdeckung", "rubin_proben"))
     ap.add_argument("--anzahl", type=int, default=5)
     ap.add_argument("--seiten", type=int, default=10)

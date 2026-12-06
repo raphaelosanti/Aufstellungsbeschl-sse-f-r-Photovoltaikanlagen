@@ -59,10 +59,10 @@ jobs:
         run: |
           LLM=""
           if [ -n "$GEMINI_API_KEY" ]; then LLM="--llm gemini"; fi
-          python src/pv_beschluesse.py --quellen quellen_alle.csv --land "${{ matrix.land }}" \
+          python src/pv_beschluesse.py --quellen quellen/alle.csv --land "${{ matrix.land }}" \
             --seit "$SEIT" --daten daten --out "/tmp/${{ matrix.land }}.xlsx" --parallel 6 --nachklaeren 500 $LLM
       - name: Gemeinden ohne RIS – Bekanntmachungen auf der Homepage (Rest der Laufzeit)
-        if: always() && hashFiles('quellen_homepage.csv') != ''
+        if: always() && hashFiles('quellen/homepage.csv') != ''
         timeout-minutes: 90
         continue-on-error: true
         env:
@@ -72,7 +72,7 @@ jobs:
         run: |
           LLM=""
           if [ -n "$GEMINI_API_KEY" ]; then LLM="--llm gemini"; fi
-          python src/pv_beschluesse.py --quellen quellen_homepage.csv --land "${{ matrix.land }}" \
+          python src/pv_beschluesse.py --quellen quellen/homepage.csv --land "${{ matrix.land }}" \
             --seit "$SEIT" --daten daten --out "/tmp/${{ matrix.land }}_homepage.xlsx" --parallel 6 $LLM
       - name: Weitere Quellen – IHK-Planverfahrenslisten, Hessen-Verzeichnis, Amtsblätter
         if: always()
@@ -85,7 +85,7 @@ jobs:
         run: |
           LLM=""
           if [ -n "$GEMINI_API_KEY" ]; then LLM="--llm gemini"; fi
-          for f in quellen_ihk.csv quellen_verzeichnis.csv quellen_amtsblatt.csv quellen_verwaltung.csv; do
+          for f in quellen/ihk.csv quellen/verzeichnis.csv quellen/amtsblatt.csv quellen/verwaltung.csv; do
             [ -f "$f" ] || continue
             python src/pv_beschluesse.py --quellen "$f" --land "${{ matrix.land }}" \
               --seit "$SEIT" --daten daten --out "/tmp/${{ matrix.land }}_$f.xlsx" --parallel 10 $LLM
@@ -112,7 +112,7 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Ein Dokument aus allen Länderbeständen
-        run: python src/pv_beschluesse.py --nur-export --quellen quellen_alle.csv --daten daten --out PV_Beschluesse_Gesamt.xlsx
+        run: python src/pv_beschluesse.py --nur-export --quellen quellen/alle.csv --daten daten --out PV_Beschluesse_Gesamt.xlsx
       - uses: actions/upload-artifact@v4
         with:
           name: PV_Beschluesse_Gesamt_${{ github.run_number }}
