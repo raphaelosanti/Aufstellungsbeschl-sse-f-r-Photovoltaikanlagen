@@ -58,10 +58,16 @@ jobs:
       - name: MaStR-Gesamtdatenexport laden (nur Solar)
         if: steps.mastrcache.outputs.cache-matched-key == '' || github.event_name == 'schedule'
         run: |
-          python - <<'PY'
+          cat > /tmp/mastr_laden.py <<'PY'
           from open_mastr import Mastr
           Mastr().download(method="bulk", data=["solar"])
           PY
+          # Das MaStR bricht Verbindungen gelegentlich ab: bis zu 5 Versuche
+          for i in 1 2 3 4 5; do
+            python /tmp/mastr_laden.py && break
+            echo "Versuch $i fehlgeschlagen, warte"; sleep $((i * 60))
+            [ "$i" = 5 ] && exit 1
+          done
       - uses: actions/cache/save@v4
         if: steps.mastrcache.outputs.cache-matched-key == '' || github.event_name == 'schedule'
         with:
