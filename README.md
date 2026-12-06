@@ -1,14 +1,14 @@
 # PV-Beschlussregister
 
-Hallo und willkommen. Dieses Projekt sammelt automatisch, wo in Deutschland Gemeinden Bebauungspläne für Photovoltaik-Freiflächenanlagen aufstellen. Es liest dafür die öffentlichen Ratsinformationssysteme, Amtsblätter und Homepages von mehreren tausend Gemeinden und macht daraus eine Excel-Tabelle und eine Karte.
+Hallo !!!! Dieses Projekt sammelt automatisch, wo in Deutschland Gemeinden Bebauungspläne für Photovoltaik-Freiflächenanlagen aufstellen. Es liest dafür die öffentlichen Ratsinformationssysteme, Amtsblätter und Homepages von mehreren tausend Gemeinden und macht daraus eine Excel-Tabelle und eine Karte.
 
-Ich versuche hier zu erklären, wie alles zusammenhängt. Es ist ein ziemliches Paket geworden, deshalb ist die Reihenfolge wichtig: erst das Ziel, dann der aktuelle Stand, dann die Ordner.
+Ich versuche hier zu erklären, wie alles zusammenhängt. Es ist ein ziemliches Paket geworden also erst das Ziel, dann der aktuelle Stand, dann die Ordner.
 
-## Was kommt am Ende heraus?
+## Also was kommt am Ende heraus?
 
-- **Eine Excel-Datei** mit den Tabellen *Projekte*, *Beschluesse*, *Quellen* und *Legende*.
-- **Zwei GeoJSON-Dateien** für die Karte: alle Projekte und nur die mit Aufstellungsbeschluss.
-- **[STAND.md](STAND.md)**, die Seite, die du zuerst aufmachen solltest.
+- **Eine Excel-Datei** mit den Tabellen Projekte, Beschluesse, Quellen und Legende.
+- **Zwei GeoJSON-Dateien** für die Karte aslo einmal alle Projekte und nur die mit Aufstellungsbeschluss.
+- **[STAND.md](STAND.md)**, also der aktuelle stand vom tracker den sollte man zuerst aufmachen.
 
 Alles liegt in `ausgabe/` und wird jeden Tag aktualisiert.
 
@@ -46,18 +46,11 @@ Alles außer dieser README, `STAND.md` und `.github/` liegt im Ordner ``.
 - **`entdeckung/`**: Berichte der Quellensuche, zum Beispiel die Abdeckung je Bundesland und die Lücken gegenüber dem Marktstammdatenregister.
 - **`archiv/`**: Altes, das nicht mehr läuft, aber zum Nachvollziehen bleibt (Diagnose-Sonden und das ursprüngliche Konzept). Mehr steht in der README dort.
 
-## Einrichtung auf GitHub (einmalig)
 
-1. Das Repository anlegen (am besten privat) und den kompletten Inhalt hochladen, auch den Ordner `.github`.
-2. *Settings → Actions → General → Workflow permissions*: **Read and write permissions** auswählen, sonst können die Actions nichts committen.
-3. *Settings → Secrets and variables → Actions*:
-   - **Secret** `GEMINI_API_KEY` (optional): schaltet die Gemini-Auswertung ein. Ohne Schlüssel arbeitet das Skript mit festen Suchregeln.
-   - **Variable** `PV_KONTAKT` (empfohlen): zum Beispiel eine E-Mail-Adresse. Sie wird bei Abrufen mitgeschickt, damit die Betreiber der Systeme wissen, wer anfragt.
-4. Tab *Actions* → „PV-Beschlussregister“ → **Run workflow** für einen ersten Lauf.
 
 ## Quellen erweitern
 
-Neue Ämter oder Gemeinden trägst du als Zeile in `quellen/alle.csv` ein (direkt auf GitHub über das Stift-Symbol):
+Neue Ämter oder Gemeinden kann man auch als Zeile in `quellen/alle.csv` eintragen (direkt auf GitHub über das Stift-Symbol):
 
 | Spalte | Bedeutung |
 |---|---|
