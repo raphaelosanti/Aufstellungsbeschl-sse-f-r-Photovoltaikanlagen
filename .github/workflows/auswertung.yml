@@ -17,6 +17,9 @@ on:
         type: choice
         options: [mastr, gemini]
         default: mastr
+      reg_ab:
+        description: "mastr: nur im MaStR registriert ab (YYYY-MM-DD, Standard 2021-01-01; für den Rückblick z. B. 2005-01-01)"
+        default: "2021-01-01"
       land:
         description: "gemini: nur dieses Bundesland (leer = alle)"
         default: ""
@@ -65,7 +68,7 @@ jobs:
           path: ~/.open-MaStR
           key: mastr-${{ github.run_id }}
       - name: Abgleich
-        run: python src/mastr_abgleich.py --db ~/.open-MaStR/data/sqlite/open-mastr.db
+        run: python src/mastr_abgleich.py --db ~/.open-MaStR/data/sqlite/open-mastr.db --reg-ab "${{ inputs.reg_ab || '2021-01-01' }}"
       - name: Ergebnis committen
         if: always()
         run: |
