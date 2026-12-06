@@ -88,7 +88,7 @@ jobs:
           for f in quellen/ihk.csv quellen/verzeichnis.csv quellen/amtsblatt.csv quellen/verwaltung.csv; do
             [ -f "$f" ] || continue
             python src/pv_beschluesse.py --quellen "$f" --land "${{ matrix.land }}" \
-              --seit "$SEIT" --daten daten --out "/tmp/${{ matrix.land }}_$f.xlsx" --parallel 10 $LLM
+              --seit "$SEIT" --daten daten --out "/tmp/${{ matrix.land }}_$(basename "$f" .csv).xlsx" --parallel 10 $LLM
           done
       - name: Bestand committen
         if: always()

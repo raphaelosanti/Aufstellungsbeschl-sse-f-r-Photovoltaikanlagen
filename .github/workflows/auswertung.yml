@@ -1,0 +1,105 @@
+name: Auswertung
+
+# Zwei Schritte, die den vorhandenen Bestand auswerten:
+#   mastr    MaStR-Abgleich: wo steht Freiflächen-PV im Marktstammdatenregister, ohne dass das Register einen
+#            Beschluss kennt, und warum (monatlich am 1. um 04:30)
+#   gemini   Phase klären: liest Einträge mit unklarem Beschlusstyp (Seite und PDFs) mit Gemini nach.
+#            Braucht das Secret GEMINI_API_KEY. Nicht gleichzeitig mit dem PV-Beschlussregister starten
+#            (beide schreiben daten/); danach dort "Nur zusammenführen" ankreuzen.
+
+on:
+  schedule:
+    - cron: "30 4 1 * *"
+  workflow_dispatch:
+    inputs:
+      schritt:
+        description: "Welcher Schritt"
+        type: choice
+        options: [mastr, gemini]
+        default: mastr
+      land:
+        description: "gemini: nur dieses Bundesland (leer = alle)"
+        default: ""
+      probe:
+        description: "gemini: Test mit den ersten N Einträgen je Land (0 = alle)"
+        default: "0"
+      pro_minute:
+        description: "gemini: Anfragen je Minute (Gratis-Zugang ca. 10, bezahlt 60)"
+        default: "8"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ inputs.schritt == 'gemini' && 'pv-register' || 'auswertung' }}
+  cancel-in-progress: false
+
+jobs:
+  mastr:
+    if: ${{ inputs.schritt != 'gemini' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt open-mastr
+      - uses: actions/cache/restore@v4
+        id: mastrcache
+        with:
+          path: ~/.open-MaStR
+          key: mastr-${{ github.run_id }}
+          restore-keys: mastr-
+      - name: MaStR-Gesamtdatenexport laden (nur Solar)
+        if: steps.mastrcache.outputs.cache-matched-key == '' || github.event_name == 'schedule'
+        run: |
+          python - <<'PY'
+          from open_mastr import Mastr
+          Mastr().download(method="bulk", data=["solar"])
+          PY
+      - uses: actions/cache/save@v4
+        if: steps.mastrcache.outputs.cache-matched-key == '' || github.event_name == 'schedule'
+        with:
+          path: ~/.open-MaStR
+          key: mastr-${{ github.run_id }}
+      - name: Abgleich
+        run: python src/mastr_abgleich.py --db ~/.open-MaStR/data/sqlite/open-mastr.db
+      - name: Ergebnis committen
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -f $(ls entdeckung/mastr_gemeinden.csv entdeckung/mastr_bericht.md entdeckung/mastr_spalten.txt 2>/dev/null)
+          git commit -m "MaStR-Abgleich aktualisiert" || echo "nichts zu committen"
+          for i in 1 2 3 4 5; do git pull --rebase && git push && break || sleep 5; done
+
+  gemini:
+    if: ${{ inputs.schritt == 'gemini' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 175
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Phase mit Gemini klären
+        timeout-minutes: 165
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PV_KONTAKT: ${{ vars.PV_KONTAKT }}
+        run: |
+          python src/phase_gemini.py --land "${{ inputs.land }}" --probe "${{ inputs.probe }}" \
+            --pro-minute "${{ inputs.pro_minute }}" --max-minuten 150 --parallel 4
+      - name: Ergebnis committen
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add daten
+          git commit -m "Phase mit Gemini geklärt" || echo "nichts zu committen"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break || sleep 5; done

@@ -31,10 +31,10 @@ from urllib.parse import urlencode, urljoin, urlparse
 #   * jede abgerufene Seite: geladen oder Fehler (Art), Seiten mit PV-Wörtern im Text
 #   * was der Crawler daraus gemacht hat (Anzahl Vorlagen, Titel)
 #
-# Ergebnis: entdeckung/luecken_sonde.csv und .md (Auswertung nach Ursache). Es wird nichts umgangen: Bot-Schutz und robots.txt
+# Ergebnis: archiv/ergebnisse/luecken_sonde.csv und .md (Auswertung nach Ursache). Es wird nichts umgangen: Bot-Schutz und robots.txt
 # werden nur festgestellt, nicht umgangen.
 #
-# Aufruf: python src/luecken_sonde.py [--laender Bayern,Rheinland-Pfalz] [--top 25] [--zufall 25] [--kontrolle 10]
+# Aufruf: PYTHONPATH=src python archiv/sonden/sonden.py luecken [--laender Bayern,Rheinland-Pfalz] [--top 25] [--zufall 25] [--kontrolle 10]
 
 #!/usr/bin/env python3
 
@@ -190,7 +190,7 @@ def main_luecken() -> int:
     ap.add_argument("--kontrolle", type=int, default=10)
     ap.add_argument("--luecken", default=os.path.join("entdeckung", "mastr_luecken.csv"))
     ap.add_argument("--gemeinden", default=os.path.join("entdeckung", "mastr_gemeinden.csv"))
-    ap.add_argument("--out", default=os.path.join("entdeckung", "luecken_sonde"))
+    ap.add_argument("--out", default=os.path.join("archiv", "ergebnisse", "luecken_sonde"))
     ap.add_argument("--parallel", type=int, default=6)
     ap.add_argument("--frist", type=float, default=240.0)
     a = ap.parse_args()
@@ -208,15 +208,15 @@ def main_luecken() -> int:
 
 
 # Befehl portale: Portal-Sonde
-# Portal-Sonde: untersucht die Landesportale aus portale.csv und schreibt einen Bericht.
+# Portal-Sonde: untersucht die Landesportale aus archiv/sonden/portale.csv und schreibt einen Bericht.
 #
 # Pro Portal wird geprüft: robots.txt, Startseite (Inhalt oder reine JavaScript-App?), sitemap.xml,
 # Feeds, Hinweise auf API-/JSON-Endpunkte und Beispiel-Links. Rohdaten (Startseite, robots.txt)
-# liegen danach in entdeckung/portale_proben/<portal>/, der Bericht in entdeckung/portale_bericht.md.
+# liegen danach in archiv/ergebnisse/portale_proben/<portal>/, der Bericht in archiv/ergebnisse/portale_bericht.md.
 #
 # Aufruf:
-#     python src/portale_sonde.py                       # alle Portale aus portale.csv
-#     python src/portale_sonde.py --portale portale.csv --out entdeckung
+#     PYTHONPATH=src python archiv/sonden/sonden.py portale                       # alle Portale aus archiv/sonden/portale.csv
+#     PYTHONPATH=src python archiv/sonden/sonden.py portale --portale archiv/sonden/portale.csv --out archiv/ergebnisse
 #
 # Die Sonde ruft pro Portal nur wenige Seiten ab (robots.txt, Startseite, sitemap.xml) und
 # beachtet robots.txt. Ist der Zugriff verboten, wird nur das vermerkt.
@@ -346,8 +346,8 @@ def sonde(http: pv.Http, name: str, url: str, outdir: str) -> list[str]:
 
 def main_portale() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--portale", default="portale.csv")
-    ap.add_argument("--out", default="entdeckung")
+    ap.add_argument("--portale", default=os.path.join("archiv", "sonden", "portale.csv"))
+    ap.add_argument("--out", default=os.path.join("archiv", "ergebnisse"))
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     http = pv.Http()
@@ -371,7 +371,7 @@ def main_portale() -> int:
 #
 # Für 31 Quellen (rund 67 Gemeinden) haben wir ein RIS gefunden, aber keinen Adapter. Die Entwicklungsumgebung
 # erreicht die Seiten nicht; diese Sonde läuft auf dem GitHub-Runner und legt echte Seiten als Vorlage ab
-# (entdeckung/rubin_proben/<host>/…), damit der Adapter nach dem tatsächlichen HTML gebaut werden kann.
+# (archiv/ergebnisse/rubin_proben/<host>/…), damit der Adapter nach dem tatsächlichen HTML gebaut werden kann.
 # Sie respektiert robots.txt und die Pause pro Server.
 
 #!/usr/bin/env python3
@@ -385,7 +385,7 @@ HINT = re.compile(r"kalender|recherche|suche|vorlage|sitzung|gremi|beschl|tageso
 def main_rubin() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--quellen", default="quellen/alle.csv")
-    ap.add_argument("--aus", default=os.path.join("entdeckung", "rubin_proben"))
+    ap.add_argument("--aus", default=os.path.join("archiv", "ergebnisse", "rubin_proben"))
     ap.add_argument("--anzahl", type=int, default=5)
     ap.add_argument("--seiten", type=int, default=10)
     a = ap.parse_args()
@@ -435,12 +435,12 @@ def main_rubin() -> int:
 
 # Befehl xplan: XPlanung-Sonde
 _DOC_xplan = """
-XPlanung-Sonde: Welche Geodienste liefern das Datum des Aufstellungsbeschlusses?  ->  entdeckung/xplan_bericht.md
+XPlanung-Sonde: Welche Geodienste liefern das Datum des Aufstellungsbeschlusses?  ->  archiv/ergebnisse/xplan_bericht.md
 ===============================================================================================================
 
 Der Standard XPlanung kennt am Bebauungsplan (xplan:BP_Plan) die Felder aufstellungsbeschlussDatum,
 auslegungsStartDatum, satzungsbeschlussDatum und inkrafttretensDatum. Ein Dienst, der diese Felder füllt, wäre eine
-strukturierte Quelle ohne Textauswertung. Die Sonde prüft je Dienst aus xplan_dienste.csv:
+strukturierte Quelle ohne Textauswertung. Die Sonde prüft je Dienst aus archiv/sonden/xplan_dienste.csv:
 
   * GetCapabilities erreichbar? Welche Feature-Typen?
   * Anzahl Objekte je Typ (resultType=hits)
@@ -526,8 +526,8 @@ def sonde_ogc_api(http, name: str, url: str) -> list[str]:
 
 def main_xplan() -> int:
     ap = argparse.ArgumentParser(description=_DOC_xplan, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--dienste", default="xplan_dienste.csv")
-    ap.add_argument("--out", default="entdeckung")
+    ap.add_argument("--dienste", default=os.path.join("archiv", "sonden", "xplan_dienste.csv"))
+    ap.add_argument("--out", default=os.path.join("archiv", "ergebnisse"))
     ap.add_argument("--pause", type=float, default=1.0)
     a = ap.parse_args()
     http = pv.Http(pause=a.pause)

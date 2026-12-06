@@ -1,0 +1,241 @@
+name: Quellen pflegen
+
+# Findet und pflegt die Quellenlisten. Welcher Schritt läuft, steht im Feld "schritt":
+#   entdecken      Ratsinformationssysteme je Bundesland suchen (täglich 01:17, jedes Land als eigener Job)
+#   amtsblaetter   Amtsblatt-Seiten und Hessen-Verzeichnis (täglich 03:37)
+#   verwaltung     Landkreise, Ämter und Planungsverbände aus Wikidata (montags 04:47)
+#   staedte        Städte ab 20.000 Einwohnern gezielt nachsuchen (nur von Hand)
+#   amt-zuordnung  Gemeinden dem Amt zuordnen, Lücken aus dem MaStR-Abgleich suchen (nur von Hand)
+
+on:
+  schedule:
+    - cron: "17 1 * * *"
+    - cron: "37 3 * * *"
+    - cron: "47 4 * * 1"
+  workflow_dispatch:
+    inputs:
+      schritt:
+        description: "Welcher Schritt"
+        type: choice
+        options: [entdecken, amtsblaetter, verwaltung, staedte, amt-zuordnung]
+        default: entdecken
+      land:
+        description: "entdecken: Bundesländer (Leerzeichen) oder 'alle'"
+        default: "alle"
+      budget:
+        description: "entdecken: max. neu geprüfte Gemeinden je Land (Standard 700); amtsblaetter: max. Gemeinden (Standard 2000)"
+        default: ""
+      kein_ris_erneut:
+        description: "entdecken: Gemeinden mit Status kein_ris erneut prüfen"
+        type: boolean
+        default: false
+      ab:
+        description: "staedte: Mindestgröße in Einwohnern (kreisfreie Städte immer)"
+        default: "20000"
+
+permissions:
+  contents: write
+
+# Schritte, die dieselben Dateien schreiben, teilen sich eine Sperre (wie bisher).
+concurrency:
+  group: ${{ (github.event.schedule == '37 3 * * *' || inputs.schritt == 'amtsblaetter' || inputs.schritt == 'amt-zuordnung') && 'amtsblaetter-entdecken' || (github.event.schedule == '47 4 * * 1' || inputs.schritt == 'verwaltung') && 'verwaltung-entdecken' || 'quellen-entdecken' }}
+  cancel-in-progress: false
+
+jobs:
+  wahl:
+    runs-on: ubuntu-latest
+    outputs:
+      schritt: ${{ steps.s.outputs.schritt }}
+    steps:
+      - id: s
+        env:
+          CRON: ${{ github.event.schedule }}
+          EINGABE: ${{ inputs.schritt }}
+        run: |
+          case "$CRON" in
+            "17 1 * * *") S=entdecken ;;
+            "37 3 * * *") S=amtsblaetter ;;
+            "47 4 * * 1") S=verwaltung ;;
+            *) S="${EINGABE:-entdecken}" ;;
+          esac
+          echo "schritt=$S" >> "$GITHUB_OUTPUT"
+
+  # ---- entdecken: jedes Bundesland als eigener paralleler Job (eigenes 5-Stunden-Fenster) ----
+  # Die Jobs ändern nur ihr eigenes Land und liefern Dateien als Artefakt ab;
+  # der Job "zusammenfuehren" führt alles zusammen und committet einmal.
+  planen:
+    needs: wahl
+    if: needs.wahl.outputs.schritt == 'entdecken'
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - id: m
+        env:
+          LAND: ${{ inputs.land || 'alle' }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          alle = {
+            "Brandenburg": "brandenburg", "Sachsen-Anhalt": "sachsen-anhalt",
+            "Mecklenburg-Vorpommern": "mecklenburg-vorpommern", "Sachsen": "sachsen",
+            "Thüringen": "thueringen", "Niedersachsen": "niedersachsen",
+            "Schleswig-Holstein": "schleswig-holstein", "Nordrhein-Westfalen": "nordrhein-westfalen",
+            "Hessen": "hessen", "Rheinland-Pfalz": "rheinland-pfalz",
+            "Baden-Württemberg": "baden-wuerttemberg", "Bayern": "bayern",
+            "Saarland": "saarland", "Berlin": "berlin", "Hamburg": "hamburg", "Bremen": "bremen",
+          }
+          wunsch = os.environ["LAND"].split()
+          namen = list(alle) if "alle" in wunsch else [n for n in wunsch if n in alle]
+          matrix = {"include": [{"land": n, "slug": alle[n]} for n in namen]}
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("matrix=" + json.dumps(matrix, ensure_ascii=False) + "\n")
+          PY
+
+  entdecken:
+    needs: planen
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 8            # schont Wikidata (je Land eine Abfrage) und die Server der Kommunen
+      matrix: ${{ fromJSON(needs.planen.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: .cache_pv
+          key: quellen-cache-${{ matrix.slug }}-${{ github.run_id }}
+          restore-keys: quellen-cache-${{ matrix.slug }}-
+      - name: Quellen entdecken – ${{ matrix.land }}
+        timeout-minutes: 315     # eigenes Step-Limit: danach laufen Sichern/Hochladen trotzdem noch
+        continue-on-error: true
+        env:
+          PV_KONTAKT: ${{ vars.PV_KONTAKT }}
+        run: |
+          EXTRA=""
+          if [ "${{ inputs.kein_ris_erneut }}" = "true" ]; then EXTRA="--kein-ris-erneut"; fi
+          python src/quellen_entdecken.py entdecken \
+            --land "${{ matrix.land }}" \
+            --budget ${{ inputs.budget || '700' }} --parallel 8 --max-minuten 280 $EXTRA
+      - name: Ergebnis dieses Landes ablegen
+        if: always()
+        run: |
+          mkdir -p shard
+          cp quellen/alle.csv shard/quellen_alle.csv
+          cp daten/gemeinden.csv shard/gemeinden.csv
+          [ -f quellen/homepage.csv ] && cp quellen/homepage.csv shard/quellen_homepage.csv || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shard-${{ matrix.slug }}
+          path: shard/
+          retention-days: 3
+
+  zusammenfuehren:
+    needs: [planen, entdecken]
+    if: always() && needs.planen.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: shard-*
+          path: shards_dl
+      - name: Länder-Ergebnisse zusammenführen
+        env:
+          MATRIX: ${{ needs.planen.outputs.matrix }}
+        run: |
+          mkdir -p shards
+          for d in shards_dl/shard-*; do
+            [ -d "$d" ] || continue
+            slug="${d#shards_dl/shard-}"
+            mkdir -p "shards/$slug"
+            cp "$d/quellen_alle.csv" "shards/$slug/quellen_alle.csv"
+            cp "$d/gemeinden.csv" "shards/$slug/gemeinden.csv"
+            [ -f "$d/quellen_homepage.csv" ] && cp "$d/quellen_homepage.csv" "shards/$slug/quellen_homepage.csv" || true
+          done
+          LAENDER=$(python3 -c "import json,os; print('\n'.join(x['land']+'='+x['slug'] for x in json.loads(os.environ['MATRIX'])['include']))")
+          mapfile -t ARGS <<< "$LAENDER"
+          python src/quellen_entdecken.py merge --shards shards --laender "${ARGS[@]}"
+      - name: Abdeckung und Plattform-Ranking auswerten
+        run: python src/quellen_entdecken.py ris
+      - name: Ergebnis committen
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add quellen/alle.csv quellen/homepage.csv daten/gemeinden.csv entdeckung
+          git commit -m "Quellen/Gemeindetabelle aktualisiert" || echo "nichts zu committen"
+          for i in 1 2 3 4 5 ; do git pull --rebase && git push && break || sleep 5; done
+
+  # ---- die übrigen Schritte: ein Job, die Schritte werden je nach Wahl ausgeführt ----
+  einzel:
+    needs: wahl
+    if: contains(fromJSON('["amtsblaetter","verwaltung","staedte","amt-zuordnung"]'), needs.wahl.outputs.schritt)
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      SCHRITT: ${{ needs.wahl.outputs.schritt }}
+      PV_KONTAKT: ${{ vars.PV_KONTAKT }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Hessen-Verzeichnis lesen
+        if: env.SCHRITT == 'amtsblaetter'
+        continue-on-error: true
+        run: python src/quellen_entdecken.py hessen
+      - name: Amtsblatt-Seiten der Gemeinden ohne RIS suchen
+        if: env.SCHRITT == 'amtsblaetter'
+        timeout-minutes: 90
+        continue-on-error: true
+        run: python src/quellen_entdecken.py amtsblatt --budget ${{ inputs.budget || '2000' }}
+      - name: Landkreise, Ämter und Planungsverbände aus Wikidata
+        if: env.SCHRITT == 'verwaltung'
+        run: python src/quellen_entdecken.py verwaltung
+      - name: Städte nachsuchen
+        if: env.SCHRITT == 'staedte'
+        timeout-minutes: 100
+        continue-on-error: true
+        run: python src/quellen_nachsuche.py staedte --ab ${{ inputs.ab || '20000' }} --parallel 8 --max-minuten 90
+      - name: Amt zuordnen und Lücken suchen
+        if: env.SCHRITT == 'amt-zuordnung'
+        timeout-minutes: 100
+        continue-on-error: true
+        run: python src/quellen_nachsuche.py amt-zuordnung --parallel 8 --max-minuten 75
+      - name: Ergebnis committen
+        if: always()
+        run: |
+          case "$SCHRITT" in
+            amtsblaetter)
+              DATEIEN="quellen/verzeichnis.csv quellen/amtsblatt.csv daten/amtsblatt_geprueft.json"
+              TEXT="Amtsblatt- und Verzeichnis-Quellen aktualisiert"; PULL="-X theirs" ;;
+            verwaltung)
+              DATEIEN="quellen/verwaltung.csv"
+              TEXT="Quellen: Landkreise, Ämter und Planungsverbände aktualisiert"; PULL="-X theirs" ;;
+            staedte)
+              DATEIEN="quellen/alle.csv daten/gemeinden.csv daten/einwohner.csv entdeckung"
+              TEXT="Städte-Nachsuche: RIS größerer Städte"; PULL="" ;;
+            amt-zuordnung)
+              DATEIEN="quellen/alle.csv quellen/amtsblatt.csv daten/gemeinde_amt.csv daten/luecken_geprueft.json entdeckung/luecken_diagnose.csv entdeckung/luecken_diagnose.md"
+              TEXT="Amt-Zuordnung und Amtsblatt-Quellen für MaStR-Lücken"; PULL="-X theirs" ;;
+          esac
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add $DATEIEN 2>/dev/null || true
+          git commit -m "$TEXT" || echo "nichts zu committen"
+          for i in 1 2 3 4 5; do git pull --rebase $PULL && git push && break || sleep 5; done
