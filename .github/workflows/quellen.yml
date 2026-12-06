@@ -95,9 +95,6 @@ jobs:
   entdecken:
     needs: planen
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: register
     timeout-minutes: 340
     strategy:
       fail-fast: false
@@ -109,11 +106,10 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-          cache-dependency-path: register/requirements.txt
       - run: pip install -r requirements.txt
       - uses: actions/cache@v4
         with:
-          path: register/.cache_pv
+          path: .cache_pv
           key: quellen-cache-${{ matrix.slug }}-${{ github.run_id }}
           restore-keys: quellen-cache-${{ matrix.slug }}-
       - name: Quellen entdecken – ${{ matrix.land }}
@@ -138,16 +134,13 @@ jobs:
         if: always()
         with:
           name: shard-${{ matrix.slug }}
-          path: register/shard/
+          path: shard/
           retention-days: 3
 
   zusammenfuehren:
     needs: [planen, entdecken]
     if: always() && needs.planen.result == 'success'
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: register
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
@@ -155,12 +148,11 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-          cache-dependency-path: register/requirements.txt
       - run: pip install -r requirements.txt
       - uses: actions/download-artifact@v4
         with:
           pattern: shard-*
-          path: register/shards_dl
+          path: shards_dl
       - name: Länder-Ergebnisse zusammenführen
         env:
           MATRIX: ${{ needs.planen.outputs.matrix }}
@@ -192,9 +184,6 @@ jobs:
     needs: wahl
     if: contains(fromJSON('["amtsblaetter","verwaltung","staedte","amt-zuordnung"]'), needs.wahl.outputs.schritt)
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: register
     timeout-minutes: 120
     env:
       SCHRITT: ${{ needs.wahl.outputs.schritt }}
@@ -205,7 +194,6 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-          cache-dependency-path: register/requirements.txt
       - run: pip install -r requirements.txt
       - name: Hessen-Verzeichnis lesen
         if: env.SCHRITT == 'amtsblaetter'

@@ -10,7 +10,7 @@ Ich versuche hier zu erklären, wie alles zusammenhängt. Es ist ein ziemliches 
 - **Zwei GeoJSON-Dateien** für die Karte: alle Projekte und nur die mit Aufstellungsbeschluss.
 - **[STAND.md](STAND.md)**, die Seite, die du zuerst aufmachen solltest.
 
-Alles liegt in `register/ausgabe/` und wird jeden Tag aktualisiert.
+Alles liegt in `ausgabe/` und wird jeden Tag aktualisiert.
 
 ## Wie weit ist das Projekt? Siehe STAND.md
 
@@ -30,21 +30,21 @@ Bei jedem Lauf werden die Ergebnisse direkt ins Repository committet. Dadurch si
 
 ## Was liegt wo?
 
-Alles außer dieser README, `STAND.md` und `.github/` liegt im Ordner `register/`.
+Alles außer dieser README, `STAND.md` und `.github/` liegt im Ordner ``.
 
-- **`.github/workflows/`**: die drei Actions. GitHub verlangt, dass sie genau hier liegen.
-- **`register/src/`**: die Skripte.
+- **`.github/workflows/`**: die drei Actions.
+- **`src/`**: die Skripte.
   - `pv_beschluesse.py` ist das Herzstück und sammelt die Beschlüsse.
   - `adapter.py` liest Quellen, die kein Standard-Ratsinformationssystem sind (Amtsblätter, Homepages, IHK-Listen, Portale).
   - `pv_hilfen.py` enthält Koordinaten, den gespeicherten Zustand und das Nachklären.
   - `quellen_entdecken.py` und `quellen_nachsuche.py` finden und pflegen die Quellenlisten. Sie haben Unterbefehle, `--help` zeigt sie.
   - `ausgabe.py` erzeugt GeoJSON und `STAND.md`.
   - `mastr_abgleich.py` und `phase_gemini.py` gehören zur Action „Auswertung“.
-- **`register/quellen/`**: die Listen der abgefragten Quellen als CSV. Die Hauptliste ist `alle.csv`, die anderen sind nach Art der Quelle sortiert.
-- **`register/daten/`**: das, was das Projekt gelernt hat. In `beschluesse/` liegt je Bundesland eine Datei mit allen gefundenen Beschlüssen, in `marken/` merkt es sich, bis wohin es schon gelesen hat. Dazu kommen Tabellen wie `gemeinden.csv`, der Verlauf und das Protokoll.
-- **`register/ausgabe/`**: das fertige Ergebnis (Excel und GeoJSON).
-- **`register/entdeckung/`**: Berichte der Quellensuche, zum Beispiel die Abdeckung je Bundesland und die Lücken gegenüber dem Marktstammdatenregister.
-- **`register/archiv/`**: Altes, das nicht mehr läuft, aber zum Nachvollziehen bleibt (Diagnose-Sonden und das ursprüngliche Konzept). Mehr steht in der README dort.
+- **`quellen/`**: die Listen der abgefragten Quellen als CSV. Die Hauptliste ist `alle.csv`, die anderen sind nach Art der Quelle sortiert.
+- **`daten/`**: das, was das Projekt gelernt hat. In `beschluesse/` liegt je Bundesland eine Datei mit allen gefundenen Beschlüssen, in `marken/` merkt es sich, bis wohin es schon gelesen hat. Dazu kommen Tabellen wie `gemeinden.csv`, der Verlauf und das Protokoll.
+- **`ausgabe/`**: das fertige Ergebnis (Excel und GeoJSON).
+- **`entdeckung/`**: Berichte der Quellensuche, zum Beispiel die Abdeckung je Bundesland und die Lücken gegenüber dem Marktstammdatenregister.
+- **`archiv/`**: Altes, das nicht mehr läuft, aber zum Nachvollziehen bleibt (Diagnose-Sonden und das ursprüngliche Konzept). Mehr steht in der README dort.
 
 ## Einrichtung auf GitHub (einmalig)
 
@@ -57,7 +57,7 @@ Alles außer dieser README, `STAND.md` und `.github/` liegt im Ordner `register/
 
 ## Quellen erweitern
 
-Neue Ämter oder Gemeinden trägst du als Zeile in `register/quellen/alle.csv` ein (direkt auf GitHub über das Stift-Symbol):
+Neue Ämter oder Gemeinden trägst du als Zeile in `quellen/alle.csv` ein (direkt auf GitHub über das Stift-Symbol):
 
 | Spalte | Bedeutung |
 |---|---|
@@ -70,10 +70,9 @@ Liefert eine Quelle keine Treffer, zeigt der Tab *Quellen* in der Excel den Grun
 
 ## Lokal ausführen
 
-Alle Befehle werden im Ordner `register/` ausgeführt:
+Alle Befehle werden im Ordner `` ausgeführt:
 
 ```bash
-cd register
 pip install -r requirements.txt
 python src/pv_beschluesse.py --land Brandenburg --seit 2022-01-01
 # optional mit Gemini: GEMINI_API_KEY setzen und --llm gemini anhängen
@@ -81,7 +80,7 @@ python src/pv_beschluesse.py --land Brandenburg --seit 2022-01-01
 
 ## Gut zu wissen
 
-- Die Skripte beachten die `robots.txt`, warten eine Sekunde pro Server und speichern heruntergeladene Seiten zwischen (`register/.cache_pv/`, bei GitHub automatisch zwischen den Läufen).
+- Die Skripte beachten die `robots.txt`, warten eine Sekunde pro Server und speichern heruntergeladene Seiten zwischen (`.cache_pv/`, bei GitHub automatisch zwischen den Läufen).
 - Das Landesportal bauleitplanung.brandenburg.de verbietet automatisierten Zugriff und wird nicht abgefragt.
 - Nicht jedes Ratsinformationssystem lässt sich gleich gut lesen. Die Ergebnisse lohnen eine Stichprobe.
 - Das Datum ist das Datum der Vorlage, nicht immer das der Sitzung.
