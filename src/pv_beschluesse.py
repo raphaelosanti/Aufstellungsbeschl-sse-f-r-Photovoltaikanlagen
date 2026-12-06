@@ -1,7 +1,4 @@
-#!/usr/bin/env python3
-"""
-PV-Beschlussregister (v2: inkrementell, mehrere Bundesländer)
-=============================================================
+"""PV-Beschlussregister (v2: inkrementell, mehrere Bundesländer)
 
 Sammelt Beschlüsse zu Photovoltaik-Bebauungsplänen aus Ratsinformationssystemen
 (OParl-API oder RIS-HTML), extrahiert Projektdaten (heuristisch oder per Gemini),
@@ -64,9 +61,7 @@ BUNDESLAND_KUERZEL = {
     "Saarland": "SL", "Berlin": "BE", "Hamburg": "HH", "Bremen": "HB",
 }
 
-# --------------------------------------------------------------------------- #
 # Keywords
-# --------------------------------------------------------------------------- #
 PV_RE = re.compile(
     r"photovoltai|fotovoltai|foto-?voltaik|solar|\bpv\b|pv-|ffpv|agri-?pv|freifl[äa]chen-?anlage|sonnenenergie|energiepark",
     re.I,
@@ -118,9 +113,7 @@ _ORTSTEIL_STOP = {"Flur", "Flurstück", "Flurstücke", "Flurstuecke", "Gemeinde"
                   "Der", "Die", "Das", "Im", "In", "Und", "Gemarkung", "Ortsteil"}
 
 
-# --------------------------------------------------------------------------- #
 # Datenmodell
-# --------------------------------------------------------------------------- #
 @dataclass
 class Quelle:
     name: str           # z. B. "Amt Barnim-Oderbruch"
@@ -166,9 +159,7 @@ class Beschluss:
     schluessel: str = ""            # stabiler Schlüssel der Vorlage (verhindert Doppelverarbeitung)
 
 
-# --------------------------------------------------------------------------- #
 # HTTP mit Robots-Check, Pause und Cache
-# --------------------------------------------------------------------------- #
 class Http:
     """HTTP mit robots.txt, Pause pro Server und Cache. Thread-sicher: mehrere Quellen können parallel laufen,
     Anfragen an denselben Server werden trotzdem nacheinander mit Pause gestellt (Höflichkeit)."""
@@ -333,9 +324,7 @@ class Http:
         return html
 
 
-# --------------------------------------------------------------------------- #
 # Text aus Dokumenten
-# --------------------------------------------------------------------------- #
 def pdf_text(data: bytes, max_seiten: int = 15) -> str:
     try:
         from pypdf import PdfReader
@@ -362,9 +351,7 @@ def dokument_text(http: Http, url: str) -> str:
     return html_text(data.decode("utf-8", errors="replace"))
 
 
-# --------------------------------------------------------------------------- #
-# Adapter 1: OParl
-# --------------------------------------------------------------------------- #
+# OParl
 OPARL_PFADE = ["oparl/1.0/system.asp", "oparl/1.1/system.asp", "oparl/system",
                "oparl/v1/system", "oparl/v1.1/system", "webservice/oparl/v1.1/system"]
 
@@ -435,9 +422,7 @@ def oparl_vorlagen(http: Http, q: Quelle, seit: str | None, zustand=None):
             }
 
 
-# --------------------------------------------------------------------------- #
-# Adapter 2: RIS-HTML (SessionNet *.php, ALLRIS net *.asp) – best effort
-# --------------------------------------------------------------------------- #
+# RIS-HTML (SessionNet *.php, ALLRIS net *.asp) – best effort
 DETAIL_LINK_RE = re.compile(r"(vo0050\.php\?__kvonr=\d+|vo020\.asp\?VOLFDNR=\d+|vo020\?VOLFDNR=\d+)", re.I)
 UEBERSICHT_PFADE = ["vo0040.php", "vo040.asp", "bi/vo0040.php", "bi/vo040.asp"]
 
@@ -485,9 +470,7 @@ def html_vorlagen(http: Http, q: Quelle, seit: str | None, max_seiten: int = 30,
                 queue.append(absu)
 
 
-# --------------------------------------------------------------------------- #
-# Adapter 3: SessionNet (Somacos) – läuft über die Sitzungen
-# --------------------------------------------------------------------------- #
+# SessionNet (Somacos) – läuft über die Sitzungen
 # SessionNet 5.x hat oft keine öffentliche Vorlagenliste. Sitzungen haben aber
 # fortlaufende Nummern (si0057.php?__ksinr=N) über alle Gemeinden des Amtes.
 # Wir starten bei der höchsten bekannten Nummer und gehen rückwärts, bis die
@@ -628,9 +611,7 @@ def erstes_datum(text: str) -> str:
     return ""
 
 
-# --------------------------------------------------------------------------- #
 # Extraktion
-# --------------------------------------------------------------------------- #
 def _zahl(s: str) -> float:
     return float(s.replace(".", "").replace(",", ".")) if s.count(",") == 1 or "." not in s else float(s)
 
@@ -778,9 +759,7 @@ def extrahiere_gemini(roh: dict, q: Quelle, basis: Beschluss) -> Beschluss | Non
     return basis
 
 
-# --------------------------------------------------------------------------- #
 # Projekt-Matching & Status
-# --------------------------------------------------------------------------- #
 def _norm(s: str) -> str:
     s = s.lower()
     s = re.sub(r"(vorhabenbezogene[rn]?|bebauungsplan(es)?|b-plan|vb-plan|nr\.?\s*\d+\w*|der gemeinde|gemeinde|stadt)", " ", s)
@@ -829,9 +808,7 @@ def status_fuer(events: list[Beschluss], heute: dt.date) -> str:
     return "In Planung"
 
 
-# --------------------------------------------------------------------------- #
 # Koordinaten (Logik steckt in pv_hilfen.py)
-# --------------------------------------------------------------------------- #
 def geocodiere_projekte(beschluesse: list[Beschluss], geo) -> tuple[int, int]:
     """Koordinaten je Projekt; schon geocodierte Projekte werden nicht erneut abgefragt."""
     gruppen: dict[str, list[Beschluss]] = {}
@@ -857,9 +834,7 @@ def geocodiere_projekte(beschluesse: list[Beschluss], geo) -> tuple[int, int]:
     return gefunden, fehlend
 
 
-# --------------------------------------------------------------------------- #
 # Excel-Export
-# --------------------------------------------------------------------------- #
 def phase_fuer(ev: list) -> str:
     """Verfahrensstand des Projekts: Frühphase = Aufstellungsbeschluss oder frühzeitige Beteiligung, noch keine Auslegung."""
     t = {e.beschlusstyp for e in ev if not e.negativ}
@@ -1011,9 +986,7 @@ def schreibe_excel(beschluesse: list[Beschluss], quellen: list[Quelle], pfad: st
     wb.save(pfad)
 
 
-# --------------------------------------------------------------------------- #
 # Main
-# --------------------------------------------------------------------------- #
 ZUSATZLISTEN = ("amtsblatt", "verzeichnis", "ihk", "verwaltung")
 
 

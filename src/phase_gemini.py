@@ -1,7 +1,4 @@
-#!/usr/bin/env python3
-"""
-Phase klären mit Gemini: bereits gespeicherte Einträge mit Beschlusstyp "Unklar" nachlesen
-=====================================================================================
+"""Phase klären mit Gemini: bereits gespeicherte Einträge mit Beschlusstyp "Unklar" nachlesen
 
 Die Mustersuche bestimmt bei vielen Einträgen keinen Verfahrensschritt (Bekanntmachung ohne Phase im Titel, knappe Vorlagen).
 Dieses Skript öffnet für jeden solchen Eintrag Seite und PDFs wie pv_hilfen.py, lässt Gemini den Text lesen und trägt

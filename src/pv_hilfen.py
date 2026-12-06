@@ -17,9 +17,7 @@ from collections import Counter, defaultdict
 from urllib.parse import urljoin, urlparse
 
 
-# Koordinaten und Geocoding
 # Koordinaten und Gemeindenamen für das PV-Beschlussregister
-# ==========================================================
 #
 # Warum ein neues Modul?
 #   * Nominatim allein ist für Läufe auf GitHub Actions unzuverlässig (Rate-Limit/Sperren,
@@ -34,10 +32,6 @@ from urllib.parse import urljoin, urlparse
 #      Treffer zur Gemeinde (max. 30 km) => Genauigkeit "Ortsteil/Gemarkung".
 #   3. sonst Mittelpunkt der Gemeinde aus gemeinden.csv => "Gemeinde".
 #   4. sonst (nur mit nominatim=True) Nominatim, Fehler werden NICHT gecacht.
-
-#!/usr/bin/env python3
-
-
 
 GEMEINDEN_CSV = os.path.join("daten", "gemeinden.csv")
 GEONAMES_URL = "https://download.geonames.org/export/dump/DE.zip"
@@ -281,10 +275,7 @@ class Geocoder:
             print(f"   ! … und {len(self.fehl) - 25} weitere")
 
 
-
-# Gespeicherter Zustand (Bestand und Marken je Bundesland)
 # Persistenter Zustand für das PV-Beschlussregister
-# =================================================
 #
 # Problem vorher: Jeder Lauf begann bei null (Ergebnis nur als Artifact, Actions-Cache kann nach
 # 7 Tagen ohne Zugriff verfallen, Gemini wurde jedes Mal neu bezahlt, SessionNet wurde jedes Mal
@@ -293,10 +284,6 @@ class Geocoder:
 # Jetzt: Der Bestand liegt im Repo (daten/beschluesse_<Bundesland>.jsonl, eine Zeile je Beschluss)
 # plus Marken je Quelle (daten/marken_<Bundesland>.json, z. B. höchste gesehene Sitzungsnummer).
 # Der Workflow committet beides nach jedem Lauf. Ein Lauf verarbeitet nur, was neu ist.
-
-#!/usr/bin/env python3
-
-
 
 def _slug(land: str) -> str:
     return re.sub(r"[^a-z0-9]+", "_", land.lower().replace("ä", "ae").replace("ö", "oe")
@@ -425,10 +412,7 @@ class Zustand:
         return out
 
 
-
-# Beschlusstyp nachklaeren
 # Phase nachklären: Detailseite und PDFs öffnen, wenn der Beschlusstyp "Unklar" ist
-# ===============================================================================
 #
 # Viele Treffer (Gemeinde-Homepages, Landesportale, Vorlagen mit knappem Titel) nennen im Titel keine Phase.
 # Dieses Modul öffnet für solche Einträge die Detailseite (bei JavaScript-Seiten im Browser) sowie bis zu
@@ -438,10 +422,6 @@ class Zustand:
 #
 # Vorsicht statt Raten: Bleibt der Schritt unklar, bleibt er "Unklar". Jeder Eintrag wird höchstens alle
 # 60 Tage erneut geprüft.
-
-#!/usr/bin/env python3
-
-
 
 ABSCHNITT_RE = re.compile(r"beschlussvorschlag|beschlussempfehlung|beschlussentwurf|beschlusstext|beschließt|"
                           r"wird beschlossen|beschlossen wird|der (gemeinde|stadt|ortsgemeinde|verbandsgemeinde)?rat .{0,40}beschließt",

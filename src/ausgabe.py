@@ -13,8 +13,7 @@ from mastr_abgleich import kategorie, norm
 
 
 # Befehl geojson: Karten-Datei aus der Excel erzeugen
-_DOC_geojson = """
-GeoJSON-Export des PV-Beschlussregisters (Blatt "Projekte" der Gesamt-Excel).
+_DOC_geojson = """GeoJSON-Export des PV-Beschlussregisters (Blatt "Projekte" der Gesamt-Excel).
 
 Ein Feature je Projekt, Geometrie = Point [lon, lat] (WGS84). Aufbau der Properties lehnt sich an
 das Netzausbauplan-GeoJSON (Stromnetz Hamburg) an: Name, Operator, Element, Type, Info, ...
@@ -24,11 +23,6 @@ Aufruf:
     python src/ausgabe.py geojson ausgabe/PV_Beschluesse_Gesamt.xlsx ausgabe/PV_Beschluesse.geojson
     python src/ausgabe.py geojson ausgabe/PV_Beschluesse_Gesamt.xlsx ausgabe/PV_Aufstellungsbeschluesse.geojson --nur-aufstellung
 """
-
-#!/usr/bin/env python3
-
-
-
 
 def num(v):
     try:
@@ -90,11 +84,8 @@ def main_geojson() -> int:
     return 0
 
 
-
 # Befehl stand: STAND.md, Verlauf und Ereignisse
-_DOC_stand = """
-STAND.md automatisch erzeugen: was ist bisher passiert, was fehlt, wie hoch ist die Trefferquote
-==============================================================================================
+_DOC_stand = """STAND.md automatisch erzeugen: was ist bisher passiert, was fehlt, wie hoch ist die Trefferquote
 
 Liest nur Dateien des Repos (daten/, quellen_*.csv, entdeckung/mastr_gemeinden.csv) und schreibt
 
@@ -110,10 +101,6 @@ Trefferquote: Die Erwartung kommt aus dem Marktstammdatenregister (MaStR): Gemei
 registriert ab 2021. Das ist eine Näherung, kein Soll. Nicht jede Anlage braucht einen Bebauungsplan
 (privilegierte Streifen an Autobahn/Schiene), und manche Aufstellungsbeschlüsse liegen vor dem Erfassungszeitraum.
 """
-
-#!/usr/bin/env python3
-
-
 
 LAENDER = ["Baden-Württemberg", "Bayern", "Berlin", "Brandenburg", "Bremen", "Hamburg", "Hessen",
            "Mecklenburg-Vorpommern", "Niedersachsen", "Nordrhein-Westfalen", "Rheinland-Pfalz", "Saarland",
@@ -407,7 +394,6 @@ def main_stand() -> int:
     print("\n".join(md[:40]))
     print(f"\nEreignisse neu: {len(neu_ev)}", file=sys.stderr)
     return 0
-
 
 
 BEFEHLE = {

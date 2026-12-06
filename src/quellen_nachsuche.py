@@ -19,7 +19,6 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from urllib.parse import urljoin, urlparse
 
 
-# Befehl staedte: Ratsinformationssystem groesserer Staedte
 # Gezielte Nachsuche nach dem Ratsinformationssystem (RIS) größerer Städte.
 #
 # Die allgemeine Entdeckung findet bei Großstädten oft nichts (eigene Domains, Eigenentwicklungen), obwohl dort ein RIS
@@ -30,11 +29,6 @@ from urllib.parse import urljoin, urlparse
 #   3. trägt Funde in quellen/alle.csv und daten/gemeinden.csv ein,
 #   4. schreibt entdeckung/staedte_bericht.md: was gefunden wurde und welche Städte weiter fehlen
 #      (mit Hinweis auf erreichbare, aber nicht erkannte Systeme zur manuellen Prüfung).
-
-#!/usr/bin/env python3
-
-
-
 
 PRAEFIXE = ["ratsinfo", "ris", "risi", "buergerinfo", "sitzung", "session", "sessionnet", "allris", "bi", "gremien",
             "ratsinformation", "sitzungsdienst", "politik", "rathaus", "ratsinformationssystem"]
@@ -239,8 +233,6 @@ def main_staedte() -> int:
     return 0
 
 
-
-# Befehl amt-zuordnung: Gemeinden dem Amt zuordnen, Luecken suchen
 # Amts-/Verbandsgemeinde-Zuordnung und gezielte Amtsblatt-Suche für die MaStR-Lücken.
 #
 # Problem: 811 Gemeinden mit Freiflächenpark im Marktstammdatenregister (MaStR), ohne erkanntes RIS und ohne
@@ -256,11 +248,6 @@ def main_staedte() -> int:
 #      jeweils auch eine Ebene tiefer (Menüpunkte wie Rathaus/Bekanntmachungen/Aktuelles),
 #   3. trägt Funde in quellen/amtsblatt.csv ein (eine Amtsblatt-Seite gilt für alle Mitgliedsgemeinden; sie stehen im Hinweis,
 #      damit die Lücken-Priorität greift).
-
-#!/usr/bin/env python3
-
-
-
 
 MENUE = re.compile(r"rathaus|bekanntmachung|amtlich|aktuelles|buergerservice|bürgerservice|verwaltung|politik|"
                    r"gemeinde(rat)?\b|bauen|planen|veröffentlichung|veroeffentlichung|mitteilung|nachrichten", re.I)
@@ -610,7 +597,6 @@ def norm_(s: str) -> str:
 def pv_norm(s: str) -> str:
     from mastr_abgleich import norm
     return norm(s)
-
 
 
 BEFEHLE = {

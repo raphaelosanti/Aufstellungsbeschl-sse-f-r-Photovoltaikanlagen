@@ -18,9 +18,7 @@ from urllib.parse import urljoin, urlparse
 
 
 # Befehl entdecken: Gemeinden pruefen und Quellenliste fortschreiben
-_DOC_entdecken = """
-Quellen-Entdeckung für das PV-Beschlussregister (v2, inkrementell)
-==================================================================
+_DOC_entdecken = """Quellen-Entdeckung für das PV-Beschlussregister (v2, inkrementell)
 
 Was sich gegenüber v1 ändert:
  * Ergebnis wird direkt in die Master-Liste quellen/alle.csv eingemischt (kein Hand-Kopieren mehr);
@@ -37,11 +35,6 @@ Aufruf:
     python src/quellen_entdecken.py entdecken --land alle --budget 300            # alle Länder, schrittweise
     python src/quellen_entdecken.py entdecken --nur-gemeinden                     # nur Tabelle/Koordinaten aktualisieren
 """
-
-#!/usr/bin/env python3
-
-
-
 
 WIKIDATA = "https://query.wikidata.org/sparql"
 OPARL_ENDPOINTS = "https://raw.githubusercontent.com/OParl/resources/main/endpoints.yml"
@@ -76,9 +69,7 @@ ANBIETER_HOST = re.compile(
 ANBIETER_UNBEKANNT = re.compile(r"(kdz|komm\.one|gemeinde-?portal|vgem|amt-?portal|ratsinfo\.at)", re.I)
 
 
-# --------------------------------------------------------------------------- #
 # Gemeinden aus Wikidata (inkl. Koordinaten)
-# --------------------------------------------------------------------------- #
 def gemeinden(land: str, ags: str) -> list[dict]:
     query = f"""
     SELECT ?item ?name ?web ?parentName ?coord ?ags WHERE {{
@@ -145,9 +136,7 @@ def schreibe_csv(pfad: str, felder: list[str], zeilen: list[dict]) -> None:
     os.replace(tmp, pfad)
 
 
-# --------------------------------------------------------------------------- #
 # RIS finden und prüfen (unverändert gegenüber v1)
-# --------------------------------------------------------------------------- #
 def norm_basis(url: str) -> str:
     p = urlparse(url)
     pfad = p.path
@@ -237,9 +226,7 @@ def raten(domain: str) -> list[str]:
     return [f"https://{s}.{d}/" for s in SUBDOMAINS] + [f"https://{domain}/{p}" for p in PFADE]
 
 
-# --------------------------------------------------------------------------- #
 # OParl-Endpunktliste (liefert vor allem größere Städte; Brandenburg ist dort kaum vertreten)
-# --------------------------------------------------------------------------- #
 def oparl_endpunkte(http: pv.Http) -> dict[str, tuple[str, str]]:
     """Wikidata-ID -> (Titel, System-URL)."""
     try:
@@ -447,8 +434,6 @@ def main_entdecken() -> int:
     return 0
 
 
-
-# Befehl merge: Ergebnisse der Laender-Laeufe zusammenfuehren
 # Führt die Ergebnisse der parallelen Länder-Läufe (quellen-entdecken.yml) zusammen.
 #
 # Jeder Länder-Job startet vom Stand im Repo, arbeitet NUR sein Bundesland ab und liefert seine
@@ -458,11 +443,6 @@ def main_entdecken() -> int:
 #
 # Aufruf:
 #     python src/quellen_entdecken.py merge --shards shards --laender "Brandenburg=brandenburg" "Bayern=bayern" ...
-
-#!/usr/bin/env python3
-
-
-
 
 def main_merge() -> int:
     ap = argparse.ArgumentParser()
@@ -509,10 +489,7 @@ def main_merge() -> int:
     return 0
 
 
-
-# Befehl ris: Abdeckung und Plattform-Ranking
 # RIS-Betreiber-Auswertung für das PV-Beschlussregister
-# =====================================================
 #
 # Liest daten/gemeinden.csv (und quellen/alle.csv) und beantwortet:
 #   * Welche Plattform (SessionNet, ALLRIS, ratsinfo-online.net, ...) steckt hinter dem RIS?
@@ -528,9 +505,6 @@ def main_merge() -> int:
 #     python src/quellen_entdecken.py ris
 #     python src/quellen_entdecken.py ris --gemeinden daten/gemeinden.csv --quellen quellen/alle.csv
 # Nur Standardbibliothek, kein Netzwerkzugriff.
-
-#!/usr/bin/env python3
-
 
 # Plattform-Erkennung: (Name, Regex auf die URL, hat Adapter in pv_beschluesse.py?)
 # Reihenfolge = Priorität. "Dienstleister-OParl" (gemeinsame OParl-Hosts) läuft über den OParl-Adapter.
@@ -658,11 +632,8 @@ def main_ris() -> int:
     return 0
 
 
-
 # Befehl hessen: Verzeichnis Bebauungsplaene im Verfahren (Hessen)
-_DOC_hessen = """
-Hessen: Verzeichnis "Bebauungspläne im Verfahren"  ->  quellen/verzeichnis.csv  (typ = "homepage")
-=================================================================================================
+_DOC_hessen = """Hessen: Verzeichnis "Bebauungspläne im Verfahren"  ->  quellen/verzeichnis.csv  (typ = "homepage")
 
 bauleitplanung.hessen.de führt je Gemeinde (alphabetisch, A bis Z) Links zu "Bebauungsplan im Verfahren" auf die Seiten
 der Gemeinden. Das Land ist nach BauGB verpflichtet, in Aufstellung befindliche Pläne zugänglich zu machen. Das
@@ -671,11 +642,6 @@ Homepage-Crawler (adapter.py) gelesen.
 
 Es wird nur das Verzeichnis abgerufen (wenige Seiten), nicht die Gemeinden selbst.
 """
-
-#!/usr/bin/env python3
-
-
-
 
 START = ["https://bauleitplanung.hessen.de/bebauungsplaene-in-hessen-a-z/a-c",
          "https://bauleitplanung.hessen.de/flaechennutzungsplaene-in-hessen-a-z/a-c"]
@@ -732,11 +698,8 @@ def main_hessen() -> int:
     return 0
 
 
-
 # Befehl amtsblatt: Amtsblatt-Seiten der Gemeinden finden
-_DOC_amtsblatt = """
-Amtsblatt-Seiten der Gemeinden finden  ->  quellen/amtsblatt.csv  (typ = "amtsblatt")
-=====================================================================================
+_DOC_amtsblatt = """Amtsblatt-Seiten der Gemeinden finden  ->  quellen/amtsblatt.csv  (typ = "amtsblatt")
 
 Für Gemeinden ohne RIS (oder mit durch robots.txt gesperrtem RIS) wird die Startseite abgerufen und nach einem Link
 zu Amtsblatt, Mitteilungsblatt oder amtlichen Bekanntmachungen gesucht. Die gefundene Übersichtsseite wird als Quelle
@@ -745,11 +708,6 @@ für den Adapter `adapter.py` eingetragen. Mehrere Gemeinden desselben Amts teil
 Pro Lauf werden höchstens --budget Gemeinden geprüft (Standard 2000); geprüfte Gemeinden werden 120 Tage lang nicht
 erneut abgerufen (daten/amtsblatt_geprueft.json).
 """
-
-#!/usr/bin/env python3
-
-
-
 
 # Reihenfolge = Priorität
 AMTS = [re.compile(p, re.I) for p in (
@@ -838,10 +796,7 @@ def main_amtsblatt() -> int:
     return 0
 
 
-
-# Befehl verwaltung: Landkreise, Aemter und Planungsverbaende
 # Landkreise, Ämter/Verbandsgemeinden und Planungsverbände als Quellen (typ = homepage)
-# =====================================================================================
 #
 # Viele kleine Gemeinden veröffentlichen Bekanntmachungen nur über das Amt / die Verbandsgemeinde / die
 # Verwaltungsgemeinschaft; Landkreise und Regionale Planungsverbände sind Träger öffentlicher Belange und
@@ -854,11 +809,6 @@ def main_amtsblatt() -> int:
 #
 # Aufruf:  python src/quellen_entdecken.py verwaltung
 # Das Protokoll nennt die Zahl der Treffer je Art; liefert eine Abfrage nichts, steht das dort (kein Abbruch).
-
-#!/usr/bin/env python3
-
-
-
 
 LAND_NACH_AGS = {v: k for k, v in BUNDESLAENDER.items()}
 KLASSEN = [
@@ -1039,7 +989,6 @@ def main_verwaltung() -> None:
         w.writerows(zeilen)
     print(f"{len(zeilen)} neue Quellen in {a.out} (schon bekannte Hosts übersprungen: {len(gefunden) - len(zeilen)})")
     print(dict(Counter(z["bundesland"] for z in zeilen)))
-
 
 
 BEFEHLE = {

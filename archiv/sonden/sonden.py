@@ -20,9 +20,7 @@ from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlencode, urljoin, urlparse
 
 
-# Befehl luecken: Luecken-Sonde
 # Lücken-Sonde: Warum findet der Crawler bei MaStR-Gemeinden mit Freiflächenpark nichts?
-# ====================================================================================
 #
 # Nimmt je Land (Standard: Bayern, Rheinland-Pfalz) die größten und einige zufällige MaStR-Gemeinden ohne Projekt im Register sowie
 # einige Gemeinden MIT Treffer als Kontrolle, lässt den echten Homepage-Crawler laufen und protokolliert für jede Gemeinde:
@@ -35,11 +33,6 @@ from urllib.parse import urlencode, urljoin, urlparse
 # werden nur festgestellt, nicht umgangen.
 #
 # Aufruf: PYTHONPATH=src python archiv/sonden/sonden.py luecken [--laender Bayern,Rheinland-Pfalz] [--top 25] [--zufall 25] [--kontrolle 10]
-
-#!/usr/bin/env python3
-
-
-
 
 WAF = re.compile(r"cloudflare|just a moment|access denied|captcha|akamai|incapsula|sucuri|request blocked|bot", re.I)
 
@@ -206,8 +199,6 @@ def main_luecken() -> int:
     return 0
 
 
-
-# Befehl portale: Portal-Sonde
 # Portal-Sonde: untersucht die Landesportale aus archiv/sonden/portale.csv und schreibt einen Bericht.
 #
 # Pro Portal wird geprüft: robots.txt, Startseite (Inhalt oder reine JavaScript-App?), sitemap.xml,
@@ -220,11 +211,6 @@ def main_luecken() -> int:
 #
 # Die Sonde ruft pro Portal nur wenige Seiten ab (robots.txt, Startseite, sitemap.xml) und
 # beachtet robots.txt. Ist der Zugriff verboten, wird nur das vermerkt.
-
-#!/usr/bin/env python3
-
-
-
 
 SPA_HINWEISE = [
     (r'id="(?:app|root|__nuxt)"', "SPA-Container (app/root)"),
@@ -365,19 +351,12 @@ def main_portale() -> int:
     return 0
 
 
-
-# Befehl rubin: Rubin-Sonde
 # Sonde für more!rubin-Ratsinformationssysteme (more-rubin1.de u. a.).
 #
 # Für 31 Quellen (rund 67 Gemeinden) haben wir ein RIS gefunden, aber keinen Adapter. Die Entwicklungsumgebung
 # erreicht die Seiten nicht; diese Sonde läuft auf dem GitHub-Runner und legt echte Seiten als Vorlage ab
 # (archiv/ergebnisse/rubin_proben/<host>/…), damit der Adapter nach dem tatsächlichen HTML gebaut werden kann.
 # Sie respektiert robots.txt und die Pause pro Server.
-
-#!/usr/bin/env python3
-
-
-
 
 HINT = re.compile(r"kalender|recherche|suche|vorlage|sitzung|gremi|beschl|tagesordnung|dokument|si0|vo0|to0", re.I)
 
@@ -432,11 +411,8 @@ def main_rubin() -> int:
     return 0
 
 
-
 # Befehl xplan: XPlanung-Sonde
-_DOC_xplan = """
-XPlanung-Sonde: Welche Geodienste liefern das Datum des Aufstellungsbeschlusses?  ->  archiv/ergebnisse/xplan_bericht.md
-===============================================================================================================
+_DOC_xplan = """XPlanung-Sonde: Welche Geodienste liefern das Datum des Aufstellungsbeschlusses?  ->  archiv/ergebnisse/xplan_bericht.md
 
 Der Standard XPlanung kennt am Bebauungsplan (xplan:BP_Plan) die Felder aufstellungsbeschlussDatum,
 auslegungsStartDatum, satzungsbeschlussDatum und inkrafttretensDatum. Ein Dienst, der diese Felder füllt, wäre eine
@@ -451,10 +427,6 @@ strukturierte Quelle ohne Textauswertung. Die Sonde prüft je Dienst aus archiv/
 Das Ergebnis entscheidet, ob sich ein Adapter lohnt. Die Sonde ruft je Dienst nur wenige Anfragen ab, beachtet robots.txt
 und den Abstand pro Server.
 """
-
-#!/usr/bin/env python3
-
-
 
 FELDER = ["aufstellungsbeschlussDatum", "auslegungsStartDatum", "satzungsbeschlussDatum", "inkrafttretensDatum",
           "rechtsstand", "planArt", "name", "beschreibung"]
@@ -548,7 +520,6 @@ def main_xplan() -> int:
         f.write("\n".join(md) + "\n")
     print("\n".join(md))
     return 0
-
 
 
 BEFEHLE = {
