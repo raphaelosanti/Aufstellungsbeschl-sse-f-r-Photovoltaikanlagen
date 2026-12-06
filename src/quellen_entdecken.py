@@ -18,17 +18,16 @@ from urllib.parse import urljoin, urlparse
 
 
 # Befehl entdecken: Gemeinden pruefen und Quellenliste fortschreiben
-_DOC_entdecken = """Quellen-Entdeckung für das PV-Beschlussregister (v2, inkrementell)
+_DOC_entdecken = """Quellen entdecken: findet je Gemeinde das Ratsinformationssystem und schreibt die Quellenliste fort.
 
-Was sich gegenüber v1 ändert:
- * Ergebnis wird direkt in die Master-Liste quellen/alle.csv eingemischt (kein Hand-Kopieren mehr);
-   bestehende/manuelle Zeilen bleiben erhalten (auch auskommentierte "# ..."-Zeilen).
- * daten/gemeinden.csv = Gemeinde-Tabelle mit Koordinaten (Wikidata P625) UND Prüfstatus je Gemeinde.
-   Daraus bezieht pv_hilfen.py die Koordinaten (kein Nominatim-Zwang mehr).
- * Inkrementell: schon geprüfte Gemeinden werden übersprungen (--recheck-tage), --budget begrenzt
-   die Zahl neu geprüfter Gemeinden pro Lauf. Mehrere Läufe arbeiten das Land nach und nach ab.
- * OParl-Endpunktliste des OParl-Projekts wird zugeordnet (Wikidata-ID), ohne Homepage-Crawl.
- * Mehrere Bundesländer: --land alle (Reihenfolge: Brandenburg zuerst).
+ * Das Ergebnis wird in die Master-Liste quellen/alle.csv eingemischt; bestehende und manuelle Zeilen
+   bleiben erhalten (auch auskommentierte "# ..."-Zeilen).
+ * daten/gemeinden.csv enthält die Gemeinden mit Koordinaten (Wikidata P625) und Prüfstatus je Gemeinde.
+   Daraus bezieht pv_hilfen.py die Koordinaten.
+ * Inkrementell: schon geprüfte Gemeinden werden übersprungen (--recheck-tage), --budget begrenzt die
+   Zahl neu geprüfter Gemeinden pro Lauf. Mehrere Läufe arbeiten das Land nach und nach ab.
+ * Die OParl-Endpunktliste des OParl-Projekts wird über die Wikidata-ID zugeordnet, ohne Homepage-Crawl.
+ * Mehrere Bundesländer: --land alle (Brandenburg zuerst).
 
 Aufruf:
     python src/quellen_entdecken.py entdecken --land Brandenburg --budget 50      # Test
@@ -136,7 +135,7 @@ def schreibe_csv(pfad: str, felder: list[str], zeilen: list[dict]) -> None:
     os.replace(tmp, pfad)
 
 
-# RIS finden und prüfen (unverändert gegenüber v1)
+# RIS finden und prüfen
 def norm_basis(url: str) -> str:
     p = urlparse(url)
     pfad = p.path
@@ -241,7 +240,6 @@ def oparl_endpunkte(http: pv.Http) -> dict[str, tuple[str, str]]:
             for x in daten if isinstance(x, dict) and x.get("wd") and x.get("url")}
 
 
-# --------------------------------------------------------------------------- #
 def amt_zuordnen(tab: dict, laender: list[str], eintragen) -> None:
     """Gemeinden eines Amts/einer Verbandsgemeinde teilen sich das RIS des Amts. Hat eine Gemeinde
     eines Amts ein RIS gefunden, bekommen die übrigen Gemeinden mit demselben Amt dasselbe."""
@@ -301,12 +299,12 @@ def main_entdecken() -> int:
     heute = dt.date.today()
     laender = list(BUNDESLAENDER) if "alle" in a.land else a.land
 
-    # --- Master-Quellenliste laden (oder aus Seed starten)
+    # Master-Quellenliste laden (oder aus Seed starten)
     quellen = lade_csv(a.quellen) or lade_csv(a.seed)
     quellen = [{k: (r.get(k) or "") for k in QUELLEN_FELDER} for r in quellen]
     bekannt = {norm_basis(q["url"]): q for q in quellen if q["url"]}
 
-    # --- Gemeindetabelle aktualisieren (Wikidata, 1 Abfrage je Land)
+    # Gemeindetabelle aktualisieren (Wikidata, 1 Abfrage je Land)
     tab = {r["ags"]: r for r in lade_csv(a.gemeinden)}
     for land in laender:
         print(f"Lade Gemeinden {land} aus Wikidata …")
@@ -338,14 +336,14 @@ def main_entdecken() -> int:
         quellen.append(zeile)
         bekannt[basis] = zeile
 
-    # --- OParl-Endpunktliste per Wikidata-ID zuordnen (kein Crawl nötig)
+    # OParl-Endpunktliste per Wikidata-ID zuordnen (kein Crawl nötig)
     for qid, (titel, url) in oparl_endpunkte(http).items():
         g = next((r for r in tab.values() if r["qid"] == qid and r["land"] in laender), None)
         if g and g["ris_status"] != "gefunden":
             eintragen(g, "oparl", url)
             print(f"   OParl-Liste: {g['name']} → {url}")
 
-    # --- Gemeinden prüfen
+    # Gemeinden prüfen
     offen = []
     for land in laender:
         for g in tab.values():
@@ -561,14 +559,14 @@ def main_ris() -> int:
     gem = lade(a.gemeinden)
     quellen = {q["url"]: q for q in lade(a.quellen)} if os.path.exists(a.quellen) else {}
 
-    # --- Lücken je Land -------------------------------------------------
+    # Lücken je Land
     land = defaultdict(Counter)
     for g in gem:
         st = g["ris_status"] or ("ungeprueft" if not g["geprueft_am"] else "geprueft_ohne_status")
         land[g["land"]][st] += 1
         land[g["land"]]["gesamt"] += 1
 
-    # --- Betreiber bilden -----------------------------------------------
+    # Betreiber bilden
     betr = {}
     for g in gem:
         if not g["ris_url"]:
@@ -593,7 +591,7 @@ def main_ris() -> int:
                         len(b["gemeinden"]), b["in_quellen"], b["url"],
                         "; ".join(sorted(b["landkreise"])), "; ".join(sorted(b["gemeinden"]))])
 
-    # --- Plattform-Ranking ----------------------------------------------
+    # Plattform-Ranking
     pl = defaultdict(lambda: {"betreiber": 0, "gemeinden": 0, "adapter": ""})
     for b in betr.values():
         p = pl[b["plattform"]]

@@ -209,7 +209,7 @@ def main_staedte() -> int:
     qe.schreibe_csv(a.quellen, qe.QUELLEN_FELDER, quellen)
     qe.schreibe_csv(a.gemeinden, qe.GEM_FELDER, sorted(tab.values(), key=lambda r: (r["land"], r["name"])))
 
-    # --- Bericht ---------------------------------------------------------------------------------------
+    # Bericht
     alle_gross = [g for g in tab.values() if gross(g)]
     zaehl: dict[str, int] = {}
     for g in alle_gross:
@@ -488,7 +488,7 @@ def main_amt_zuordnung() -> int:
                     neu += 1
                 print(f"{r['land']} / {r['gemeinde']} → {url}", flush=True)
     speichern()
-    # --- Amt-/VG-RIS: für jedes Amt, zu dem Lücken-Gemeinden gehören, nach einem RIS suchen --------------------
+    # Amt-/VG-RIS: für jedes Amt, zu dem Lücken-Gemeinden gehören, nach einem RIS suchen
     amt_gemeinden: dict[str, dict] = {}
     for r in luecken:
         x = z.get(r["ags"].zfill(8), {})
@@ -524,7 +524,7 @@ def main_amt_zuordnung() -> int:
     speichern()
     print(f"{amt_ris} neue RIS bei Ämtern/Verbandsgemeinden → {a.alle}")
 
-    # --- Amtsblätter der Landkreise, in denen Lücken liegen (z. B. Baugenehmigungen im Kreisamtsblatt) ---------------
+    # Amtsblätter der Landkreise, in denen Lücken liegen (z. B. Baugenehmigungen im Kreisamtsblatt)
     lk_namen = {(norm_(r["landkreis"]), r["land"]) for r in luecken if r["landkreis"]}
     kreise = [v for v in qe.lade_csv("quellen/verwaltung.csv") if v["hinweis"].startswith("Landkreis")
               and any(k[1] == v["bundesland"] and k[0] and k[0] in norm_(v["name"]) for k in lk_namen)]

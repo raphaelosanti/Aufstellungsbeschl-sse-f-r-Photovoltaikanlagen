@@ -17,21 +17,15 @@ from collections import Counter, defaultdict
 from urllib.parse import urljoin, urlparse
 
 
-# Koordinaten und Gemeindenamen für das PV-Beschlussregister
-#
-# Warum ein neues Modul?
-#   * Nominatim allein ist für Läufe auf GitHub Actions unzuverlässig (Rate-Limit/Sperren,
-#     der alte Code hat Fehler still verschluckt) und bekam oft Müll als "Gemeinde".
-#   * Jetzt gilt: erst lokale Tabellen (kein Netz-Limit), Nominatim nur als Notnagel,
-#     und jeder Fehlschlag wird mit Grund im Log ausgegeben.
+# Koordinaten und Gemeindenamen
 #
 # Reihenfolge je Projekt:
-#   1. Gemeinde sauber bestimmen: bekannte Gemeindenamen (daten/gemeinden.csv, kommt aus
-#      Wikidata via quellen_entdecken.py) im Vorlagentext suchen, nur im passenden Landkreis.
-#   2. Ortsteil/Gemarkung -> GeoNames-Ortsliste (DE.zip, wird einmal geladen), nächster
-#      Treffer zur Gemeinde (max. 30 km) => Genauigkeit "Ortsteil/Gemarkung".
-#   3. sonst Mittelpunkt der Gemeinde aus gemeinden.csv => "Gemeinde".
-#   4. sonst (nur mit nominatim=True) Nominatim, Fehler werden NICHT gecacht.
+#   1. Gemeinde bestimmen: bekannte Gemeindenamen (daten/gemeinden.csv, aus Wikidata) im Vorlagentext
+#      suchen, nur im passenden Landkreis.
+#   2. Ortsteil/Gemarkung: GeoNames-Ortsliste (DE.zip, wird einmal geladen), nächster Treffer zur
+#      Gemeinde (höchstens 30 km), Genauigkeit "Ortsteil/Gemarkung".
+#   3. sonst Mittelpunkt der Gemeinde aus gemeinden.csv, Genauigkeit "Gemeinde".
+#   4. sonst (nur mit nominatim=True) Nominatim. Fehler werden nicht gecacht und mit Grund ins Log geschrieben.
 
 GEMEINDEN_CSV = os.path.join("daten", "gemeinden.csv")
 GEONAMES_URL = "https://download.geonames.org/export/dump/DE.zip"
@@ -163,7 +157,7 @@ class Geocoder:
             print("   ! daten/gemeinden.csv fehlt/leer -> erst quellen_entdecken.py laufen lassen "
                   "(liefert Gemeinde-Koordinaten). Ohne Tabelle nur Nominatim.")
 
-    # ---- Gemeindename säubern (vor Projekt-Zuordnung aufrufen) ------------------------
+    # Gemeindename säubern (vor Projekt-Zuordnung aufrufen)
     def kanonisch(self, text: str, landkreis: str, land: str, vorschlag: str) -> str:
         r = self.gemeinden.im_text(text, landkreis, land)
         if r:
@@ -171,7 +165,7 @@ class Geocoder:
         r = self.gemeinden.exakt(vorschlag, land, landkreis)
         return r["name"] if r else vorschlag
 
-    # ---- GeoNames ---------------------------------------------------------------------
+    # GeoNames
     def _geonames(self) -> dict:
         if self._gn is not None:
             return self._gn
@@ -208,7 +202,7 @@ class Geocoder:
             return pos if d <= MAX_KM_ORTSTEIL else None
         return kand[0] if len(kand) == 1 else None      # ohne Referenz nur eindeutige Namen
 
-    # ---- Nominatim-Notnagel ----------------------------------------------------------
+    # Nominatim-Notnagel
     def _nominatim(self, query: str, bbox):
         if query in self.cache:
             c = self.cache[query]
@@ -235,7 +229,7 @@ class Geocoder:
         self.cache[query] = list(pos) if pos else None     # echtes "nichts gefunden" darf gecacht werden
         return pos
 
-    # ---- Hauptfunktion ---------------------------------------------------------------
+    # Hauptfunktion
     def finde(self, ortsteil: str, gemeinde: str, landkreis: str, bundesland: str, projekt: str = ""):
         """-> (lat, lon, genauigkeit); (None, None, "") wenn nichts gefunden."""
         ref = self.gemeinden.exakt(gemeinde, bundesland, landkreis) if self.gemeinden else None
@@ -275,14 +269,10 @@ class Geocoder:
             print(f"   ! … und {len(self.fehl) - 25} weitere")
 
 
-# Persistenter Zustand für das PV-Beschlussregister
+# Gespeicherter Zustand
 #
-# Problem vorher: Jeder Lauf begann bei null (Ergebnis nur als Artifact, Actions-Cache kann nach
-# 7 Tagen ohne Zugriff verfallen, Gemini wurde jedes Mal neu bezahlt, SessionNet wurde jedes Mal
-# komplett rückwärts durchsucht).
-#
-# Jetzt: Der Bestand liegt im Repo (daten/beschluesse_<Bundesland>.jsonl, eine Zeile je Beschluss)
-# plus Marken je Quelle (daten/marken_<Bundesland>.json, z. B. höchste gesehene Sitzungsnummer).
+# Der Bestand liegt im Repo: daten/beschluesse/<Bundesland>.jsonl (eine Zeile je Beschluss) und
+# Marken je Quelle in daten/marken/<Bundesland>.json (z. B. höchste gesehene Sitzungsnummer).
 # Der Workflow committet beides nach jedem Lauf. Ein Lauf verarbeitet nur, was neu ist.
 
 def _slug(land: str) -> str:
@@ -360,7 +350,7 @@ class Zustand:
     def key(d: dict) -> str:
         return d.get("schluessel") or d.get("link") or f"{d.get('datum')}|{d.get('gemeinde')}|{d.get('titel')}"
 
-    # ---- Beschlüsse -------------------------------------------------------------
+    # Beschlüsse
     def hat(self, schluessel: str) -> bool:
         """Schon verarbeitet (als Treffer ODER als 'kein PV-Bauleitplan' verworfen)?"""
         return bool(schluessel) and (schluessel in self.eintraege or schluessel in self.verworfen)
@@ -385,14 +375,14 @@ class Zustand:
         """Nach Projekt-Zuordnung/Geocoding den angereicherten Bestand zurückschreiben."""
         self.eintraege = {self.key(d): d for d in dicts}
 
-    # ---- Marken je Quelle -------------------------------------------------------
+    # Marken je Quelle
     def marke(self, quelle: str, name: str, default=None):
         return self.marken.get(quelle, {}).get(name, default)
 
     def setze(self, quelle: str, name: str, wert) -> None:
         self.marken.setdefault(quelle, {})[name] = wert
 
-    # ---- Speichern --------------------------------------------------------------
+    # Speichern
     def speichern(self) -> None:
         tmp = self.pfad + ".tmp"
         with open(tmp, "w", encoding="utf-8") as f:

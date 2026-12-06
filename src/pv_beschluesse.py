@@ -1,18 +1,15 @@
-"""PV-Beschlussregister (v2: inkrementell, mehrere Bundesländer)
+"""PV-Beschlussregister: sammelt Beschlüsse zu Photovoltaik-Bebauungsplänen aus Ratsinformationssystemen.
 
-Sammelt Beschlüsse zu Photovoltaik-Bebauungsplänen aus Ratsinformationssystemen
-(OParl-API oder RIS-HTML), extrahiert Projektdaten (heuristisch oder per Gemini),
-ergänzt Koordinaten (Längen-/Breitengrad) und schreibt eine Excel-Datei mit den
-Tabellen "Projekte" und "Beschluesse".
+Quellen sind OParl-API oder RIS-HTML. Die Projektdaten werden heuristisch oder per Gemini extrahiert,
+um Koordinaten ergänzt und als Excel-Datei mit den Tabellen "Projekte" und "Beschluesse" geschrieben.
 
-Neu in v2:
-  * Bestand liegt in daten/ (beschluesse/<land>.jsonl + marken/<land>.json) und wird committet.
-    Ein Lauf verarbeitet nur Neues (bekannte Vorlagen und verworfene werden übersprungen,
-    SessionNet geht nur bis zur Marke des letzten Laufs zurück).
-  * Koordinaten über lokale Tabellen (daten/gemeinden.csv aus quellen_entdecken.py + GeoNames),
-    Nominatim nur optional (--nominatim). Fehlschläge werden mit Grund geloggt.
-  * Quellenliste quellen/alle.csv (wird von quellen_entdecken.py fortgeschrieben), Filter --land.
-  * --nur-export baut ein Excel aus dem Bestand ALLER Länder.
+  * Der Bestand liegt in daten/ (beschluesse/<land>.jsonl + marken/<land>.json) und wird committet.
+    Ein Lauf verarbeitet nur Neues: bekannte und verworfene Vorlagen werden übersprungen, SessionNet
+    geht nur bis zur Marke des letzten Laufs zurück.
+  * Koordinaten kommen aus lokalen Tabellen (daten/gemeinden.csv, GeoNames), Nominatim nur optional
+    (--nominatim). Fehlschläge werden mit Grund geloggt.
+  * Die Quellenliste quellen/alle.csv wird von quellen_entdecken.py fortgeschrieben, Filter --land.
+  * --nur-export baut ein Excel aus dem Bestand aller Länder.
 
 Aufruf:
     python src/pv_beschluesse.py --quellen quellen/alle.csv --land Brandenburg --seit 2023-01-01
@@ -880,7 +877,7 @@ def schreibe_excel(beschluesse: list[Beschluss], quellen: list[Quelle], pfad: st
             ws.column_dimensions[get_column_letter(i)].width = breiten[i - 1]
         ws.freeze_panes = "A2"
 
-    # --- Beschluesse
+    # Beschluesse
     wsb = wb.active
     wsb.title = "Beschluesse"
     sp_b = ["Projekt-ID", "Datum", "Gemeinde", "Landkreis", "Beschlusstyp", "Negativ",
@@ -899,7 +896,7 @@ def schreibe_excel(beschluesse: list[Beschluss], quellen: list[Quelle], pfad: st
                 c.hyperlink, c.font = c.value, FL
     wsb.auto_filter.ref = wsb.dimensions
 
-    # --- Projekte (neue Spalten R-U = Koordinaten, hinten angefügt)
+    # Projekte (neue Spalten R-U = Koordinaten, hinten angefügt)
     wsp = wb.create_sheet("Projekte", 0)
     sp_p = ["Projekt-ID", "Gemeinde", "Landkreis", "Bundesland", "Planname", "Plan-Nr.",
             "Aufstellungskonzept", "Fläche (ha)", "Leistung (MW)", "Projektentwickler",
@@ -951,7 +948,7 @@ def schreibe_excel(beschluesse: list[Beschluss], quellen: list[Quelle], pfad: st
             karte.font = FL
     wsp.auto_filter.ref = wsp.dimensions
 
-    # --- Quellen
+    # Quellen
     wsq = wb.create_sheet("Quellen")
     kopf(wsq, ["Quelle", "Landkreis", "Typ", "URL", "Treffer", "Status Lauf"], [28, 20, 8, 70, 9, 50])
     for name, info, n in protokoll:
@@ -960,7 +957,7 @@ def schreibe_excel(beschluesse: list[Beschluss], quellen: list[Quelle], pfad: st
         for c in wsq[wsq.max_row]:
             c.font = F
 
-    # --- Legende
+    # Legende
     wsl = wb.create_sheet("Legende")
     zeilen = [
         ("Stand", heute.isoformat()),

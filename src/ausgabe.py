@@ -207,7 +207,7 @@ def main_stand() -> int:
     nach_typ = Counter((q.get("typ") or "?") for q in quellen + homepage)
     mastr = lade_csv(a.mastr)
 
-    # --- Quellen: wann zuletzt gelaufen, wie viele Treffer ------------------------------------------
+    # Quellen: wann zuletzt gelaufen, wie viele Treffer
     zuletzt: dict[tuple[str, str], str] = {}
     for f in glob.glob(os.path.join(a.daten, "marken", "*.json")):
         try:
@@ -225,13 +225,13 @@ def main_stand() -> int:
     jung = sum(1 for d in zuletzt.values() if d >= letzte_tage)
     letzter_lauf = max(zuletzt.values(), default="–")
 
-    # --- Gemeinden -----------------------------------------------------------------------------------
+    # Gemeinden
     gz = Counter(g["ris_status"] or "ungeprüft" for g in gem)
     gland = defaultdict(Counter)
     for g in gem:
         gland[g["land"]][g["ris_status"] or "ungeprüft"] += 1
 
-    # --- Kennzahlen je Land --------------------------------------------------------------------------
+    # Kennzahlen je Land
     pl = defaultdict(Counter)
     for p in proj.values():
         pl[p["land"]]["projekte"] += 1
@@ -240,7 +240,7 @@ def main_stand() -> int:
     bl = Counter(b.get("bundesland", "") for b in beschluesse)
     unklar_b = sum(1 for b in beschluesse if b["beschlusstyp"] == "Unklar")
 
-    # --- MaStR-Abgleich (live gegen das aktuelle Register) -------------------------------------------
+    # MaStR-Abgleich (live gegen das aktuelle Register)
     reg = Counter((norm(p["gemeinde"]), p["land"]) for p in proj.values())
     reg_gem = set(reg)
     tab_ags = {t["ags"].zfill(8): t for t in gem}
@@ -259,7 +259,7 @@ def main_stand() -> int:
     n_reg, n_ohne = kat["im Register"], kat["Quelle ohne Treffer"]
     erreichbar = n_reg + n_ohne
 
-    # --- Verlauf / Ereignisse fortschreiben ----------------------------------------------------------
+    # Verlauf / Ereignisse fortschreiben
     zeile = {"datum": heute, "projekte": len(proj), "aufstellung": sum(p["aufstellung"] for p in proj.values()),
              "unklar_projekte": sum(1 for p in proj.values() if p["phase"] == "Unklar"),
              "beschluesse": len(beschluesse), "unklar_beschluesse": unklar_b,
@@ -293,7 +293,7 @@ def main_stand() -> int:
         json.dump({k: {"phase": v["phase"], "aufstellung": v["aufstellung"]} for k, v in proj.items()}, f,
                   ensure_ascii=False, indent=0, sort_keys=True)
 
-    # --- Markdown ------------------------------------------------------------------------------------
+    # Markdown
     def delta(key: str) -> str:
         if not vorher:
             return ""

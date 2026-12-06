@@ -22,8 +22,8 @@ Das Landesportal bauleitplanung.brandenburg.de verbietet automatisierten Zugriff
 1. `quellen_entdecken.py` findet je Gemeinde das RIS (Basis: `daten/gemeinden.csv`, 11.493 Gemeinden mit Koordinaten aus Wikidata) und schreibt `quellen/alle.csv`. Läuft sonntags über GitHub Actions, Budget 400 Gemeinden pro Lauf.
 2. `pv_beschluesse.py` ruft pro Bundesland die Quellen ab, filtert nach PV-Stichwörtern, extrahiert Gemeinde, Fläche, Leistung und Entwickler (Regeln oder Gemini) und ergänzt Koordinaten. Der Bestand liegt in `daten/beschluesse/<land>.jsonl`, es wird nur Neues verarbeitet. Läuft montags.
 3. Der Export fasst alle Länder zusammen: `ausgabe/PV_Beschluesse_Gesamt.xlsx` mit den Tabellen Projekte, Beschluesse, Quellen und Legende.
-4. `archiv/sonden/portale_sonde.py` (archiviert, siehe `archiv/README.md`) untersuchte die Portale aus `portale.csv` und schrieb `portale_bericht.md`. Der zugehörige Adapter (`typ = portal`) steckt in `src/adapter.py`.
-5. `quellen_entdecken.py` wertet die Abdeckung aus: Plattformen, Betreiber, Lücken je Land und Adapter-Ranking (`entdeckung/abdeckung.md`, `entdeckung/betreiber.csv`).
+4. `archiv/sonden/portale_sonde.py` (archiviert, siehe `archiv/README.md`) untersuchte die Portale aus `archiv/sonden/portale.csv` und schrieb `portale_bericht.md`. Der zugehörige Adapter (`typ = portal`) steckt in `src/adapter.py`.
+5. `quellen_entdecken.py ris` wertet die Abdeckung aus: Plattformen, Betreiber, Lücken je Land und Adapter-Ranking (`entdeckung/abdeckung.md`, `entdeckung/betreiber.csv`).
 
 
 
