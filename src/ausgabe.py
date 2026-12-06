@@ -302,7 +302,7 @@ def main_stand() -> int:
 
     md = [f"# Stand des PV-Beschlussregisters ({dt.date.today().strftime('%d.%m.%Y')})", "",
           "Diese Datei wird nach jedem Lauf automatisch erzeugt (`ausgabe.py`). Konzept und Ablauf stehen in "
-          "`KONZEPT.md`, der Verlauf in `daten/verlauf.csv`, das Protokoll in `daten/ereignisse.csv`.", "",
+          "`archiv/KONZEPT.md`, der Verlauf in `daten/verlauf.csv`, das Protokoll in `daten/ereignisse.csv`.", "",
           "## Kennzahlen", "",
           f"- **Projekte:** {zeile['projekte']}{delta('projekte')}",
           f"- **davon mit Aufstellungsbeschluss:** {zeile['aufstellung']}{delta('aufstellung')}",
