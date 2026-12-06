@@ -1060,13 +1060,14 @@ def sammle_quelle(http, q: Quelle, a, z: Zustand, geo, protokoll: list) -> None:
         qq = Quelle(q.name, q.landkreis, typ, url, q.bundesland, q.liste, q.hinweis)
         zuletzt = z.marke(marke_name(q), "zuletzt")
         seit = a.seit
-        if zuletzt:   # 14 Tage Überlapp, falls Vorlagen nachträglich ergänzt werden
+        if zuletzt and not a.von_vorn:   # 14 Tage Überlapp, falls Vorlagen nachträglich ergänzt werden
             seit = max(a.seit, (dt.date.fromisoformat(zuletzt) - dt.timedelta(days=14)).isoformat())
         if typ == "oparl":
             roh_iter = oparl_vorlagen(http, qq, seit, z)
         elif typ == "sessionnet":
             si_max = z.marke(q.name, "si_max", 0)
-            roh_iter = sessionnet_vorlagen(http, qq, a.seit, zustand=z, stop_id=max(si_max - 200, 0))
+            roh_iter = sessionnet_vorlagen(http, qq, a.seit, zustand=z, stop_id=0 if a.von_vorn else max(si_max - 200, 0),
+                                        max_sitzungen=20000 if a.von_vorn else 2500)
         elif typ == "portal":
             from adapter import portal_vorlagen   # Landesportale (best effort, siehe adapter.py)
             roh_iter = portal_vorlagen(http, qq, seit, zustand=z)
@@ -1124,6 +1125,8 @@ def main(argv=None) -> int:
     ap.add_argument("--quellen", default="quellen/alle.csv")
     ap.add_argument("--land", nargs="+", help="nur Quellen dieser Bundesländer (Standard: alle in der Liste)")
     ap.add_argument("--seit", default="2022-01-01", help="nur Vorlagen ab diesem Datum (YYYY-MM-DD)")
+    ap.add_argument("--von-vorn", action="store_true",
+                    help="Rückblick: Marken des letzten Laufs ignorieren und wirklich ab --seit lesen (SessionNet ganz zurück)")
     ap.add_argument("--llm", choices=["keins", "gemini"], default="keins")
     ap.add_argument("--out", default=f"PV_Beschluesse_{dt.date.today():%Y-%m-%d}.xlsx")
     ap.add_argument("--json", help="zusätzlich Rohdaten als JSON speichern")

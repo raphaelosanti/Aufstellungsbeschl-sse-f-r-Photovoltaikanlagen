@@ -8,6 +8,10 @@ on:
       seit:
         description: "Nur Vorlagen ab Datum (YYYY-MM-DD), gilt für den ersten Lauf je Quelle"
         default: "2022-01-01"
+      von_vorn:
+        description: "Rückblick: alte Marken ignorieren und ab 'seit' (z. B. 2005-01-01) neu lesen. Dauert; bei Zeitüberschreitung einfach noch einmal starten"
+        type: boolean
+        default: false
       nur_export:
         description: "Nur zusammenführen (kein Sammeln), nutzt den vorhandenen Bestand in daten/"
         type: boolean
@@ -56,11 +60,12 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PV_KONTAKT: ${{ vars.PV_KONTAKT }}
           SEIT: ${{ github.event.inputs.seit || '2022-01-01' }}
+          VORN: ${{ github.event.inputs.von_vorn == 'true' && '--von-vorn' || '' }}
         run: |
           LLM=""
           if [ -n "$GEMINI_API_KEY" ]; then LLM="--llm gemini"; fi
           python src/pv_beschluesse.py --quellen quellen/alle.csv --land "${{ matrix.land }}" \
-            --seit "$SEIT" --daten daten --out "/tmp/${{ matrix.land }}.xlsx" --parallel 6 --nachklaeren 500 $LLM
+            --seit "$SEIT" $VORN --daten daten --out "/tmp/${{ matrix.land }}.xlsx" --parallel 6 --nachklaeren 500 $LLM
       - name: Gemeinden ohne RIS – Bekanntmachungen auf der Homepage (Rest der Laufzeit)
         if: always() && hashFiles('quellen/homepage.csv') != ''
         timeout-minutes: 90
@@ -69,11 +74,12 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PV_KONTAKT: ${{ vars.PV_KONTAKT }}
           SEIT: ${{ github.event.inputs.seit || '2022-01-01' }}
+          VORN: ${{ github.event.inputs.von_vorn == 'true' && '--von-vorn' || '' }}
         run: |
           LLM=""
           if [ -n "$GEMINI_API_KEY" ]; then LLM="--llm gemini"; fi
           python src/pv_beschluesse.py --quellen quellen/homepage.csv --land "${{ matrix.land }}" \
-            --seit "$SEIT" --daten daten --out "/tmp/${{ matrix.land }}_homepage.xlsx" --parallel 6 $LLM
+            --seit "$SEIT" $VORN --daten daten --out "/tmp/${{ matrix.land }}_homepage.xlsx" --parallel 6 $LLM
       - name: Weitere Quellen – IHK-Planverfahrenslisten, Hessen-Verzeichnis, Amtsblätter
         if: always()
         timeout-minutes: 95
@@ -82,13 +88,14 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PV_KONTAKT: ${{ vars.PV_KONTAKT }}
           SEIT: ${{ github.event.inputs.seit || '2022-01-01' }}
+          VORN: ${{ github.event.inputs.von_vorn == 'true' && '--von-vorn' || '' }}
         run: |
           LLM=""
           if [ -n "$GEMINI_API_KEY" ]; then LLM="--llm gemini"; fi
           for f in quellen/ihk.csv quellen/verzeichnis.csv quellen/amtsblatt.csv quellen/verwaltung.csv; do
             [ -f "$f" ] || continue
             python src/pv_beschluesse.py --quellen "$f" --land "${{ matrix.land }}" \
-              --seit "$SEIT" --daten daten --out "/tmp/${{ matrix.land }}_$(basename "$f" .csv).xlsx" --parallel 10 $LLM
+              --seit "$SEIT" $VORN --daten daten --out "/tmp/${{ matrix.land }}_$(basename "$f" .csv).xlsx" --parallel 10 $LLM
           done
       - name: Bestand committen
         if: always()
