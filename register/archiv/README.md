@@ -7,7 +7,7 @@ Hier liegt, was für den laufenden Betrieb nicht mehr gebraucht wird, aber zum N
 - `KONZEPT.md`: das ursprüngliche Konzept des Registers (Ablauf, Einschränkungen). Er beschreibt den Stand von November 2026 und ist nicht mehr gepflegt.
 - `ergebnisse/`: frühere Berichte und Beispielseiten (`portale_proben`, `rubin_proben`, `*_bericht.md`, `luecken_sonde.*`). Neue Läufe schreiben ebenfalls hierher.
 
-Eine Sonde von Hand starten (aus dem Hauptordner, die Importe liegen in `src/`):
+Eine Sonde von Hand starten (aus dem Ordner `register/`, die Importe liegen in `src/`):
 
 ```bash
 PYTHONPATH=src python archiv/sonden/sonden.py xplan

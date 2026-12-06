@@ -192,7 +192,7 @@ def main_stand() -> int:
     import argparse
     ap = argparse.ArgumentParser(description=_DOC_stand, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--daten", default="daten")
-    ap.add_argument("--out", default="STAND.md")
+    ap.add_argument("--out", default="../STAND.md")
     ap.add_argument("--mastr", default=os.path.join("entdeckung", "mastr_gemeinden.csv"))
     a = ap.parse_args()
     heute = dt.date.today().isoformat()
@@ -302,7 +302,7 @@ def main_stand() -> int:
 
     md = [f"# Stand des PV-Beschlussregisters ({dt.date.today().strftime('%d.%m.%Y')})", "",
           "Diese Datei wird nach jedem Lauf automatisch erzeugt (`ausgabe.py`). Konzept und Ablauf stehen in "
-          "`archiv/KONZEPT.md`, der Verlauf in `daten/verlauf.csv`, das Protokoll in `daten/ereignisse.csv`.", "",
+          "`register/archiv/KONZEPT.md`, der Verlauf in `register/daten/verlauf.csv`, das Protokoll in `register/daten/ereignisse.csv`.", "",
           "## Kennzahlen", "",
           f"- **Projekte:** {zeile['projekte']}{delta('projekte')}",
           f"- **davon mit Aufstellungsbeschluss:** {zeile['aufstellung']}{delta('aufstellung')}",
@@ -384,7 +384,7 @@ def main_stand() -> int:
     md += ["", "## Offene Hebel (Zahlen von heute)", "",
            f"- {kat['Quelle ohne Treffer']} MaStR-Gemeinden haben ein angebundenes RIS, aber keinen Treffer: Filter, "
            f"Zeitraum (ab 2022) und Adapter prüfen.",
-           f"- {kat['kein RIS']} MaStR-Gemeinden ohne erkanntes RIS: Homepage-Crawler (`quellen/homepage.csv`) und "
+           f"- {kat['kein RIS']} MaStR-Gemeinden ohne erkanntes RIS: Homepage-Crawler (`register/quellen/homepage.csv`) und "
            f"Amt-Zuordnung.",
            f"- {kat['ungeprüft']} MaStR-Gemeinden noch nie geprüft: Quellensuche läuft täglich weiter.",
            f"- {gz['ungeprüft']} Gemeinden insgesamt noch nie geprüft.",

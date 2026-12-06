@@ -38,6 +38,9 @@ jobs:
   mastr:
     if: ${{ inputs.schritt != 'gemini' }}
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: register
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
@@ -45,6 +48,7 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
+          cache-dependency-path: register/requirements.txt
       - run: pip install -r requirements.txt open-mastr
       - uses: actions/cache/restore@v4
         id: mastrcache
@@ -78,6 +82,9 @@ jobs:
   gemini:
     if: ${{ inputs.schritt == 'gemini' }}
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: register
     timeout-minutes: 175
     steps:
       - uses: actions/checkout@v4
@@ -85,6 +92,7 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
+          cache-dependency-path: register/requirements.txt
       - run: pip install -r requirements.txt
       - name: Phase mit Gemini klären
         timeout-minutes: 165
