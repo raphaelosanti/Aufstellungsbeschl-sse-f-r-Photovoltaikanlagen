@@ -48,8 +48,8 @@ from urllib.parse import urljoin, urlparse, quote
 import requests
 from bs4 import BeautifulSoup
 
-from pv_geo import Geocoder
-from pv_state import Zustand
+from pv_hilfen import Geocoder
+from pv_hilfen import Zustand
 
 USER_AGENT = ("PV-Beschlussregister-MVP/0.1 (Marktbeobachtung; Kontakt: "
               + (os.environ.get("PV_KONTAKT") or "r.hengl@blindleister.de") + ")")
@@ -830,7 +830,7 @@ def status_fuer(events: list[Beschluss], heute: dt.date) -> str:
 
 
 # --------------------------------------------------------------------------- #
-# Koordinaten (Logik steckt in pv_geo.py)
+# Koordinaten (Logik steckt in pv_hilfen.py)
 # --------------------------------------------------------------------------- #
 def geocodiere_projekte(beschluesse: list[Beschluss], geo) -> tuple[int, int]:
     """Koordinaten je Projekt; schon geocodierte Projekte werden nicht erneut abgefragt."""
@@ -876,7 +876,7 @@ def schreibe_excel(beschluesse: list[Beschluss], quellen: list[Quelle], pfad: st
                    protokoll: list[tuple[str, str, int]]) -> None:
     from openpyxl import Workbook
     # openpyxl entfernt nur Steuerzeichen; U+FFFE/U+FFFF und einzelne Surrogate (aus PDF-Text) sind in XML ebenfalls ungültig
-    # und machen die Datei unlesbar (ParseError beim Lesen in pv_geojson.py, Lauf 29.11.2026)
+    # und machen die Datei unlesbar (ParseError beim Lesen in ausgabe.py, Lauf 29.11.2026)
     ILLEGAL_CHARACTERS_RE = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f\ufffe\uffff\ud800-\udfff]")
     from openpyxl.styles import Alignment, Font, PatternFill
     from openpyxl.utils import get_column_letter
@@ -1199,7 +1199,7 @@ def main(argv=None) -> int:
             uniq.setdefault((b.datum, b.gemeinde, b.titel), b)
         beschluesse = list(uniq.values())
         if a.nachklaeren:
-            from pv_nachklaeren import nachklaeren
+            from pv_hilfen import nachklaeren
             nachklaeren(http, z, beschluesse, max_n=a.nachklaeren, parallel=a.parallel)
         ordne_projekte_zu(beschluesse, BUNDESLAND_KUERZEL.get(land, land[:2].upper()))
         if not a.kein_geocode and beschluesse:

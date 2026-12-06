@@ -29,7 +29,7 @@ jobs:
         continue-on-error: true
         env:
           PV_KONTAKT: ${{ vars.PV_KONTAKT }}
-        run: python src/amt_zuordnung.py --parallel 8 --max-minuten 75
+        run: python src/quellen_nachsuche.py amt-zuordnung --parallel 8 --max-minuten 75
       - name: Ergebnis committen
         if: always()
         run: |

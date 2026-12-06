@@ -29,7 +29,7 @@ jobs:
       - name: Wikidata abfragen
         env:
           PV_KONTAKT: ${{ vars.PV_KONTAKT }}
-        run: python src/verwaltung_entdecken.py
+        run: python src/quellen_entdecken.py verwaltung
       - name: Ergebnis committen
         if: always()
         run: |

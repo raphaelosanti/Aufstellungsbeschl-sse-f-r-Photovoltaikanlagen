@@ -4,7 +4,7 @@ Phase klären mit Gemini: bereits gespeicherte Einträge mit Beschlusstyp "Unkla
 =====================================================================================
 
 Die Mustersuche bestimmt bei vielen Einträgen keinen Verfahrensschritt (Bekanntmachung ohne Phase im Titel, knappe Vorlagen).
-Dieses Skript öffnet für jeden solchen Eintrag Seite und PDFs wie pv_nachklaeren.py, lässt Gemini den Text lesen und trägt
+Dieses Skript öffnet für jeden solchen Eintrag Seite und PDFs wie pv_hilfen.py, lässt Gemini den Text lesen und trägt
 Beschlusstyp, Plan, Fläche, Leistung, Entwickler und Konzept ein. Hält Gemini den Eintrag für kein PV-Bauleitplanverfahren,
 wird er verworfen (und nicht erneut gesammelt). Ist Gemini unsicher, bleibt der Eintrag "Unklar".
 
@@ -29,9 +29,9 @@ import time
 import requests
 
 import pv_beschluesse as pv
-import pv_nachklaeren as nk
+import pv_hilfen as nk
 from adapter import fenster
-from pv_state import Zustand
+from pv_hilfen import Zustand
 from quellen_entdecken import BUNDESLAENDER
 
 NEU_TAGE = 90
