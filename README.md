@@ -27,7 +27,7 @@ In Brandenburg stehen Gemeindebeschlüsse meist im RIS des **Amtes**, nicht des 
 ## Lokal ausführen
 ```bash
 pip install -r requirements.txt
-python pv_beschluesse.py --seit 2022-01-01
+python src/pv_beschluesse.py --seit 2022-01-01
 # optional mit Gemini: GEMINI_API_KEY setzen und --llm gemini anhängen
 ```
 

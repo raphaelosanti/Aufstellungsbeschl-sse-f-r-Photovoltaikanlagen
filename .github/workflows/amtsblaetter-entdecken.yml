@@ -35,13 +35,13 @@ jobs:
         continue-on-error: true
         env:
           PV_KONTAKT: ${{ vars.PV_KONTAKT }}
-        run: python verzeichnis_hessen.py
+        run: python src/verzeichnis_hessen.py
       - name: Amtsblatt-Seiten der Gemeinden ohne RIS suchen
         timeout-minutes: 90
         continue-on-error: true
         env:
           PV_KONTAKT: ${{ vars.PV_KONTAKT }}
-        run: python amtsblatt_entdecken.py --budget ${{ inputs.budget || '2000' }}
+        run: python src/amtsblatt_entdecken.py --budget ${{ inputs.budget || '2000' }}
       - name: Ergebnis committen
         if: always()
         run: |

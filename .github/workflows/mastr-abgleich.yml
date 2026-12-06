@@ -41,7 +41,7 @@ jobs:
           path: ~/.open-MaStR
           key: mastr-${{ github.run_id }}
       - name: Abgleich
-        run: python mastr_abgleich.py --db ~/.open-MaStR/data/sqlite/open-mastr.db
+        run: python src/mastr_abgleich.py --db ~/.open-MaStR/data/sqlite/open-mastr.db
       - name: Ergebnis committen
         if: always()
         run: |

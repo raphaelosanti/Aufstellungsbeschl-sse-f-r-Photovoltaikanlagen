@@ -18,10 +18,10 @@ Neu in v2:
   * --nur-export baut ein Excel aus dem Bestand ALLER Länder.
 
 Aufruf:
-    python pv_beschluesse.py --quellen quellen_alle.csv --land Brandenburg --seit 2023-01-01
-    python pv_beschluesse.py --llm gemini            # GEMINI_API_KEY setzen
-    python pv_beschluesse.py --nur-export --out PV_Beschluesse_Gesamt.xlsx
-    python pv_beschluesse.py --kein-geocode          # ohne Koordinaten
+    python src/pv_beschluesse.py --quellen quellen_alle.csv --land Brandenburg --seit 2023-01-01
+    python src/pv_beschluesse.py --llm gemini            # GEMINI_API_KEY setzen
+    python src/pv_beschluesse.py --nur-export --out PV_Beschluesse_Gesamt.xlsx
+    python src/pv_beschluesse.py --kein-geocode          # ohne Koordinaten
 
 PV_KONTAKT (E-Mail) bitte setzen: Nutzungsregeln verlangen einen identifizierbaren User-Agent.
 

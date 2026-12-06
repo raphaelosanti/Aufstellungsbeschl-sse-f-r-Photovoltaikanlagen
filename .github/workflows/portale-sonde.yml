@@ -23,7 +23,7 @@ jobs:
       - name: Sonde ausführen
         env:
           PV_KONTAKT: ${{ vars.PV_KONTAKT }}
-        run: python portale_sonde.py --portale portale.csv --out entdeckung
+        run: python src/portale_sonde.py --portale portale.csv --out entdeckung
       - name: Ergebnis committen
         if: always()
         run: |

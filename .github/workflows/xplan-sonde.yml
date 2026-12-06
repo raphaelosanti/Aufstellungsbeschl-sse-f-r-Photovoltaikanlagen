@@ -20,7 +20,7 @@ jobs:
       - name: Sonde ausführen
         env:
           PV_KONTAKT: ${{ vars.PV_KONTAKT }}
-        run: python xplan_sonde.py
+        run: python src/xplan_sonde.py
       - name: Ergebnis committen
         if: always()
         run: |

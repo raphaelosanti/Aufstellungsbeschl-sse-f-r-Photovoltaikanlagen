@@ -13,7 +13,7 @@ einige Gemeinden MIT Treffer als Kontrolle, lässt den echten Homepage-Crawler l
 Ergebnis: entdeckung/luecken_sonde.csv und .md (Auswertung nach Ursache). Es wird nichts umgangen: Bot-Schutz und robots.txt
 werden nur festgestellt, nicht umgangen.
 
-Aufruf: python luecken_sonde.py [--laender Bayern,Rheinland-Pfalz] [--top 25] [--zufall 25] [--kontrolle 10]
+Aufruf: python src/luecken_sonde.py [--laender Bayern,Rheinland-Pfalz] [--top 25] [--zufall 25] [--kontrolle 10]
 """
 from __future__ import annotations
 

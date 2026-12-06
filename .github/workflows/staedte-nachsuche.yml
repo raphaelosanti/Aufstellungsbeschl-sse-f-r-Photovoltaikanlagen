@@ -33,7 +33,7 @@ jobs:
         continue-on-error: true
         env:
           PV_KONTAKT: ${{ vars.PV_KONTAKT }}
-        run: python staedte_nachsuche.py --ab ${{ inputs.ab || '20000' }} --parallel 8 --max-minuten 90
+        run: python src/staedte_nachsuche.py --ab ${{ inputs.ab || '20000' }} --parallel 8 --max-minuten 90
       - name: Ergebnis committen
         if: always()
         run: |

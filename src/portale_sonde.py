@@ -7,8 +7,8 @@ Feeds, Hinweise auf API-/JSON-Endpunkte und Beispiel-Links. Rohdaten (Startseite
 liegen danach in entdeckung/portale_proben/<portal>/, der Bericht in entdeckung/portale_bericht.md.
 
 Aufruf:
-    python portale_sonde.py                       # alle Portale aus portale.csv
-    python portale_sonde.py --portale portale.csv --out entdeckung
+    python src/portale_sonde.py                       # alle Portale aus portale.csv
+    python src/portale_sonde.py --portale portale.csv --out entdeckung
 
 Die Sonde ruft pro Portal nur wenige Seiten ab (robots.txt, Startseite, sitemap.xml) und
 beachtet robots.txt. Ist der Zugriff verboten, wird nur das vermerkt.
