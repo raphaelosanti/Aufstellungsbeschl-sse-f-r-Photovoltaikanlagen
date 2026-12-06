@@ -279,7 +279,6 @@ def main_entdecken() -> int:
     ap = argparse.ArgumentParser(description=_DOC_entdecken, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--land", nargs="+", default=["Brandenburg"], choices=sorted(BUNDESLAENDER) + ["alle"])
     ap.add_argument("--quellen", default="quellen/alle.csv", help="Master-Liste (wird fortgeschrieben)")
-    ap.add_argument("--seed", default="quellen/brandenburg.csv", help="wird einmalig übernommen, falls Master fehlt")
     ap.add_argument("--gemeinden", default=os.path.join("daten", "gemeinden.csv"))
     ap.add_argument("--budget", type=int, default=0, help="max. neu geprüfte Gemeinden pro Lauf (0 = alle)")
     ap.add_argument("--recheck-tage", type=int, default=90, help="ohne RIS gefundene Gemeinden erst nach X Tagen erneut")
@@ -299,8 +298,8 @@ def main_entdecken() -> int:
     heute = dt.date.today()
     laender = list(BUNDESLAENDER) if "alle" in a.land else a.land
 
-    # Master-Quellenliste laden (oder aus Seed starten)
-    quellen = lade_csv(a.quellen) or lade_csv(a.seed)
+    # Master-Quellenliste laden
+    quellen = lade_csv(a.quellen)
     quellen = [{k: (r.get(k) or "") for k in QUELLEN_FELDER} for r in quellen]
     bekannt = {norm_basis(q["url"]): q for q in quellen if q["url"]}
 

@@ -18,7 +18,7 @@ Sammelt Ratsvorlagen zu PV-Bebauungsplänen aus Ratsinformationssystemen (RIS) u
 Tab *Actions* → gewünschten Lauf öffnen → unten unter *Artifacts* die ZIP-Datei herunterladen. Darin liegen die Excel-Datei und die Rohdaten (JSON). Die Downloads bleiben 90 Tage verfügbar.
 
 ## Quellen erweitern
-Neue Ämter als Zeile in `quellen/brandenburg.csv` eintragen (direkt auf GitHub über das Stift-Symbol):
+Neue Ämter als Zeile in `quellen/alle.csv` eintragen (direkt auf GitHub über das Stift-Symbol):
 
 | Spalte | Bedeutung |
 |---|---|
