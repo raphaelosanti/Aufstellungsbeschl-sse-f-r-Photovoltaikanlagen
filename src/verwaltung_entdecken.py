@@ -6,7 +6,7 @@ Landkreise, Ämter/Verbandsgemeinden und Planungsverbände als Quellen (typ = ho
 Viele kleine Gemeinden veröffentlichen Bekanntmachungen nur über das Amt / die Verbandsgemeinde / die
 Verwaltungsgemeinschaft; Landkreise und Regionale Planungsverbände sind Träger öffentlicher Belange und
 führen oft Listen der Bauleitplanverfahren ihrer Gemeinden. Diese Stellen werden hier aus Wikidata geholt
-und für den Homepage-Crawler (pv_homepage.py) als eigene Quellen angelegt.
+und für den Homepage-Crawler (adapter.py) als eigene Quellen angelegt.
 
 Ausgabe: quellen_verwaltung.csv (gleiches Format wie quellen_homepage.csv).
   * Landkreise/kreisfreie Städte: über den Kreisschlüssel (P439 mit 5 Stellen), Land aus den ersten zwei Ziffern

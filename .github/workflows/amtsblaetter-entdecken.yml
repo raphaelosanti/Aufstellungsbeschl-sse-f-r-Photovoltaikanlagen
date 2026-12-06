@@ -1,7 +1,7 @@
 name: Amtsblätter und Hessen-Verzeichnis finden
 
 # Täglich, nach der Quellensuche. Ergänzt zwei Quellenlisten:
-#  - quellen_amtsblatt.csv: Amtsblatt-/Bekanntmachungsseiten der Gemeinden ohne RIS (Adapter pv_amtsblatt.py)
+#  - quellen_amtsblatt.csv: Amtsblatt-/Bekanntmachungsseiten der Gemeinden ohne RIS (Adapter adapter.py)
 #  - quellen_verzeichnis.csv: Seiten "Bebauungsplan im Verfahren" aus bauleitplanung.hessen.de (Homepage-Crawler)
 
 on:

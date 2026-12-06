@@ -22,7 +22,7 @@ Das Landesportal bauleitplanung.brandenburg.de verbietet automatisierten Zugriff
 1. `quellen_entdecken.py` findet je Gemeinde das RIS (Basis: `daten/gemeinden.csv`, 11.493 Gemeinden mit Koordinaten aus Wikidata) und schreibt `quellen_alle.csv`. Läuft sonntags über GitHub Actions, Budget 400 Gemeinden pro Lauf.
 2. `pv_beschluesse.py` ruft pro Bundesland die Quellen ab, filtert nach PV-Stichwörtern, extrahiert Gemeinde, Fläche, Leistung und Entwickler (Regeln oder Gemini) und ergänzt Koordinaten. Der Bestand liegt in `daten/beschluesse_<land>.jsonl`, es wird nur Neues verarbeitet. Läuft montags.
 3. Der Export fasst alle Länder zusammen: `ausgabe/PV_Beschluesse_Gesamt.xlsx` mit den Tabellen Projekte, Beschluesse, Quellen und Legende.
-4. `portale_sonde.py` untersucht die Portale aus `portale.csv` (Workflow „Portale prüfen“) und schreibt `entdeckung/portale_bericht.md`. `pv_portale.py` ist der zugehörige Adapter (`typ = portal`).
+4. `archiv/sonden/portale_sonde.py` (archiviert, siehe `archiv/README.md`) untersuchte die Portale aus `portale.csv` und schrieb `portale_bericht.md`. Der zugehörige Adapter (`typ = portal`) steckt in `src/adapter.py`.
 5. `ris_betreiber.py` wertet die Abdeckung aus: Plattformen, Betreiber, Lücken je Land und Adapter-Ranking (`entdeckung/abdeckung.md`, `entdeckung/betreiber.csv`).
 
 
@@ -35,11 +35,11 @@ Das Landesportal bauleitplanung.brandenburg.de verbietet automatisierten Zugriff
 - Für ratsinfo-online.net und ALLRIS gibt es nur Teilunterstützung, für sitzung-online.de und sdnet keinen Adapter.
 
 ## Weitere Bausteine (Stand November 2026)
-- `pv_homepage.py`: Bekanntmachungen auf der Homepage für Gemeinden ohne RIS (`quellen_homepage.csv`, `quellen_mastr.csv`).
+- `adapter.py`: Bekanntmachungen auf der Homepage für Gemeinden ohne RIS (`quellen_homepage.csv`, `quellen_mastr.csv`).
 - `pv_nachklaeren.py`: öffnet Detailseiten und PDFs, wenn der Beschlusstyp „Unklar“ ist.
 - `mastr_abgleich.py`: vergleicht mit dem Marktstammdatenregister (Abdeckungs-Kontrolle, nicht Quelle).
-- `pv_ihk.py` und `quellen_ihk.csv`: Planverfahrenslisten der IHKs (Träger öffentlicher Belange) als Sammelquelle über viele Gemeinden, auch in Thüringen, MV, Sachsen, Brandenburg.
-- `pv_amtsblatt.py`, `amtsblatt_entdecken.py`: Amtsblatt-PDFs der Gemeinden ohne RIS, Textfenster um PV-Fundstellen.
+- `adapter.py` und `quellen_ihk.csv`: Planverfahrenslisten der IHKs (Träger öffentlicher Belange) als Sammelquelle über viele Gemeinden, auch in Thüringen, MV, Sachsen, Brandenburg.
+- `adapter.py`, `amtsblatt_entdecken.py`: Amtsblatt-PDFs der Gemeinden ohne RIS, Textfenster um PV-Fundstellen.
 - `verzeichnis_hessen.py`: Verzeichnis "Bebauungsplan im Verfahren" von bauleitplanung.hessen.de als Linkliste für den Homepage-Crawler.
 - `stand_bericht.py`: erzeugt `STAND.md`, `daten/verlauf.csv`, `daten/ereignisse.csv` nach jedem Lauf.
 - Die Läufe sind täglich geplant: Quellensuche 01:17 UTC, Register 06:43 UTC.

@@ -6,7 +6,7 @@ Hessen: Verzeichnis "Bebauungspläne im Verfahren"  ->  quellen_verzeichnis.csv 
 bauleitplanung.hessen.de führt je Gemeinde (alphabetisch, A bis Z) Links zu "Bebauungsplan im Verfahren" auf die Seiten
 der Gemeinden. Das Land ist nach BauGB verpflichtet, in Aufstellung befindliche Pläne zugänglich zu machen. Das
 Verzeichnis liefert für jede hessische Gemeinde die richtige Unterseite, auch ohne RIS. Die Seiten werden vom
-Homepage-Crawler (pv_homepage.py) gelesen.
+Homepage-Crawler (adapter.py) gelesen.
 
 Es wird nur das Verzeichnis abgerufen (wenige Seiten), nicht die Gemeinden selbst.
 """

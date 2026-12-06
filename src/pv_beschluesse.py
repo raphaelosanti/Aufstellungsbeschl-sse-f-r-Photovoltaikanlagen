@@ -1098,19 +1098,19 @@ def sammle_quelle(http, q: Quelle, a, z: Zustand, geo, protokoll: list) -> None:
             si_max = z.marke(q.name, "si_max", 0)
             roh_iter = sessionnet_vorlagen(http, qq, a.seit, zustand=z, stop_id=max(si_max - 200, 0))
         elif typ == "portal":
-            from pv_portale import portal_vorlagen   # Landesportale (best effort, siehe pv_portale.py)
+            from adapter import portal_vorlagen   # Landesportale (best effort, siehe adapter.py)
             roh_iter = portal_vorlagen(http, qq, seit, zustand=z)
         elif typ == "bremen":
-            from pv_bremen import bremen_vorlagen    # Stadt Bremen: Deputation Bau/Mobilität (siehe pv_bremen.py)
+            from adapter import bremen_vorlagen    # Stadt Bremen: Deputation Bau/Mobilität (siehe adapter.py)
             roh_iter = bremen_vorlagen(http, qq, seit, zustand=z)
         elif typ == "homepage":
-            from pv_homepage import homepage_vorlagen   # Gemeinden ohne RIS: Bekanntmachungen (siehe pv_homepage.py)
+            from adapter import homepage_vorlagen   # Gemeinden ohne RIS: Bekanntmachungen (siehe adapter.py)
             roh_iter = homepage_vorlagen(http, qq, seit, zustand=z)
         elif typ == "ihk":
-            from pv_ihk import ihk_vorlagen             # Planverfahrenslisten der IHKs (siehe pv_ihk.py)
+            from adapter import ihk_vorlagen             # Planverfahrenslisten der IHKs (siehe adapter.py)
             roh_iter = ihk_vorlagen(http, qq, seit, zustand=z)
         elif typ == "amtsblatt":
-            from pv_amtsblatt import amtsblatt_vorlagen   # Amtsblatt-PDFs (siehe pv_amtsblatt.py)
+            from adapter import amtsblatt_vorlagen   # Amtsblatt-PDFs (siehe adapter.py)
             roh_iter = amtsblatt_vorlagen(http, qq, seit, zustand=z)
         else:
             roh_iter = html_vorlagen(http, qq, seit, zustand=z)
