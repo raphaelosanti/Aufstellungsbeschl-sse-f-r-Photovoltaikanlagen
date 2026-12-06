@@ -30,7 +30,7 @@ import requests
 
 import pv_beschluesse as pv
 import pv_nachklaeren as nk
-from pv_amtsblatt import fenster
+from adapter import fenster
 from pv_state import Zustand
 from quellen_entdecken import BUNDESLAENDER
 

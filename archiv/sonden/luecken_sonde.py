@@ -32,7 +32,7 @@ from urllib.parse import urlparse
 import requests
 
 import pv_beschluesse as pv
-import pv_homepage as ph
+import adapter as ph
 
 WAF = re.compile(r"cloudflare|just a moment|access denied|captcha|akamai|incapsula|sucuri|request blocked|bot", re.I)
 

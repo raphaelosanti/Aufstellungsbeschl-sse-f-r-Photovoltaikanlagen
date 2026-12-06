@@ -25,7 +25,7 @@ from urllib.parse import urljoin, urlparse
 from bs4 import BeautifulSoup
 
 import pv_beschluesse as pv
-from pv_portale import LINK_HINT, URL_IN_TEXT, _feed_urls
+from adapter import LINK_HINT, URL_IN_TEXT, _feed_urls
 
 SPA_HINWEISE = [
     (r'id="(?:app|root|__nuxt)"', "SPA-Container (app/root)"),

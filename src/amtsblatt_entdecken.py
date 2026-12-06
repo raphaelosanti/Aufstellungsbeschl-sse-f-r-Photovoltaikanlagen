@@ -5,7 +5,7 @@ Amtsblatt-Seiten der Gemeinden finden  ->  quellen_amtsblatt.csv  (typ = "amtsbl
 
 Für Gemeinden ohne RIS (oder mit durch robots.txt gesperrtem RIS) wird die Startseite abgerufen und nach einem Link
 zu Amtsblatt, Mitteilungsblatt oder amtlichen Bekanntmachungen gesucht. Die gefundene Übersichtsseite wird als Quelle
-für den Adapter `pv_amtsblatt.py` eingetragen. Mehrere Gemeinden desselben Amts teilen sich eine Quelle.
+für den Adapter `adapter.py` eingetragen. Mehrere Gemeinden desselben Amts teilen sich eine Quelle.
 
 Pro Lauf werden höchstens --budget Gemeinden geprüft (Standard 2000); geprüfte Gemeinden werden 120 Tage lang nicht
 erneut abgerufen (daten/amtsblatt_geprueft.json).
