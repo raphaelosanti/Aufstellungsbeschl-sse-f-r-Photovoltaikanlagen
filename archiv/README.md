@@ -2,14 +2,14 @@
 
 Hier liegt, was für den laufenden Betrieb nicht mehr gebraucht wird, aber zum Nachvollziehen nützlich bleibt.
 
-- `sonden/`: die vier Diagnose-Skripte (`luecken_sonde`, `portale_sonde`, `rubin_sonde`, `xplan_sonde`) mit ihren Eingabelisten (`portale.csv`, `xplan_dienste.csv`).
-- `workflows/`: die zugehörigen GitHub-Workflows. Sie liegen absichtlich nicht in `.github/workflows` und laufen deshalb nicht mehr automatisch.
-- `ergebnisse/`: ihre früheren Berichte und Beispielseiten (`portale_proben`, `rubin_proben`, `*_bericht.md`, `luecken_sonde.*`).
+- `sonden/sonden.py`: die vier Diagnose-Sonden (`luecken`, `portale`, `rubin`, `xplan`) mit ihren Eingabelisten (`portale.csv`, `xplan_dienste.csv`).
+- `workflows/sonden.yml`: der zugehörige GitHub-Workflow. Er liegt absichtlich nicht in `.github/workflows` und läuft deshalb nicht von selbst.
+- `ergebnisse/`: frühere Berichte und Beispielseiten (`portale_proben`, `rubin_proben`, `*_bericht.md`, `luecken_sonde.*`). Neue Läufe schreiben ebenfalls hierher.
 
-Eine Sonde bei Bedarf von Hand starten (aus dem Hauptordner, die Importe liegen in `src/`):
+Eine Sonde von Hand starten (aus dem Hauptordner, die Importe liegen in `src/`):
 
 ```bash
-PYTHONPATH=src python archiv/sonden/xplan_sonde.py
+PYTHONPATH=src python archiv/sonden/sonden.py xplan
 ```
 
-Soll ein Workflow wieder laufen, die Datei zurück nach `.github/workflows/` legen und den Skriptpfad auf `archiv/sonden/…` anpassen, plus `PYTHONPATH: src` als Umgebungsvariable setzen.
+Soll der Workflow wieder laufen, die Datei nach `.github/workflows/` kopieren.

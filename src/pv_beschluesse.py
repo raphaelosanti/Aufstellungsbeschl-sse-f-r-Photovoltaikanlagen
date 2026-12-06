@@ -1,24 +1,18 @@
-#!/usr/bin/env python3
-"""
-PV-Beschlussregister (v2: inkrementell, mehrere Bundesländer)
-=============================================================
+"""PV-Beschlussregister: sammelt Beschlüsse zu Photovoltaik-Bebauungsplänen aus Ratsinformationssystemen.
 
-Sammelt Beschlüsse zu Photovoltaik-Bebauungsplänen aus Ratsinformationssystemen
-(OParl-API oder RIS-HTML), extrahiert Projektdaten (heuristisch oder per Gemini),
-ergänzt Koordinaten (Längen-/Breitengrad) und schreibt eine Excel-Datei mit den
-Tabellen "Projekte" und "Beschluesse".
+Quellen sind OParl-API oder RIS-HTML. Die Projektdaten werden heuristisch oder per Gemini extrahiert,
+um Koordinaten ergänzt und als Excel-Datei mit den Tabellen "Projekte" und "Beschluesse" geschrieben.
 
-Neu in v2:
-  * Bestand liegt in daten/ (beschluesse_<land>.jsonl + marken_<land>.json) und wird committet.
-    Ein Lauf verarbeitet nur Neues (bekannte Vorlagen und verworfene werden übersprungen,
-    SessionNet geht nur bis zur Marke des letzten Laufs zurück).
-  * Koordinaten über lokale Tabellen (daten/gemeinden.csv aus quellen_entdecken.py + GeoNames),
-    Nominatim nur optional (--nominatim). Fehlschläge werden mit Grund geloggt.
-  * Quellenliste quellen_alle.csv (wird von quellen_entdecken.py fortgeschrieben), Filter --land.
-  * --nur-export baut ein Excel aus dem Bestand ALLER Länder.
+  * Der Bestand liegt in daten/ (beschluesse/<land>.jsonl + marken/<land>.json) und wird committet.
+    Ein Lauf verarbeitet nur Neues: bekannte und verworfene Vorlagen werden übersprungen, SessionNet
+    geht nur bis zur Marke des letzten Laufs zurück.
+  * Koordinaten kommen aus lokalen Tabellen (daten/gemeinden.csv, GeoNames), Nominatim nur optional
+    (--nominatim). Fehlschläge werden mit Grund geloggt.
+  * Die Quellenliste quellen/alle.csv wird von quellen_entdecken.py fortgeschrieben, Filter --land.
+  * --nur-export baut ein Excel aus dem Bestand aller Länder.
 
 Aufruf:
-    python src/pv_beschluesse.py --quellen quellen_alle.csv --land Brandenburg --seit 2023-01-01
+    python src/pv_beschluesse.py --quellen quellen/alle.csv --land Brandenburg --seit 2023-01-01
     python src/pv_beschluesse.py --llm gemini            # GEMINI_API_KEY setzen
     python src/pv_beschluesse.py --nur-export --out PV_Beschluesse_Gesamt.xlsx
     python src/pv_beschluesse.py --kein-geocode          # ohne Koordinaten
@@ -48,8 +42,8 @@ from urllib.parse import urljoin, urlparse, quote
 import requests
 from bs4 import BeautifulSoup
 
-from pv_geo import Geocoder
-from pv_state import Zustand
+from pv_hilfen import Geocoder
+from pv_hilfen import Zustand
 
 USER_AGENT = ("PV-Beschlussregister-MVP/0.1 (Marktbeobachtung; Kontakt: "
               + (os.environ.get("PV_KONTAKT") or "r.hengl@blindleister.de") + ")")
@@ -64,9 +58,7 @@ BUNDESLAND_KUERZEL = {
     "Saarland": "SL", "Berlin": "BE", "Hamburg": "HH", "Bremen": "HB",
 }
 
-# --------------------------------------------------------------------------- #
 # Keywords
-# --------------------------------------------------------------------------- #
 PV_RE = re.compile(
     r"photovoltai|fotovoltai|foto-?voltaik|solar|\bpv\b|pv-|ffpv|agri-?pv|freifl[äa]chen-?anlage|sonnenenergie|energiepark",
     re.I,
@@ -118,9 +110,7 @@ _ORTSTEIL_STOP = {"Flur", "Flurstück", "Flurstücke", "Flurstuecke", "Gemeinde"
                   "Der", "Die", "Das", "Im", "In", "Und", "Gemarkung", "Ortsteil"}
 
 
-# --------------------------------------------------------------------------- #
 # Datenmodell
-# --------------------------------------------------------------------------- #
 @dataclass
 class Quelle:
     name: str           # z. B. "Amt Barnim-Oderbruch"
@@ -166,9 +156,7 @@ class Beschluss:
     schluessel: str = ""            # stabiler Schlüssel der Vorlage (verhindert Doppelverarbeitung)
 
 
-# --------------------------------------------------------------------------- #
 # HTTP mit Robots-Check, Pause und Cache
-# --------------------------------------------------------------------------- #
 class Http:
     """HTTP mit robots.txt, Pause pro Server und Cache. Thread-sicher: mehrere Quellen können parallel laufen,
     Anfragen an denselben Server werden trotzdem nacheinander mit Pause gestellt (Höflichkeit)."""
@@ -333,9 +321,7 @@ class Http:
         return html
 
 
-# --------------------------------------------------------------------------- #
 # Text aus Dokumenten
-# --------------------------------------------------------------------------- #
 def pdf_text(data: bytes, max_seiten: int = 15) -> str:
     try:
         from pypdf import PdfReader
@@ -362,9 +348,7 @@ def dokument_text(http: Http, url: str) -> str:
     return html_text(data.decode("utf-8", errors="replace"))
 
 
-# --------------------------------------------------------------------------- #
-# Adapter 1: OParl
-# --------------------------------------------------------------------------- #
+# OParl
 OPARL_PFADE = ["oparl/1.0/system.asp", "oparl/1.1/system.asp", "oparl/system",
                "oparl/v1/system", "oparl/v1.1/system", "webservice/oparl/v1.1/system"]
 
@@ -435,9 +419,7 @@ def oparl_vorlagen(http: Http, q: Quelle, seit: str | None, zustand=None):
             }
 
 
-# --------------------------------------------------------------------------- #
-# Adapter 2: RIS-HTML (SessionNet *.php, ALLRIS net *.asp) – best effort
-# --------------------------------------------------------------------------- #
+# RIS-HTML (SessionNet *.php, ALLRIS net *.asp) – best effort
 DETAIL_LINK_RE = re.compile(r"(vo0050\.php\?__kvonr=\d+|vo020\.asp\?VOLFDNR=\d+|vo020\?VOLFDNR=\d+)", re.I)
 UEBERSICHT_PFADE = ["vo0040.php", "vo040.asp", "bi/vo0040.php", "bi/vo040.asp"]
 
@@ -485,9 +467,7 @@ def html_vorlagen(http: Http, q: Quelle, seit: str | None, max_seiten: int = 30,
                 queue.append(absu)
 
 
-# --------------------------------------------------------------------------- #
-# Adapter 3: SessionNet (Somacos) – läuft über die Sitzungen
-# --------------------------------------------------------------------------- #
+# SessionNet (Somacos) – läuft über die Sitzungen
 # SessionNet 5.x hat oft keine öffentliche Vorlagenliste. Sitzungen haben aber
 # fortlaufende Nummern (si0057.php?__ksinr=N) über alle Gemeinden des Amtes.
 # Wir starten bei der höchsten bekannten Nummer und gehen rückwärts, bis die
@@ -628,9 +608,7 @@ def erstes_datum(text: str) -> str:
     return ""
 
 
-# --------------------------------------------------------------------------- #
 # Extraktion
-# --------------------------------------------------------------------------- #
 def _zahl(s: str) -> float:
     return float(s.replace(".", "").replace(",", ".")) if s.count(",") == 1 or "." not in s else float(s)
 
@@ -778,9 +756,7 @@ def extrahiere_gemini(roh: dict, q: Quelle, basis: Beschluss) -> Beschluss | Non
     return basis
 
 
-# --------------------------------------------------------------------------- #
 # Projekt-Matching & Status
-# --------------------------------------------------------------------------- #
 def _norm(s: str) -> str:
     s = s.lower()
     s = re.sub(r"(vorhabenbezogene[rn]?|bebauungsplan(es)?|b-plan|vb-plan|nr\.?\s*\d+\w*|der gemeinde|gemeinde|stadt)", " ", s)
@@ -829,9 +805,7 @@ def status_fuer(events: list[Beschluss], heute: dt.date) -> str:
     return "In Planung"
 
 
-# --------------------------------------------------------------------------- #
-# Koordinaten (Logik steckt in pv_geo.py)
-# --------------------------------------------------------------------------- #
+# Koordinaten (Logik steckt in pv_hilfen.py)
 def geocodiere_projekte(beschluesse: list[Beschluss], geo) -> tuple[int, int]:
     """Koordinaten je Projekt; schon geocodierte Projekte werden nicht erneut abgefragt."""
     gruppen: dict[str, list[Beschluss]] = {}
@@ -857,9 +831,7 @@ def geocodiere_projekte(beschluesse: list[Beschluss], geo) -> tuple[int, int]:
     return gefunden, fehlend
 
 
-# --------------------------------------------------------------------------- #
 # Excel-Export
-# --------------------------------------------------------------------------- #
 def phase_fuer(ev: list) -> str:
     """Verfahrensstand des Projekts: Frühphase = Aufstellungsbeschluss oder frühzeitige Beteiligung, noch keine Auslegung."""
     t = {e.beschlusstyp for e in ev if not e.negativ}
@@ -876,7 +848,7 @@ def schreibe_excel(beschluesse: list[Beschluss], quellen: list[Quelle], pfad: st
                    protokoll: list[tuple[str, str, int]]) -> None:
     from openpyxl import Workbook
     # openpyxl entfernt nur Steuerzeichen; U+FFFE/U+FFFF und einzelne Surrogate (aus PDF-Text) sind in XML ebenfalls ungültig
-    # und machen die Datei unlesbar (ParseError beim Lesen in pv_geojson.py, Lauf 29.11.2026)
+    # und machen die Datei unlesbar (ParseError beim Lesen in ausgabe.py, Lauf 29.11.2026)
     ILLEGAL_CHARACTERS_RE = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f\ufffe\uffff\ud800-\udfff]")
     from openpyxl.styles import Alignment, Font, PatternFill
     from openpyxl.utils import get_column_letter
@@ -905,7 +877,7 @@ def schreibe_excel(beschluesse: list[Beschluss], quellen: list[Quelle], pfad: st
             ws.column_dimensions[get_column_letter(i)].width = breiten[i - 1]
         ws.freeze_panes = "A2"
 
-    # --- Beschluesse
+    # Beschluesse
     wsb = wb.active
     wsb.title = "Beschluesse"
     sp_b = ["Projekt-ID", "Datum", "Gemeinde", "Landkreis", "Beschlusstyp", "Negativ",
@@ -924,7 +896,7 @@ def schreibe_excel(beschluesse: list[Beschluss], quellen: list[Quelle], pfad: st
                 c.hyperlink, c.font = c.value, FL
     wsb.auto_filter.ref = wsb.dimensions
 
-    # --- Projekte (neue Spalten R-U = Koordinaten, hinten angefügt)
+    # Projekte (neue Spalten R-U = Koordinaten, hinten angefügt)
     wsp = wb.create_sheet("Projekte", 0)
     sp_p = ["Projekt-ID", "Gemeinde", "Landkreis", "Bundesland", "Planname", "Plan-Nr.",
             "Aufstellungskonzept", "Fläche (ha)", "Leistung (MW)", "Projektentwickler",
@@ -976,7 +948,7 @@ def schreibe_excel(beschluesse: list[Beschluss], quellen: list[Quelle], pfad: st
             karte.font = FL
     wsp.auto_filter.ref = wsp.dimensions
 
-    # --- Quellen
+    # Quellen
     wsq = wb.create_sheet("Quellen")
     kopf(wsq, ["Quelle", "Landkreis", "Typ", "URL", "Treffer", "Status Lauf"], [28, 20, 8, 70, 9, 50])
     for name, info, n in protokoll:
@@ -985,7 +957,7 @@ def schreibe_excel(beschluesse: list[Beschluss], quellen: list[Quelle], pfad: st
         for c in wsq[wsq.max_row]:
             c.font = F
 
-    # --- Legende
+    # Legende
     wsl = wb.create_sheet("Legende")
     zeilen = [
         ("Stand", heute.isoformat()),
@@ -1011,9 +983,7 @@ def schreibe_excel(beschluesse: list[Beschluss], quellen: list[Quelle], pfad: st
     wb.save(pfad)
 
 
-# --------------------------------------------------------------------------- #
 # Main
-# --------------------------------------------------------------------------- #
 ZUSATZLISTEN = ("amtsblatt", "verzeichnis", "ihk", "verwaltung")
 
 
@@ -1151,7 +1121,7 @@ def sammle_quelle(http, q: Quelle, a, z: Zustand, geo, protokoll: list) -> None:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--quellen", default="quellen_alle.csv")
+    ap.add_argument("--quellen", default="quellen/alle.csv")
     ap.add_argument("--land", nargs="+", help="nur Quellen dieser Bundesländer (Standard: alle in der Liste)")
     ap.add_argument("--seit", default="2022-01-01", help="nur Vorlagen ab diesem Datum (YYYY-MM-DD)")
     ap.add_argument("--llm", choices=["keins", "gemini"], default="keins")
@@ -1199,7 +1169,7 @@ def main(argv=None) -> int:
             uniq.setdefault((b.datum, b.gemeinde, b.titel), b)
         beschluesse = list(uniq.values())
         if a.nachklaeren:
-            from pv_nachklaeren import nachklaeren
+            from pv_hilfen import nachklaeren
             nachklaeren(http, z, beschluesse, max_n=a.nachklaeren, parallel=a.parallel)
         ordne_projekte_zu(beschluesse, BUNDESLAND_KUERZEL.get(land, land[:2].upper()))
         if not a.kein_geocode and beschluesse:

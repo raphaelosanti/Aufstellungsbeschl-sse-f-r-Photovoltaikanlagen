@@ -1,7 +1,91 @@
-#!/usr/bin/env python3
+"""Ausgaben des Registers: Befehle geojson und stand."""
+from __future__ import annotations
+
+import csv
+import datetime as dt
+import glob
+import json
+import openpyxl
+import os
+import sys
+from collections import Counter, defaultdict
+from mastr_abgleich import kategorie, norm
+
+
+# Befehl geojson: Karten-Datei aus der Excel erzeugen
+_DOC_geojson = """GeoJSON-Export des PV-Beschlussregisters (Blatt "Projekte" der Gesamt-Excel).
+
+Ein Feature je Projekt, Geometrie = Point [lon, lat] (WGS84). Aufbau der Properties lehnt sich an
+das Netzausbauplan-GeoJSON (Stromnetz Hamburg) an: Name, Operator, Element, Type, Info, ...
+damit beide Dateien in derselben Auswertung nebeneinander verwendet werden können.
+
+Aufruf:
+    python src/ausgabe.py geojson ausgabe/PV_Beschluesse_Gesamt.xlsx ausgabe/PV_Beschluesse.geojson
+    python src/ausgabe.py geojson ausgabe/PV_Beschluesse_Gesamt.xlsx ausgabe/PV_Aufstellungsbeschluesse.geojson --nur-aufstellung
 """
-STAND.md automatisch erzeugen: was ist bisher passiert, was fehlt, wie hoch ist die Trefferquote
-==============================================================================================
+
+def num(v):
+    try:
+        return float(v) if v not in (None, "") else None
+    except (TypeError, ValueError):
+        return None
+
+
+def baue(xlsx: str, nur_aufstellung: bool = False) -> dict:
+    ws = openpyxl.load_workbook(xlsx, read_only=True, data_only=True)["Projekte"]
+    zeilen = ws.iter_rows(values_only=True)
+    kopf = [str(k) for k in next(zeilen)]
+    features, ohne_koord = [], 0
+    for z in zeilen:
+        r = dict(zip(kopf, z))
+        lat, lon = num(r.get("Breitengrad (lat)")), num(r.get("Längengrad (lon)"))
+        if lat is None or lon is None:
+            ohne_koord += 1
+            continue
+        auf = r.get("Aufstellungsbeschluss (Datum)") or ""
+        if nur_aufstellung and not auf:
+            continue
+        mw = num(r.get("Leistung (MW)"))
+        features.append({
+            "type": "Feature",
+            "properties": {
+                "Name": r.get("Planname") or r.get("Projekt-ID"),
+                "Project_ID": r.get("Projekt-ID"),
+                "Operator": r.get("Projektentwickler") or "N/A",
+                "Element": "Solar Park",
+                "Type": r.get("Aufstellungskonzept") or "N/A",
+                "Status": r.get("Status"),
+                "Aufstellungsbeschluss": bool(auf),
+                "Aufstellungsbeschluss_Date": auf if auf[:2] == "20" else None,
+                "Phase": r.get("Phase"),
+                "Last_Decision": r.get("Letzter Beschluss"),
+                "Last_Decision_Date": r.get("Datum letzter Beschluss"),
+                "First_Decision_Date": r.get("Erster Beschluss (Datum)"),
+                "Municipality": r.get("Gemeinde"),
+                "District": r.get("Landkreis"),
+                "State": r.get("Bundesland"),
+                "Area_ha": num(r.get("Fläche (ha)")),
+                "Added Capacity": f"{mw:g} MVA" if mw else "N/A MVA",   # Schreibweise wie im Hamburg-File (MW ≈ MVA)
+                "Location_Accuracy": r.get("Koordinaten-Genauigkeit"),
+                "Source_Links": [l for l in (r.get("Links") or "").split("\n") if l],
+            },
+            "geometry": {"type": "Point", "coordinates": [lon, lat]},
+        })
+    print(f"{len(features)} Projekte exportiert, {ohne_koord} ohne Koordinaten übersprungen")
+    return {"type": "FeatureCollection", "features": features}
+
+
+def main_geojson() -> int:
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if len(args) != 2:
+        sys.exit(_DOC_geojson + "\n  Option --nur-aufstellung: nur Projekte mit Aufstellungsbeschluss")
+    with open(args[1], "w", encoding="utf-8") as f:
+        json.dump(baue(args[0], "--nur-aufstellung" in sys.argv), f, ensure_ascii=False, indent=1)
+    return 0
+
+
+# Befehl stand: STAND.md, Verlauf und Ereignisse
+_DOC_stand = """STAND.md automatisch erzeugen: was ist bisher passiert, was fehlt, wie hoch ist die Trefferquote
 
 Liest nur Dateien des Repos (daten/, quellen_*.csv, entdeckung/mastr_gemeinden.csv) und schreibt
 
@@ -10,24 +94,13 @@ Liest nur Dateien des Repos (daten/, quellen_*.csv, entdeckung/mastr_gemeinden.c
   daten/ereignisse.csv     Protokoll: neue Projekte, erkannte Aufstellungsbeschlüsse, Phasenwechsel
   daten/projektstand.json  letzter bekannter Stand je Projekt (Vergleichsbasis für die Ereignisse)
 
-Aufruf (am Ende jedes Laufs):  python src/stand_bericht.py
+Aufruf (am Ende jedes Laufs):  python src/ausgabe.py stand
 Beim ersten Aufruf werden vorhandene Projekte nur als Ausgangsstand übernommen, nicht als Ereignis gemeldet.
 
 Trefferquote: Die Erwartung kommt aus dem Marktstammdatenregister (MaStR): Gemeinden mit Freiflächen-PV ab 1 MW,
 registriert ab 2021. Das ist eine Näherung, kein Soll. Nicht jede Anlage braucht einen Bebauungsplan
 (privilegierte Streifen an Autobahn/Schiene), und manche Aufstellungsbeschlüsse liegen vor dem Erfassungszeitraum.
 """
-from __future__ import annotations
-
-import csv
-import datetime as dt
-import glob
-import json
-import os
-import sys
-from collections import Counter, defaultdict
-
-from mastr_abgleich import kategorie, norm
 
 LAENDER = ["Baden-Württemberg", "Bayern", "Berlin", "Brandenburg", "Bremen", "Hamburg", "Hessen",
            "Mecklenburg-Vorpommern", "Niedersachsen", "Nordrhein-Westfalen", "Rheinland-Pfalz", "Saarland",
@@ -50,7 +123,7 @@ def phase_fuer(typen: set[str]) -> str:
 
 def lade_beschluesse(daten: str) -> list[dict]:
     out = []
-    for f in sorted(glob.glob(os.path.join(daten, "beschluesse_*.jsonl"))):
+    for f in sorted(glob.glob(os.path.join(daten, "beschluesse", "*.jsonl"))):
         with open(f, encoding="utf-8") as fh:
             for zeile in fh:
                 zeile = zeile.strip()
@@ -115,9 +188,9 @@ def pct(a: float, b: float) -> str:
     return f"{100 * a / b:.1f} %" if b else "–"
 
 
-def main() -> int:
+def main_stand() -> int:
     import argparse
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap = argparse.ArgumentParser(description=_DOC_stand, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--daten", default="daten")
     ap.add_argument("--out", default="STAND.md")
     ap.add_argument("--mastr", default=os.path.join("entdeckung", "mastr_gemeinden.csv"))
@@ -127,16 +200,16 @@ def main() -> int:
     beschluesse = lade_beschluesse(a.daten)
     proj = projekte_aus(beschluesse)
     gem = lade_csv(os.path.join(a.daten, "gemeinden.csv"))
-    quellen = lade_csv("quellen_alle.csv")
+    quellen = lade_csv("quellen/alle.csv")
     homepage = []                                  # alle weiteren Quellenlisten (Homepage, Hessen-Verzeichnis, IHK, Amtsblatt)
-    for f in ("quellen_homepage.csv", "quellen_verzeichnis.csv", "quellen_ihk.csv", "quellen_amtsblatt.csv", "quellen_verwaltung.csv"):
+    for f in ("quellen/homepage.csv", "quellen/verzeichnis.csv", "quellen/ihk.csv", "quellen/amtsblatt.csv", "quellen/verwaltung.csv"):
         homepage += lade_csv(f)
     nach_typ = Counter((q.get("typ") or "?") for q in quellen + homepage)
     mastr = lade_csv(a.mastr)
 
-    # --- Quellen: wann zuletzt gelaufen, wie viele Treffer ------------------------------------------
+    # Quellen: wann zuletzt gelaufen, wie viele Treffer
     zuletzt: dict[tuple[str, str], str] = {}
-    for f in glob.glob(os.path.join(a.daten, "marken_*.json")):
+    for f in glob.glob(os.path.join(a.daten, "marken", "*.json")):
         try:
             m = json.load(open(f, encoding="utf-8"))
         except (OSError, ValueError):
@@ -152,13 +225,13 @@ def main() -> int:
     jung = sum(1 for d in zuletzt.values() if d >= letzte_tage)
     letzter_lauf = max(zuletzt.values(), default="–")
 
-    # --- Gemeinden -----------------------------------------------------------------------------------
+    # Gemeinden
     gz = Counter(g["ris_status"] or "ungeprüft" for g in gem)
     gland = defaultdict(Counter)
     for g in gem:
         gland[g["land"]][g["ris_status"] or "ungeprüft"] += 1
 
-    # --- Kennzahlen je Land --------------------------------------------------------------------------
+    # Kennzahlen je Land
     pl = defaultdict(Counter)
     for p in proj.values():
         pl[p["land"]]["projekte"] += 1
@@ -167,7 +240,7 @@ def main() -> int:
     bl = Counter(b.get("bundesland", "") for b in beschluesse)
     unklar_b = sum(1 for b in beschluesse if b["beschlusstyp"] == "Unklar")
 
-    # --- MaStR-Abgleich (live gegen das aktuelle Register) -------------------------------------------
+    # MaStR-Abgleich (live gegen das aktuelle Register)
     reg = Counter((norm(p["gemeinde"]), p["land"]) for p in proj.values())
     reg_gem = set(reg)
     tab_ags = {t["ags"].zfill(8): t for t in gem}
@@ -186,7 +259,7 @@ def main() -> int:
     n_reg, n_ohne = kat["im Register"], kat["Quelle ohne Treffer"]
     erreichbar = n_reg + n_ohne
 
-    # --- Verlauf / Ereignisse fortschreiben ----------------------------------------------------------
+    # Verlauf / Ereignisse fortschreiben
     zeile = {"datum": heute, "projekte": len(proj), "aufstellung": sum(p["aufstellung"] for p in proj.values()),
              "unklar_projekte": sum(1 for p in proj.values() if p["phase"] == "Unklar"),
              "beschluesse": len(beschluesse), "unklar_beschluesse": unklar_b,
@@ -220,7 +293,7 @@ def main() -> int:
         json.dump({k: {"phase": v["phase"], "aufstellung": v["aufstellung"]} for k, v in proj.items()}, f,
                   ensure_ascii=False, indent=0, sort_keys=True)
 
-    # --- Markdown ------------------------------------------------------------------------------------
+    # Markdown
     def delta(key: str) -> str:
         if not vorher:
             return ""
@@ -228,7 +301,7 @@ def main() -> int:
         return f" ({d:+d} seit {vorher['datum']})" if d else f" (unverändert seit {vorher['datum']})"
 
     md = [f"# Stand des PV-Beschlussregisters ({dt.date.today().strftime('%d.%m.%Y')})", "",
-          "Diese Datei wird nach jedem Lauf automatisch erzeugt (`stand_bericht.py`). Konzept und Ablauf stehen in "
+          "Diese Datei wird nach jedem Lauf automatisch erzeugt (`ausgabe.py`). Konzept und Ablauf stehen in "
           "`KONZEPT.md`, der Verlauf in `daten/verlauf.csv`, das Protokoll in `daten/ereignisse.csv`.", "",
           "## Kennzahlen", "",
           f"- **Projekte:** {zeile['projekte']}{delta('projekte')}",
@@ -311,7 +384,7 @@ def main() -> int:
     md += ["", "## Offene Hebel (Zahlen von heute)", "",
            f"- {kat['Quelle ohne Treffer']} MaStR-Gemeinden haben ein angebundenes RIS, aber keinen Treffer: Filter, "
            f"Zeitraum (ab 2022) und Adapter prüfen.",
-           f"- {kat['kein RIS']} MaStR-Gemeinden ohne erkanntes RIS: Homepage-Crawler (`quellen_homepage.csv`) und "
+           f"- {kat['kein RIS']} MaStR-Gemeinden ohne erkanntes RIS: Homepage-Crawler (`quellen/homepage.csv`) und "
            f"Amt-Zuordnung.",
            f"- {kat['ungeprüft']} MaStR-Gemeinden noch nie geprüft: Quellensuche läuft täglich weiter.",
            f"- {gz['ungeprüft']} Gemeinden insgesamt noch nie geprüft.",
@@ -321,6 +394,21 @@ def main() -> int:
     print("\n".join(md[:40]))
     print(f"\nEreignisse neu: {len(neu_ev)}", file=sys.stderr)
     return 0
+
+
+BEFEHLE = {
+    "geojson": main_geojson,
+    "stand": main_stand,
+}
+
+
+def main() -> int:
+    if len(sys.argv) < 2 or sys.argv[1] not in BEFEHLE:
+        print("Aufruf: python src/ausgabe.py <befehl> [Optionen]\nBefehle: " + ", ".join(BEFEHLE))
+        return 2
+    befehl = sys.argv[1]
+    sys.argv = ["python src/ausgabe.py " + befehl] + sys.argv[2:]
+    return BEFEHLE[befehl]() or 0
 
 
 if __name__ == "__main__":

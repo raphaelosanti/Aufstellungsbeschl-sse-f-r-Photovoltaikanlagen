@@ -2,6 +2,11 @@
 
 Sammelt Ratsvorlagen zu PV-Bebauungsplänen aus Ratsinformationssystemen (RIS) und erstellt eine Excel-Datei mit den Tabellen **Projekte**, **Beschluesse**, **Quellen** und **Legende**. Läuft automatisch jeden Montag über GitHub Actions.
 
+## Aufbau
+- `src/`: die Skripte. `pv_beschluesse.py` sammelt die Beschlüsse, `adapter.py` liest Quellen ohne Standard-RIS, `pv_hilfen.py` enthält Koordinaten, gespeicherten Zustand und Nachklären. `quellen_entdecken.py` und `quellen_nachsuche.py` finden und pflegen die Quellenlisten (Unterbefehle, `--help` zeigt sie), `ausgabe.py` erzeugt Karten-Datei und `STAND.md`. Dazu `mastr_abgleich.py` und `phase_gemini.py`.
+- `quellen/`: Quellenlisten (CSV). `daten/`: Bestand je Bundesland (`daten/beschluesse/`, `daten/marken/`) und Tabellen. `ausgabe/`: Excel und GeoJSON. `entdeckung/`: Berichte der Quellensuche. `archiv/`: Diagnose-Sonden.
+- `.github/workflows/`: `pv-register.yml` (Beschlüsse sammeln), `quellen.yml` (Quellen pflegen, Feld "schritt") und `auswertung.yml` (MaStR-Abgleich, Phase klären).
+
 ## Einrichtung auf GitHub (einmalig)
 1. Neues **privates** Repository anlegen und den Inhalt dieses Ordners hochladen (inklusive des Ordners `.github`).
 2. *Settings → Secrets and variables → Actions*
@@ -13,7 +18,7 @@ Sammelt Ratsvorlagen zu PV-Bebauungsplänen aus Ratsinformationssystemen (RIS) u
 Tab *Actions* → gewünschten Lauf öffnen → unten unter *Artifacts* die ZIP-Datei herunterladen. Darin liegen die Excel-Datei und die Rohdaten (JSON). Die Downloads bleiben 90 Tage verfügbar.
 
 ## Quellen erweitern
-Neue Ämter als Zeile in `quellen_brandenburg.csv` eintragen (direkt auf GitHub über das Stift-Symbol):
+Neue Ämter als Zeile in `quellen/brandenburg.csv` eintragen (direkt auf GitHub über das Stift-Symbol):
 
 | Spalte | Bedeutung |
 |---|---|

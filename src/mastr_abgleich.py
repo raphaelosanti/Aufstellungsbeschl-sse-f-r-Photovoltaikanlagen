@@ -1,7 +1,4 @@
-#!/usr/bin/env python3
-"""
-MaStR-Abgleich: Wo gibt es Freiflächen-PV, aber (noch) keinen Beschluss im Register?
-====================================================================================
+"""MaStR-Abgleich: Wo gibt es Freiflächen-PV, aber (noch) keinen Beschluss im Register?
 
 Liest die Solareinheiten des Marktstammdatenregisters (Datenbank von `open-mastr`, bzw. CSV) und
 aggregiert Freiflächenanlagen je Gemeinde. Dann wird abgeglichen mit

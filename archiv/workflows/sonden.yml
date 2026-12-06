@@ -1,0 +1,70 @@
+name: Sonden (archiviert)
+
+# Diagnose-Sonden, die im laufenden Betrieb nicht mehr gebraucht werden. Diese Datei liegt bewusst nicht in
+# .github/workflows und läuft deshalb nicht. Zum Wiederverwenden nach .github/workflows kopieren.
+#   luecken   Homepage-Crawler für MaStR-Lücken-Gemeinden testen (15 bis 30 Minuten)
+#   portale   Landesportale untersuchen (mit Headless-Browser)
+#   rubin     Beispielseiten von more!rubin-Ratsinformationssystemen ablegen
+#   xplan     XPlanung-Dienste prüfen
+
+on:
+  workflow_dispatch:
+    inputs:
+      sonde:
+        description: "Welche Sonde"
+        type: choice
+        options: [luecken, portale, rubin, xplan]
+        default: luecken
+      laender:
+        description: "luecken: Bundesländer, durch Komma getrennt"
+        default: "Bayern,Rheinland-Pfalz"
+      top:
+        description: "luecken: größte Lücken-Gemeinden je Land"
+        default: "25"
+      zufall:
+        description: "luecken: zufällige Lücken-Gemeinden je Land"
+        default: "25"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sonden
+  cancel-in-progress: false
+
+jobs:
+  sonde:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      PV_KONTAKT: ${{ vars.PV_KONTAKT }}
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Headless-Browser für JavaScript-Seiten (optional)
+        if: inputs.sonde == 'portale'
+        continue-on-error: true
+        run: pip install playwright && playwright install --with-deps chromium
+      - name: Sonde ausführen
+        timeout-minutes: 75
+        continue-on-error: true
+        run: |
+          case "${{ inputs.sonde }}" in
+            luecken) python archiv/sonden/sonden.py luecken --laender "${{ inputs.laender }}" --top "${{ inputs.top }}" --zufall "${{ inputs.zufall }}" ;;
+            portale) python archiv/sonden/sonden.py portale ;;
+            rubin)   python archiv/sonden/sonden.py rubin --anzahl 5 --seiten 10 ;;
+            xplan)   python archiv/sonden/sonden.py xplan ;;
+          esac
+      - name: Ergebnis committen
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add archiv/ergebnisse
+          git commit -m "Sonde ${{ inputs.sonde }}" || echo "nichts zu committen"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break || sleep 5; done

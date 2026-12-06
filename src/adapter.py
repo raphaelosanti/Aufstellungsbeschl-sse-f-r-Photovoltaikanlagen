@@ -12,11 +12,7 @@ import re
 from bs4 import BeautifulSoup
 from urllib.parse import quote, urlencode, urljoin, urlparse
 
-# ============================================================================
-# Amtsblatt-PDFs (typ = amtsblatt)   (frueher pv_amtsblatt.py)
-# ============================================================================
-# Adapter 7: Amtsblätter und Mitteilungsblätter als PDF (typ = "amtsblatt")
-# ========================================================================
+# Amtsblätter und Mitteilungsblätter als PDF (typ = "amtsblatt")
 #
 # Viele Gemeinden bekommen Aufstellungsbeschlüsse nur als amtliche Bekanntmachung im Amtsblatt der Gemeinde, des
 # Amts oder der Verbandsgemeinde. Die Ausgaben liegen meist als PDF auf einer Übersichtsseite. Der Adapter öffnet die
@@ -29,10 +25,6 @@ from urllib.parse import quote, urlencode, urljoin, urlparse
 #   * Pro Quelle und Lauf werden höchstens MAX_PDF neue Ausgaben gelesen (die neuesten zuerst); ältere folgen an den
 #     nächsten Tagen. Jede gelesene Ausgabe wird gemerkt und nicht erneut geladen.
 #   * Das Fenster kann mehrere Bekanntmachungen enthalten. Der Beschlusstyp wird heuristisch erkannt.
-
-#!/usr/bin/env python3
-
-
 
 PDF_LINK = re.compile(r"\.pdf(\?|$)|getfile|download|/media/|/file/|dokument", re.I)
 AUSGABE = re.compile(r"amtsblatt|mitteilungsblatt|ausgabe|\bnr\b|kw\s?\d|20\d\d|bekanntmach|kurier|anzeiger|bote", re.I)
@@ -159,11 +151,7 @@ def amtsblatt_vorlagen(http, q, seit: str | None, zustand=None):
     http.zaehle(f"Amtsblatt: {gelesen} Ausgaben gelesen, {len(kandidaten)} gefunden")
 
 
-# ============================================================================
-# Gemeinde-Homepages ohne RIS (typ = homepage)   (frueher pv_homepage.py)
-# ============================================================================
-# Adapter 5: Gemeinde-Homepage ohne Ratsinformationssystem (typ = "homepage")
-# ===========================================================================
+# Gemeinde-Homepage ohne Ratsinformationssystem (typ = "homepage")
 #
 # Für Gemeinden, bei denen kein RIS gefunden wurde. Der Crawler startet auf der Homepage und
 # folgt nur Links zu Bekanntmachungen, Amtsblatt, Bauleitplanung und Beteiligung (maximal
@@ -176,11 +164,6 @@ def amtsblatt_vorlagen(http, q, seit: str | None, zustand=None):
 #     (Auslegung), nicht den Aufstellungsbeschluss selbst. Der Beschlusstyp wird heuristisch erkannt.
 #   * robots.txt und die Pause pro Server gelten (Http aus pv_beschluesse).
 #   * Amtsblätter als PDF werden gelesen, soweit sie ohne Anmeldung abrufbar sind.
-
-#!/usr/bin/env python3
-
-
-
 
 FOLGEN_HOMEPAGE = re.compile(
     r"bekanntmach|amtsblatt|mitteilungsblatt|bauleit|bebauungsplan|b-plan|bplan|flaechennutzung|"
@@ -313,11 +296,7 @@ def homepage_vorlagen(http, q, seit: str | None, zustand=None):
     http.zaehle(f"Homepage: {len(gesehen)} Seiten geprüft")
 
 
-# ============================================================================
-# Planverfahrenslisten der IHKs (typ = ihk)   (frueher pv_ihk.py)
-# ============================================================================
-# Adapter 6: Planverfahrenslisten der Industrie- und Handelskammern (typ = "ihk")
-# ==============================================================================
+# Planverfahrenslisten der Industrie- und Handelskammern (typ = "ihk")
 #
 # Die IHKs werden bei Bauleitplanverfahren als Träger öffentlicher Belange beteiligt und veröffentlichen
 # die laufenden Verfahren ihres Bezirks (z. B. "Aktuelle Planverfahren", "Beteiligungsportal"). Das ist eine
@@ -333,10 +312,6 @@ def homepage_vorlagen(http, q, seit: str | None, zustand=None):
 #   * Das Datum ist die genannte Frist oder Auslegung, sonst der Tag des ersten Abrufs.
 #   * Archivseiten alter Verfahren werden mit gelesen; `--seit` filtert nach dem erkannten Datum.
 #   * robots.txt und Pause pro Server gelten (Http aus pv_beschluesse).
-
-#!/usr/bin/env python3
-
-
 
 FOLGEN_IHK = re.compile(r"bauleit|planverfahren|planung|beteiligung|bebauungsplan|flaechennutzung|flächennutzung|"
                     r"aktuell|landkreis|kreis|stadt|gemeinde|verfahren|archiv|raumordnung|standort", re.I)
@@ -491,11 +466,7 @@ def ihk_vorlagen(http, q, seit: str | None, zustand=None):
     http.zaehle(f"IHK: {len(gesehen)} Seiten geprüft")
 
 
-# ============================================================================
-# Landesportale (typ = portal)   (frueher pv_portale.py)
-# ============================================================================
-# Adapter 4: Landesportale für Bauleitplanung (typ = "portal")
-# ============================================================
+# Landesportale für Bauleitplanung (typ = "portal")
 #
 # Allgemeiner Crawler für zentrale Landesportale (DiPlanung `<land>.beteiligung.diplanung.de`,
 # bauleitplanung.sachsen.de, Beteiligungsportale u. a.). Er geht serverseitig gerenderte Seiten
@@ -510,10 +481,6 @@ def ihk_vorlagen(http, q, seit: str | None, zustand=None):
 #   * Respektiert robots.txt und die Pause pro Server (Http aus pv_beschluesse).
 #   * Diese Portale zeigen vor allem Auslegungen und in Kraft getretene Pläne, nicht den
 #     Aufstellungsbeschluss. Die Beschlusstypen werden trotzdem heuristisch erkannt.
-
-#!/usr/bin/env python3
-
-
 
 # Links, denen der Crawler folgt (Verfahrens- und Planungsseiten)
 LINK_HINT = re.compile(
@@ -681,11 +648,7 @@ def portal_vorlagen(http, q, seit: str | None, zustand=None,
         http.zaehle("Portal: kein Treffer, Seiten leer -> portale_sonde.py auswerten")
 
 
-# ============================================================================
-# Stadt Bremen: Deputation Bau/Mobilitaet (typ = bremen)   (frueher pv_bremen.py)
-# ============================================================================
-# Adapter 5: Stadt Bremen – Deputation für Mobilität, Bau und Stadtentwicklung (typ = "bremen")
-# ==========================================================================================
+# Stadt Bremen – Deputation für Mobilität, Bau und Stadtentwicklung (typ = "bremen")
 #
 # Warum ein eigener Adapter?
 #   In der Stadt Bremen fassen nicht Rat oder Bezirk die Aufstellungsbeschlüsse für Bebauungspläne,
@@ -704,11 +667,6 @@ def portal_vorlagen(http, q, seit: str | None, zustand=None,
 #
 # Die Ausgabe hat dasselbe Format wie die anderen Adapter (titel, datum, text, link, dokument_link,
 # body_name, schluessel). Robots.txt und Pausen übernimmt die Http-Klasse aus pv_beschluesse.
-
-#!/usr/bin/env python3
-
-
-
 
 START_URL = "https://bau.bremen.de/ressort/deputation-3443"
 ARCHIV_URL = "https://bau.bremen.de/ressort/deputation/deputation-archiv-4693?max=100&skip=0"
