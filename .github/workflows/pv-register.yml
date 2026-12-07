@@ -8,6 +8,9 @@ on:
       seit:
         description: "Nur Vorlagen ab Datum (YYYY-MM-DD), gilt für den ersten Lauf je Quelle"
         default: "2022-01-01"
+      land:
+        description: "Nur dieses Bundesland (leer = alle 16), z. B. Brandenburg"
+        default: ""
       von_vorn:
         description: "Rückblick: alte Marken ignorieren und ab 'seit' (z. B. 2005-01-01) neu lesen. Dauert; bei Zeitüberschreitung einfach noch einmal starten"
         type: boolean
@@ -25,7 +28,28 @@ concurrency:
   cancel-in-progress: false   # läuft noch ein Lauf, wartet der nächste
 
 jobs:
+  planen:
+    if: ${{ github.event.inputs.nur_export != 'true' }}
+    runs-on: ubuntu-latest
+    outputs:
+      laender: ${{ steps.m.outputs.laender }}
+    steps:
+      - id: m
+        env:
+          LAND: ${{ github.event.inputs.land }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          alle = ["Brandenburg", "Sachsen-Anhalt", "Mecklenburg-Vorpommern", "Sachsen", "Thüringen", "Niedersachsen",
+                  "Schleswig-Holstein", "Nordrhein-Westfalen", "Hessen", "Rheinland-Pfalz", "Baden-Württemberg",
+                  "Bayern", "Saarland", "Berlin", "Hamburg", "Bremen"]
+          wunsch = os.environ.get("LAND", "").split()
+          namen = [n for n in alle if n in wunsch] if wunsch else alle
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("laender=" + json.dumps(namen, ensure_ascii=False) + "\n")
+          PY
   sammeln:
+    needs: planen
     if: ${{ github.event.inputs.nur_export != 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 355
@@ -33,9 +57,7 @@ jobs:
       fail-fast: false
       max-parallel: 8
       matrix:
-        land: [Brandenburg, Sachsen-Anhalt, Mecklenburg-Vorpommern, Sachsen, Thüringen, Niedersachsen,
-               Schleswig-Holstein, Nordrhein-Westfalen, Hessen, Rheinland-Pfalz, Baden-Württemberg,
-               Bayern, Saarland, Berlin, Hamburg, Bremen]
+        land: ${{ fromJSON(needs.planen.outputs.laender) }}
     env:
       PYTHONUNBUFFERED: "1"
     steps:
