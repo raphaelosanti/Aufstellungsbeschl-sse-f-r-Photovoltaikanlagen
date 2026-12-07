@@ -43,6 +43,7 @@ Mecklenburg-Vorpommern,Borrentin,Mecklenburgische Seenplatte,13071014,2,114.2,0,
 Mecklenburg-Vorpommern,Dettmannsdorf,Vorpommern-Rügen,13073015,2,113.4,2,113.4,2025-11-11,0.0,SP Dettmannsdorf-Grünheide; SP Dettmannsdorf-Süd,54.119827,12.558863,keine Homepage,,,
 Sachsen-Anhalt,Stendal,Stendal,15090535,17,113.3,1,10.4,2026-07-30,146.8,Solarpark Stendal; Stendal 2; Stendal 8; PVA Stendal; Stendal 4,52.578491,11.882494,Quelle ohne Treffer,auto,https://stendal.more-rubin1.de/,https://serviceportal.stendal.de/
 Brandenburg,Vierlinden,Märkisch-Oderland,12064482,4,113.3,0,0.0,2026-05-04,95.8,,52.530028,14.287583,kein RIS,,,https://www.amt-seelow-land.de/verzeichnis/objekt.php?mandat=52844
+Schleswig-Holstein,Rümpel,Stormarn,01062065,6,110.6,5,90.7,2026-12-02,29.0,Sturmwind; Sturmwind 2; Solarpark Rümpel; PVA Rümpel 1.1; PVA Rümpel 1.2,53.77,10.34,kein RIS,,,https://www.gemeinde-rümpel.de/
 Brandenburg,Löwenberger Land,Oberhavel,12065198,7,110.2,1,18.8,2026-11-05,84.0,Solarkraftwerk Gutengermendorf I; Solarkraftwerk Gutengermendorf II; Löwenberger Land I.II; Löwenberger Land II; Solar-Kraftwerk Gutengermendorf II.1,52.887284,13.159636,im Register,,,https://www.loewenberger-land.de/
 Rheinland-Pfalz,Briedel,Cochem-Zell,07135013,9,106.9,0,0.0,2025-08-05,81.8,,50.027343,7.135622,kein RIS,,,http://www.briedel.de/
 Hessen,Wolfhagen,Kassel,06633028,5,104.3,0,0.0,2025-01-13,15.0,Bürgersolarpark Wolfhagen; BSP Wolfhagerland,51.394692,9.203126,kein RIS,,,https://wolfhagen.de/
@@ -74,7 +75,7 @@ Sachsen,Oberschöna,Mittelsachsen,14522430,6,78.7,1,5.4,2026-11-03,62.3,Solarpar
 Nordrhein-Westfalen,Wadersloh,Warendorf,05570048,3,76.2,0,0.0,2026-09-11,49.0,Gut Schulze-Aden Solarkraftwerk GmbH,51.721,8.2361,im Register,,,https://www.wadersloh.de/
 Bayern,Dietfurt a.d. Altmühl,Neumarkt i.d. OPf.,09373121,7,76.0,0,0.0,2026-04-13,56.3,Arnsdorf - PVA,49.074183,11.548034,unbekannt,,,
 Bayern,Amerdingen,Donau-Ries,09779112,1,76.0,0,0.0,2025-11-06,60.0,,48.732235,10.506755,kein RIS,,,https://amerdingen.de/
-Sachsen-Anhalt,Zahna-Elster,Wittenberg,15091391,7,75.8,1,11.1,2026-10-20,60.6,Zahna West PPA-Anlage; Zahna Ost; Listerfehrda,51.927688,12.77516,kein RIS,,,https://www.stadt-zahna-elster.de/
+Sachsen-Anhalt,Zahna-Elster,Wittenberg,15091391,7,75.8,0,0.0,2026-12-03,60.6,Zahna West PPA-Anlage; Zahna Ost; Listerfehrda,51.927688,12.77516,kein RIS,,,https://www.stadt-zahna-elster.de/
 Thüringen,Schkölen,Saale-Holzland-Kreis,16074116,4,74.9,1,37.5,2021-12-28,0.0,,51.032976,11.874595,kein RIS,,,http://www.schkoelen.de/
 Bayern,Greding,Roth,09576122,11,74.8,3,33.9,2026-11-19,0.0,Solarpark Greding VIII - P24-320,49.050499,11.305034,im Register,,,https://www.greding.de
 Bayern,Schernfeld,Eichstätt,09176160,9,74.0,4,49.0,2026-08-31,3.0,P22-056 SP Sappenfeld; Schernfeld-Schönfeld,48.95328,11.08047,im Register,,,http://www.schernfeld.de
@@ -104,7 +105,7 @@ Schleswig-Holstein,Juliusburg,Herzogtum Lauenburg,01053058,1,63.0,0,0.0,2026-07-
 Niedersachsen,Varel,Friesland,03455026,3,63.0,1,25.1,2025-07-22,18.5,,53.419947,8.092312,im Register,sessionnet,https://ratsinfo.varel.de/,https://www.varel.de/
 Brandenburg,Frankfurt (Oder),Frankfurt (Oder),12053000,6,62.1,3,53.3,2026-08-31,4.8,Frankfurt Oder West 2,52.287992,14.463947,Quelle ohne Treffer,auto,https://frankfurt.more-rubin1.de/,https://www.frankfurt-oder.de/
 Bayern,Vilseck,Amberg-Sulzbach,09371156,10,62.1,0,0.0,2026-06-10,34.3,SP Vilseck I; SP Vilseck II; Solarpark Oberweißenbach; PVA Reisach I,49.610728,11.778342,im Register,,,https://www.vilseck.de/
-Sachsen-Anhalt,Klötze,Altmarkkreis Salzwedel,15081280,5,61.9,1,20.0,2026-10-09,28.1,PV-FFA Klötze Steimke,52.567113,10.958548,kein RIS,,,https://www.stadt-kloetze.de/
+Sachsen-Anhalt,Klötze,Altmarkkreis Salzwedel,15081280,5,61.9,1,20.0,2026-10-09,28.1,PV-FFA Klötze Steimke; PVA Klötze II,52.567113,10.958548,kein RIS,,,https://www.stadt-kloetze.de/
 Brandenburg,Oberbarnim,Märkisch-Oderland,12064370,2,61.2,0,0.0,2023-08-08,28.6,,52.58115,13.950414,kein RIS,,,https://www.amt-maerkische-schweiz.de/gemeinden/gemeinde-oberbarnim/
 Sachsen,Boxberg/O.L.,Görlitz,14626060,5,61.0,0,0.0,2026-03-30,44.0,Solarpark Bärwalde,51.434,14.5958,kein RIS,,,https://boxberg-ol.de/
 Sachsen-Anhalt,Teutschenthal,Saalekreis,15088365,5,60.8,1,14.8,2025-04-29,0.0,,51.453173,11.823797,kein RIS,,,https://www.gemeinde-teutschenthal.de/
@@ -128,14 +129,13 @@ Baden-Württemberg,Gemmingen,Heilbronn,08125034,3,56.1,0,0.0,2025-08-12,0.0,,49.
 Mecklenburg-Vorpommern,Boldekow,Vorpommern-Greifswald,13075015,1,56.1,0,0.0,2025-05-15,41.3,,53.432838,13.361112,kein RIS,,,http://www.amt-anklam-land.de
 Brandenburg,Uckerfelde,Uckermark,12073578,6,55.9,3,30.0,2026-08-24,15.0,Randowhöhe,53.261946,13.998067,kein RIS,,,https://www.amt-gramzow.de/verzeichnis/objekt.php?mandat=27365
 Sachsen,Brand-Erbisdorf,Mittelsachsen,14522050,1,55.0,0,0.0,2025-02-21,33.8,,50.855268,13.234534,kein RIS,,,https://www.brand-erbisdorf.de/
-Bayern,Priesendorf,Bamberg,09471173,3,54.9,1,13.7,2025-04-29,7.0,,49.915252,10.697694,kein RIS,,,https://www.priesendorf.de/
-Bayern,Kulmbach,Kulmbach,09477128,3,54.8,0,0.0,2025-02-21,0.0,,50.124,11.47905,kein RIS,,,https://www.kulmbach.de/
+Bayern,Priesendorf,Bamberg,09471173,3,54.9,1,13.7,2025-04-29,7.0,,49.915252,10.697694,im Register,,,https://www.priesendorf.de/
+Bayern,Kulmbach,Kulmbach,09477128,3,54.8,0,0.0,2025-02-21,0.0,,50.124,11.47905,im Register,,,https://www.kulmbach.de/
 Hessen,Lauterbach (Hessen),Vogelsbergkreis,06535011,3,54.7,0,0.0,2022-05-24,0.0,,50.597524,9.3711,kein RIS,,,https://www.lauterbach-hessen.de/
 Bayern,Rohrbach,Pfaffenhofen a.d. Ilm,09186149,8,54.7,5,50.4,2026-04-30,2.5,Solarpark Rohrbach XII - P25-007; Solarpark Rohrbach X - P24-089; Solarpark Rohrbach XV - P25-096,48.601389,11.555838,kein RIS,,,http://www.rohrbach-ilm.de
 Bayern,Beratzhausen,Regensburg,09375118,9,54.5,1,7.0,2026-04-30,28.6,Solarpark Beratzhausen VI - P24-216; Solarpark Beratzhausen III - P23-025; Solarpark Beratzhausen - P22-604; Solarpark Beratzhausen IV - P23-167,49.135103,11.785623,kein RIS,,,https://beratzhausen.com/
 Bayern,Fuchsstadt,Bad Kissingen,09672124,2,54.5,0,0.0,2024-10-21,42.5,,50.083807,9.947011,kein RIS,,,https://www.fuchsstadt.de
 Brandenburg,Plattenburg,Prignitz,12070302,2,53.9,2,53.9,2026-05-06,14.0,PV Krampfer; PV Groß Gottschow,53.074184,11.999129,im Register,,,https://www.plattenburg.de/
-Schleswig-Holstein,Rümpel,Stormarn,01062065,4,53.8,3,33.8,2026-10-28,29.0,Sturmwind; Sturmwind 2; Solarpark Rümpel,53.763713,10.316987,kein RIS,,,https://www.gemeinde-rümpel.de/
 Mecklenburg-Vorpommern,Brahlstorf,Ludwigslust-Parchim,13076016,3,53.7,0,0.0,2025-09-12,35.4,Brahlstorf 1,53.3603,10.967192,kein RIS,,,https://www.amtboizenburgland.de/
 Baden-Württemberg,Ehingen (Donau),Alb-Donau-Kreis,08425033,4,53.7,0,0.0,2023-05-04,30.0,Energiepark Ehingen,48.257692,9.646006,im Register,,,https://www.ehingen.de/
 Sachsen-Anhalt,Petersberg,Saalekreis,15088295,5,53.5,1,7.5,2025-08-04,0.0,,51.589454,11.871718,kein RIS,,,https://www.gemeinde-petersberg.de/
@@ -167,7 +167,7 @@ Niedersachsen,Rastede,Ammerland,03451005,3,47.7,2,8.6,2025-06-26,0.0,,53.279962,
 Brandenburg,Schönefeld,Dahme-Spreewald,12061433,1,47.6,0,0.0,2026-10-12,72.7,Schönefeld,52.571389,13.802778,im Register,,,https://gemeinde-schoenefeld.de/
 Niedersachsen,Cremlingen,Wolfenbüttel,03158006,5,47.5,3,25.9,2026-10-29,10.1,Solarpark Gardessen II,52.274104,10.706778,kein RIS,,,https://www.cremlingen.de/
 Bayern,Trappstadt,Rhön-Grabfeld,09673174,6,47.4,2,24.7,2026-08-17,28.5,Trappstadt-Alsleben Ost; Trappstadt-Nord; Trappstadt-Alsleben West,50.292331,10.536535,kein RIS,,,http://www.trappstadt.de
-Bayern,Gachenbach,Neuburg-Schrobenhausen,09185131,6,47.4,2,27.8,2026-09-08,17.5,Solarpark Gachenbach PR - P24-307; Solarpark Gachenbach PR II - P26-076,48.510074,11.248947,kein RIS,,,http://www.gachenbach.de
+Bayern,Gachenbach,Neuburg-Schrobenhausen,09185131,6,47.4,1,16.5,2026-12-01,27.5,P23-018 SP Gachenbach III; Solarpark Gachenbach PR - P24-307; Solarpark Gachenbach PR II - P26-076,48.510074,11.248947,kein RIS,,,http://www.gachenbach.de
 Schleswig-Holstein,Bovenau,Rendsburg-Eckernförde,01058026,4,47.0,0,0.0,2025-08-25,13.9,Bovenau Osterrade 1,54.361793,9.853376,kein RIS,,,https://www.bovenau.de/
 Schleswig-Holstein,Oster-Ohrstedt,Nordfriesland,01054101,4,46.3,0,0.0,2026-09-02,22.2,"Norderfeld, B201, Melkschuppen, 200m, 20´kw, 2026",54.513778,9.243028,kein RIS,,,https://www.oster-ohrstedt.de/
 Bayern,Pilsach,Neumarkt i.d. OPf.,09373153,7,46.0,2,8.0,2026-09-17,31.9,Solarpark Pilsach 1; Solarpark Pilsach 2,49.32756,11.57063,im Register,sessionnet,https://www.pilsach.de/sessionnet/,http://www.pilsach.de
@@ -190,15 +190,16 @@ Baden-Württemberg,Steinheim am Albuch,Heidenheim,08135032,3,43.2,0,0.0,2026-05-
 Niedersachsen,Tiste,Rotenburg (Wümme),03357048,7,43.1,0,0.0,2025-04-29,24.3,,53.290491,9.579594,im Register,,,https://www.tiste.de/
 Bayern,Parsberg,Neumarkt i.d. OPf.,09373151,11,43.1,1,2.0,2026-10-29,35.7,Solarpark Parsberg VI - P24-146; Solarpark Parsberg VIII - P25-034,49.184082,11.693199,Quelle ohne Treffer,sessionnet,https://www.parsberg.de/sessionnet/,https://www.parsberg.de/
 Hessen,Steinau an der Straße,Main-Kinzig-Kreis,06435028,5,42.4,0,0.0,2025-12-02,21.3,Solarpark Sarrod-Ulmbach,50.355242,9.415029,kein RIS,,,https://www.steinau.eu/
+Brandenburg,Neupetershain,Oberspreewald-Lausitz,12066228,7,42.1,0,0.0,2026-12-01,42.0,PVA Neupetershain  T04-T09; PVA Neupetershain T13-T18; PVA Neupetershain T11; PVA Neupetershain T12,51.602998,14.148635,kein RIS,,,https://neupetershain.de/
 Bayern,Amberg,Amberg,09361000,5,42.1,1,10.0,2024-09-25,11.0,PV-Park am Gewerbegebiet West,49.464607,11.842322,im Register,sessionnet,https://buergerinfo.amberg.de/,https://amberg.de
 Mecklenburg-Vorpommern,Pingelshagen,Nordwestmecklenburg,13074062,1,42.0,1,42.0,2026-05-12,60.4,Pingelshagen,53.413729,11.204863,Quelle ohne Treffer,sessionnet,https://session.luetzow-luebstorf.de/sessionnet/ratsinfo/,https://www.pingelshagen.de
 Bayern,Barbing,Regensburg,09375117,11,41.4,0,0.0,2026-04-27,30.0,Solarpark Barbing; Solarpark Barbing III - P24-291; Solarpark Barbing II - P24-256,48.994984,12.285778,kein RIS,,,https://www.barbing.de/
 Mecklenburg-Vorpommern,Ribnitz-Damgarten,Vorpommern-Rügen,13073075,2,41.3,1,20.0,2025-04-30,0.0,WOC-PUE,54.265258,12.450017,kein RIS,,,https://www.ribnitz-damgarten.de/
 Bayern,Kümmersbruck,Amberg-Sulzbach,09371136,8,41.2,1,3.7,2026-09-07,35.0,ENMAG Solarpark II GmbH ＆ Co. KG (EEG-Ausschreibungsteil); Solarpark Theuern,49.424267,11.862255,ungeprüft,,,https://kuemmersbruck.de
-Niedersachsen,Melle,Osnabrück,03459024,4,41.1,2,20.6,2026-10-08,32.1,PV-Freifläche Krukum,52.19099,8.488902,Quelle ohne Treffer,sessionnet,https://session.melle.info/bi/,https://www.melle.info/
+Niedersachsen,Melle,Osnabrück,03459024,4,41.1,2,20.6,2026-10-08,32.1,PV-Freifläche Krukum,52.19099,8.488902,im Register,sessionnet,https://session.melle.info/bi/,https://www.melle.info/
 Sachsen,Dippoldiswalde,Sächsische Schweiz-Osterzgebirge,14628060,2,40.9,0,0.0,2025-02-27,30.6,Solarpark Dippoldiswalde,50.877833,13.656051,kein RIS,,,https://www.dippoldiswalde.de/
 Mecklenburg-Vorpommern,Kargow,Mecklenburgische Seenplatte,13071071,1,40.8,1,40.8,2026-02-06,20.0,PVA Kargow,53.496299,12.780645,kein RIS,,,http://www.amt-seenlandschaft-waren.de/index1.html
-Brandenburg,Havelsee,Potsdam-Mittelmark,12069270,5,40.7,1,6.7,2026-09-07,43.7,Solarpark Briest V - EDIS-Anlage; Solarpark Briest V - STWB-Anlage; SP Fohrde 1; SP Fohrde 2; SP Fohrde 3,52.476411,12.462352,kein RIS,,,https://havelsee.de/
+Brandenburg,Havelsee,Potsdam-Mittelmark,12069270,5,40.7,0,0.0,2026-12-02,43.7,Solarpark Briest V - EDIS-Anlage; Solarpark Briest V - STWB-Anlage; SP Fohrde 1; SP Fohrde 2; SP Fohrde 3,52.476411,12.462352,kein RIS,,,https://havelsee.de/
 Bayern,Freystadt,Neumarkt i.d. OPf.,09373126,10,40.7,0,0.0,2026-09-15,33.5,Solarpark Freystadt - P23-131; Solarpark Freystadt PR - P25-099,49.139479,11.347756,kein RIS,,,https://freystadt.de/
 Bayern,Königsberg i. Bay.,Haßberge,09674164,6,40.5,0,0.0,2024-12-23,37.2,Solarpark Hellingen III; Solarpark Hellingen IV; Solarpark Junkersdorf I; Solarpark Hellingen V; Solarpark Junkersdorf II,50.079059,10.583521,kein RIS,,,http://www.koenigsberg.de
 Mecklenburg-Vorpommern,Kröpelin,Rostock,13072058,2,40.5,1,38.5,2026-09-25,0.0,PVA Detershagen,54.062671,11.770789,kein RIS,,,http://www.kroepelin.de
@@ -247,7 +248,7 @@ Bayern,Berg b. Neumarkt i.d. OPf.,Neumarkt i.d. OPf.,09373113,8,35.5,2,12.6,2026
 Saarland,Gersheim,Saarpfalz-Kreis,10045113,4,35.5,2,19.4,2026-10-28,2.7,"Agri-PV Gersheim 14,4 MW",49.133106,7.229089,kein RIS,,,https://gersheim.de/
 Mecklenburg-Vorpommern,Eggesin,Vorpommern-Greifswald,13075031,6,35.3,3,19.6,2024-04-30,0.0,Energiepark Eggesin,53.6659,14.120511,im Register,,,http://www.eggesin.de/
 Bayern,Lichtenau,Ansbach,09571175,9,35.3,0,0.0,2026-07-16,14.0,"Oberrammersdorf Nord 1; Oberrammersdorf Nord 2; PV Freiflächenanlage 2410,8 kWp Immeldorf",49.2484,10.64,im Register,,,http://www.markt-lichtenau.de
-Bayern,Mallersdorf-Pfaffenberg,Straubing-Bogen,09278148,8,35.3,3,12.8,2026-11-24,26.2,Solarpark Mallersdorf-Pfaffenberg II - P23-120; 26100 SP Winisau-Mallersdorf PVA1; 26100 SP Winisau-Mallersdorf PVA2,48.768918,12.189845,im Register,,,http://www.mallersdorf-pfaffenberg.de
+Bayern,Mallersdorf-Pfaffenberg,Straubing-Bogen,09278148,8,35.3,1,10.5,2026-12-02,26.2,Solarpark Mallersdorf-Pfaffenberg II - P23-120; 26100 SP Winisau-Mallersdorf PVA1; 26100 SP Winisau-Mallersdorf PVA2,48.768918,12.189845,im Register,,,http://www.mallersdorf-pfaffenberg.de
 Bayern,Oberkotzau,Hof,09475158,2,35.2,2,35.2,2026-04-27,0.0,PV Haideck; PV Autengrün,50.251404,11.911669,kein RIS,,,http://www.oberkotzau.de
 Niedersachsen,Königslutter am Elm,Helmstedt,03154013,5,35.2,0,0.0,2026-04-29,14.7,,52.263447,10.785131,kein RIS,,,https://www.koenigslutter.de/
 Rheinland-Pfalz,Lonsheim,Alzey-Worms,07331043,2,35.0,0,0.0,2025-08-28,25.1,PIONEXT Solarpark Lonsheim,49.793889,8.086365,kein RIS,,,http://www.weindorf-lonsheim.de
@@ -278,7 +279,6 @@ Mecklenburg-Vorpommern,Laage,Rostock,13072062,5,33.4,0,0.0,2026-04-24,24.0,APEX 
 Thüringen,Krauthausen,Wartburgkreis,16063046,4,33.3,1,10.3,2026-06-12,14.7,PVA Krauthausen,51.010186,10.244674,kein RIS,,,https://www.krauthausen-thüringen.de/
 Mecklenburg-Vorpommern,Ramin,Vorpommern-Greifswald,13075113,2,33.3,1,20.0,2025-02-26,13.7,Ramin 1,53.480119,14.32046,kein RIS,,,http://www.loecknitz-online.de/alp/gemeinden/ramin.php
 Bayern,Großhabersdorf,Fürth,09573115,3,33.2,1,11.2,2026-07-27,22.0,Solarpark Unterschlauersbach; Solarpark Vincenzenbronn Solar,49.420294,10.820566,im Register,,,https://grosshabersdorf.de
-Brandenburg,Neupetershain,Oberspreewald-Lausitz,12066228,4,33.2,0,0.0,2024-01-02,33.0,PVA Neupetershain  T04-T09; PVA Neupetershain T13-T18; PVA Neupetershain T11; PVA Neupetershain T12,51.602998,14.148635,kein RIS,,,https://neupetershain.de/
 Bayern,Wernberg-Köblitz,Schwandorf,09376150,6,33.1,0,0.0,2026-05-22,27.4,SP Wernberg 1; Solarpark Wernberg-Köblitz II - P24-130,49.56108,12.201332,kein RIS,,,http://www.wernberg-koeblitz.de
 Bayern,Dasing,Aichach-Friedberg,09771122,4,32.9,2,21.5,2025-04-23,0.0,,48.395475,11.034794,im Register,,,http://www.dasing.de/
 Brandenburg,Calau,Oberspreewald-Lausitz,12066052,2,32.9,0,0.0,2025-02-13,32.4,PVA Kemmen,51.724876,13.916018,kein RIS,,,https://www.calau.de/
@@ -286,7 +286,7 @@ Nordrhein-Westfalen,Düren,Düren,05358008,5,32.8,0,0.0,2025-08-25,15.4,,50.9250
 Baden-Württemberg,Schöntal,Hohenlohekreis,08126072,4,32.8,1,20.0,2026-08-14,11.7,PVA Schöntal,49.320638,9.506101,im Register,,,http://www.schoental.de
 Schleswig-Holstein,Neu Duvenstedt,Rendsburg-Eckernförde,01058111,2,32.8,0,0.0,2024-03-26,14.4,,54.354717,9.684286,kein RIS,,,https://www.amt-huettener-berge.de/gemeinden/neu-duvenstedt
 Schleswig-Holstein,Brickeln,Dithmarschen,01051010,5,32.6,0,0.0,2026-09-30,20.6,Brickeln 2,54.002156,9.212048,kein RIS,,,https://www.amt-burg-st-michaelisdonn.de/Unsere-Gemeinden/Brickeln/
-Bayern,Geisenfeld,Pfaffenhofen a.d. Ilm,09186122,5,32.5,0,0.0,2026-05-29,27.9,PVA_FF_24-052_Engelbrechtsmünster; PVA_FF_25-021_Untermettenbach_1; PVA_FF_25-021_Untermettenbach_2,48.66828,11.64582,kein RIS,,,http://www.geisenfeld.de
+Bayern,Geisenfeld,Pfaffenhofen a.d. Ilm,09186122,5,32.5,0,0.0,2026-05-29,27.9,PVA_FF_24-052_Engelbrechtsmünster; PVA_FF_25-021_Untermettenbach_1; PVA_FF_25-021_Untermettenbach_2,48.66828,11.64582,im Register,,,http://www.geisenfeld.de
 Brandenburg,Wriezen,Märkisch-Oderland,12064512,6,32.3,0,0.0,2025-08-19,23.1,Altwriezen Freifläche; PVA Wriezen; PVA Schulzendorf,52.671649,14.081326,kein RIS,,,https://www.wriezen.de/
 Mecklenburg-Vorpommern,Tutow,Vorpommern-Greifswald,13075134,3,32.2,0,0.0,2021-01-15,0.0,,53.927267,13.212465,im Register,,,http://www.amt-jarmen-tutow.de/html/tutow.html
 Bayern,Ramsthal,Bad Kissingen,09672142,4,32.1,0,0.0,2024-05-02,0.0,,50.1256,10.0721,kein RIS,,,http://www.ramsthal.de
@@ -310,7 +310,7 @@ Sachsen-Anhalt,Salzwedel,Altmarkkreis Salzwedel,15081455,7,30.8,0,0.0,2026-07-09
 Rheinland-Pfalz,Badem,Eifelkreis Bitburg-Prüm,07232007,6,30.6,1,15.0,2025-04-25,4.4,,50.015906,6.595787,kein RIS,,,http://www.badem.de/
 Bayern,Marklkofen,Dingolfing-Landau,09279126,6,30.6,0,0.0,2026-07-27,20.1,"PV-Anlage Johannisschwimmbach; PV Freiflächenanlage 4901,84 kWp Marklkofen; PV Freiflächenanlage Marklkofen Poxau 6.089,79 kWp; Solarpark Siglhof GmbH",48.544358,12.56551,kein RIS,,,http://www.marklkofen.de
 Brandenburg,Wiesengrund,Spree-Neiße,12071414,2,30.6,0,0.0,2024-12-20,41.0,,51.768355,14.517855,kein RIS,,,https://www.amt-doebern-land.de/verzeichnis/visitenkarte.php?mandat=90112
-Sachsen-Anhalt,Bernburg (Saale),Salzlandkreis,15089030,4,30.6,1,19.9,2026-08-24,23.3,Solarpark Bernburg; 136-1-Golbitz; Aderstedt 2,51.773355,11.672771,kein RIS,,,https://www.bernburg.de/
+Sachsen-Anhalt,Bernburg (Saale),Salzlandkreis,15089030,4,30.6,1,19.9,2026-08-24,23.3,Solarpark Bernburg; 136-1-Golbitz; Aderstedt 2,51.773355,11.672771,im Register,,,https://www.bernburg.de/
 Schleswig-Holstein,Borgdorf-Seedorf,Rendsburg-Eckernförde,01058023,2,30.5,0,0.0,2026-06-11,44.0,Photovoltaik-Freiflächenanlage Borgdorf-Seedorf,54.17509,9.90696,kein RIS,,,https://www.borgdorf-seedorf.de/
 Bayern,Großmehring,Eichstätt,09176129,4,30.5,1,14.2,2025-04-30,12.2,Solarpark Theißing Südost,48.788762,11.57581,im Register,,,https://grossmehring.de
 Sachsen-Anhalt,Mansfeld,Mansfeld-Südharz,15087275,1,30.4,0,0.0,2025-06-03,22.0,,51.60748,11.49133,kein RIS,,,https://www.mansfeld.eu/
@@ -358,7 +358,7 @@ Sachsen,Niederdorf,Erzgebirgskreis,14521420,1,27.6,1,27.6,2025-08-28,0.0,,50.733
 Bayern,Höttingen,Weißenburg-Gunzenhausen,09577141,3,27.6,0,0.0,2024-10-29,0.0,,49.085582,10.98717,im Register,,,http://www.hoettingen.de
 Hessen,Bad Orb,Main-Kinzig-Kreis,06435001,2,27.4,0,0.0,2026-07-22,14.0,Bad Orb - Wächtersbach,50.24345,9.320375,kein RIS,,,https://stadt-bad-orb.de/
 Saarland,Wallerfangen,Saarlouis,10044121,3,27.3,2,21.6,2026-03-19,5.2,Wallerfangen Antonkreuz,49.309995,6.648813,kein RIS,,,https://www.wallerfangen.de/
-Baden-Württemberg,Neresheim,Ostalbkreis,08136045,4,27.2,0,0.0,2025-11-05,16.8,Bürgersolarpark Ohmenheim - Anlage 2,48.794,10.359,kein RIS,,,https://www.neresheim.de/
+Baden-Württemberg,Neresheim,Ostalbkreis,08136045,4,27.2,0,0.0,2025-11-05,16.8,Bürgersolarpark Ohmenheim - Anlage 2,48.794,10.359,im Register,,,https://www.neresheim.de/
 Bayern,Viechtach,Regen,09276144,5,27.2,0,0.0,2024-09-05,28.0,Irlberg; Irlach; Pignet; SO  Solarpark Lammerbach,49.063644,12.922772,kein RIS,,,https://www.viechtach.de/
 Bayern,Schierling,Regensburg,09375196,10,27.1,0,0.0,2025-11-03,7.2,"Energiepark Walkenstetten; Solarpark Oberdeggenbach Süd GmbH; PV Freiflächenanlage 2.182,80kWp (Buchhausen); PV Freiflächenanlage 1001 kWp (Zaitzkofen-Schierling 1b)",48.807917,12.167389,kein RIS,,,https://www.schierling.de
 Mecklenburg-Vorpommern,Karrenzin,Ludwigslust-Parchim,13076068,1,27.1,0,0.0,2023-08-11,30.0,Karrenzin II 50 MW,53.35045,11.795134,im Register,sessionnet,https://bis.amt-parchimer-umland.de/,http://www.amt-parchimer-umland.de
@@ -392,7 +392,7 @@ Baden-Württemberg,Zimmern ob Rottweil,Rottweil,08325069,5,25.6,1,3.4,2026-10-23
 Mecklenburg-Vorpommern,Lalendorf,Rostock,13072063,3,25.5,0,0.0,2026-11-11,38.3,,53.755,12.404,kein RIS,,,http://www.amt-krakow-am-see.de/Lalendorf_91.html
 Schleswig-Holstein,Kaisborstel,Steinburg,01061048,1,25.4,1,25.4,2025-11-25,31.8,Kaisborstel,54.019291,9.463371,kein RIS,,,https://www.gemeinde-kaisborstel.de/
 Saarland,St. Wendel,St. Wendel,10046117,2,25.4,0,0.0,2026-06-30,8.5,PV Oberlinxweiler 2,49.452467,7.161076,kein RIS,,,https://www.sankt-wendel.de/
-Niedersachsen,Bad Harzburg,Goslar,03153002,3,25.4,2,21.3,2025-03-04,20.7,PV-Vienenburg; PV-Park Bettingerode,51.925452,10.558262,kein RIS,,,https://www.stadt-bad-harzburg.de/
+Niedersachsen,Bad Harzburg,Goslar,03153002,3,25.4,1,1.3,2026-12-02,20.7,PV-Vienenburg; PV-Park Bettingerode,51.925452,10.558262,kein RIS,,,https://www.stadt-bad-harzburg.de/
 Bayern,Hauzenberg,Passau,09275126,5,25.3,2,17.1,2026-04-15,15.0,Solarpark Oberkümmering; Solarpark Kinateder GbR; 25157 SP Röhnacker; PVA_FF_25-007_Petzenberg,48.60514,13.58963,Quelle ohne Treffer,sessionnet,https://hauzenberg.de/stadtrat-politik/,https://www.hauzenberg.de/
 Niedersachsen,Seevetal,Harburg,03353031,3,25.3,1,4.9,2026-08-31,19.5,Ramelsloh 3; Solarpark Ramelsloh; Ramelsloh 2,53.331633,10.040915,gesperrt,auto,https://www.seevetal.sitzung-online.de/personal/logon/,https://www.seevetal.de/
 Baden-Württemberg,Weikersheim,Main-Tauber-Kreis,08128126,3,25.3,0,0.0,2026-05-21,26.4,PV Queckbronn 03; Solarpark Nassau; PV Schäftersheim,49.514538,9.918262,kein RIS,,,https://www.weikersheim.de/
@@ -420,7 +420,7 @@ Schleswig-Holstein,Warder,Rendsburg-Eckernförde,01058168,4,24.3,0,0.0,2026-03-1
 Bayern,Falkenberg,Rottal-Inn,09277119,4,24.2,0,0.0,2024-06-21,19.9,PV Sillaching I; PV Sulzbach,48.50127,12.718979,kein RIS,,,"http://www.gemeinde-falkenberg.de/index.php?id=0,94"
 Rheinland-Pfalz,Scheitenkorb,Eifelkreis Bitburg-Prüm,07232116,2,24.1,0,0.0,2023-11-02,4.4,,50.020643,6.206914,im Register,oparl,https://suedeifel.gremien.info/oparl/system,https://www.vg-suedeifel.de/gemeinden/unsere-gemeinden/ortsgemeinden/scheitenkorb/
 Bayern,Dietmannsried,Oberallgäu,09780119,3,24.1,0,0.0,2026-07-22,16.4,Solarpark Langenzeil 1; Solarpark Dietmannsried A7,47.807672,10.307192,im Register,,,https://www.dietmannsried.de/
-Bayern,Reichertshofen,Pfaffenhofen a.d. Ilm,09186147,10,24.0,2,9.8,2026-08-10,12.8,Solarpark Reichertshofen XIII - P23-524; Solarpark Reichertshofen IV - P22-230; Solarpark Reichertshofen XIV - P24-317; Solarpark Reichertshofen XV - P24-328; Solarpark Reichertshofen XXI - P26-016; P25-090 SP Reichertshofen XIX,48.659413,11.483222,Quelle ohne Treffer,sessionnet,https://ratsinfo-vg-reichertshofen.digitalfabrix.de/,http://www.reichertshofen.de
+Bayern,Reichertshofen,Pfaffenhofen a.d. Ilm,09186147,10,24.0,1,4.4,2026-12-02,17.8,Solarpark Reichertshofen XIII - P23-524; Solarpark Reichertshofen IV - P22-230; Solarpark Reichertshofen XIV - P24-317; Solarpark Reichertshofen XV - P24-328; Solarpark Reichertshofen XXI - P26-016; P25-090 SP Reichertshofen XIX,48.659413,11.483222,Quelle ohne Treffer,sessionnet,https://ratsinfo-vg-reichertshofen.digitalfabrix.de/,http://www.reichertshofen.de
 Schleswig-Holstein,Silberstedt,Schleswig-Flensburg,01059079,1,24.0,0,0.0,2025-08-28,18.3,,54.5667,9.3679,kein RIS,,,https://www.silberstedt.de/
 Bayern,Altenstadt,Neu-Ulm,09775111,3,24.0,0,0.0,2024-06-13,22.6,Schlossfeld Illereichen; Solarpark Altenstadt,48.177579,10.126955,kein RIS,,,"http://www.altenstadt-vg.de/index.php?id=0,174"
 Bayern,Speichersdorf,Bayreuth,09472190,4,24.0,0,0.0,2024-03-04,21.1,"PV Speichersdorf 17,5 MWp; PV Speichersdorf 1,5MWp",49.8624,11.8339,Quelle ohne Treffer,sessionnet,https://buergerinfo-speichersdorf.digitalfabrix.de/,https://www.speichersdorf.de/
@@ -445,7 +445,7 @@ Brandenburg,Gerdshagen,Prignitz,12070096,1,23.2,0,0.0,2023-11-30,29.4,,53.234,12
 Rheinland-Pfalz,Hochstetten-Dhaun,Bad Kreuznach,07133046,2,23.2,0,0.0,2026-02-04,29.0,Solarpark Hochstetten Dhaun 1; Solarpark Hochstetten Dhaun 2,49.835964,7.487759,kein RIS,,,http://www.kirn-land.de
 Niedersachsen,Rodewald,Nienburg (Weser),03256026,2,23.1,2,23.1,2026-07-16,17.9,PVA Rodewald EEG 20 MWp; PVA Rodewald  PPA 3 MWp,52.718151,9.448414,gesperrt,auto,https://www.steimbke.sitzung-online.de/public/,https://www.steimbke.de/
 Baden-Württemberg,Bad Waldsee,Ravensburg,08436009,3,23.0,1,5.8,2025-08-25,0.0,,47.882051,9.772889,im Register,,,https://www.bad-waldsee.de/
-Brandenburg,Lübben (Spreewald),Dahme-Spreewald,12061316,3,23.0,0,0.0,2024-09-18,9.0,,51.971848,13.808827,kein RIS,,,https://www.luebben.de/
+Brandenburg,Lübben (Spreewald),Dahme-Spreewald,12061316,3,23.0,0,0.0,2024-09-18,9.0,,51.971848,13.808827,im Register,,,https://www.luebben.de/
 Bayern,Markt Taschendorf,Neustadt a.d. Aisch-Bad Windsheim,09575147,3,23.0,0,0.0,2024-12-14,0.0,,49.700221,10.590267,kein RIS,,,https://www.markt-markt-taschendorf.de/
 Bayern,Unsleben,Rhön-Grabfeld,09673175,2,22.9,0,0.0,2024-06-06,25.1,Solarpark Unsleben 1; Sun4Unsleben,50.37214,10.288931,kein RIS,,,http://www.unsleben.de
 Rheinland-Pfalz,Karlshausen,Eifelkreis Bitburg-Prüm,07232064,2,22.8,0,0.0,2023-11-02,23.9,,50.016197,6.230938,im Register,oparl,https://suedeifel.gremien.info/oparl/system,https://www.vg-suedeifel.de/gemeinden/unsere-gemeinden/ortsgemeinden/karlshausen/
@@ -483,6 +483,7 @@ Schleswig-Holstein,Sankt Michaelisdonn,Dithmarschen,01051097,2,21.6,0,0.0,2026-0
 Bayern,Donauwörth,Donau-Ries,09779131,2,21.4,0,0.0,2026-01-19,14.5,Energiepark Reichertsweiler,48.710568,10.690916,im Register,,,https://www.donauwoerth.de/
 Baden-Württemberg,Heidenheim an der Brenz,Heidenheim,08135019,2,21.4,0,0.0,2026-10-05,25.3,PVA Heidenheim,48.738107,10.224967,im Register,auto,https://heidenheimanderbrenz.more-rubin1.de/,https://www.heidenheim.de
 Bayern,Schweitenkirchen,Pfaffenhofen a.d. Ilm,09186152,6,21.4,0,0.0,2026-01-21,23.6,P22-472 Schweitenkirchen; Solarpark Schweitenkirchen II - P23-538; Solarpark Schweitenkirchen IV - P24-203,48.49323,11.593935,im Register,,,https://www.schweitenkirchen.de/
+Hessen,Bad Soden-Salmünster,Main-Kinzig-Kreis,06435002,4,21.4,1,7.4,2026-12-03,3.1,Solarpark Katholisch-Willenroth,50.320897,9.349122,im Register,,,https://www.badsoden-salmuenster.de/
 Bayern,Rötz,Cham,09372154,4,21.3,0,0.0,2025-09-03,19.7,Solarpark Grub - NVP 1; Solarpark Grub - NVP 2; Solarpark Grub - NVP 3; Rötz V,49.349935,12.51596,im Register,,,http://www.roetz.de
 Niedersachsen,Suderburg,Uelzen,03360023,1,21.2,1,21.2,2025-07-22,0.0,PV Suderburg,52.878586,10.397715,kein RIS,,,http://www.suderburg.de
 Rheinland-Pfalz,Kell am See,Trier-Saarburg,07235058,4,21.2,0,0.0,2026-11-09,28.9,,49.635078,6.842359,kein RIS,,,https://kellamsee.de/
@@ -525,7 +526,7 @@ Schleswig-Holstein,Großenaspe,Segeberg,01060027,1,20.0,1,20.0,2025-03-26,0.0,,5
 Bayern,Oberdolling,Eichstätt,09176150,1,20.0,1,20.0,2025-04-30,0.0,,48.814996,11.614037,kein RIS,,,http://www.oberdolling.de
 Sachsen,Belgern-Schildau,Nordsachsen,14730045,1,20.0,1,20.0,2025-04-29,0.0,,51.473478,12.919697,kein RIS,,,https://www.belgernschildau.de/
 Bayern,Kirchenlamitz,Wunsiedel i. Fichtelgebirge,09479129,1,20.0,1,20.0,2025-04-29,0.0,,50.153119,11.977544,Quelle ohne Treffer,sessionnet,https://ratsinfo.kirchenlamitz.de/,http://www.kirchenlamitz.de
-Bayern,Neuenmarkt,Kulmbach,09477143,1,20.0,1,20.0,2025-04-29,0.0,,50.108286,11.574977,kein RIS,,,https://www.neuenmarkt.de/
+Bayern,Neuenmarkt,Kulmbach,09477143,1,20.0,1,20.0,2025-04-29,0.0,,50.108286,11.574977,im Register,,,https://www.neuenmarkt.de/
 Rheinland-Pfalz,Geisfeld,Trier-Saarburg,07235030,1,20.0,1,20.0,2025-04-29,0.0,,49.694576,6.947585,kein RIS,,,http://www.geisfeld.de
 Brandenburg,Lebus,Märkisch-Oderland,12064268,1,20.0,1,20.0,2025-04-29,0.0,,52.402077,14.488102,im Register,,,http://www.lebus.eu/
 Nordrhein-Westfalen,Verl,Gütersloh,05754044,1,20.0,1,20.0,2025-04-29,0.0,,51.919723,8.518853,im Register,,,https://www.verl.de/
@@ -557,13 +558,13 @@ Bayern,Perkam,Straubing-Bogen,09278172,1,20.0,0,0.0,2025-10-07,20.0,Solarpark Ra
 Rheinland-Pfalz,Kettenheim,Alzey-Worms,07331042,1,19.9,1,19.9,2025-04-01,18.4,,49.721816,8.137608,kein RIS,,,http://www.alzey-land.de
 Bayern,Breitenbrunn,Neumarkt i.d. OPf.,09373115,2,19.9,0,0.0,2025-06-24,15.3,,49.092771,11.554902,im Register,,,https://www.breitenbrunn-schwaben.de/
 Bayern,Selb,Wunsiedel i. Fichtelgebirge,09479152,1,19.9,0,0.0,2025-11-10,17.7,Solarpark Selb,50.197828,12.139111,Quelle ohne Treffer,sessionnet,https://buergerinfo-selb.digitalfabrix.de/,http://www.selb.de
-Bayern,Lauben,Oberallgäu,09780125,1,19.9,0,0.0,2025-11-06,20.0,Solarpark Lauben - Anlage 2,47.790353,10.320223,kein RIS,,,http://www.lauben.de
+Bayern,Lauben,Oberallgäu,09780125,1,19.9,0,0.0,2025-11-06,20.0,Solarpark Lauben - Anlage 2,47.790353,10.320223,im Register,,,http://www.lauben.de
 Bayern,Unterdietfurt,Rottal-Inn,09277151,6,19.9,0,0.0,2026-10-28,18.2,Freiflächenanlage 10MH BGH AS1; Freiflächenanlage 10MH BGH AS2; Freiflächenanlage 10MH BGH AS3; Freiflächenanlage 10MH BGH AS4,48.433424,12.661506,kein RIS,,,https://www.unterdietfurt.de/
 Baden-Württemberg,Schwäbisch Hall,Schwäbisch Hall,08127076,3,19.9,0,0.0,2026-04-28,10.0,"FPV Steinäcker 2, Sulzdorf",49.094624,9.855756,im Register,auto,https://www.schwaebischhall.sitzung-online.de/integration/si018/,http://www.schwaebischhall.de
 Sachsen-Anhalt,Möckern,Jerichower Land,15086140,2,19.9,0,0.0,2024-02-15,10.6,,52.18618,12.152501,kein RIS,,,https://www.moeckern-flaeming.de/
 Bayern,Niederwinkling,Straubing-Bogen,09278159,1,19.8,0,0.0,2023-04-28,19.9,Solarpark Haid,48.891388,12.830116,kein RIS,,,http://www.niederwinkling.de
 Niedersachsen,Leer (Ostfriesland),Leer,03457013,4,19.8,1,5.8,2026-03-10,17.5,CPV Leer; BAB 31 Leer; SWO Energie Leer Nord PV Freifläche,53.269229,7.488351,im Register,,,https://www.leer.de/
-Bayern,Küps,Kronach,09476146,2,19.8,0,0.0,2023-07-08,20.0,PVFA Löhlein; PVFA Emmersheim,50.169252,11.297597,kein RIS,,,https://www.kueps.de/
+Bayern,Küps,Kronach,09476146,2,19.8,0,0.0,2023-07-08,20.0,PVFA Löhlein; PVFA Emmersheim,50.169252,11.297597,im Register,,,https://www.kueps.de/
 Bayern,Konradsreuth,Hof,09475142,1,19.7,1,19.7,2026-04-27,0.0,,50.27748,11.8759,Quelle ohne Treffer,sessionnet,https://ratsinfo.konradsreuth.de/,http://www.konradsreuth.de
 Rheinland-Pfalz,Weidingen,Eifelkreis Bitburg-Prüm,07232132,2,19.7,0,0.0,2023-11-02,18.2,,50.017718,6.357289,kein RIS,,,https://weidingen-eifel.de/
 Bayern,Oberviechtach,Schwandorf,09376151,4,19.7,0,0.0,2022-06-03,0.0,,49.472756,12.424201,kein RIS,,,http://www.oberviechtach.de
@@ -577,7 +578,7 @@ Hessen,Hasselroth,Main-Kinzig-Kreis,06435015,3,19.5,0,0.0,2026-06-10,10.7,Solark
 Baden-Württemberg,Haiterbach,Calw,08235032,3,19.5,0,0.0,2024-03-06,22.2,SP Haiterbach Blättschenschneider; Solarpark Haiterbach Unterschwandorf 1; SP Haiterbach Unterschwandorf 2,48.5,8.6,im Register,sessionnet,https://session.haiterbach.de/bi/,https://www.haiterbach.de/
 Schleswig-Holstein,Lägerdorf,Steinburg,01061061,1,19.5,0,0.0,2026-02-19,22.5,SPL Solarpark Lägerdorf / PV FF KARO Energie,53.875442,9.558929,im Register,,,https://www.laegerdorf.de/
 Bayern,Waltenhofen,Oberallgäu,09780143,2,19.4,1,15.3,2026-09-17,4.6,,47.613957,10.271405,kein RIS,,,https://www.waltenhofen.de/
-Bayern,Rugendorf,Kulmbach,09477151,2,19.4,0,0.0,2021-08-05,0.0,,50.190003,11.43569,kein RIS,,,https://www.rugendorf.de/
+Bayern,Rugendorf,Kulmbach,09477151,2,19.4,0,0.0,2021-08-05,0.0,,50.190003,11.43569,im Register,,,https://www.rugendorf.de/
 Baden-Württemberg,Öhringen,Hohenlohekreis,08126066,5,19.4,0,0.0,2026-11-04,21.7,Solarpark Öhringen; PV Ohrnberg GbR,49.217846,9.563287,im Register,,,http://www.oehringen.de
 Bayern,Heidenheim,Weißenburg-Gunzenhausen,09577140,3,19.3,0,0.0,2023-05-12,17.5,,48.972478,10.769191,unbekannt,,,
 Bayern,Reisbach,Dingolfing-Landau,09279134,2,19.3,0,0.0,2025-11-13,2.9,,48.586805,12.546961,kein RIS,,,http://www.reisbach.de
@@ -596,7 +597,7 @@ Bayern,Gammelsdorf,Freising,09178125,4,19.0,0,0.0,2023-09-28,21.4,SP Reith I; SP
 Rheinland-Pfalz,Mittelstrimmig,Cochem-Zell,07135061,1,19.0,0,0.0,2024-03-27,0.0,,50.06067,7.287314,kein RIS,,,https://www.zell-mosel.de/
 Sachsen-Anhalt,Güsten,Salzlandkreis,15089165,2,19.0,0,0.0,2024-10-04,12.0,,51.801283,11.623816,kein RIS,,,https://www.saale-wipper.de/de/mitgliedsgemeinde-stadt-guesten.html
 Bayern,Mühlhausen,Erlangen-Höchstadt,09572143,3,19.0,0,0.0,2024-10-30,18.5,Solarpark Mühlhausen 2; Solarpark Mühlhausen 3,49.76316,10.75126,kein RIS,,,http://www.markt-muehlhausen.de
-Bayern,Feilitzsch,Hof,09475123,1,19.0,0,0.0,2026-11-30,15.0,PV Rauhe-Fichte,50.366684,11.885824,kein RIS,,,http://www.feilitzsch.de
+Bayern,Feilitzsch,Hof,09475123,1,19.0,0,0.0,2026-11-30,15.0,PV Rauhe-Fichte,50.366684,11.885824,im Register,,,http://www.feilitzsch.de
 Bayern,Scheinfeld,Neustadt a.d. Aisch-Bad Windsheim,09575161,4,19.0,0,0.0,2023-05-16,8.7,,49.664109,10.438999,kein RIS,,,https://www.stadt-scheinfeld.de/
 Bayern,Wülfershausen a.d. Saale,Rhön-Grabfeld,09673184,2,19.0,1,8.3,2026-08-28,9.0,Solarpark Saaletal 2; Solarpark Saaletal Klärwerk,50.32789,10.31965,im Register,,,https://www.wuelfershausen.de/
 Bayern,Pommersfelden,Bamberg,09471172,1,19.0,0,0.0,2025-10-23,19.0,Solarpark Pommersfelden 2,49.75389,10.8397,im Register,,,http://www.pommersfelden.de
@@ -626,7 +627,7 @@ Niedersachsen,Stadland,Wesermarsch,03461009,3,18.5,3,18.5,2025-07-17,0.0,,53.380
 Bayern,Illesheim,Neustadt a.d. Aisch-Bad Windsheim,09575133,3,18.5,0,0.0,2024-12-19,10.0,Solarpark Illesheim,49.4838,10.4038,im Register,,,http://www.illesheim.de
 Bayern,Winterbach,Günzburg,09774196,2,18.5,1,8.5,2026-04-30,10.0,Solarpark Winterbach III - P22-260,48.46782,10.518922,im Register,,,https://www.winterbach.bayern/
 Rheinland-Pfalz,Sankt Aldegund,Cochem-Zell,07135076,2,18.5,0,0.0,2024-05-24,8.8,,50.080106,7.107269,kein RIS,,,http://www.st-aldegund.de
-Bayern,Himmelkron,Kulmbach,09477121,2,18.5,0,0.0,2026-08-17,12.4,"Solarpark Himmelkron 4,9MW; Solarpark Himmelkron 7,4MW",50.064413,11.621427,kein RIS,,,https://www.himmelkron.de/
+Bayern,Himmelkron,Kulmbach,09477121,2,18.5,0,0.0,2026-08-17,12.4,"Solarpark Himmelkron 4,9MW; Solarpark Himmelkron 7,4MW",50.064413,11.621427,im Register,,,https://www.himmelkron.de/
 Schleswig-Holstein,Enge-Sande,Nordfriesland,01054167,2,18.4,0,0.0,2026-09-02,12.0,Solarpark Knorburg GmbH ＆ Co. KG,54.709677,9.048167,kein RIS,,,https://www.enge-sande.de/
 Bayern,Wenzenbach,Regensburg,09375208,2,18.4,0,0.0,2026-04-13,15.5,PVA Wenzenbach; SP Obere Breiten 2,49.073354,12.155346,kein RIS,,,http://www.wenzenbach.de
 Bayern,Petershausen,Dachau,09174136,1,18.4,1,18.4,2024-01-05,0.0,,48.40405,11.44167,Quelle ohne Treffer,sessionnet,https://ratsinfo-petershausen.digitalfabrix.de/,https://petershausen.de/
@@ -695,7 +696,7 @@ Schleswig-Holstein,Groß Vollstedt,Rendsburg-Eckernförde,01058065,1,16.8,0,0.0,
 Brandenburg,Zernitz-Lohm,Ostprignitz-Ruppin,12068501,1,16.8,0,0.0,2026-03-09,18.0,DEG Solarpark 47 GmbH ＆ Co. KG,52.89,12.36,kein RIS,,,http://www.gemeinde-zernitz-lohm.de/
 Bayern,Eggolsheim,Forchheim,09474123,6,16.7,1,3.8,2025-12-02,6.7,PVA Kauernhofen 1483; PVA Schirnaidel 5644; PVA Kauernhofen 1509,49.4648,11.0111,kein RIS,,,http://www.eggolsheim.de/
 Niedersachsen,Bohmte,Osnabrück,03459013,1,16.7,1,16.7,2026-06-26,12.0,FFPVA Bohmterheide,52.387023,8.317084,im Register,sessionnet,https://bohmteris.itebo.de/bi/,https://www.bohmte.de/
-Bayern,Vohburg a.d. Donau,Pfaffenhofen a.d. Ilm,09186158,2,16.7,1,7.2,2026-07-31,7.9,Solarpark Vohburg a.d. Donau - Pleiling,48.794951,11.60939,Quelle ohne Treffer,sessionnet,https://buergerinfo.vohburg.de/,http://www.vohburg.de
+Bayern,Vohburg a.d. Donau,Pfaffenhofen a.d. Ilm,09186158,2,16.7,1,7.2,2026-07-31,7.9,Solarpark Vohburg a.d. Donau - Pleiling,48.794951,11.60939,im Register,sessionnet,https://buergerinfo.vohburg.de/,http://www.vohburg.de
 Bayern,Straubing,Straubing,09263000,4,16.7,0,0.0,2025-04-08,16.5,Solarpark Rain/Atting/Straubing BA 1 - Straubing 1; Solarpark Rain/Atting/Straubing BA 1 - Straubing 2; Solarpark Rain/Atting/Straubing BA 1 - Straubing BF 5 Erweiterung,48.87548,12.519954,Quelle ohne Treffer,auto,https://straubing.more-rubin1.de/,http://www.straubing.de
 Rheinland-Pfalz,Gerbach,Donnersbergkreis,07333025,2,16.7,0,0.0,2026-11-27,13.0,Gerbach; PVA Gerbach NVP2,49.676162,7.887048,kein RIS,,,http://www.rockenhausen.de
 Bayern,Berg,Hof,09475113,2,16.6,0,0.0,2023-07-11,17.0,PV Park Berg-Espich,50.355987,11.781911,kein RIS,,,https://www.berg-ofr.de/
@@ -726,7 +727,7 @@ Bayern,Neustadt a.d. Aisch,Neustadt a.d. Aisch-Bad Windsheim,09575153,1,16.0,0,0
 Bayern,Essing,Kelheim,09273121,3,16.0,0,0.0,2023-05-30,3.0,,48.94914,11.79265,unbekannt,,,
 Bayern,Püchersreuth,Neustadt a.d. Waldnaab,09374150,2,16.0,0,0.0,2023-04-19,7.1,,49.782495,12.206759,kein RIS,,,http://www.puechersreuth.de/
 Sachsen,Lossatal,Leipzig,14729245,6,16.0,0,0.0,2025-06-11,3.0,FFPV-Anlage HBM Lüptitz,51.383901,12.779031,kein RIS,,,https://www.lossatal.eu/
-Baden-Württemberg,Helmstadt-Bargen,Rhein-Neckar-Kreis,08226106,2,16.0,0,0.0,2026-08-05,12.1,Solarpark Wolfsloch,49.316546,8.946791,kein RIS,,,http://www.helmstadt-bargen.de
+Baden-Württemberg,Helmstadt-Bargen,Rhein-Neckar-Kreis,08226106,2,16.0,0,0.0,2026-08-05,12.1,Solarpark Wolfsloch,49.316546,8.946791,im Register,,,http://www.helmstadt-bargen.de
 Bayern,Ichenhausen,Günzburg,09774143,2,16.0,0,0.0,2025-08-22,6.7,,48.321902,10.298212,kein RIS,,,http://www.ichenhausen.de
 Bayern,Rottendorf,Würzburg,09679185,3,15.9,2,12.6,2026-04-30,0.0,Solarpark Rottendorf III - P26-046; Solarpark Rottendorf - P25-185,49.800634,10.038928,kein RIS,,,http://www.rottendorf.eu
 Rheinland-Pfalz,Kriegsfeld,Donnersbergkreis,07333040,3,15.8,0,0.0,2025-12-22,17.6,Kriegsfeld; Kriegsfeld Erweiterung,49.675934,7.893645,kein RIS,,,http://www.kriegsfeld.de
@@ -798,6 +799,7 @@ Bayern,Leuchtenberg,Neustadt a.d. Waldnaab,09374132,3,14.4,0,0.0,2026-05-05,11.9
 Bayern,Memmingerberg,Unterallgäu,09778171,2,14.4,0,0.0,2025-12-16,11.3,Solarpark am Airport GmbH ＆ Co. KG,48.010942,10.246296,kein RIS,,,http://www.memmingerberg.de
 Bayern,Pfeffenhausen,Landshut,09274172,4,14.3,0,0.0,2023-08-08,8.3,,48.668327,12.008749,kein RIS,,,http://www.markt-pfeffenhausen.de
 Brandenburg,Meyenburg,Prignitz,12070280,2,14.3,1,11.5,2025-08-18,9.3,Meyenburger Energiepark,53.30703,12.246926,kein RIS,,,https://www.amtmeyenburg.de/verzeichnis/objekt.php?mandat=53497
+Rheinland-Pfalz,Lieg,Cochem-Zell,07135053,1,14.3,1,14.3,2025-10-29,11.7,Sonnenstreifen II,50.152426,7.336441,im Register,oparl,https://vgcochem.gremien.info/oparl/system,http://www.lieg-hunsrueck.de
 Bayern,Pocking,Passau,09275141,7,14.3,1,3.7,2026-10-13,12.2,Solarpark Wollham; Solarpark Haidzing 1; Solarpark Indling,48.38686,13.3328,Quelle ohne Treffer,sessionnet,https://www.pocking.de/sessionnet/,https://www.pocking.de/
 Baden-Württemberg,Aach,Konstanz,08335001,1,14.2,0,0.0,2025-02-27,12.7,Solarpark Aach,47.835917,8.882961,kein RIS,,,http://www.aach.de/
 Schleswig-Holstein,Epenwöhrden,Dithmarschen,01051028,2,14.2,0,0.0,2024-05-02,0.0,,54.1126,9.0817,Quelle ohne Treffer,sessionnet,https://www.epenwoehrden.de/buergerservice-politik/buergerinformationssystem/gemeindevertretung/,https://www.epenwoehrden.de/
@@ -815,7 +817,6 @@ Rheinland-Pfalz,Schillingen,Trier-Saarburg,07235119,2,14.0,2,14.0,2026-11-11,11.
 Bayern,Balzhausen,Günzburg,09774115,1,14.0,0,0.0,2025-06-06,9.3,,48.2365,10.50864,kein RIS,,,https://www.balzhausen.de
 Bayern,Apfeldorf,Landsberg am Lech,09181111,1,14.0,0,0.0,2024-04-02,14.9,PV Apfeldorf,47.910474,10.939403,kein RIS,,,http://www.apfeldorf.de
 Bayern,Sinzing,Regensburg,09375199,2,14.0,1,10.0,2026-03-17,12.3,Solarpark Sinzing,49.009434,11.989504,kein RIS,,,http://www.sinzing.de
-Hessen,Bad Soden-Salmünster,Main-Kinzig-Kreis,06435002,3,14.0,0,0.0,2024-05-28,0.0,,50.27004,9.351658,im Register,,,https://www.badsoden-salmuenster.de/
 Bayern,Neuötting,Altötting,09171125,5,14.0,0,0.0,2026-10-30,11.0,25131 SP Roja PVA2,48.24483,12.74178,kein RIS,,,https://www.neuoetting.de/
 Sachsen,Frankenberg/Sa.,Mittelsachsen,14522150,1,14.0,0,0.0,2025-08-22,9.4,,50.945887,13.066947,kein RIS,,,https://www.frankenberg-sachsen.de/
 Nordrhein-Westfalen,Kleve,Kleve,05154036,3,13.9,2,12.2,2026-11-30,10.5,PV-Materborn NVP I; PV-Materborn NVP II,51.762492,6.116132,Quelle ohne Treffer,oparl,https://ris.kleve.de/webservice/oparl/v1.1/system,https://www.kleve.de/
@@ -881,7 +882,6 @@ Niedersachsen,Lohne (Oldenburg),Vechta,03460006,2,12.6,1,9.5,2026-10-12,22.7,,52
 Bayern,Neufahrn b. Freising,Freising,09178145,3,12.5,1,2.5,2025-08-26,0.0,,48.334803,11.678915,im Register,sessionnet,https://buergerinfo-neufahrn.digitalfabrix.de/,https://www.neufahrn.de/
 Brandenburg,Kümmernitztal,Prignitz,12070222,1,12.5,1,12.5,2026-02-06,11.0,PVA Buckow,53.255461,12.166915,kein RIS,,,https://www.amtmeyenburg.de/verzeichnis/objekt.php?mandat=20313
 Bayern,Kammerstein,Roth,09576128,2,12.5,0,0.0,2022-05-12,2.7,,49.296667,10.9675,kein RIS,,,https://www.kammerstein.de/
-Rheinland-Pfalz,Lieg,Cochem-Zell,07135053,1,12.5,1,12.5,2025-10-29,11.7,Sonnenstreifen II,50.152426,7.336441,im Register,oparl,https://vgcochem.gremien.info/oparl/system,http://www.lieg-hunsrueck.de
 Mecklenburg-Vorpommern,Peenemünde,Vorpommern-Greifswald,13075106,4,12.5,2,4.4,2026-11-03,20.5,SUN-ISLAND SolarPark Peenemünde; PVA Peenemünde IV.2; Polder 4,54.142571,13.769718,kein RIS,,,https://www.amtusedomnord.de/
 Schleswig-Holstein,Owschlag,Rendsburg-Eckernförde,01058127,2,12.5,1,8.0,2026-10-05,3.7,Solarpark Ramsdorf,54.398392,9.645775,kein RIS,,,https://www.owschlag.de/
 Schleswig-Holstein,Quarnstedt,Steinburg,01061088,2,12.5,0,0.0,2022-01-27,0.0,,53.960293,9.769935,kein RIS,,,https://www.quarnstedt.de/
@@ -904,7 +904,7 @@ Mecklenburg-Vorpommern,Brenz,Ludwigslust-Parchim,13076017,3,12.1,0,0.0,2023-05-1
 Baden-Württemberg,Gutenzell-Hürbel,Biberach,08426135,2,12.1,0,0.0,2024-06-05,5.5,SP Gutenzell-Hürbel Süd,48.123018,9.977131,im Register,,,http://www.gutenzell-huerbel.de
 Hessen,Wölfersheim,Wetteraukreis,06440024,3,12.1,0,0.0,2026-04-08,11.0,Solarpark Wölfersheim - P23-039,50.412868,8.877797,im Register,,,https://www.woelfersheim.de/
 Bayern,Freising,Freising,09178124,4,12.0,0,0.0,2026-08-10,8.9,PV-Freiflächenanlage südlich P51; Solarpark Freising IV - P25-095,48.377213,11.720787,im Register,auto,https://freising.more-rubin1.de/,https://www.freising.de/
-Hessen,Diemelstadt,Waldeck-Frankenberg,06635008,1,12.0,1,12.0,2025-04-23,0.0,,51.49609,8.98793,kein RIS,,,https://www.diemelstadt.de/
+Hessen,Diemelstadt,Waldeck-Frankenberg,06635008,1,12.0,1,12.0,2025-04-23,0.0,,51.49609,8.98793,im Register,,,https://www.diemelstadt.de/
 Baden-Württemberg,Frickingen,Bodenseekreis,08435015,1,12.0,0,0.0,2022-10-26,11.3,PVA Solarpark Rickertsreute,47.861915,9.321921,kein RIS,,,https://www.frickingen.de
 Sachsen,Eilenburg,Nordsachsen,14730110,2,12.0,0,0.0,2024-02-06,5.0,,51.476824,12.66377,kein RIS,,,https://eilenburg.de/
 Bayern,Sengenthal,Neumarkt i.d. OPf.,09373159,3,12.0,0,0.0,2026-08-31,9.7,Solarpark Sengenthal Reichertshofen 2700 kWp (Ausschreibung),49.23849,11.486624,Quelle ohne Treffer,sessionnet,https://www.sengenthal.de/sessionnet/,http://www.sengenthal.de
@@ -914,6 +914,7 @@ Sachsen,Wiedemar,Nordsachsen,14730340,1,12.0,1,12.0,2025-08-28,0.0,,51.468944,12
 Bayern,Todtenweis,Aichach-Friedberg,09771169,1,12.0,0,0.0,2025-11-14,10.5,GBR am Flutgraben,48.50476,10.882858,kein RIS,,,http://www.todtenweis.de
 Bayern,Rudelzhausen,Freising,09178122,4,12.0,0,0.0,2024-10-01,62.8,,48.56689,11.83179,kein RIS,,,https://gemeinde-rudelzhausen.de
 Rheinland-Pfalz,Pölich,Trier-Saarburg,07235108,3,12.0,0,0.0,2021-12-20,7.5,,49.813974,6.8278,kein RIS,,,http://www.poelich.de
+Baden-Württemberg,Eppingen,Heilbronn,08125026,2,12.0,2,12.0,2026-12-04,8.8,Solarpark Zimmerberg,49.151168,8.929352,im Register,sessionnet,https://ratsinfo-eppingen.de/bi/,http://www.eppingen.de/
 Bayern,Thundorf i. UFr.,Bad Kissingen,09672157,2,12.0,0,0.0,2022-09-14,9.0,,50.228313,10.3516,kein RIS,,,http://www.thundorf.de
 Nordrhein-Westfalen,Neukirchen-Vluyn,Wesel,05170028,2,12.0,1,5.3,2026-08-19,11.1,Solarpark Lorfeld,51.427826,6.522248,im Register,,,https://www.neukirchen-vluyn.de/
 Saarland,Merzig,Merzig-Wadern,10042113,4,11.9,0,0.0,2026-03-13,25.9,PV Freiflächer Merchingen Brotdorf,49.451344,6.689337,Quelle ohne Treffer,auto,http://www.ratsinfo-merzig.sitzung-online.de/public/,https://www.merzig.de/
@@ -927,7 +928,7 @@ Schleswig-Holstein,Elmenhorst,Herzogtum Lauenburg,01053027,1,11.8,0,0.0,2021-05-
 Schleswig-Holstein,Aasbüttel,Steinburg,01061001,1,11.8,0,0.0,2026-07-17,10.0,Aasbüttel,54.06718,9.431031,gesperrt,auto,https://www.amt-schenefeld.sitzung-online.de/personal/logon/,https://www.gemeinde-aasbuettel.de/
 Nordrhein-Westfalen,Monheim am Rhein,Mettmann,05158026,1,11.8,1,11.8,2026-09-28,6.5,,51.071398,6.903066,Quelle ohne Treffer,auto,https://monheimamrhein.more-rubin1.de/,https://www.monheim.de/
 Sachsen-Anhalt,Bad Dürrenberg,Saalekreis,15088020,1,11.8,1,11.8,2026-11-03,10.0,,51.294373,12.103336,kein RIS,,,https://www.badduerrenberg.de/
-Sachsen,Neukirchen/Erzgeb.,Erzgebirgskreis,14521410,3,11.8,1,4.9,2025-04-16,6.0,Solarpark Neukirchen,50.756534,12.869905,kein RIS,,,https://neukirchen-erzgebirge.de/
+Sachsen,Neukirchen/Erzgeb.,Erzgebirgskreis,14521410,3,11.8,1,4.9,2025-04-16,6.0,Solarpark Neukirchen,50.756534,12.869905,im Register,,,https://neukirchen-erzgebirge.de/
 Sachsen,Rabenau,Sächsische Schweiz-Osterzgebirge,14628300,1,11.7,1,11.7,2026-04-27,16.4,wpd Solarpark Spechtritz,50.951032,13.62872,im Register,,,https://rabenau.net/
 Baden-Württemberg,Deißlingen,Rottweil,08325072,3,11.7,0,0.0,2025-12-19,6.0,Solarpark Ob Weiden,48.092473,8.582944,im Register,auto,https://deisslingen.ratsinfomanagement.net/,https://www.deisslingen.de/
 Schleswig-Holstein,Strukdorf,Segeberg,01060081,1,11.7,0,0.0,2022-11-30,0.0,,53.922512,10.48945,kein RIS,,,https://www.amt-trave-land.de/gemeinden/strukdorf/
@@ -963,10 +964,10 @@ Schleswig-Holstein,Warringholz,Steinburg,01061108,1,11.2,0,0.0,2026-06-19,9.8,Wa
 Bayern,Regensburg,Regensburg,09362000,3,11.1,0,0.0,2026-07-23,9.5,-; Bürgersolarpark ERO,49.007621,12.151877,im Register,auto,https://regensburg.more-rubin1.de/,https://www.regensburg.de/
 Bayern,Reimlingen,Donau-Ries,09779203,4,11.1,0,0.0,2026-09-17,9.0,Grün-Strom-Kraftwerk Reimlingen GmbH ＆ Co. KG; Sonnenenergie Bachwiese GmbH Co KG; Bachfeld; W＆W Sonnenstrom Reimligen Valentin und Jürgen Wörle eGbR,48.834877,10.534647,im Register,,,http://reimlingen.de
 Bayern,Teublitz,Schwandorf,09376170,2,11.1,0,0.0,2023-02-27,7.0,,49.234978,12.044586,im Register,,,http://www.teublitz.de
-Bayern,Dinkelscherben,Augsburg,09772131,4,11.1,0,0.0,2025-05-07,7.3,Solarpark Dinkelscherben - P22-217,48.337672,10.613372,kein RIS,,,https://www.dinkelscherben.info/
+Bayern,Dinkelscherben,Augsburg,09772131,4,11.1,0,0.0,2025-05-07,7.3,Solarpark Dinkelscherben - P22-217,48.337672,10.613372,im Register,,,https://www.dinkelscherben.info/
 Saarland,Perl,Merzig-Wadern,10042115,1,11.1,0,0.0,2024-06-12,0.0,,49.469202,6.438622,im Register,auto,https://www.perl.sitzung-online.de/bi-r/,https://perl.saarland/
 Bayern,Seybothenreuth,Bayreuth,09472188,3,11.1,0,0.0,2026-07-14,11.1,Seybothenreuth,49.893625,11.716876,kein RIS,,,https://seybothenreuth.de
-Baden-Württemberg,Giengen an der Brenz,Heidenheim,08135016,1,11.1,0,0.0,2024-12-16,85.7,,48.594333,10.190293,gesperrt,auto,https://www.giengen.sitzung-online.de/bi/,http://www.giengen.de
+Baden-Württemberg,Giengen an der Brenz,Heidenheim,08135016,1,11.1,0,0.0,2024-12-16,85.7,,48.594333,10.190293,im Register,auto,https://www.giengen.sitzung-online.de/bi/,http://www.giengen.de
 Mecklenburg-Vorpommern,Finkenthal,Rostock,13072031,2,11.0,0,0.0,2026-06-04,27.1,,53.933499,12.792103,kein RIS,,,http://www.amt-gnoien.de
 Bayern,Kirchensittenbach,Nürnberger Land,09574135,2,11.0,0,0.0,2025-05-09,11.3,Solarpark Kirchensittenbach,49.589081,11.451956,kein RIS,,,http://www.kirchensittenbach.de
 Rheinland-Pfalz,Wittlich,Bernkastel-Wittlich,07231134,1,11.0,0,0.0,2024-02-13,0.0,,49.973645,6.949027,Quelle ohne Treffer,auto,https://stadt-wittlich.more-rubin1.de/,http://www.wittlich.de
@@ -989,7 +990,7 @@ Rheinland-Pfalz,Contwig,Südwestpfalz,07340206,1,10.8,0,0.0,2025-12-11,8.9,Trupp
 Rheinland-Pfalz,Arenrath,Bernkastel-Wittlich,07231003,2,10.8,0,0.0,2025-04-24,8.7,PVA Arenrath 5847; AR 5000 II,49.951256,6.73475,kein RIS,,,http://www.gemeinde-arenrath.de/
 Hessen,Breuberg,Odenwaldkreis,06437004,1,10.8,0,0.0,2025-03-18,8.7,ABO Energy Solarpark Seckmauern,49.790865,9.104855,kein RIS,,,https://www.breuberg.de/
 Hessen,Frankfurt am Main,Frankfurt am Main,06412000,2,10.8,0,0.0,2026-01-08,20.0,,50.018945,8.524131,Quelle ohne Treffer,auto,https://frankfurtammain.more-rubin1.de/,https://frankfurt.de
-Bayern,Langenaltheim,Weißenburg-Gunzenhausen,09577148,4,10.8,0,0.0,2026-07-15,3.5,SPM 2,48.902632,10.950098,kein RIS,,,http://www.langenaltheim.eu
+Bayern,Langenaltheim,Weißenburg-Gunzenhausen,09577148,4,10.8,0,0.0,2026-07-15,3.5,SPM 2,48.902632,10.950098,im Register,,,http://www.langenaltheim.eu
 Bayern,Neustadt a.d. Donau,Kelheim,09273152,1,10.8,1,10.8,2025-04-30,0.0,,48.869303,11.723587,unbekannt,,,
 Niedersachsen,Bramsche,Osnabrück,03459014,1,10.8,0,0.0,2026-10-30,7.5,Vendo Solar Park Bramsche,52.399162,7.967604,kein RIS,,,https://www.bramsche.de/
 Bayern,Buchbach,Mühldorf a. Inn,09183114,1,10.8,0,0.0,2026-10-28,6.0,Agri-PV Heimpolding Zuschlag,48.303749,12.324052,kein RIS,,,http://www.buchbach.de
@@ -1005,7 +1006,7 @@ Schleswig-Holstein,Schashagen,Ostholstein,01055037,1,10.6,0,0.0,2026-04-28,9.7,P
 Bayern,Burgebrach,Bamberg,09471120,1,10.6,0,0.0,2024-12-05,10.6,Heimatenergie Burgebrach PV-Park an den Drudenleiten,49.82064,10.75743,im Register,,,https://www.vg-burgebrach.de/markt-burgebrach
 Rheinland-Pfalz,Bauler,Eifelkreis Bitburg-Prüm,07232008,2,10.6,0,0.0,2024-12-12,9.8,,49.973745,6.204754,im Register,oparl,https://suedeifel.gremien.info/oparl/system,https://www.vg-suedeifel.de/gemeinden/unsere-gemeinden/ortsgemeinden/bauler/
 Bayern,Illertissen,Neu-Ulm,09775129,4,10.5,0,0.0,2024-04-24,6.2,,48.261302,10.116489,kein RIS,,,https://www.illertissen.de/
-Bayern,Mindelstetten,Eichstätt,09176147,1,10.5,0,0.0,2025-09-23,10.0,,48.857115,11.662482,kein RIS,,,http://www.mindelstetten.de
+Bayern,Mindelstetten,Eichstätt,09176147,1,10.5,0,0.0,2025-09-23,10.0,,48.857115,11.662482,im Register,,,http://www.mindelstetten.de
 Baden-Württemberg,Immendingen,Tuttlingen,08327025,1,10.5,1,10.5,2026-09-07,9.5,Sonnenfarm Irma,47.927323,8.687116,im Register,,,http://www.immendingen.de
 Baden-Württemberg,Villingen-Schwenningen,Schwarzwald-Baar-Kreis,08326074,2,10.5,0,0.0,2025-02-25,0.0,,48.014886,8.393596,im Register,auto,https://villingen-schwenningen.more-rubin1.de/,https://www.villingen-schwenningen.de/
 Bayern,Hallbergmoos,Freising,09178130,1,10.5,0,0.0,2025-07-29,10.5,,48.335355,11.724903,im Register,sessionnet,https://buergerinfo-hallbergmoos.digitalfabrix.de/,http://www.hallbergmoos.de
@@ -1081,7 +1082,7 @@ Hessen,Linsengericht,Main-Kinzig-Kreis,06435018,1,9.8,0,0.0,2025-07-09,4.1,,50.1
 Bayern,Bergkirchen,Dachau,09174113,3,9.8,0,0.0,2025-02-26,2.0,,48.2161,11.309536,Quelle ohne Treffer,sessionnet,http://www.bergkirchen.de/meta/ratsinfo/,http://www.bergkirchen.de/
 Thüringen,Ohrdruf,Gotha,16067053,3,9.8,0,0.0,2025-03-11,1.8,,50.847759,10.742835,Quelle ohne Treffer,sessionnet,https://www.ohrdruf.de/unsere-stadt/stadtrat/ratsinfo/,https://www.ohrdruf.de/
 Bayern,Taufkirchen,München,09184145,2,9.8,0,0.0,2026-05-20,9.5,Solarpark Taufkirchen,48.02505,11.61221,kein RIS,,,https://www.meintaufkirchen.de/
-Nordrhein-Westfalen,Much,Rhein-Sieg-Kreis,05382036,1,9.8,1,9.8,2025-08-27,9.5,BürgerSolarpark Müllerhof,50.891771,7.464902,kein RIS,,,https://www.much.de/
+Nordrhein-Westfalen,Much,Rhein-Sieg-Kreis,05382036,1,9.8,0,0.0,2026-12-01,9.5,BürgerSolarpark Müllerhof,50.891771,7.464902,kein RIS,,,https://www.much.de/
 Thüringen,Bleicherode,Nordhausen,16062066,4,9.8,0,0.0,2026-07-17,10.8,PVA Wollersleben,51.438089,10.735862,im Register,,,http://www.bleicherode.de/
 Bayern,Neufahrn i. NB,Landshut,09274153,3,9.8,0,0.0,2024-10-24,0.0,,48.723352,12.267439,im Register,,,http://www.gemeinde-neufahrn.de
 Bayern,Nandlstadt,Freising,09178144,3,9.8,0,0.0,2026-08-11,46.0,,48.56103,11.82416,kein RIS,,,http://www.markt-nandlstadt.de
@@ -1102,7 +1103,7 @@ Baden-Württemberg,Bretzfeld,Hohenlohekreis,08126011,3,9.6,0,0.0,2025-02-20,7.8,
 Sachsen-Anhalt,Flechtingen,Börde,15083230,2,9.6,0,0.0,2026-05-21,4.0,FFPV-Anlage NNG Flechtingen,52.316409,11.139288,im Register,,,https://www.luftkurortflechtingen.de/
 Baden-Württemberg,Creglingen,Main-Tauber-Kreis,08128020,2,9.6,0,0.0,2026-11-20,7.5,PVA Münster 1,49.441286,10.052343,im Register,,,https://www.creglingen.de/
 Baden-Württemberg,Tübingen,Tübingen,08416041,2,9.6,0,0.0,2024-05-16,8.6,Solarpark Lustnauer Ohren; Solarpark Traufwiesen,48.520177,9.09341,im Register,oparl,https://tuebingen.de/oparl/system,https://tuebingen.de/
-Bayern,Geiersthal,Regen,09276122,3,9.6,1,2.3,2026-10-05,9.0,Quanten; Frankenried 2; Solarpark Haidhof,49.029434,12.951186,kein RIS,,,https://www.geiersthal.de/
+Bayern,Geiersthal,Regen,09276122,3,9.6,1,2.3,2026-10-05,9.0,Quanten; Frankenried 2; Solarpark Haidhof,49.029434,12.951186,im Register,,,https://www.geiersthal.de/
 Bayern,Moosbach,Neustadt a.d. Waldnaab,09374137,2,9.5,0,0.0,2024-06-28,5.3,,49.58912,12.42793,im Register,,,http://www.moosbach.de
 Bayern,Cadolzburg,Fürth,09573114,1,9.5,0,0.0,2021-08-02,8.6,Solarpark Cadolzburg GmbH ＆ Co. KG,49.2655,10.5035,im Register,sessionnet,https://buergerinfo.cadolzburg.de/,https://cadolzburg.de
 Bayern,Benningen,Unterallgäu,09778118,2,9.5,0,0.0,2023-08-23,1.3,,47.954949,10.199306,im Register,,,http://www.benningen-allgaeu.de/
@@ -1110,7 +1111,7 @@ Bayern,Rinchnach,Regen,09276139,3,9.5,0,0.0,2023-10-23,3.1,PVA Klessing,48.95566
 Bayern,Veitsbronn,Fürth,09573130,1,9.5,0,0.0,2024-10-01,0.0,,49.50274,10.83788,im Register,,,http://www.veitsbronn.de
 Schleswig-Holstein,Stelle-Wittenwurth,Dithmarschen,01051107,2,9.5,0,0.0,2026-06-23,8.3,,54.26261,9.05456,gesperrt,auto,https://www.ahu.sitzung-online.de/public/,https://www.amt-heider-umland.de/gemeinden/stelle-wittenwurth.html
 Bayern,Traitsching,Cham,09372164,2,9.5,0,0.0,2022-08-24,9.0,Traitsching 2 Nord,49.164123,12.657158,Quelle ohne Treffer,sessionnet,https://www.traitsching.de/sessionnet/,http://www.traitsching.de
-Baden-Württemberg,Freiburg im Breisgau,Freiburg im Breisgau,08311000,2,9.5,2,9.5,2025-06-05,0.0,,47.965424,7.707415,im Register,oparl,https://ris.freiburg.de/oparl,https://www.freiburg.de/
+Baden-Württemberg,Freiburg im Breisgau,Freiburg im Breisgau,08311000,2,9.5,1,2.6,2026-12-04,5.5,,47.965424,7.707415,im Register,oparl,https://ris.freiburg.de/oparl,https://www.freiburg.de/
 Rheinland-Pfalz,Hettenleidelheim,Bad Dürkheim,07332027,1,9.4,0,0.0,2026-07-09,6.4,,49.53104,8.094725,kein RIS,,,http://www.hettenleidelheim.de
 Brandenburg,Guben,Spree-Neiße,12071160,2,9.4,0,0.0,2023-09-27,6.5,,52.011415,14.700187,im Register,,,https://www.guben.de/
 Schleswig-Holstein,Rendsburg,Rendsburg-Eckernförde,01058135,2,9.3,0,0.0,2026-02-26,9.8,PV_Rendsburg_Freiland,54.329951,9.645893,im Register,sessionnet,https://bis.rendsburg.de/,https://www.rendsburg.de/
@@ -1256,7 +1257,7 @@ Rheinland-Pfalz,Preist,Eifelkreis Bitburg-Prüm,07232107,2,7.7,0,0.0,2026-03-24,
 Rheinland-Pfalz,Biesdorf,Eifelkreis Bitburg-Prüm,07232016,1,7.6,0,0.0,2026-05-05,8.0,Solarpark Biesdorf,49.885594,6.320718,im Register,oparl,https://suedeifel.gremien.info/oparl/system,https://www.vg-suedeifel.de/gemeinden/unsere-gemeinden/ortsgemeinden/biesdorf/
 Sachsen-Anhalt,Seehausen (Altmark),Stendal,15090520,1,7.5,0,0.0,2026-03-03,6.3,Seehausen BA1,52.903184,11.737535,kein RIS,,,https://www.seehausen-altmark.de/service-verwaltung/gemeinden-politik/mitgliedsgemeinden/hansestadt-seehausen-altm/
 Bayern,Mindelheim,Unterallgäu,09778173,1,7.5,0,0.0,2024-12-04,6.0,,48.052624,10.507204,kein RIS,,,https://www.mindelheim.de/
-Baden-Württemberg,Lahr/Schwarzwald,Ortenaukreis,08317065,1,7.5,1,7.5,2025-04-14,39.0,,48.317725,7.794998,Quelle ohne Treffer,oparl,https://lahr.ratsinfomanagement.net/webservice/oparl/v1.1/system,https://www.lahr.de/
+Baden-Württemberg,Lahr/Schwarzwald,Ortenaukreis,08317065,1,7.5,0,0.0,2026-12-02,39.0,,48.317725,7.794998,Quelle ohne Treffer,oparl,https://lahr.ratsinfomanagement.net/webservice/oparl/v1.1/system,https://www.lahr.de/
 Bayern,Stockstadt a. Main,Aschaffenburg,09671155,1,7.5,1,7.5,2025-04-17,0.0,,49.993004,9.058025,kein RIS,,,https://www.stockstadt-am-main.de/
 Bayern,Burgkirchen a.d. Alz,Altötting,09171113,2,7.5,0,0.0,2025-10-14,6.0,,48.14151,12.77146,im Register,,,https://www.burgkirchen.de/
 Baden-Württemberg,Krauchenwies,Sigmaringen,08437065,2,7.4,0,0.0,2022-04-27,0.0,,47.986544,9.069195,Quelle ohne Treffer,auto,https://krauchenwies.ratsinfomanagement.net/,http://www.krauchenwies.de
@@ -1271,7 +1272,6 @@ Bayern,Seßlach,Coburg,09473165,2,7.4,0,0.0,2025-10-01,1.4,Seßlach 1,50.188,10.
 Bayern,Gars a. Inn,Mühldorf a. Inn,09183118,2,7.4,0,0.0,2022-10-28,0.1,,48.1477,12.3126,kein RIS,,,http://www.gars.de/markt-gars-a-inn/
 Bayern,Lenting,Eichstätt,09176143,3,7.4,1,3.4,2026-04-30,1.0,Solarpark Lenting X - P25-207,48.801232,11.462522,kein RIS,,,http://www.lenting.de
 Baden-Württemberg,Bodman-Ludwigshafen,Konstanz,08335098,1,7.4,0,0.0,2026-10-07,5.4,wpd Solarpark Weierhof,47.824683,9.07428,kein RIS,,,https://www.bodman-ludwigshafen.de/
-Sachsen-Anhalt,Arendsee (Altmark),Altmarkkreis Salzwedel,15081030,1,7.3,1,7.3,2024-04-26,0.0,,52.822438,11.395421,kein RIS,,,https://arendsee.info/
 Saarland,Nalbach,Saarlouis,10044113,1,7.3,0,0.0,2021-07-27,0.0,,49.383694,6.831009,kein RIS,,,https://www.nalbach.de/
 Bayern,Weidhausen b. Coburg,Coburg,09473174,3,7.3,0,0.0,2021-08-26,0.0,,50.211504,11.144983,kein RIS,,,http://www.weidhausen.de
 Bayern,Mintraching,Regensburg,09375170,2,7.3,0,0.0,2025-05-27,4.0,PVA Tiefbrunn Teil 2,48.932867,12.249687,kein RIS,,,http://www.mintraching.de
@@ -1286,6 +1286,7 @@ Niedersachsen,Wendeburg,Peine,03157008,1,7.2,0,0.0,2025-09-04,2.6,Zweidorfer Hol
 Saarland,Marpingen,St. Wendel,10046112,1,7.2,0,0.0,2026-10-31,5.4,PVA Marpingen,49.47832,7.06868,im Register,,,https://marpingen.de/
 Bayern,Großkarolinenfeld,Rosenheim,09187137,1,7.2,0,0.0,2026-11-26,4.5,Großkarolinenfeld,47.9134,12.058341,im Register,,,http://www.grosskarolinenfeld.de
 Sachsen-Anhalt,Wust-Fischbeck,Stendal,15090631,1,7.2,0,0.0,2021-05-20,0.0,,52.544997,12.025284,kein RIS,,,https://www.elbe-havel-land.de/verzeichnis/objekt.php?mandat=91364
+Sachsen-Anhalt,Arendsee (Altmark),Altmarkkreis Salzwedel,15081030,1,7.2,1,7.2,2024-04-26,0.0,,52.822438,11.395421,kein RIS,,,https://arendsee.info/
 Hessen,Rauschenberg,Marburg-Biedenkopf,06534017,1,7.2,0,0.0,2025-11-30,5.7,Albshausen Rauschenberg 1,50.909926,8.902244,kein RIS,,,https://www.rauschenberg.de/
 Baden-Württemberg,Widdern,Heilbronn,08125103,1,7.1,0,0.0,2026-08-28,5.2,,49.350552,9.44239,kein RIS,,,http://www.widdern.de
 Niedersachsen,Bad Iburg,Osnabrück,03459004,1,7.1,1,7.1,2024-04-01,0.0,,52.14079,8.03832,kein RIS,,,https://www.badiburg.de/
@@ -1335,6 +1336,7 @@ Niedersachsen,Lingen (Ems),Emsland,03454032,2,6.7,1,2.3,2026-10-02,4.8,"PV-Freif
 Baden-Württemberg,Vellberg,Schwäbisch Hall,08127089,3,6.7,0,0.0,2023-07-19,0.0,,49.121214,9.931987,kein RIS,,,http://www.vellberg.de
 Niedersachsen,Visbek,Vechta,03460010,3,6.7,1,2.2,2026-08-20,0.0,,52.835314,8.392685,gesperrt,auto,https://www.visbek.sitzung-online.de/public/si010/,https://www.visbek.de/
 Bayern,Burgbernheim,Neustadt a.d. Aisch-Bad Windsheim,09575115,3,6.7,0,0.0,2024-07-05,0.0,,49.498242,10.268868,im Register,,,https://www.burgbernheim.de/
+Nordrhein-Westfalen,Iserlohn,Märkischer Kreis,05962024,3,6.7,2,5.0,2026-12-02,5.6,S 145,51.371924,7.731172,im Register,auto,https://www.iserlohn.sitzung-online.de/public/gr020/,https://www.iserlohn.de/
 Bayern,Hirschaid,Bamberg,09471145,2,6.6,0,0.0,2022-01-21,8.6,Solarpark Röbersdorf; Solarpark Friedel - A73,49.79874,10.90856,kein RIS,,,http://www.hirschaid.de
 Schleswig-Holstein,Mühbrook,Rendsburg-Eckernförde,01058108,1,6.6,0,0.0,2025-02-26,0.0,,54.147588,10.014958,kein RIS,,,https://www.muehbrook.de/
 Bayern,Bobingen,Augsburg,09772125,2,6.6,0,0.0,2023-01-25,6.0,,48.25683,10.83268,Quelle ohne Treffer,sessionnet,https://www.stadt-bobingen.de/rathaus-service/energiestadt-bobingen/buergerinfo-energie/,https://www.stadt-bobingen.de/
@@ -1354,7 +1356,7 @@ Baden-Württemberg,Rielasingen-Worblingen,Konstanz,08335100,1,6.5,0,0.0,2025-12-
 Baden-Württemberg,St. Georgen im Schwarzwald,Schwarzwald-Baar-Kreis,08326052,1,6.5,1,6.5,2025-04-15,0.0,,48.152751,8.33977,im Register,sessionnet,http://cms.georgen.eu/session/buergerinfo/,https://www.st-georgen.de/
 Nordrhein-Westfalen,Frechen,Rhein-Erft-Kreis,05362024,1,6.5,0,0.0,2024-05-06,0.0,,50.913225,6.77593,im Register,auto,https://frechen.more-rubin1.de/,https://www.stadt-frechen.de/
 Rheinland-Pfalz,Nauroth,Altenkirchen (Westerwald),07132073,2,6.5,0,0.0,2021-01-05,0.0,,50.703667,7.863694,kein RIS,,,http://www.vggebhardshain.de
-Bayern,Grafrath,Fürstenfeldbruck,09179125,3,6.5,2,3.6,2022-09-01,0.0,,48.117105,11.107958,kein RIS,,,https://www.vg-grafrath.de/gemeinde-grafrath/
+Bayern,Grafrath,Fürstenfeldbruck,09179125,3,6.5,2,3.6,2022-09-01,0.0,,48.117105,11.107958,im Register,,,https://www.vg-grafrath.de/gemeinde-grafrath/
 Bayern,Windorf,Passau,09275159,1,6.5,1,6.5,2025-08-04,0.0,,48.659836,13.273033,kein RIS,,,http://www.markt-windorf.de
 Rheinland-Pfalz,Schleich,Trier-Saarburg,07235120,1,6.4,0,0.0,2024-11-28,5.4,PVA Schleich II,49.814953,6.825065,kein RIS,,,https://www.schweich.de/
 Bayern,Reuth b. Erbendorf,Tirschenreuth,09377149,1,6.4,0,0.0,2025-08-27,6.0,Reuth,49.846064,12.152539,im Register,,,http://www.reuth-b-erb.de
@@ -1368,22 +1370,22 @@ Mecklenburg-Vorpommern,Göhlen,Ludwigslust-Parchim,13076046,1,6.4,0,0.0,2021-11-
 Bayern,Neukirchen vorm Wald,Passau,09275135,2,6.3,0,0.0,2025-07-23,7.0,"PV Freiflächanlage 1.249,65kWp (Pilling-Neukirchen; PVA Vocking Teil 2",48.692486,13.397479,kein RIS,,,http://www.neukirchen-vorm-wald.de
 Mecklenburg-Vorpommern,Holthusen,Ludwigslust-Parchim,13076063,1,6.3,1,6.3,2026-09-21,3.5,,53.546784,11.359278,Quelle ohne Treffer,sessionnet,https://ris.amt-stralendorf.de/,http://www.amt-stralendorf.de
 Baden-Württemberg,Niedereschach,Schwarzwald-Baar-Kreis,08326041,1,6.3,0,0.0,2026-03-26,6.4,EWS Solarpark Mörzenbrunnen,48.148687,8.503026,kein RIS,,,http://www.niedereschach.de
-Nordrhein-Westfalen,Beckum,Warendorf,05570008,2,6.3,0,0.0,2025-07-10,0.0,,51.755947,8.000527,Quelle ohne Treffer,auto,https://beckum.more-rubin1.de/,https://www.beckum.de/
+Nordrhein-Westfalen,Beckum,Warendorf,05570008,2,6.3,0,0.0,2025-07-10,0.0,,51.755947,8.000527,im Register,auto,https://beckum.more-rubin1.de/,https://www.beckum.de/
 Bayern,Wiggensbach,Oberallgäu,09780146,1,6.3,0,0.0,2022-11-29,0.0,,47.752979,10.213792,kein RIS,,,https://www.wiggensbach.de/
 Sachsen,Meerane,Zwickau,14524190,2,6.3,0,0.0,2022-11-07,0.0,,50.827838,12.460492,kein RIS,,,https://www.meerane.de/
 Bayern,Rieden,Amberg-Sulzbach,09371146,2,6.3,0,0.0,2022-11-25,6.7,SP Degelhof; Solarpark Degelhof Erw.,49.284963,11.979147,kein RIS,,,http://www.rieden.com
 Bayern,Neumarkt-Sankt Veit,Mühldorf a. Inn,09183129,3,6.3,1,2.0,2026-09-30,4.0,,48.39028,12.56634,im Register,,,https://www.neumarkt-sankt-veit.de/
 Bayern,Unterpleichfeld,Würzburg,09679201,1,6.3,0,0.0,2026-07-08,5.0,Unterpleichfeld-Hilpertshausen,49.892523,10.00314,kein RIS,,,https://www.unterpleichfeld.de/
 Bayern,Dingolfing,Dingolfing-Landau,09279112,1,6.3,0,0.0,2026-07-31,6.9,PVA_FF_24-021_Schönbühl,48.63236,12.44746,kein RIS,,,http://www.dingolfing.de
-Baden-Württemberg,Kißlegg,Ravensburg,08436052,2,6.3,1,5.0,2025-08-25,1.3,,47.7827,9.90071,kein RIS,,,http://www.kisslegg.de
 Niedersachsen,Diepholz,Diepholz,03251012,1,6.2,1,6.2,2025-08-11,0.0,,52.56889,8.38474,Quelle ohne Treffer,sessionnet,https://sitzungsdienst.stadt-diepholz.de/ri/,https://www.stadt-diepholz.de/
 Hessen,Herborn,Lahn-Dill-Kreis,06532012,1,6.2,0,0.0,2024-10-28,29.1,,50.700033,8.312528,kein RIS,,,https://www.herborn.de/
+Baden-Württemberg,Kißlegg,Ravensburg,08436052,2,6.2,0,0.0,2026-12-04,7.5,,47.7827,9.90071,kein RIS,,,http://www.kisslegg.de
 Rheinland-Pfalz,Winden,Rhein-Lahn-Kreis,07141139,3,6.2,0,0.0,2026-08-05,13.6,Vor dem Lohwald - Winden; Am Lohberg,50.340453,7.827084,im Register,,,https://www.wir-in-winden.de/
 Niedersachsen,Meppen,Emsland,03454035,1,6.2,1,6.2,2025-04-29,0.0,,52.646769,7.309237,Quelle ohne Treffer,auto,https://meppen.ratsinfomanagement.net/,https://www.meppen.de/
 Bayern,Schönberg,Mühldorf a. Inn,09183143,2,6.2,0,0.0,2022-09-18,4.5,Freiflächenanlage Fuchshub 2022 I; Freiflächenanlage Fuchshub 2022 II,48.338609,12.414117,im Register,,,https://www.oberbergkirchen.de/schoenberg/
 Bayern,Röttenbach,Roth,09576141,1,6.2,0,0.0,2025-05-22,6.0,,49.161816,11.012509,kein RIS,,,http://www.roettenbach.de
 Rheinland-Pfalz,Flußbach,Bernkastel-Wittlich,07231033,1,6.2,0,0.0,2024-01-25,5.1,,50.01106,6.929494,kein RIS,,,https://flussbach.de/
-Bayern,Wurmsham,Landshut,09274193,1,6.2,0,0.0,2024-11-28,7.3,,48.352,12.365979,kein RIS,,,http://www.wurmsham.de
+Bayern,Wurmsham,Landshut,09274193,1,6.2,0,0.0,2024-11-28,7.3,,48.352,12.365979,im Register,,,http://www.wurmsham.de
 Baden-Württemberg,Glatten,Freudenstadt,08237030,1,6.2,0,0.0,2025-12-16,4.9,PV9-Eichen,48.452455,8.501841,kein RIS,,,https://www.glatten.de
 Baden-Württemberg,Renningen,Böblingen,08115041,2,6.2,0,0.0,2025-12-09,4.4,Sägeweg,48.787948,8.916126,im Register,,,https://www.renningen.de/
 Nordrhein-Westfalen,Bönen,Unna,05978008,1,6.2,1,6.2,2026-07-24,5.3,PVA Bönen GPP,51.614393,7.765725,kein RIS,,,https://www.boenen.de/
@@ -1499,11 +1501,11 @@ Schleswig-Holstein,Dannewerk,Schleswig-Flensburg,01059019,1,5.4,1,5.4,2026-10-30
 Schleswig-Holstein,Klanxbüll,Nordfriesland,01054065,1,5.4,0,0.0,2021-01-07,15.5,Klanxbüller Energiepark GmbH ＆ Co. KG,54.86678,8.655257,kein RIS,,,https://klanxbuell.de/
 Bayern,Leipheim,Günzburg,09774155,2,5.4,0,0.0,2025-02-17,5.5,PV Park Riedheim,48.4378,10.211222,kein RIS,,,https://www.leipheim.de/
 Sachsen-Anhalt,Harsleben,Harz,15085140,1,5.4,0,0.0,2024-03-01,4.5,PVA Harsleben,51.851286,11.105023,kein RIS,,,https://www.vorharz.net/de/harsleben.html
-Baden-Württemberg,Iffezheim,Rastatt,08216023,2,5.4,1,3.8,2026-10-28,2.7,FPV Iffezheim West_1; FPV Iffezheim Ost_1,48.815424,8.167442,im Register,sessionnet,https://session.iffezheim.de/bi/,http://www.iffezheim.de
+Baden-Württemberg,Iffezheim,Rastatt,08216023,2,5.4,0,0.0,2026-12-04,2.7,FPV Iffezheim West_1; FPV Iffezheim Ost_1,48.815424,8.167442,im Register,sessionnet,https://session.iffezheim.de/bi/,http://www.iffezheim.de
 Thüringen,Brotterode-Trusetal,Schmalkalden-Meiningen,16066074,1,5.4,0,0.0,2025-09-08,0.0,,50.794603,10.382317,im Register,,,https://www.brotterode-trusetal.de/
 Baden-Württemberg,Beimerstetten,Alb-Donau-Kreis,08425014,3,5.4,0,0.0,2025-12-02,4.6,Jungholz GmbH - BNA,48.509614,9.948121,kein RIS,,,http://www.beimerstetten.de/
 Rheinland-Pfalz,Langenhahn,Westerwaldkreis,07143254,2,5.3,0,0.0,2021-01-25,0.0,,50.58956,7.923073,kein RIS,,,http://www.langenhahn.org/
-Schleswig-Holstein,Heiligenhafen,Ostholstein,01055021,1,5.3,0,0.0,2026-03-05,2.8,Solarpark Heiligenhafen (Anlagenteil 2),54.361167,10.981967,kein RIS,,,https://www.heiligenhafen.de/
+Schleswig-Holstein,Heiligenhafen,Ostholstein,01055021,1,5.3,0,0.0,2026-03-05,2.8,Solarpark Heiligenhafen (Anlagenteil 2),54.361167,10.981967,im Register,,,https://www.heiligenhafen.de/
 Sachsen-Anhalt,Eisleben,Mansfeld-Südharz,15087130,2,5.3,0,0.0,2025-12-01,5.2,,51.5531,11.52373,kein RIS,,,https://www.eisleben.eu/
 Sachsen,Horka,Görlitz,14626200,1,5.3,0,0.0,2021-02-02,0.0,,51.319876,14.878951,kein RIS,,,https://www.horka.de/
 Bayern,Bergtheim,Würzburg,09679117,2,5.3,0,0.0,2021-09-08,6.0,Bergtheim West; Bergtheim Ost,49.8927,10.1314,im Register,,,http://www.bergtheim.de/
@@ -1563,7 +1565,7 @@ Bayern,Herrieden,Ansbach,09571166,1,5.0,0,0.0,2026-10-28,4.1,PV Freifläche 2026
 Baden-Württemberg,Wolpertshausen,Schwäbisch Hall,08127099,1,5.0,0,0.0,2026-10-08,3.7,Energiepark Wolpertshausen II,49.173603,9.878059,kein RIS,,,https://www.wolpertshausen.de/
 Bayern,Hirschbach,Amberg-Sulzbach,09371128,1,5.0,0,0.0,2026-09-24,5.2,,49.585132,11.606031,kein RIS,,,http://www.gemeinde-hirschbach.de
 Nordrhein-Westfalen,Geilenkirchen,Heinsberg,05370012,1,5.0,0,0.0,2024-05-14,4.0,,50.949822,6.119059,kein RIS,,,https://www.geilenkirchen.de/
-Bayern,Pliening,Ebersberg,09175133,1,5.0,1,5.0,2026-11-19,4.5,Bürgersolarpark Pliening,48.198377,11.780499,Quelle ohne Treffer,sessionnet,https://www.pliening.de/sessionnet/,https://www.pliening.de/
+Bayern,Pliening,Ebersberg,09175133,1,5.0,1,5.0,2026-11-19,4.5,Bürgersolarpark Pliening,48.198377,11.780499,im Register,sessionnet,https://www.pliening.de/sessionnet/,https://www.pliening.de/
 Baden-Württemberg,Nußloch,Rhein-Neckar-Kreis,08226060,1,5.0,0,0.0,2021-01-26,0.0,,49.31884,8.677485,kein RIS,,,http://www.nussloch.de
 Bayern,Kleinlangheim,Kitzingen,09675142,1,5.0,0,0.0,2022-09-30,0.0,,49.7901,10.2678,im Register,,,https://www.Kleinlangheim.de/
 Mecklenburg-Vorpommern,Ferdinandshof,Vorpommern-Greifswald,13075033,2,5.0,0,0.0,2021-01-25,30.3,,53.657893,13.922934,kein RIS,,,http://www.ferdinandshof.de
@@ -1606,7 +1608,6 @@ Thüringen,Grabfeld,Schmalkalden-Meiningen,16066094,1,4.6,0,0.0,2023-03-23,0.0,,
 Nordrhein-Westfalen,Marienmünster,Höxter,05762024,2,4.6,0,0.0,2021-01-17,0.0,,51.804123,9.201155,kein RIS,,,https://www.marienmuenster.de/
 Bayern,Neuburg a. Inn,Passau,09275133,3,4.6,0,0.0,2025-08-26,6.6,Sulzbach II,48.497472,13.376878,im Register,sessionnet,https://buergerinfo-neuburg-am-inn.digitalfabrix.de/,http://www.neuburg-am-inn.de
 Bayern,Kalchreuth,Erlangen-Höchstadt,09572137,1,4.6,0,0.0,2025-07-31,5.0,,49.561667,11.15194,im Register,,,http://www.kalchreuth.de
-Baden-Württemberg,Dietingen,Rottweil,08325011,1,4.6,1,4.6,2025-04-25,0.0,,48.240927,8.654615,kein RIS,,,http://www.dietingen.de
 Rheinland-Pfalz,Neustadt an der Weinstraße,Neustadt an der Weinstraße,07316000,1,4.6,0,0.0,2026-07-01,6.6,Solarpark Neustadt - Repowering,49.326023,8.211511,Quelle ohne Treffer,sessionnet,https://ratsinfo.neustadt.eu/,https://www.neustadt.eu/
 Bayern,Nabburg,Schwandorf,09376144,2,4.6,0,0.0,2021-11-09,4.3,,49.468151,12.193742,kein RIS,,,http://www.nabburg.de
 Sachsen-Anhalt,Börde-Hakel,Salzlandkreis,15089043,1,4.6,0,0.0,2026-01-19,5.5,PVA Westeregeln Anlagenteil 2,51.57288,11.22538,kein RIS,,,https://www.gemeinde-boerdehakel.de/
@@ -1641,6 +1642,7 @@ Nordrhein-Westfalen,Heinsberg,Heinsberg,05370016,1,4.4,0,0.0,2022-05-16,0.0,,51.
 Nordrhein-Westfalen,Attendorn,Olpe,05966004,2,4.4,0,0.0,2025-04-22,0.0,,51.140662,7.913383,kein RIS,,,https://www.attendorn.de/
 Rheinland-Pfalz,Lettweiler,Bad Kreuznach,07133058,1,4.4,0,0.0,2024-10-17,0.0,,49.729878,7.723435,kein RIS,,,http://www.meisenheim.de
 Rheinland-Pfalz,Deesen,Westerwaldkreis,07143009,1,4.4,0,0.0,2026-03-26,3.4,PV FFA Solarpark Deesen,50.512688,7.705249,kein RIS,,,https://www.deesen.de/
+Brandenburg,Massen-Niederlausitz,Elbe-Elster,12062333,2,4.4,0,0.0,2026-12-04,2.7,PVA Glashütte,51.640931,13.721559,im Register,,,https://www.amt-kleine-elster.de/gemeinden/massen-niederlausitz
 Niedersachsen,Oldenburg (Oldb),Oldenburg (Oldb),03403000,1,4.4,0,0.0,2021-01-25,0.0,,53.103719,8.26168,im Register,sessionnet,https://buergerinfo.oldenburg.de/,https://www.oldenburg.de/
 Nordrhein-Westfalen,Geseke,Soest,05974020,2,4.4,0,0.0,2024-12-31,0.0,,51.598719,8.527449,Quelle ohne Treffer,sessionnet,https://www.geseke.de/rathaus-politik/politik/sitzungsdienst/,https://www.geseke.de/
 Nordrhein-Westfalen,Oer-Erkenschwick,Recklinghausen,05562028,1,4.4,0,0.0,2025-10-22,3.3,,51.63188,7.2822,kein RIS,,,https://www.oer-erkenschwick.de/
@@ -1649,7 +1651,7 @@ Bayern,Antdorf,Weilheim-Schongau,09190113,1,4.4,0,0.0,2024-05-07,4.4,,47.745807,
 Bayern,Passau,Passau,09262000,2,4.4,0,0.0,2026-07-07,0.8,,48.578963,13.42255,Quelle ohne Treffer,auto,https://passau.more-rubin1.de/,https://www.passau.de/
 Bayern,Pfarrkirchen,Rottal-Inn,09277138,1,4.4,0,0.0,2025-11-24,6.7,,48.45396,12.95931,kein RIS,,,https://pfarrkirchen.de/
 Nordrhein-Westfalen,Weeze,Kleve,05154064,1,4.4,0,0.0,2025-06-27,0.0,,51.595238,6.164708,kein RIS,,,https://www.weeze.de/
-Bayern,Leutershausen,Ansbach,09571174,1,4.4,0,0.0,2022-04-08,0.0,,49.302175,10.448306,kein RIS,,,https://www.leutershausen.de/
+Bayern,Leutershausen,Ansbach,09571174,1,4.4,0,0.0,2022-04-08,0.0,,49.302175,10.448306,im Register,,,https://www.leutershausen.de/
 Nordrhein-Westfalen,Xanten,Wesel,05170052,1,4.3,0,0.0,2021-12-17,0.0,,51.647122,6.407681,kein RIS,,,https://www.xanten.de/
 Thüringen,Reurieth,Hildburghausen,16069037,1,4.3,0,0.0,2021-01-15,0.0,,50.463789,10.658739,kein RIS,,,http://www.reurieth.eu/
 Bayern,Giebelstadt,Würzburg,09679138,1,4.3,0,0.0,2025-03-04,0.0,,49.67421,9.90067,im Register,,,http://www.giebelstadt.de
@@ -1667,7 +1669,7 @@ Sachsen,Coswig,Meißen,14627010,2,4.3,0,0.0,2021-03-16,0.0,,51.132561,13.56129,i
 Bayern,Oberschönegg,Unterallgäu,09778184,1,4.3,0,0.0,2023-11-17,4.0,,48.097248,10.328839,im Register,,,http://www.oberschoenegg.de
 Nordrhein-Westfalen,Anröchte,Soest,05974004,2,4.3,0,0.0,2026-02-23,3.0,,51.584403,8.359592,Quelle ohne Treffer,sessionnet,https://www.anroechte.de/sitzungsdienst/,https://www.anroechte.de/
 Bayern,Asbach-Bäumenheim,Donau-Ries,09779115,1,4.3,0,0.0,2024-08-29,4.2,,48.668369,10.817389,kein RIS,,,http://www.asbach-baeumenheim.de/
-Baden-Württemberg,Herbrechtingen,Heidenheim,08135020,1,4.3,0,0.0,2026-01-09,2.7,E.ON Solarpark Herbrechtingen,48.599921,10.191833,kein RIS,,,http://www.herbrechtingen.de
+Baden-Württemberg,Herbrechtingen,Heidenheim,08135020,1,4.3,0,0.0,2026-01-09,2.7,E.ON Solarpark Herbrechtingen,48.599921,10.191833,im Register,,,http://www.herbrechtingen.de
 Rheinland-Pfalz,Lahr,Rhein-Hunsrück-Kreis,07140502,1,4.3,0,0.0,2023-02-13,5.4,Solarpark Lahr,50.117711,7.365273,im Register,,,https://www.lahr-hunsrueck.de/
 Mecklenburg-Vorpommern,Grabowhöfe,Mecklenburgische Seenplatte,13071047,1,4.2,0,0.0,2026-11-03,6.6,Grabowhöfe,53.576875,12.582533,kein RIS,,,https://www.amt-slw.de/verzeichnis/objekt.php?mandat=156024
 Nordrhein-Westfalen,Moers,Wesel,05170024,1,4.2,1,4.2,2026-02-20,3.0,"PV-3586 RNE, Moers",51.4362,6.65861,Quelle ohne Treffer,oparl,https://ris.moers.de/webservice/oparl/v1.1/system,https://www.moers.de/
@@ -1675,7 +1677,7 @@ Sachsen,Leubsdorf,Mittelsachsen,14522320,2,4.2,0,0.0,2025-10-08,5.0,,50.785196,1
 Hessen,Butzbach,Wetteraukreis,06440005,1,4.2,1,4.2,2026-06-25,0.0,,50.394602,8.633571,kein RIS,,,https://stadt-butzbach.de/
 Mecklenburg-Vorpommern,Woggersin,Mecklenburgische Seenplatte,13071161,1,4.2,0,0.0,2021-04-09,0.0,,53.600346,13.225431,kein RIS,,,http://www.woggersin.de
 Schleswig-Holstein,Dörpling,Dithmarschen,01051023,1,4.2,0,0.0,2021-04-15,4.0,Solarpark Höchster Berg,54.25752,9.277883,kein RIS,,,https://amteider.de/gemeinden/doerpling
-Bayern,Trunkelsberg,Unterallgäu,09778202,1,4.2,0,0.0,2026-08-25,3.3,,47.998847,10.215707,kein RIS,,,http://www.trunkelsberg.de
+Bayern,Trunkelsberg,Unterallgäu,09778202,1,4.2,0,0.0,2026-08-25,3.3,,47.998847,10.215707,im Register,,,http://www.trunkelsberg.de
 Schleswig-Holstein,Langwedel,Rendsburg-Eckernförde,01058094,1,4.2,0,0.0,2023-04-04,0.0,,54.19508,9.901706,im Register,,,https://www.langwedel-sh.de/
 Nordrhein-Westfalen,Wülfrath,Mettmann,05158036,1,4.2,1,4.2,2025-04-24,4.0,,51.277306,7.073712,kein RIS,,,https://www.wuelfrath.net/
 Mecklenburg-Vorpommern,Utzedel,Mecklenburgische Seenplatte,13071148,2,4.2,0,0.0,2025-05-14,21.2,,53.866904,13.105131,kein RIS,,,https://www.amt-demmin-land.de/verzeichnis/visitenkarte.php?mandat=153893
@@ -1697,7 +1699,7 @@ Thüringen,Veilsdorf,Hildburghausen,16069053,2,4.0,0,0.0,2025-08-06,4.3,,50.4134
 Bayern,Buxheim,Eichstätt,09176118,1,4.0,0,0.0,2024-02-21,4.5,,48.81906,11.308494,kein RIS,,,http://www.buxheim.eu/
 Niedersachsen,Wangerland,Friesland,03455020,1,4.0,0,0.0,2021-01-25,9.0,,53.693019,7.889715,Quelle ohne Treffer,sessionnet,https://ratsinfo.wangerland.org/startseite/,https://www.wangerland.org/
 Niedersachsen,Kutenholz,Stade,03359031,2,4.0,1,2.7,2024-04-29,0.0,,53.496162,9.329787,kein RIS,,,http://www.kutenholz.de
-Baden-Württemberg,Stetten am kalten Markt,Sigmaringen,08437107,1,4.0,0,0.0,2025-12-10,5.4,Neuhaus-Stetten II,48.133268,9.154485,kein RIS,,,http://www.stetten-akm.de
+Baden-Württemberg,Stetten am kalten Markt,Sigmaringen,08437107,1,4.0,0,0.0,2025-12-10,5.4,Neuhaus-Stetten II,48.133268,9.154485,im Register,,,http://www.stetten-akm.de
 Bayern,Landshut,Landshut,09261000,2,4.0,0,0.0,2022-09-23,2.2,Münchnerau SW II,48.519733,12.061459,Quelle ohne Treffer,auto,https://landshut.more-rubin1.de/,https://landshut.de/
 Bayern,Dittenheim,Weißenburg-Gunzenhausen,09577122,1,4.0,0,0.0,2021-01-29,0.0,,49.046141,10.799707,kein RIS,,,http://www.dittenheim.de
 Bayern,Weigenheim,Neustadt a.d. Aisch-Bad Windsheim,09575179,1,4.0,0,0.0,2022-09-07,0.0,,49.587267,10.234186,kein RIS,,,https://www.weigenheim.de/
@@ -1787,6 +1789,7 @@ Bayern,Traunstein,Traunstein,09189155,1,3.6,0,0.0,2026-07-27,3.5,Solarpark Traun
 Rheinland-Pfalz,Siershahn,Westerwaldkreis,07143070,3,3.6,0,0.0,2021-02-28,0.0,,50.490631,7.766609,kein RIS,,,http://www.wirges.de
 Schleswig-Holstein,Stapelfeld,Stormarn,01062071,1,3.6,0,0.0,2025-12-09,3.1,Stapelfeld,53.0,10.0,kein RIS,,,https://www.amtsiek.de/buerger-gemeinden/gemeinden-verbaende/stapelfeld/
 Bayern,Leinach,Würzburg,09679200,1,3.5,1,3.5,2026-04-30,0.0,Solarpark Leinach - P25-184,49.87556,9.801791,im Register,,,http://www.leinach.de
+Baden-Württemberg,Dietingen,Rottweil,08325011,1,3.5,0,0.0,2026-12-04,4.2,,48.240927,8.654615,kein RIS,,,http://www.dietingen.de
 Mecklenburg-Vorpommern,Wolgast,Vorpommern-Greifswald,13075144,1,3.5,0,0.0,2025-09-07,0.0,,54.070294,13.765091,im Register,sessionnet,https://sessionnet.wolgast.de/sessionnet/buergerinfo/,https://wolgast.de/
 Bayern,Garching a.d. Alz,Altötting,09171117,1,3.5,0,0.0,2025-03-17,2.8,PV-Park Bruck,48.118929,12.570057,kein RIS,,,http://www.garching-alz.de
 Bayern,Gebenbach,Amberg-Sulzbach,09371123,1,3.5,0,0.0,2021-04-08,0.0,,49.533072,11.856849,im Register,,,https://www.gebenbach.de/
@@ -1833,6 +1836,7 @@ Brandenburg,Weisen,Prignitz,12070416,1,3.2,0,0.0,2021-11-18,0.0,,53.023,11.76,ke
 Bayern,Mertingen,Donau-Ries,09779181,1,3.2,0,0.0,2024-08-29,3.2,,48.666691,10.806051,kein RIS,,,http://www.mertingen.de
 Bayern,Neuhaus a. Inn,Passau,09275134,2,3.2,1,1.0,2026-02-17,6.0,,48.430928,13.382998,kein RIS,,,https://www.neuhaus-inn.de/
 Baden-Württemberg,Löffingen,Breisgau-Hochschwarzwald,08315070,2,3.2,0,0.0,2025-04-11,9.3,,47.889816,8.372391,im Register,,,http://www.loeffingen.de
+Rheinland-Pfalz,Göllheim,Donnersbergkreis,07333026,1,3.2,1,3.2,2026-12-01,1.6,,49.598408,8.036117,im Register,,,http://www.goellheim.de
 Bayern,Grafing b. München,Ebersberg,09175122,1,3.2,0,0.0,2025-09-10,2.8,,48.05001,11.93679,im Register,sessionnet,https://buergerinfo-grafing.digitalfabrix.de/,https://www.grafing.de/
 Nordrhein-Westfalen,Ahaus,Borken,05554004,1,3.2,1,3.2,2025-02-28,0.0,,52.120619,6.91725,Quelle ohne Treffer,auto,https://ahaus.more-rubin1.de/,https://www.stadt-ahaus.de/
 Baden-Württemberg,Ingelfingen,Hohenlohekreis,08126039,1,3.2,0,0.0,2021-02-16,0.0,,49.17256,9.43593,kein RIS,,,https://www.ingelfingen.de
@@ -1858,7 +1862,6 @@ Baden-Württemberg,Westerstetten,Alb-Donau-Kreis,08425135,1,3.1,0,0.0,2026-06-01
 Baden-Württemberg,Gosheim,Tuttlingen,08327019,1,3.1,0,0.0,2026-10-01,3.0,,48.149094,8.760072,kein RIS,,,http://www.gosheim.de
 Nordrhein-Westfalen,Uedem,Kleve,05154056,2,3.1,0,0.0,2026-05-28,1.3,Scholtenhof AgriPV2,51.644535,6.277487,kein RIS,,,https://www.uedem.de/
 Bayern,Gottfrieding,Dingolfing-Landau,09279116,1,3.1,0,0.0,2026-07-23,2.5,Solarpark Gottfrieding - P24-296,48.653872,12.557414,kein RIS,,,http://www.gottfrieding.de
-Bayern,Neureichenau,Freyung-Grafenau,09272136,2,3.1,0,0.0,2026-11-30,2.3,,48.74533,13.7546,Quelle ohne Treffer,auto,https://neureichenau.ratsinfomanagement.net/,https://www.neureichenau.de/
 Baden-Württemberg,Baienfurt,Ravensburg,08436011,1,3.1,0,0.0,2025-12-07,2.0,,47.8361,9.62439,kein RIS,,,http://www.baienfurt.de/
 Mecklenburg-Vorpommern,Neubrandenburg,Mecklenburgische Seenplatte,13071107,2,3.1,0,0.0,2025-04-22,0.0,,53.571064,13.204636,Quelle ohne Treffer,auto,https://neubrandenburg.more-rubin1.de/,https://www.neubrandenburg.de/
 Rheinland-Pfalz,Einöllen,Kusel,07336019,1,3.1,0,0.0,2022-04-28,0.0,,49.596386,7.642218,im Register,,,http://www.xn--einllen-c1a.de
@@ -1901,7 +1904,7 @@ Bayern,Kastl,Tirschenreuth,09377128,1,2.9,0,0.0,2022-02-28,2.4,,49.81791,11.8855
 Sachsen-Anhalt,Bördeland,Salzlandkreis,15089042,1,2.9,0,0.0,2023-10-24,2.9,,51.915851,11.712408,im Register,,,https://www.gem-boerdeland.de/
 Niedersachsen,Edewecht,Ammerland,03451004,2,2.9,0,0.0,2024-08-09,1.5,,53.118126,7.946284,im Register,,,https://edewecht.de/
 Bayern,Pfaffenhofen a.d. Roth,Neu-Ulm,09775143,1,2.9,1,2.9,2026-03-26,0.0,PV-Anlage Renergiewerke Pfaffenhofen/Beuren (nicht gefördert),48.357545,10.200958,kein RIS,,,http://www.markt-pfaffenhofen.de
-Hessen,Grünberg,Gießen,06531006,1,2.9,0,0.0,2021-03-12,0.0,,50.598706,8.960903,kein RIS,,,https://www.gruenberg.de/
+Hessen,Grünberg,Gießen,06531006,1,2.9,0,0.0,2021-03-12,0.0,,50.598706,8.960903,im Register,,,https://www.gruenberg.de/
 Niedersachsen,Salzhemmendorf,Hameln-Pyrmont,03252008,1,2.9,0,0.0,2022-01-27,0.0,,52.119212,9.605896,gesperrt,auto,https://www.salzhemmendorf.sitzung-online.de/public/si010/,https://www.salzhemmendorf.de/
 Nordrhein-Westfalen,Erkelenz,Heinsberg,05370004,2,2.9,0,0.0,2026-02-08,0.9,Hermeshöfchen,51.06791,6.236697,Quelle ohne Treffer,oparl,https://ratsinfo.erkelenz.de/bi/oparl/1.0/system.asp,https://www.erkelenz.de/
 Hessen,Hungen,Gießen,06531008,1,2.9,0,0.0,2021-01-31,0.0,,50.447544,8.896152,kein RIS,,,https://www.hungen.de/
@@ -1925,12 +1928,12 @@ Brandenburg,Ahrensfelde,Barnim,12060005,1,2.7,0,0.0,2024-03-05,0.0,,52.560013,13
 Baden-Württemberg,Breisach am Rhein,Breisgau-Hochschwarzwald,08315015,1,2.7,0,0.0,2025-03-26,2.3,Solarpark Geldermannstrasse,48.044712,7.580082,im Register,,,https://www.breisach.de/
 Bayern,Schönthal,Cham,09372157,1,2.7,0,0.0,2025-12-10,2.5,"PV Freiflächenanlage 2717,88 kWp Döfering",49.33433,12.636383,kein RIS,,,http://www.gemeinde-schoenthal.de
 Bayern,Utting am Ammersee,Landsberg am Lech,09181144,1,2.7,0,0.0,2025-06-25,2.4,,48.01126,11.074367,Quelle ohne Treffer,sessionnet,https://ratsinfo-utting.digitalfabrix.de/,https://www.utting.de/
-Schleswig-Holstein,Neumünster,Neumünster,01004000,2,2.7,1,1.3,2025-03-11,0.0,,54.115044,9.95689,Quelle ohne Treffer,sessionnet,https://session.neumuenster.de/bi/,https://www.neumuenster.de/
 Rheinland-Pfalz,Kempfeld,Birkenfeld,07134046,1,2.7,0,0.0,2021-01-15,0.0,,49.793364,7.249789,kein RIS,,,http://www.kempfeld.de
 Bayern,Neuburg a.d. Donau,Neuburg-Schrobenhausen,09185149,1,2.7,0,0.0,2022-11-14,0.0,,48.722126,11.240478,kein RIS,,,https://www.neuburg-donau.de/
 Brandenburg,Wittenberge,Prignitz,12070424,1,2.7,0,0.0,2024-05-23,0.0,,53.019821,11.726973,kein RIS,,,https://www.wittenberge.de/
 Bayern,Freihung,Amberg-Sulzbach,09371121,1,2.7,0,0.0,2025-04-29,2.3,,49.637683,11.889062,kein RIS,,,http://www.markt-freihung.de
 Niedersachsen,Berge,Osnabrück,03459009,1,2.7,1,2.7,2025-10-14,1.2,,52.613573,7.745511,kein RIS,,,https://www.fuerstenau.de/Seiten/Berge-idyllische-Gemeinde-mit-sagenumwobenen-markanten-Stationen.html
+Schleswig-Holstein,Neumünster,Neumünster,01004000,2,2.7,0,0.0,2026-12-01,1.0,,54.115044,9.95689,Quelle ohne Treffer,sessionnet,https://session.neumuenster.de/bi/,https://www.neumuenster.de/
 Nordrhein-Westfalen,Büren,Paderborn,05774016,1,2.7,0,0.0,2023-12-28,1.2,,51.595829,8.517919,kein RIS,,,https://www.bueren.de/
 Bayern,Kemnath,Tirschenreuth,09377129,1,2.7,0,0.0,2023-02-17,2.3,,49.852664,11.880087,Quelle ohne Treffer,sessionnet,https://ratsinfo.kemnath.de/,https://www.kemnath.de/
 Bayern,Forstinning,Ebersberg,09175118,1,2.7,0,0.0,2021-01-04,6.0,Solarpark Forstinning,48.172489,11.897287,kein RIS,,,https://www.forstinning.de/
@@ -2003,7 +2006,7 @@ Bayern,Schwarzhofen,Schwandorf,09376164,1,2.3,0,0.0,2022-05-04,0.0,,49.407422,12
 Niedersachsen,Dielmissen,Holzminden,03255010,1,2.3,0,0.0,2021-01-12,4.2,Dielmissen Park,51.968295,9.601154,kein RIS,,,https://www.eschershausen-stadtoldendorf.de/
 Thüringen,Gebesee,Sömmerda,16068014,1,2.3,0,0.0,2024-10-22,1.7,Solaranlage Feld MEGGLE Bakery,51.113993,10.924351,kein RIS,,,http://www.stadt-gebesee.de/
 Baden-Württemberg,Ilshofen,Schwäbisch Hall,08127043,1,2.3,0,0.0,2025-09-04,0.0,,49.157872,9.883836,kein RIS,,,http://www.ilshofen.de
-Thüringen,Langenwetzendorf,Greiz,16076039,2,2.3,0,0.0,2023-12-21,0.7,PV LWD Solar Freifläche Teil 2,50.678045,12.128611,kein RIS,,,https://www.langenwetzendorf.de/
+Thüringen,Langenwetzendorf,Greiz,16076039,2,2.3,0,0.0,2023-12-21,0.7,PV LWD Solar Freifläche Teil 2,50.678045,12.128611,im Register,,,https://www.langenwetzendorf.de/
 Bayern,Siegsdorf,Traunstein,09189145,2,2.3,0,0.0,2025-07-10,0.0,,47.8272,12.69648,kein RIS,,,https://siegsdorf.de
 Niedersachsen,Dannenberg (Elbe),Lüchow-Dannenberg,03354004,1,2.3,0,0.0,2024-01-05,0.0,,53.105825,11.114983,im Register,,,
 Bayern,Petersdorf,Aichach-Friedberg,09771155,1,2.3,0,0.0,2021-01-19,0.0,,48.521595,11.029558,kein RIS,,,http://www.petersdorf.de
@@ -2023,7 +2026,7 @@ Nordrhein-Westfalen,Rödinghausen,Herford,05758028,1,2.3,0,0.0,2025-11-05,3.2,FF
 Niedersachsen,Uchte,Nienburg (Weser),03256033,1,2.3,0,0.0,2021-01-31,0.0,,52.50709,8.910133,kein RIS,,,http://www.uchte.de
 Brandenburg,Fehrbellin,Ostprignitz-Ruppin,12068117,1,2.3,0,0.0,2021-06-17,0.0,,52.811755,12.791337,kein RIS,,,https://www.fehrbellin.de/
 Bayern,Dombühl,Ansbach,09571137,1,2.2,0,0.0,2022-04-26,0.0,,49.234314,10.315239,kein RIS,,,http://www.dombuehl.de/
-Bayern,Böbrach,Regen,09276118,1,2.2,0,0.0,2022-10-06,0.0,,49.059747,13.01741,kein RIS,,,http://www.boebrach.de
+Bayern,Böbrach,Regen,09276118,1,2.2,0,0.0,2022-10-06,0.0,,49.059747,13.01741,im Register,,,http://www.boebrach.de
 Rheinland-Pfalz,Bann,Kaiserslautern,07335002,1,2.2,1,2.2,2024-08-30,0.0,,49.380939,7.603791,Quelle ohne Treffer,sessionnet,https://www.landstuhl.de/verbandsgemeinde-landstuhl/buergerinfo/ratsinformationssystem/,http://www.vglandstuhl.de/
 Bayern,Ebermannsdorf,Amberg-Sulzbach,09371118,1,2.2,0,0.0,2026-07-22,3.0,Solarpark Theuern Zuschlag 2,49.39839,11.920834,kein RIS,,,http://www.Ebermannsdorf.de/
 Sachsen-Anhalt,Allstedt,Mansfeld-Südharz,15087015,1,2.2,0,0.0,2021-05-20,0.0,,51.427415,11.33617,kein RIS,,,https://allstedt.de/
@@ -2061,7 +2064,7 @@ Bayern,Rattenberg,Straubing-Bogen,09278178,1,2.1,0,0.0,2025-02-27,0.0,,49.096228
 Bayern,Teisnach,Regen,09276143,1,2.1,0,0.0,2023-09-12,1.9,,48.994761,13.055486,Quelle ohne Treffer,sessionnet,https://www.teisnach.de/sessionnet/,http://www.teisnach.de
 Baden-Württemberg,Neuried,Ortenaukreis,08317151,1,2.1,0,0.0,2026-02-16,2.0,,48.447476,7.828785,Quelle ohne Treffer,auto,https://neuried.ratsinfomanagement.net/,https://www.neuried.net/
 Niedersachsen,Nienburg (Weser),Nienburg (Weser),03256022,1,2.1,0,0.0,2024-01-08,0.0,,52.617065,9.212095,im Register,sessionnet,https://ratsinfo.nienburg.de/bineu/,https://www.nienburg.de/
-Bayern,Dillingen a.d. Donau,Dillingen a.d. Donau,09773125,1,2.1,0,0.0,2022-07-29,0.0,,48.547802,10.513265,kein RIS,,,http://www.dillingen-donau.de/
+Bayern,Dillingen a.d. Donau,Dillingen a.d. Donau,09773125,1,2.1,0,0.0,2022-07-29,0.0,,48.547802,10.513265,im Register,,,http://www.dillingen-donau.de/
 Brandenburg,Pritzwalk,Prignitz,12070316,1,2.1,1,2.1,2026-04-09,2.4,,53.177842,12.191642,kein RIS,,,https://www.pritzwalk.de/
 Bayern,Stubenberg,Rottal-Inn,09277147,1,2.1,0,0.0,2023-01-09,1.8,,48.315647,13.072012,kein RIS,,,http://www.stubenberg.de
 Rheinland-Pfalz,Jettenbach,Kusel,07336048,1,2.1,1,2.1,2026-11-03,2.0,FFPV-Anlage SHW Jettenbach,49.539108,7.564984,im Register,,,https://www.jettenbach-pfalz.de/
@@ -2106,12 +2109,12 @@ Baden-Württemberg,Dischingen,Heidenheim,08135010,1,2.0,0,0.0,2021-02-05,0.0,,48
 Nordrhein-Westfalen,Lichtenau,Paderborn,05774028,1,2.0,1,2.0,2025-12-30,2.5,Agri PV Anlage 2,51.651972,8.93196,kein RIS,,,https://www.lichtenau.de/
 Baden-Württemberg,Riesbürg,Ostalbkreis,08136087,1,2.0,0,0.0,2023-06-03,1.9,,48.878995,10.431539,kein RIS,,,http://www.riesbuerg.de
 Nordrhein-Westfalen,Neunkirchen,Siegen-Wittgenstein,05970036,1,2.0,0,0.0,2025-07-07,1.2,Pfannenberg,50.80809,8.01003,kein RIS,,,https://www.neunkirchen-siegerland.de/
-Bayern,Seefeld,Starnberg,09188132,1,2.0,1,2.0,2026-09-15,1.4,Delling Mühlstr. 2 PV Carport,48.05915,11.237738,kein RIS,,,http://www.seefeld.de
+Bayern,Seefeld,Starnberg,09188132,1,2.0,0,0.0,2026-12-02,1.4,Delling Mühlstr. 2 PV Carport,48.05915,11.237738,kein RIS,,,http://www.seefeld.de
 Nordrhein-Westfalen,Aachen,Städteregion Aachen,05334002,1,2.0,0,0.0,2024-07-25,0.0,,50.76658,6.148648,Quelle ohne Treffer,oparl,https://ratsinfo.aachen.de/bi/oparl/1.0/system.asp,https://www.aachen.de/
 Bayern,Kienberg,Traunstein,09189126,1,2.0,0,0.0,2021-12-17,1.7,,48.041595,12.450384,kein RIS,,,http://www.kienberg.eu
 Nordrhein-Westfalen,Witten,Ennepe-Ruhr-Kreis,05954036,1,2.0,0,0.0,2026-06-22,0.9,,51.45184,7.388539,im Register,sessionnet,https://www.witten.de/bi/,https://www.witten.de/
 Bayern,Egling a.d. Paar,Landsberg am Lech,09181116,1,2.0,0,0.0,2024-09-06,0.0,,48.199083,10.966453,kein RIS,,,http://www.egling.com/
-Thüringen,Herrenhof,Gotha,16067036,1,2.0,1,2.0,2026-07-29,0.7,PVAF MKT Georgenthal,50.842762,10.711247,kein RIS,,,https://www.georgenthal.de/gemeinden/ortschaften/herrenhof
+Thüringen,Herrenhof,Gotha,16067036,1,2.0,0,0.0,2026-12-01,0.7,PVAF MKT Georgenthal,50.842762,10.711247,kein RIS,,,https://www.georgenthal.de/gemeinden/ortschaften/herrenhof
 Bayern,Pleystein,Neustadt a.d. Waldnaab,09374147,1,2.0,0,0.0,2021-01-20,55.0,Pleystein,49.620175,12.42275,kein RIS,,,http://www.pleystein.de
 Thüringen,Unterwellenborn,Saalfeld-Rudolstadt,16073111,1,2.0,0,0.0,2024-08-09,0.0,,50.667731,11.487637,Quelle ohne Treffer,sessionnet,https://ris.unterwellenborn.de/,https://unterwellenborn.de/
 Sachsen-Anhalt,Kabelsketal,Saalekreis,15088150,1,2.0,0,0.0,2023-02-10,0.0,,51.484761,12.074283,kein RIS,,,https://www.kabelsketal.de/
@@ -2135,10 +2138,8 @@ Sachsen-Anhalt,Arnstein,Mansfeld-Südharz,15087031,1,1.9,0,0.0,2023-08-16,1.6,10
 Rheinland-Pfalz,Landscheid,Bernkastel-Wittlich,07231503,1,1.9,0,0.0,2025-08-29,0.0,,49.995095,6.769535,Quelle ohne Treffer,auto,https://vg-wittlich.more-rubin1.de/recherche/,https://www.landscheid.de/
 Bayern,Schwabmünchen,Augsburg,09772200,1,1.9,1,1.9,2026-11-27,0.8,,48.170194,10.760231,Quelle ohne Treffer,sessionnet,https://buergerinfo-schwabmuenchen.digitalfabrix.de/,https://www.schwabmuenchen.de/
 Hessen,Schauenburg,Kassel,06633023,1,1.9,0,0.0,2026-10-28,1.6,Solarpark Schauenburg - Brodberg II Teil 2,51.280352,9.389687,kein RIS,,,https://www.gemeinde-schauenburg.de/
-Brandenburg,Massen-Niederlausitz,Elbe-Elster,12062333,1,1.9,0,0.0,2021-01-04,0.0,,51.652069,13.695244,im Register,,,https://www.amt-kleine-elster.de/gemeinden/massen-niederlausitz
 Nordrhein-Westfalen,Siegen,Siegen-Wittgenstein,05970040,1,1.9,0,0.0,2025-09-03,0.0,,50.83035,8.008357,Quelle ohne Treffer,auto,https://siegen.more-rubin1.de/,https://www.siegen.de/
 Thüringen,Gernrode,Eichsfeld,16061037,1,1.9,0,0.0,2021-01-15,0.0,,51.379453,10.421797,kein RIS,,,http://www.gernrode-eic.de/
-Rheinland-Pfalz,Glanbrücken,Kusel,07336030,1,1.9,0,0.0,2025-07-29,2.9,,49.63,7.53,im Register,oparl,https://lauterecken.gremien.info/oparl/system,http://www.vg-lw.de
 Schleswig-Holstein,Treia,Schleswig-Flensburg,01059092,1,1.8,0,0.0,2024-07-03,0.0,,54.502825,9.295837,kein RIS,,,https://www.treia.de/
 Bayern,Duggendorf,Regensburg,09375131,1,1.8,0,0.0,2024-06-18,3.5,,49.134044,11.932745,kein RIS,,,http://www.duggendorf.de/
 Bayern,Aschaffenburg,Aschaffenburg,09661000,1,1.8,0,0.0,2024-09-04,0.0,,49.94938,9.087669,Quelle ohne Treffer,auto,https://aschaffenburg.more-rubin1.de/,https://www.aschaffenburg.de/
@@ -2167,6 +2168,7 @@ Bayern,Icking,Bad Tölz-Wolfratshausen,09173130,1,1.7,0,0.0,2021-03-26,1.8,,47.9
 Bayern,Zell,Cham,09372167,1,1.7,0,0.0,2024-08-26,0.0,,49.157118,12.431792,kein RIS,,,http://www.gemeinde-zell.de
 Sachsen-Anhalt,Kelbra (Kyffhäuser),Mansfeld-Südharz,15087250,1,1.7,0,0.0,2021-10-25,1.8,PVA Kelbra,51.43499,11.04918,kein RIS,,,https://www.kelbra.de/
 Nordrhein-Westfalen,Monschau,Städteregion Aachen,05334020,1,1.7,0,0.0,2024-11-27,0.8,,50.579457,6.269827,im Register,,,https://www.monschau.de/
+Bayern,Sünching,Regensburg,09375201,1,1.7,0,0.0,2026-12-01,1.5,,48.888482,12.344697,kein RIS,,,http://www.suenching.de
 Schleswig-Holstein,Ratzeburg,Herzogtum Lauenburg,01053100,1,1.7,0,0.0,2025-02-12,0.0,,53.699083,10.737295,kein RIS,,,https://www.ratzeburg.de/
 Mecklenburg-Vorpommern,Zurow,Nordwestmecklenburg,13074090,1,1.7,0,0.0,2026-02-02,0.9,,53.865385,11.62592,kein RIS,,,http://www.neukloster.de/doc/zurow_info.htm
 Niedersachsen,Südheide,Celle,03351026,1,1.7,0,0.0,2024-06-26,0.0,,52.822292,10.082749,gesperrt,auto,https://www.gemeinde-suedheide.sitzung-online.de/personal/,https://www.gemeinde-suedheide.de/
@@ -2174,12 +2176,12 @@ Rheinland-Pfalz,Gindorf,Eifelkreis Bitburg-Prüm,07232043,1,1.7,0,0.0,2023-12-14
 Hessen,Büdingen,Wetteraukreis,06440004,1,1.7,0,0.0,2021-05-06,0.0,,50.268259,9.11054,kein RIS,,,https://www.stadt-buedingen.de/
 Bayern,Rimbach,Rottal-Inn,09277141,1,1.7,0,0.0,2021-02-19,1.8,,48.484661,12.662293,kein RIS,,,"http://www.vg-falkenberg.de/index.php?id=0,95"
 Bayern,Stephansposching,Deggendorf,09271151,1,1.7,0,0.0,2021-01-22,0.0,,48.816,12.801,kein RIS,,,http://www.stephansposching.de
+Bayern,Rottenburg a.d. Laaber,Landshut,09274176,1,1.7,1,1.7,2026-12-01,1.6,,48.718197,12.03934,unbekannt,,,
 Sachsen,Pegau,Leipzig,14729350,1,1.7,0,0.0,2021-01-11,0.0,,51.245936,12.22047,kein RIS,,,https://www.stadt-pegau.de/
 Niedersachsen,Drage,Harburg,03353007,1,1.7,0,0.0,2021-01-18,3.6,,53.400173,10.258926,kein RIS,,,http://gemeinde-drage.de
 Niedersachsen,Norden,Aurich,03452019,1,1.7,0,0.0,2024-03-15,0.0,,53.621817,7.166821,kein RIS,,,https://www.norden.de/
 Mecklenburg-Vorpommern,Lübesse,Ludwigslust-Parchim,13076086,1,1.7,0,0.0,2022-09-01,13.6,,53.492915,11.462753,kein RIS,,,http://www.xn--gemeinde-lbesse-8vb.de
 Thüringen,Hildburghausen,Hildburghausen,16069024,1,1.7,0,0.0,2021-01-18,2.6,,50.427403,10.749931,kein RIS,,,https://www.hildburghausen.de/
-Nordrhein-Westfalen,Iserlohn,Märkischer Kreis,05962024,1,1.7,0,0.0,2024-11-30,2.0,S 145,51.370921,7.606212,im Register,auto,https://www.iserlohn.sitzung-online.de/public/gr020/,https://www.iserlohn.de/
 Rheinland-Pfalz,Winden,Germersheim,07334034,1,1.7,0,0.0,2023-05-10,0.0,,49.091583,8.122542,im Register,,,http://www.vg-kandel.de
 Baden-Württemberg,Endingen am Kaiserstuhl,Emmendingen,08316012,1,1.7,0,0.0,2026-09-17,0.8,,48.147772,7.683976,Quelle ohne Treffer,auto,https://endingen.ratsinfomanagement.net/startseite/,https://www.endingen.de/
 Hessen,Leun,Lahn-Dill-Kreis,06532016,1,1.7,0,0.0,2025-10-27,1.5,,50.555905,8.327859,kein RIS,,,https://www.leun.de/
@@ -2205,8 +2207,9 @@ Hessen,Dillenburg,Lahn-Dill-Kreis,06532006,1,1.6,0,0.0,2025-09-03,1.3,,50.782262
 Bayern,Huglfing,Weilheim-Schongau,09190131,1,1.6,0,0.0,2024-08-08,40.0,,47.770452,11.183877,Quelle ohne Treffer,sessionnet,https://www.huglfing.de/sessionnet/,http://www.huglfing.de
 Niedersachsen,Osterode am Harz,Göttingen,03159026,1,1.5,0,0.0,2021-01-25,0.0,,51.718405,10.256591,Quelle ohne Treffer,sessionnet,https://www.osterode.de/rathaus-politik-service/buergerservice/buergerbuero/neubuergerinformationen/,https://www.osterode.de/
 Sachsen-Anhalt,Genthin,Jerichower Land,15086040,1,1.5,0,0.0,2025-08-27,1.8,,52.411689,12.187167,im Register,,,https://www.stadt-genthin.de/
+Bayern,Neureichenau,Freyung-Grafenau,09272136,1,1.5,0,0.0,2026-11-30,1.1,,48.74533,13.7546,Quelle ohne Treffer,auto,https://neureichenau.ratsinfomanagement.net/,https://www.neureichenau.de/
 Thüringen,Neustadt an der Orla,Saale-Orla-Kreis,16075073,1,1.5,0,0.0,2021-01-25,0.0,,50.729724,11.716837,Quelle ohne Treffer,sessionnet,https://ris.neustadtanderorla.de/,https://www.neustadtanderorla.de/
-Thüringen,Sondershausen,Kyffhäuserkreis,16065067,1,1.5,0,0.0,2021-01-08,0.0,,51.389392,10.84757,kein RIS,,,https://www.sondershausen.de/
+Thüringen,Sondershausen,Kyffhäuserkreis,16065067,1,1.5,0,0.0,2021-01-08,0.0,,51.389392,10.84757,im Register,,,https://www.sondershausen.de/
 Schleswig-Holstein,Flensburg,Flensburg,01001000,1,1.5,0,0.0,2026-05-18,3.2,PV-Freifläche,54.76547,9.41719,Quelle ohne Treffer,auto,https://flensburg.more-rubin1.de/,https://www.flensburg.de/
 Niedersachsen,Friesoythe,Cloppenburg,03453007,1,1.5,0,0.0,2026-06-05,1.1,,52.993799,7.819648,im Register,sessionnet,https://buergerinfo.friesoythe.de/,https://www.friesoythe.de/
 Bayern,Breitenberg,Passau,09275118,1,1.5,0,0.0,2026-02-23,1.2,PVA Breitenberg Teil 2,48.703821,13.769391,im Register,,,http://www.breitenberg.de
@@ -2242,7 +2245,7 @@ Sachsen-Anhalt,Huy,Harz,15085185,1,1.4,1,1.4,2024-04-22,0.0,,51.979945,10.99072,
 Baden-Württemberg,Balingen,Zollernalbkreis,08417002,1,1.4,0,0.0,2024-11-18,0.0,,48.242251,8.844297,im Register,,,https://www.balingen.de/
 Baden-Württemberg,Altlußheim,Rhein-Neckar-Kreis,08226003,1,1.4,0,0.0,2023-12-18,0.0,,49.288577,8.529025,kein RIS,,,http://www.altlussheim.de/
 Bayern,Seeon-Seebruck,Traunstein,09189143,1,1.4,0,0.0,2024-04-09,0.0,,47.95781,12.51485,kein RIS,,,http://www.seeon-seebruck.de
-Thüringen,Gößnitz,Altenburger Land,16077012,1,1.4,0,0.0,2022-01-12,0.0,,50.878221,12.431491,kein RIS,,,https://www.goessnitz.de/
+Thüringen,Gößnitz,Altenburger Land,16077012,1,1.4,0,0.0,2022-01-12,1.1,,50.878221,12.431491,kein RIS,,,https://www.goessnitz.de/
 Sachsen,Radeberg,Bautzen,14625480,1,1.4,0,0.0,2022-11-29,1.1,,51.136169,13.944578,kein RIS,,,https://www.radeberg.de/
 Baden-Württemberg,Riedlingen,Biberach,08426097,1,1.4,1,1.4,2026-08-25,1.5,Agri PV Grü,48.175615,9.455725,kein RIS,,,http://www.riedlingen.de/
 Bayern,Pettendorf,Regensburg,09375181,1,1.4,0,0.0,2023-11-28,0.0,,49.033053,12.029482,kein RIS,,,https://pettendorf.de
@@ -2312,7 +2315,7 @@ Thüringen,Nobitz,Altenburger Land,16077036,1,1.1,0,0.0,2022-05-30,0.0,,50.93052
 Sachsen,Ebersbach-Neugersdorf,Görlitz,14626085,1,1.1,0,0.0,2021-01-24,0.0,,50.996836,14.609166,kein RIS,,,https://www.ebersbach-neugersdorf.de/
 Baden-Württemberg,Magstadt,Böblingen,08115029,1,1.1,0,0.0,2025-01-28,0.0,,48.7417,8.944,kein RIS,,,https://www.magstadt.de/
 Baden-Württemberg,Denkingen,Tuttlingen,08327010,1,1.1,1,1.1,2026-05-27,0.0,TWS PV Anlage Denkingen,48.10807,8.70233,kein RIS,,,http://www.denkingen.de/
-Sachsen,Niederau,Meißen,14627170,1,1.1,0,0.0,2021-01-06,0.0,,51.197932,13.552019,kein RIS,,,https://niederau.info/
+Sachsen,Niederau,Meißen,14627170,1,1.1,0,0.0,2021-01-06,0.0,,51.197932,13.552019,im Register,,,https://niederau.info/
 Nordrhein-Westfalen,Ennepetal,Ennepe-Ruhr-Kreis,05954008,1,1.1,0,0.0,2025-02-04,9.2,,51.291689,7.331212,kein RIS,,,http://www.ennepetal.de/
 Sachsen-Anhalt,Osterburg (Altmark),Stendal,15090415,1,1.1,0,0.0,2021-12-06,0.0,,52.776286,11.754398,kein RIS,,,https://www.osterburg.de/
 Bayern,Irschenberg,Miesbach,09182123,1,1.1,0,0.0,2022-05-09,0.0,,47.831063,11.884272,kein RIS,,,http://www.irschenberg.com
@@ -2333,20 +2336,21 @@ Nordrhein-Westfalen,Preußisch Oldendorf,Minden-Lübbecke,05770036,1,1.0,0,0.0,2
 Brandenburg,Königs Wusterhausen,Dahme-Spreewald,12061260,1,1.0,0,0.0,2024-09-19,0.0,,52.282578,13.681399,Quelle ohne Treffer,auto,https://koenigswusterhausen.more-rubin1.de/,https://www.koenigs-wusterhausen.de/
 Mecklenburg-Vorpommern,Wismar,Nordwestmecklenburg,13074087,1,1.0,0,0.0,2024-12-13,0.0,,53.905697,11.450396,Quelle ohne Treffer,auto,https://wismar.more-rubin1.de/,https://www.wismar.de/
 Bayern,Aitrang,Ostallgäu,09777111,1,1.0,0,0.0,2026-10-06,1.0,,47.826833,10.527967,kein RIS,,,https://www.aitrang.de/
-Bayern,Thierstein,Wunsiedel i. Fichtelgebirge,09479159,1,1.0,0,0.0,2021-01-31,0.0,,50.118804,12.092766,kein RIS,,,http://www.thierstein.de
+Bayern,Thierstein,Wunsiedel i. Fichtelgebirge,09479159,1,1.0,0,0.0,2021-01-31,0.0,,50.118804,12.092766,im Register,,,http://www.thierstein.de
 Niedersachsen,Emsbüren,Emsland,03454010,1,1.0,0,0.0,2025-07-02,1.3,SWSE PV Park Mehringen,52.344106,7.337933,kein RIS,,,https://www.emsbueren.de/
 Niedersachsen,Hitzacker (Elbe),Lüchow-Dannenberg,03354009,1,1.0,0,0.0,2023-10-10,0.0,,53.141374,11.031552,im Register,,,https://www.elbtalaue.de/leben-bei-uns/portrait-mitgliedsgemeinden/stadt-hitzacker-elbe-/
 Mecklenburg-Vorpommern,Neustadt-Glewe,Ludwigslust-Parchim,13076105,1,1.0,0,0.0,2021-01-22,1.0,,53.369209,11.581929,kein RIS,,,https://www.neustadt-glewe.de/
 Hessen,Heuchelheim a.d. Lahn,Gießen,06531007,1,1.0,0,0.0,2023-01-27,0.5,,50.592416,8.631427,kein RIS,,,https://www.heuchelheim.de/
 Bayern,Ellzee,Günzburg,09774133,1,1.0,0,0.0,2024-06-26,0.0,,48.335688,10.300382,kein RIS,,,http://www.gemeinde-ellzee.de/
 Nordrhein-Westfalen,Bad Oeynhausen,Minden-Lübbecke,05770004,1,1.0,1,1.0,2026-07-07,0.8,Freifeld PV Firmensitz Bloxxkraft,52.229104,8.818802,Quelle ohne Treffer,auto,https://badoeynhausen.more-rubin1.de/,https://www.badoeynhausen.de/
+Rheinland-Pfalz,Glanbrücken,Kusel,07336030,1,1.0,0,0.0,2025-07-29,1.3,,49.63,7.53,im Register,oparl,https://lauterecken.gremien.info/oparl/system,http://www.vg-lw.de
 Niedersachsen,Delmenhorst,Delmenhorst,03401000,1,1.0,0,0.0,2026-10-01,0.5,2797_GERF_Freifläche 2,53.052915,8.613983,Quelle ohne Treffer,auto,https://delmenhorst.more-rubin1.de/,https://www.delmenhorst.de/
 Thüringen,Großbreitenbach,Ilm-Kreis,16070058,1,1.0,0,0.0,2025-02-14,0.8,,50.579972,10.991167,kein RIS,,,https://www.lg-grossbreitenbach.de/
 Rheinland-Pfalz,Boden,Westerwaldkreis,07143005,1,1.0,0,0.0,2026-10-10,1.1,Solarpark Pletschmorgen II,50.480797,7.855571,im Register,oparl,https://montabaur.gremien.info/oparl/system,https://www.vg-montabaur.de/
 Rheinland-Pfalz,Kröv,Bernkastel-Wittlich,07231072,1,1.0,0,0.0,2024-05-06,0.9,118-2 Kröv 1.2,50.004916,7.085146,kein RIS,,,https://www.kroev.de/
 Rheinland-Pfalz,Hambuch,Cochem-Zell,07135038,1,1.0,0,0.0,2025-10-10,0.7,,50.22778,7.169013,kein RIS,,,http://www.hambuch.info
 Schleswig-Holstein,Busenwurth,Dithmarschen,01051017,1,1.0,0,0.0,2021-11-02,0.0,,54.044141,9.036184,kein RIS,,,https://www.busenwurth.de/
-Bayern,Offingen,Günzburg,09774171,1,1.0,0,0.0,2024-11-27,0.6,,48.474127,10.358863,Quelle ohne Treffer,sessionnet,https://www.offingen.de/sessionnet/,https://www.offingen.de/
+Bayern,Offingen,Günzburg,09774171,1,1.0,0,0.0,2024-11-27,0.6,,48.474127,10.358863,im Register,sessionnet,https://www.offingen.de/sessionnet/,https://www.offingen.de/
 Nordrhein-Westfalen,Nordkirchen,Coesfeld,05558028,1,1.0,0,0.0,2026-05-13,1.4,Agri-PVA,51.728585,7.496195,kein RIS,,,https://www.nordkirchen.de/
 Rheinland-Pfalz,Hermeskeil,Trier-Saarburg,07235045,1,1.0,0,0.0,2025-07-21,1.5,,49.669298,6.920754,Quelle ohne Treffer,sessionnet,https://www.hermeskeil.de/buerger-verwaltung/kommunalpolitik/mandatos/,http://www.hermeskeil.de
 Sachsen-Anhalt,Annaburg,Wittenberg,15091010,1,1.0,0,0.0,2022-03-24,0.0,,51.671895,12.923011,im Register,,,https://annaburg.info/
