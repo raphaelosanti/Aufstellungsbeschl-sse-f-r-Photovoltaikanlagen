@@ -3047,7 +3047,7 @@ Q547049,09778207,Unteregg,Unterallgäu,Bayern,,https://www.unteregg.de/,47.96666
 Q2497472,09571451,Unterer Wald,Ansbach,Bayern,,,49.1392,10.6419,,,keine_homepage,2026-11-27
 Q267408,09184147,Unterföhring,München,Bayern,,https://www.unterfoehring.de/,48.191666666,11.652777777,,,kein_ris,2026-11-27
 Q517938,09275153,Untergriesbach,Passau,Bayern,,https://www.untergriesbach.de/,48.573611111,13.667222222,,,kein_ris,2026-11-27
-Q264899,09184148,Unterhaching,München,Bayern,,https://www.unterhaching.de/,48.065833333,11.61,,,,
+Q264899,09184148,Unterhaching,München,Bayern,,https://www.unterhaching.de/,48.065833333,11.61,,,kein_ris,2026-12-07
 Q627413,09474168,Unterleinleiter,Forchheim,Bayern,,https://www.unterleinleiter.de/,49.82252,11.18918,,,kein_ris,2026-11-27
 Q503254,09772209,Untermeitingen,Augsburg,Bayern,,"http://www.lechfeld.de/index.php?id=0,77",48.166666666,10.8,,,kein_ris,2026-11-27
 Q504990,09674210,Untermerzbach,Haßberge,Bayern,,http://www.untermerzbach.de,50.129444444,10.86,,,kein_ris,2026-11-27
@@ -5402,6 +5402,7 @@ Q549749,03255019,Heinsen,Holzminden,Niedersachsen,,https://www.muenchhausenland.
 Q506830,03357022,Hellwege,Rotenburg (Wümme),Niedersachsen,,https://www.gemeinde-hellwege.org/,53.066666666,9.233333333,,,kein_ris,2026-11-23
 Q486562,03154028,Helmstedt,Helmstedt,Niedersachsen,,https://www.stadt-helmstedt.de/,52.228055555,11.010555555,,,kein_ris,2026-11-23
 Q9287622,03154502,Helmstedt,Helmstedt,Niedersachsen,,,52.2333,11.0333,,,keine_homepage,2026-11-23
+Q486562,03154010,Helmstedt,Helmstedt,Niedersachsen,,https://www.stadt-helmstedt.de/,52.228055555,11.010555555,,,kein_ris,2026-12-07
 Q585277,03257013,Helpsen,Schaumburg,Niedersachsen,,https://www.gemeinde-helpsen.de/,52.311691,9.115865,,,kein_ris,2026-11-23
 Q503970,03357023,Helvesiek,Rotenburg (Wümme),Niedersachsen,,https://www.helvesiek.de/,53.216666666,9.5,,,kein_ris,2026-11-23
 Q534259,03241007,Hemmingen,Region Hannover,Niedersachsen,,https://www.stadthemmingen.de/,52.323611111,9.725555555,,,kein_ris,2026-11-23

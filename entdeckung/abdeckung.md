@@ -1,16 +1,16 @@
-# RIS-Abdeckung (11494 Gemeinden)
+# RIS-Abdeckung (11495 Gemeinden)
 
-Geprüft: 11471 | noch nie geprüft: 23 | RIS-Betreiber bisher: 1239
+Geprüft: 11473 | noch nie geprüft: 22 | RIS-Betreiber bisher: 1239
 
 ## Je Bundesland
 
 | Land | Gemeinden | RIS gefunden | gesperrt | kein RIS | ungeprüft |
 |---|---:|---:|---:|---:|---:|
 | Rheinland-Pfalz | 2307 | 415 | 15 | 1872 | 5 |
-| Bayern | 2205 | 285 | 14 | 1897 | 9 |
+| Bayern | 2205 | 285 | 14 | 1898 | 8 |
 | Schleswig-Holstein | 1121 | 101 | 96 | 921 | 3 |
 | Baden-Württemberg | 1101 | 179 | 21 | 896 | 5 |
-| Niedersachsen | 1039 | 188 | 69 | 782 | 0 |
+| Niedersachsen | 1040 | 188 | 69 | 783 | 0 |
 | Thüringen | 908 | 33 | 1 | 873 | 1 |
 | Mecklenburg-Vorpommern | 814 | 91 | 0 | 723 | 0 |
 | Sachsen | 468 | 22 | 0 | 446 | 0 |
